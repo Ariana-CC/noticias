@@ -1,0 +1,45 @@
+name: Monitor de noticias mineria
+
+on:
+  workflow_dispatch:             # lo activa cron-job.org (y el botón "Run workflow")
+    inputs:
+      modo:
+        description: "recolectar = juntar titulares | edicion = enviar el resumen | prueba = enviar [PRUEBA] sin guardar"
+        type: choice
+        options: [prueba, recolectar, edicion]
+        default: prueba
+
+permissions:
+  contents: write                # para guardar noticias.json
+
+concurrency:
+  group: monitor-noticias        # nunca dos ejecuciones a la vez
+  cancel-in-progress: false
+
+jobs:
+  noticias:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements_noticias.txt
+      - name: Noticias (${{ inputs.modo }})
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: python noticias.py ${{ inputs.modo }}
+      - name: Guardar titulares e histórico
+        if: always() && inputs.modo != 'prueba'
+        run: |
+          if [ -n "$(git status --porcelain noticias.json historico_noticias.csv)" ]; then
+            git config user.name  "noticias-bot"
+            git config user.email "noticias-bot@users.noreply.github.com"
+            git add noticias.json historico_noticias.csv
+            git commit -m "Actualizar titulares"
+            git pull --rebase
+            git push
+          fi
