@@ -1483,36 +1483,161 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Chile: Kast exige “sanciones ejemplares” para minera por contaminación del río Mapocho",
+   "fecha": "2026-12-21T16:53:48+00:00",
+   "visto": "2026-12-21T12:15:22.916960-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/latinoamerica/chile-jose-antonio-kast-exige-sanciones-ejemplares-para-minera-por-contaminacion-del-rio-mapocho-ultimas-noticia/",
+     "dominio": "elcomercio.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Inacal y Osinergmin suscriben convenio para fortalecer la seguridad energética y minera",
+   "fecha": "2026-12-21T17:04:18+00:00",
+   "visto": "2026-12-21T12:15:22.916960-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/noticias-energia/inacal-osinergmin-convenio-energetica-y-minera/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Jujuy declara estratégico al cobre y apuesta por impulsar su desarrollo minero",
+   "fecha": "2026-12-21T17:04:03+00:00",
+   "visto": "2026-12-21T12:15:22.916960-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/internacionales/jujuy-estrategico-al-cobre/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Rio Tinto eleva al 35,4% participación en McEwen Copper",
+   "fecha": "2026-12-21T16:56:24+00:00",
+   "visto": "2026-12-21T12:15:22.916960-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/internacionales/rio-tinto-eleva-al-354-participacion-en-mcewen-copper/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Proyecto Tía María: Southern prevé completar el montaje de equipos en diciembre de 2027",
+   "fecha": "2026-12-21T16:50:50+00:00",
+   "visto": "2026-12-21T12:15:22.916960-05:00",
+   "empresas": [
+    "SCCO"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/mineria/proyecto-tia-maria-montaje-de-equipos-en-diciembre-de-2027/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Southern acelera planes en Perú: ¿qué viene para Tía María, Los Chancas, Michiquillay y Cuajone?",
+   "fecha": "2026-12-21T15:58:34+00:00",
+   "visto": "2026-12-21T12:15:22.916960-05:00",
+   "empresas": [
+    "SCCO"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ2tIVF9VLWcxZzktaHg0ZDBxSlN2aHVlY216MWk4emVVQWFIQl9ScEh5ZTlTdHFFeXItUlNZdFk1a1JRZDFiNnY1NTRsVnRQTjJqSnR2cHRucXJ3b3I5enZEU3kwOHhEN1NheXZBYWUxT2VkTEplb2ZPMS1WR3NSRFc5U3BUY2poSlhYY2xIWTdoQVZUNGpZRFFEaE1DRG5JQ0VleEptVXh5UEswNm52TEVGTXA4dV9DX3FkMDVyYWE0TFBWZFI0Ry03TjBHWVVTS0VV?oc=5",
+     "dominio": "gestion.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "El fallo del TC que resuena en la UDI: Longueira tiene sus derechos políticos al día pese a estar acusado en el caso SQM",
+   "fecha": "2026-12-21T16:30:00+00:00",
+   "visto": "2026-12-21T12:15:22.916960-05:00",
+   "empresas": [
+    "SQM"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVVZ0dFFQdGwzOTFyRGRuUjcwdzAzaGdTelVlWTU3dUN3Y2lSbV9oUUJmVVg4SlFRMHBHN2NNM3hsOGl1bE9odGlDVE1JeTg4UXdtOEVleDBMV0VhT0NhS3MwSVNqTGNIY2VvMEJhSWxtdkxRVnc4dGRLcjNKRnI3Z1ZLOEtQTGo1UTdFRENqZm5kZjJiTVk2WlZQaEF5WWxzazZOQlo0ZW9KLWFXeTZjSXZHU05jMThWb0RFd3BMZ1YyamJhLW1aU1hSN2t5WTVjOFV5NDItRUpRWU9BdnZ2Q3hzajA5RDBfd00tZVJTZHhnVU5wVEE?oc=5",
+     "dominio": "latercera.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 5,
+   "fallas": 6,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T11:45:19.794060-05:00"
+   "ultimo_ok": "2026-12-21T12:15:22.916960-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T11:45:19.794060-05:00"
+   "ultimo_ok": "2026-12-21T12:15:22.916960-05:00"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T11:45:19.794060-05:00"
+   "ultimo_ok": "2026-12-21T12:15:22.916960-05:00"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T11:45:19.794060-05:00"
+   "ultimo_ok": "2026-12-21T12:15:22.916960-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T11:45:19.794060-05:00"
+   "ultimo_ok": "2026-12-21T12:15:22.916960-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T11:45:19.794060-05:00"
+   "ultimo_ok": "2026-12-21T12:15:22.916960-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -1535,23 +1660,23 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T11:15:21.780614-05:00"
+   "ultimo_ok": "2026-12-21T12:15:22.916960-05:00"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T11:15:21.780614-05:00"
+   "ultimo_ok": "2026-12-21T12:15:22.916960-05:00"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T11:15:21.780614-05:00"
+   "ultimo_ok": "2026-12-21T12:15:22.916960-05:00"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T11:15:21.780614-05:00"
+   "ultimo_ok": "2026-12-21T12:15:22.916960-05:00"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T11:15:21.780614-05:00"
+   "ultimo_ok": "2026-12-21T12:15:22.916960-05:00"
   }
  },
  "ultima_edicion": "2026-12-21T10:44:47.924246-05:00",
