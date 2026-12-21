@@ -1710,36 +1710,70 @@
      "dominio": "kitco.com"
     }
    ]
+  },
+  {
+   "titulo": "Cobre sube por suspensión de operaciones de mina Los Bronces en Chile y debilidad del dólar",
+   "fecha": "2026-12-21T17:58:44+00:00",
+   "visto": "2026-12-21T13:15:17.708168-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/internacionales/cobre-suspension-de-operaciones-de-mina-los-bronces-en-chile/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Rio2 alcanza producción comercial en Fenix Gold con recuperación de 75%",
+   "fecha": "2026-12-21T17:33:00+00:00",
+   "visto": "2026-12-21T13:15:17.708168-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Reporte Minero",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR0c2MkpRSkw2TFZlcWxGRWJqZjFFRmcwR09VSXhocm90RFVUNkFBLVFXV1pVTWEtVUhEOGh1ZnU3UkFZeFJyZVRXUDZvREw3czY0T3VSSzFLWDNHRGxndFJSQVNSbllqR3VnT0EzblRVa0xoNTJ4dzdzVmNuYXI0Q01kVG1peml4a3FkTzc4VFNkNzVTYjdxNjJ5R3YyWmRyaTRhMV9Eek40X0k?oc=5",
+     "dominio": "reporteminero.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 7,
+   "fallas": 8,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T12:45:21.011123-05:00"
+   "ultimo_ok": "2026-12-21T13:15:17.708168-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T12:45:21.011123-05:00"
+   "ultimo_ok": "2026-12-21T13:15:17.708168-05:00"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T12:45:21.011123-05:00"
+   "ultimo_ok": "2026-12-21T13:15:17.708168-05:00"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T12:45:21.011123-05:00"
+   "ultimo_ok": "2026-12-21T13:15:17.708168-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T12:45:21.011123-05:00"
+   "ultimo_ok": "2026-12-21T13:15:17.708168-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T12:45:21.011123-05:00"
+   "ultimo_ok": "2026-12-21T13:15:17.708168-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -1762,23 +1796,23 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T12:15:22.916960-05:00"
+   "ultimo_ok": "2026-12-21T13:15:17.708168-05:00"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T12:15:22.916960-05:00"
+   "ultimo_ok": "2026-12-21T13:15:17.708168-05:00"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T12:15:22.916960-05:00"
+   "ultimo_ok": "2026-12-21T13:15:17.708168-05:00"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T12:15:22.916960-05:00"
+   "ultimo_ok": "2026-12-21T13:15:17.708168-05:00"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T12:15:22.916960-05:00"
+   "ultimo_ok": "2026-12-21T13:15:17.708168-05:00"
   }
  },
  "ultima_edicion": "2026-12-21T10:44:47.924246-05:00",
