@@ -1,5 +1,5 @@
 """
-Monitor de noticias de minería – resumen por correo a las 6:00 y 12:00 (hora de Lima)
+Monitor de noticias de minería – resumen por correo a las 7:00 y 15:00 (hora de Lima)
 ====================================================================================
 Cómo funciona:
   1. RECOLECTAR (cron-job.org cada 30 min): lee los canales de titulares (RSS) de
@@ -10,7 +10,7 @@ Cómo funciona:
      cubierta (empresa + palabra de evento + medio de primer nivel), se envía al toque
      un correo [ALERTA NOTICIA]. Máximo una alerta por historia. Resultados, dividendos
      y bonos no alertan: ya llegan al instante como hecho de importancia (SMV/CMF).
-  3. EDICIÓN (cron-job.org a las 6:00 y 12:00): envía por correo lo recolectado que
+  3. EDICIÓN (cron-job.org a las 7:00, antes de la apertura, y 15:00, al cierre): envía por correo lo recolectado que
      aún no se envió, agrupado por empresa (lo importante primero, ⚡ = ya alertado),
      con título, medio, hora y enlace. Al final dice qué fuentes no respondieron.
   4. HISTÓRICO: cada titular nuevo se agrega a historico_noticias.csv (en el
@@ -48,8 +48,11 @@ ESTADO = Path(__file__).with_name("noticias.json")
 TIMEOUT = 25
 MAX_EDAD_H = 36           # titulares más antiguos que esto se ignoran
 AVISAR_FUENTE_TRAS = 4    # fallas seguidas para que una fuente salga como "no respondió"
-HEADERS = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
-                         "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                         "(KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+           "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, "
+                     "text/xml;q=0.8, */*;q=0.7",
+           "Accept-Language": "es-PE,es;q=0.9,en;q=0.8"}
 
 # ---------------------------------------------------------------------------
 # EMPRESAS: "fuertes" basta con que aparezcan; "debiles" son nombres ambiguos
@@ -69,6 +72,7 @@ EMPRESAS = [
      "fuertes": ["MINSUR"], "debiles": [], "contexto": []},
     {"id": "SCCO", "nombre": "Southern Copper",
      "fuertes": ["SOUTHERN COPPER", "SOUTHERN PERU", "SCCO", "TIA MARIA"],
+     "excluir": ["GREAT SOUTHERN"],           # Great Southern Copper es otra empresa
      "debiles": ["SOUTHERN"],
      "contexto": ["MINA", "MINER", "COBRE", "COPPER", "TOQUEPALA", "CUAJONE", "ILO",
                   "MEXICO", "GRUPO MEXICO", "PERU"]},
@@ -101,12 +105,21 @@ SECTOR_FUERTE = [
     "COBRE", "COPPER", "ZINC", "ESTANO", "LITIO", "LITHIUM", "MOLIBDENO", "MOLYBDENUM",
     "IRON ORE", "MINERAL DE HIERRO", "CODELCO", "ANTAMINA", "LAS BAMBAS", "QUELLAVECO",
     "MINEM", "COCHILCO", "SONAMI", "SNMPE", "CONCENTRADO", "FUNDICION", "SMELTER",
+    # grandes mineras y pares (sus noticias mueven el sector aunque el título no diga
+    # "minería"). No se incluyen "Vale" ni "Volcan": son palabras comunes en español.
+    "BARRICK", "NEWMONT", "ANGLO AMERICAN", "GLENCORE", "BHP", "RIO TINTO", "TECK",
+    "ANTOFAGASTA", "FIRST QUANTUM", "HUDBAY", "HOCHSCHILD", "NEXA RESOURCES", "AGNICO",
+    "KINROSS", "ZIJIN", "LUNDIN", "FIRST MAJESTIC", "PAN AMERICAN SILVER", "ENDEAVOUR SILVER",
+    "ALBEMARLE", "ARCADIUM", "TIANQI", "GANFENG", "CHINALCO", "MMG", "IVANHOE",
 ]
 PRECIOSOS = ["ORO", "GOLD", "PLATA", "SILVER"]
 CONTEXTO_PRECIOSOS = ["ONZA", "OUNCE", "PRECIO", "PRICE", "PRODUCCION", "PRODUCTION",
                       "MINA", "MINE", "METAL", "FUTUROS", "FUTURES", "RECORD", "COTIZA"]
 EXCLUIR = ["MEDALLA", "FUTBOL", "HOROSCOPO", "CRUCERO", "CRUISE", "ROBO", "ROBA", "HURTO",
-           "DELINCUEN", "BANDA CRIMINAL"]
+           "DELINCUEN", "BANDA CRIMINAL",
+           # páginas de cotización y opciones (Yahoo, etc.) y homónimos no mineros
+           "HISTORICAL PRICES", "STOCK PRICE", "OPTION CHAIN", "CALL (", "PUT (",
+           "COPPER EQUITIES"]
 
 # ---------------------------------------------------------------------------
 # ALERTAS: palabras de EVENTO (lo que mueve el precio o la tesis de una empresa).
@@ -148,7 +161,8 @@ EVENTO_SOLO_RESUMEN = [
 PRIMER_NIVEL = {
     "gestion.pe", "elcomercio.pe", "semanaeconomica.com", "rumbominero.com", "df.cl",
     "elmercurio.com", "latercera.com", "bnamericas.com", "reuters.com", "bloomberg.com",
-    "bloomberglinea.com", "wsj.com", "ft.com", "andina.pe", "mch.cl",
+    "bloomberglinea.com", "wsj.com", "ft.com", "andina.pe", "mch.cl", "mining.com",
+    "kitco.com",
 }
 MAX_ALERTAS_DIA = 12       # tope de seguridad: después, lo demás va solo al resumen
 VENTANA_ALERTA_H = 6       # solo se alertan titulares detectados en las últimas 6 h
@@ -165,6 +179,7 @@ FEEDS = [
     {"nombre": "El Comercio", "url": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"},  # mismo sistema que Gestión
     {"nombre": "Rumbo Minero", "url": "https://www.rumbominero.com/feed/"},
     {"nombre": "Diario Financiero", "url": "https://www.df.cl/noticias/site/list/port/rss.xml"},
+    {"nombre": "Mining.com", "url": "https://www.mining.com/feed/"},   # sin verificar aún
     {"nombre": "Yahoo Finance",
      "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=BVN,SCCO,FCX,SQM&region=US&lang=en-US"},
 ]
@@ -173,18 +188,28 @@ FEEDS = [
 GN_REGION = {"PE": ("es-419", "PE", "PE:es-419"), "CL": ("es-419", "CL", "CL:es-419"),
              "US": ("en-US", "US", "US:en")}
 BUSQUEDAS = [
-    ("Google News: empresas Perú", '"Buenaventura" OR "Cerro Verde" OR "Minsur" OR '
+    # grupo A (recolección de los :15 y las ediciones) / grupo B (recolección de los :45).
+    # Así cada recolección hace solo 4–5 búsquedas: Google bloquea si son muchas seguidas.
+    ("A", "Google News: empresas Perú", '"Buenaventura" OR "Cerro Verde" OR "Minsur" OR '
      '"Southern Copper" OR "Southern Perú" when:2d', "PE"),
-    ("Google News: empresas Chile", '"SQM" OR "Grupo CAP" OR "CAP S.A." OR "CSAV" OR '
+    ("A", "Google News: empresas Chile", '"SQM" OR "Grupo CAP" OR "CAP S.A." OR "CSAV" OR '
      '"Sud Americana de Vapores" OR "Hapag-Lloyd" when:2d', "CL"),
-    ("Google News: empresas (inglés)", '"Freeport-McMoRan" OR "Southern Copper" OR '
+    ("A", "Google News: minería Perú", "minería Perú (cobre OR oro OR zinc OR proyecto) when:1d", "PE"),
+    ("A", "El Mercurio y BNamericas", "(site:elmercurio.com OR site:bnamericas.com) "
+     "(minería OR minera OR cobre OR litio OR SQM OR Codelco)", "CL"),
+    ("A", "Semana Económica (vía Google)", 'site:semanaeconomica.com (minería OR minera OR cobre OR '
+     'oro OR Minsur OR Buenaventura OR Southern OR "Cerro Verde")', "PE"),
+    ("B", "Google News: empresas (inglés)", '"Freeport-McMoRan" OR "Southern Copper" OR '
      '"Buenaventura" OR "SQM" OR "Hapag-Lloyd" when:2d', "US"),
-    ("Google News: minería Perú", "minería Perú (cobre OR oro OR zinc OR proyecto) when:1d", "PE"),
-    ("Google News: minería Chile", "minería Chile (cobre OR litio OR Codelco) when:1d", "CL"),
-    ("El Mercurio", "site:elmercurio.com (minería OR cobre OR litio OR SQM OR Codelco)", "CL"),
-    ("Wood Mackenzie", "site:woodmac.com (copper OR mining OR lithium OR gold OR metals)", "US"),
-    ("BNamericas", "site:bnamericas.com (minería OR cobre OR minera OR mining)", "PE"),
+    ("B", "Google News: minería Chile", "minería Chile (cobre OR litio OR Codelco) when:1d", "CL"),
+    ("B", "Wood Mackenzie y Mining.com", "(site:woodmac.com OR site:mining.com) "
+     "(copper OR mining OR lithium OR gold OR metals)", "US"),
+    # Kitco y WSJ aparte y solo del último día: el WSJ publica tanto que taparía al resto
+    # (la búsqueda devuelve como máximo 100 resultados).
+    ("B", "Kitco y WSJ", "(site:kitco.com OR site:wsj.com) (copper OR gold OR silver OR lithium "
+     'OR mining OR miner OR Freeport OR "Southern Copper" OR SQM OR "Hapag-Lloyd") when:1d', "US"),
 ]
+PAUSA_GOOGLE_S = 8
 # De Google News solo se aceptan estos medios (evita radios locales, Facebook, etc.).
 MEDIOS_CONFIABLES = {
     "gestion.pe", "elcomercio.pe", "semanaeconomica.com", "rumbominero.com", "andina.pe",
@@ -234,6 +259,8 @@ def empresas_en(titulo: str) -> list[str]:
     t = normalizar(titulo)
     ids = []
     for e in EMPRESAS:
+        if any(palabra_exacta(t, x) for x in e.get("excluir", [])):
+            continue
         if any(palabra_exacta(t, a) for a in e["fuertes"]):
             ids.append(e["id"])
         elif any(palabra_exacta(t, a) for a in e["debiles"]) and \
@@ -347,8 +374,10 @@ def descargar(session: requests.Session, url: str) -> bytes:
     for intento in range(2):
         try:
             r = session.get(url, timeout=TIMEOUT)
-            if r.status_code == 429:
+            if r.status_code == 429 and "news.google.com" in url:
                 raise LimiteGoogle("Google News limitó las consultas (429)")
+            if r.status_code == 429:
+                raise RuntimeError("el sitio limitó las consultas (429)")
             r.raise_for_status()
             return r.content
         except LimiteGoogle:
@@ -408,8 +437,16 @@ def leer_google(session, nombre: str, q: str, region: str, ahora: datetime) -> t
     return salida, len(d.entries)
 
 
-def recolectar_todo(ahora: datetime) -> tuple[list[dict], dict]:
-    """Devuelve (titulares relevantes, estado por fuente {nombre: (ok, leidos|error)})."""
+def grupo_de(ahora: datetime) -> str:
+    return "A" if ahora.minute < 30 else "B"
+
+
+def recolectar_todo(ahora: datetime, grupos: str | None = None,
+                    pausa: float | None = None) -> tuple[list[dict], dict]:
+    """Devuelve (titulares relevantes, estado por fuente {nombre: (ok, leidos|error)}).
+    grupos: qué búsquedas de Google hacer ("A", "B" o "AB"); por defecto, según la hora."""
+    grupos = grupos or grupo_de(ahora)
+    pausa = PAUSA_GOOGLE_S if pausa is None else pausa
     session = requests.Session()
     session.headers.update(HEADERS)
     titulares, estado = [], {}
@@ -423,7 +460,9 @@ def recolectar_todo(ahora: datetime) -> tuple[list[dict], dict]:
             estado[f["nombre"]] = (False, str(e)[:150])
             log(f"ERROR {f['nombre']}: {e}")
     google_bloqueado = None
-    for nombre, q, region in BUSQUEDAS:
+    for grupo, nombre, q, region in BUSQUEDAS:
+        if grupo not in grupos:
+            continue
         if google_bloqueado:
             estado[nombre] = (False, google_bloqueado)
             continue
@@ -439,7 +478,7 @@ def recolectar_todo(ahora: datetime) -> tuple[list[dict], dict]:
         except Exception as e:
             estado[nombre] = (False, str(e)[:150])
             log(f"ERROR {nombre}: {e}")
-        time.sleep(2)
+        time.sleep(pausa)
     return titulares, estado
 
 
@@ -670,7 +709,7 @@ def enviar(msg: EmailMessage) -> None:
 
 
 def titulo_edicion(ahora: datetime) -> str:
-    nombre = "6:00 am" if ahora.hour < 9 else "12:00 pm"
+    nombre = "7:00 am" if ahora.hour < 11 else "3:00 pm"
     return f"{nombre} {ahora:%d/%m}"
 
 
@@ -732,7 +771,7 @@ def modo_prueba() -> int:
     ahora = ahora_lima()
     global MAX_EDAD_H
     MAX_EDAD_H = 24
-    nuevos, estado_fuentes = recolectar_todo(ahora)
+    nuevos, estado_fuentes = recolectar_todo(ahora, grupos="AB", pausa=10)
     e = {"items": [], "fuentes": {}}
     agregar(e, nuevos, ahora)
     for it in e["items"]:
