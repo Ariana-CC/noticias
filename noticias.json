@@ -2195,55 +2195,140 @@
      "dominio": "especial.larepublica.pe"
     }
    ]
+  },
+  {
+   "titulo": "Ero Copper faces extended Brazil mine shutdown",
+   "fecha": "2026-12-21T21:26:00+00:00",
+   "visto": "2026-12-21T16:45:22.242946-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://www.mining.com/ero-copper-faces-extended-brazil-mine-shutdown/",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Mining stocks outlook for 2027: Kinross Gold leads on valuation",
+   "fecha": "2026-12-21T21:26:09+00:00",
+   "visto": "2026-12-21T16:45:22.242946-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/mining-stocks-outlook-2027-kinross-212609556.html?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Anglo American pierde US$1.700 millones en valor bursátil en un solo día tras paralización de Los Bronces",
+   "fecha": "2026-12-21T21:07:34+00:00",
+   "visto": "2026-12-21T16:45:22.242946-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZnJCLTlWNnFZY045UXZDdlVNT1U5eWdTSm9KVzVrbDVBeHQwT2ZtQ19VMEIzVGtrczhLRktEd0xyYUs3UDdBdGdhREJWY3d6SVlmRktRVlMxR2xuSUZmWERXZU1LS083UlI3Mm9CWG1KOUViX0pLUzMxSUtnZ1Blb0NkNUNXNF9jUXpXRS1GOWNWOElyNW5JOFBFYTBXMHlOSllxSENUMFZFaUZ1cXdub1VoLThBSURPU0VORDF4OUR1bEczS2Vj?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold Spot Prices | Silver Prices | Platinum & Palladium",
+   "fecha": "2026-12-21T17:35:53+00:00",
+   "visto": "2026-12-21T16:45:22.242946-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UZW9OY3B0aUpxd0RPZEJjSHhJXzZzd1lZSTZyOHgtMU96OU1fVlpCcENYQ0R4Ylp3OTc5YzdtMzZsdVVJOWNHOEYzVEdZbkdrTHp5VGRR?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold & GemStone Mining Inc. (GGSM) Financials - The Wall Street Journal",
+   "fecha": "2026-12-21T14:30:00+00:00",
+   "visto": "2026-12-21T16:45:22.242946-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdElkS1c3Yk0wUl82OFh6bE84NG1hcWZOekRnMTBPamtiRmViVVlIbEdSZnVxaGN6bWlzQS14aWw0MG95T2VRYlBFcHN0a2lwZ0d3dXZ5R2hqNDdONVV4YnVDUmRoQXd6c1Q0LWxZNzUxc01FekF0dDctV1VSaFBiT09KOA?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 15,
+   "fallas": 16,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T16:15:19.979712-05:00"
+   "ultimo_ok": "2026-12-21T16:45:22.242946-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T16:15:19.979712-05:00"
+   "ultimo_ok": "2026-12-21T16:45:22.242946-05:00"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T16:15:19.979712-05:00"
+   "ultimo_ok": "2026-12-21T16:45:22.242946-05:00"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T16:15:19.979712-05:00"
+   "ultimo_ok": "2026-12-21T16:45:22.242946-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T16:15:19.979712-05:00"
+   "ultimo_ok": "2026-12-21T16:45:22.242946-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T16:15:19.979712-05:00"
+   "ultimo_ok": "2026-12-21T16:45:22.242946-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T15:45:21.168964-05:00"
+   "ultimo_ok": "2026-12-21T16:45:22.242946-05:00"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-21T15:45:21.168964-05:00"
+   "ultimo_ok": "2026-12-21T16:45:22.242946-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-21T15:45:21.168964-05:00"
+   "ultimo_ok": "2026-12-21T16:45:22.242946-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-21T15:45:21.168964-05:00"
+   "ultimo_ok": "2026-12-21T16:45:22.242946-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
