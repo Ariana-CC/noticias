@@ -982,6 +982,11 @@
      "fuente": "Mining.com",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ3ItUEJnVVFYOGRaTE1ZdUVvbFhtWGpDX2laZmJiODIya0tJUkxBZmJqQ2I3WWtudzVoU3JEbHJoZE10Q3JmUlVWM1N3SG5ITG8tR3BnN3ZtVmpwWExHWk1wQXp6aWE3U2JYQlVRanFnVXZGZ3Y3dG80SURNYVVjbXJhZGkzdmU5UVJyaHM3TDhWVVN1cTlNNzJrVTQtMURwcW1uNQ?oc=5",
      "dominio": "mining.com"
+    },
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbHZXUlNTYm1KaDM5YXVCWXNaZmtiel9WQUdQeXZmeW8ta3Z1QXIwamlRLTYyRGZMdFZ3eHdjcjB3RUtXOUZaeUxnbnNFaEdmQW56WGh1MVg2MTk4eThWX1BKckV1amRZQ092V3MxWUhOV3o0YUdoRk1URndENWRSYmpRTDNEUElab3hha0ZieXBkeHJBSXlWUlo1TXh3bXE3RUdPMGpaX2hHOWNEQUtGWUhJTWI5cXc?oc=5",
+     "dominio": "kitco.com"
     }
    ]
   },
@@ -1931,55 +1936,123 @@
      "dominio": "bnamericas.com"
     }
    ]
+  },
+  {
+   "titulo": "“No habrá contemplaciones”: Kast arremete contra minera por contaminación de río en Chile",
+   "fecha": "2026-12-21T19:41:54+00:00",
+   "visto": "2026-12-21T14:45:20.210368-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/mundo/internacional/kast-exige-sanciones-ejemplares-para-minera-por-contaminacion-de-rio-en-chile-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "México: Sonora concentra el 77.7% de la producción nacional de cobre",
+   "fecha": "2026-12-21T19:35:05+00:00",
+   "visto": "2026-12-21T14:45:20.210368-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/internacionales/mexico-sonora-produccion-nacional-cobre/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Superintendent, Public Relations & Corporate Affairs at First Quantum",
+   "fecha": "2026-12-21T00:33:02+00:00",
+   "visto": "2026-12-21T14:45:20.210368-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZjNCMDRwTGozSW1aQW9rdklVeC12MGFFYmNrZlU1SURfWEVqOS1oZXlfUFBfNzgwanBHNUo5TzZqY3FsVm9zVHRYb3hWdnZRX25NR3BieXI2SzVtU3k0WkZWUmNBTWpxZHRINWFtdE9QUW5qUFNBWHZHM3FyZ2lzRTRyUG5xN1NRUm1Id29UaEQ?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Faraday Copper Corp. (CPPKF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-21T17:45:00+00:00",
+   "visto": "2026-12-21T14:45:20.210368-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUml4YU9YVWRxVm5pRW95MzhZcVB0WTNDNXI3OUs0dk1nVWd4QlJnUmU3b25NVnJoc05STjhCTnhScEdHZVUzbllmV0wxbXJSUFBqUl9uS1o5Q2twZG13aXQ1Um05TE53TE9WRjlDNlZsZHc3dHNnUXV6cER4c3pBaEhaSWhfdGlhUzFCZG13NzVNMzJyWnYw?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 10,
+   "fallas": 11,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T14:15:19.303739-05:00"
+   "ultimo_ok": "2026-12-21T14:45:20.210368-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T14:15:19.303739-05:00"
+   "ultimo_ok": "2026-12-21T14:45:20.210368-05:00"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T14:15:19.303739-05:00"
+   "ultimo_ok": "2026-12-21T14:45:20.210368-05:00"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T14:15:19.303739-05:00"
+   "ultimo_ok": "2026-12-21T14:45:20.210368-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T14:15:19.303739-05:00"
+   "ultimo_ok": "2026-12-21T14:45:20.210368-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T14:15:19.303739-05:00"
+   "ultimo_ok": "2026-12-21T14:45:20.210368-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T13:45:21.263750-05:00"
+   "ultimo_ok": "2026-12-21T14:45:20.210368-05:00"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-21T13:45:21.263750-05:00"
+   "ultimo_ok": "2026-12-21T14:45:20.210368-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-21T13:45:21.263750-05:00"
+   "ultimo_ok": "2026-12-21T14:45:20.210368-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-21T13:45:21.263750-05:00"
+   "ultimo_ok": "2026-12-21T14:45:20.210368-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
