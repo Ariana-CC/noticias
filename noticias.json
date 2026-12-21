@@ -2280,36 +2280,87 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Barrick’s Fourmile needs drilling to unlock $4.2 billion value",
+   "fecha": "2026-12-21T21:42:00+00:00",
+   "visto": "2026-12-21T17:15:20.129949-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://www.mining.com/barricks-fourmile-needs-drilling-to-unlock-4-2-billion-value/",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Minería ilegal arrasa 14 mil hectáreas de bosque en la Amazonía peruana",
+   "fecha": "2026-12-21T21:41:02+00:00",
+   "visto": "2026-12-21T17:15:20.129949-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMTFnVnM0dWYyYXFvOEFXY1dwRFhSd29qbFkzYU1MY0RMZXdXSnE1TldiWXRlYlVPTDRaQmJMRFB6VXRTLWlKdFRkTmhGNXdCZk8tVTN3MmIteHZKWFY0emloNnNxanBsbXVXUmFGQ1VNajFsWFJ0Mkx3WEw5a2lCb2RWalVJWnlFaGxhX2tnbXJMVHp4N0tTNllQcDM0a1BMTFJQUC1GUzljR3RuNVpfSUVLQ1RQdklXWjZ2VkVsODVmNDZQcUNQYnNvZXdDQW9PV04yMy0zZTJJc2FDTnpXWkExUUtHUVl4WUFr?oc=5",
+     "dominio": "especial.larepublica.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Cuatro grupos compiten por red ferroviaria Belgrano Cargas en Argentina, clave para logística minera",
+   "fecha": "2026-12-21T20:16:14+00:00",
+   "visto": "2026-12-21T17:15:20.129949-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUGhVcFhfbmZQUTE0ODB0eGZ0bDVDRXJTWFNqQTdvOHRJUkd3dkZEV3ZkYXQtQ1N2Vlo5UlV4LUhvUFhZRTRmdWMxOW5oNmhMVnh4cVBIaHQ0UW51RTdPR19LNlEydHNXMVhvbXlLRW9PLVJJN2htNnoyUXlvbnM0NDBPZTVzLU9JdTY2cndhOEFsLVZ3b3B2ZXlrbTBZaFdnR242TFMyYWlmcm5HOGJPQWlLNF9jOHMzY0xHMjd1UXE3eUgxTFJfbDRNbGJ4RFNDX2s3Vw?oc=5",
+     "dominio": "bnamericas.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 16,
+   "fallas": 17,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T16:45:22.242946-05:00"
+   "ultimo_ok": "2026-12-21T17:15:20.129949-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T16:45:22.242946-05:00"
+   "ultimo_ok": "2026-12-21T17:15:20.129949-05:00"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T16:45:22.242946-05:00"
+   "ultimo_ok": "2026-12-21T17:15:20.129949-05:00"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T16:45:22.242946-05:00"
+   "ultimo_ok": "2026-12-21T17:15:20.129949-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T16:45:22.242946-05:00"
+   "ultimo_ok": "2026-12-21T17:15:20.129949-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T16:45:22.242946-05:00"
+   "ultimo_ok": "2026-12-21T17:15:20.129949-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -2332,22 +2383,22 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T16:15:19.979712-05:00"
+   "ultimo_ok": "2026-12-21T17:15:20.129949-05:00"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T16:15:19.979712-05:00"
+   "ultimo_ok": "2026-12-21T17:15:20.129949-05:00"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T16:15:19.979712-05:00"
+   "ultimo_ok": "2026-12-21T17:15:20.129949-05:00"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T16:15:19.979712-05:00"
+   "ultimo_ok": "2026-12-21T17:15:20.129949-05:00"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 2,
+   "fallas": 3,
    "ultimo_ok": "2026-12-21T15:00:30.353856-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
