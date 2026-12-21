@@ -2408,33 +2408,33 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 18,
+   "fallas": 19,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T17:45:18.219156-05:00"
+   "ultimo_ok": "2026-12-21T18:15:18.514158-05:00"
   },
   "El Comercio": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-21T17:15:20.129949-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-21T18:15:18.514158-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T17:45:18.219156-05:00"
+   "ultimo_ok": "2026-12-21T18:15:18.514158-05:00"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T17:45:18.219156-05:00"
+   "ultimo_ok": "2026-12-21T18:15:18.514158-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T17:45:18.219156-05:00"
+   "ultimo_ok": "2026-12-21T18:15:18.514158-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T17:45:18.219156-05:00"
+   "ultimo_ok": "2026-12-21T18:15:18.514158-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -2457,22 +2457,22 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T17:15:20.129949-05:00"
+   "ultimo_ok": "2026-12-21T18:15:18.514158-05:00"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T17:15:20.129949-05:00"
+   "ultimo_ok": "2026-12-21T18:15:18.514158-05:00"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T17:15:20.129949-05:00"
+   "ultimo_ok": "2026-12-21T18:15:18.514158-05:00"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T17:15:20.129949-05:00"
+   "ultimo_ok": "2026-12-21T18:15:18.514158-05:00"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_ok": "2026-12-21T15:00:30.353856-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
