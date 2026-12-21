@@ -1812,36 +1812,155 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "Producción minerometalúrgica de México crece 2.4% anual pese a caída en octubre",
+   "fecha": "2026-12-21T19:13:27+00:00",
+   "visto": "2026-12-21T14:15:19.303739-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/internacionales/produccion-minerometalurgica-de-mexico/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Sociedad Minera SK 3-7 y Aris Mining fortalecen la seguridad en las operaciones mineras",
+   "fecha": "2026-12-21T18:45:42+00:00",
+   "visto": "2026-12-21T14:15:19.303739-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/internacionales/sociedad-minera-y-aris-mining/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Rio Tinto sube apuesta por el cobre argentino y alcanza el 35,4% de firma que opera Los Azules",
+   "fecha": "2026-12-21T19:14:48+00:00",
+   "visto": "2026-12-21T14:15:19.303739-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/internacional/economia/rio-tinto-sube-apuesta-por-el-cobre-argentino-y-alcanza-el-35-4-de-firma",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "CDE solicita medidas cautelares urgentes contra Anglo American para frenar nuevas descargas en Los Bronces",
+   "fecha": "2026-12-21T19:09:04+00:00",
+   "visto": "2026-12-21T14:15:19.303739-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/medio-ambiente/cde-solicita-medidas-cautelares-urgentes-contra-anglo-american-para-frenar",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "SMA escala investigación y cita a declarar por primera vez a la CEO de Anglo American en Chile por emergencia en Los Bronces",
+   "fecha": "2026-12-21T19:07:31+00:00",
+   "visto": "2026-12-21T14:15:19.303739-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/medio-ambiente/sma-escala-investigacion-y-cita-a-declarar-por-primera-vez-a-la-ceo-de",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Kolpa, la mina polimetálica peruana que First Majestic suma en su compra de US$2.600 millones",
+   "fecha": "2026-12-21T17:50:06+00:00",
+   "visto": "2026-12-21T14:15:19.303739-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUm1ieXZBOFRuclRWOW1JeDk4OEVaUTNWXzNGR25mQ2dBZVJiWjJFb3JvTDZDcHVxd043dWxVY2FPeHIxV3hZTXpHT0JRbUcyNTJwcnN1MnhWeTRLVXBKLUYxeDRXQjV0N1NnY3VrbFpENU9JNWgwTkt3d2hDdUR0QS01SUI5eXZSRURBYW1tMmt3cWlXUERLTl9uRmo1QzBUUkRMZC1RSEtEbFF2c3drR3o4NnlJZG5wLWcySVhJUzZTUWZLNzZsUmIzdw?oc=5",
+     "dominio": "bnamericas.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Rio Tinto paga US$228 millones para subir a 35,4% en McEwen Copper, dueña del proyecto argentino Los Azules",
+   "fecha": "2026-12-21T19:10:19+00:00",
+   "visto": "2026-12-21T14:15:19.303739-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZzM1TnFSQ1lkQnczVDY2ZXJZdXZEbk4zU0g4T1BfYzJtemJvT2s0RFBJVW9GMXFRMlpHb1hIY2Y1TWlabW9XN09Bd01NWGMzTkc3VkdkVlFia1ZpQTI2eFRralZueFFpZm5nR1pvX1NDSnduLVJnRS1XVGZ0bEtWMDZyeUYyaDQ4aTVLT3RDMEJ4aDJocTRoU3pPQVk5dXpTZjVLeTBLSVZsSThQTTYySmF1aGJZdXhMcGtlMVdJU2RQSHU5eENkQXNlMU10U01xLVh4azJ1OElHZw?oc=5",
+     "dominio": "bnamericas.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 9,
+   "fallas": 10,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T13:45:21.263750-05:00"
+   "ultimo_ok": "2026-12-21T14:15:19.303739-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T13:45:21.263750-05:00"
+   "ultimo_ok": "2026-12-21T14:15:19.303739-05:00"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T13:45:21.263750-05:00"
+   "ultimo_ok": "2026-12-21T14:15:19.303739-05:00"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T13:45:21.263750-05:00"
+   "ultimo_ok": "2026-12-21T14:15:19.303739-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T13:45:21.263750-05:00"
+   "ultimo_ok": "2026-12-21T14:15:19.303739-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T13:45:21.263750-05:00"
+   "ultimo_ok": "2026-12-21T14:15:19.303739-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -1864,23 +1983,23 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T13:15:17.708168-05:00"
+   "ultimo_ok": "2026-12-21T14:15:19.303739-05:00"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T13:15:17.708168-05:00"
+   "ultimo_ok": "2026-12-21T14:15:19.303739-05:00"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T13:15:17.708168-05:00"
+   "ultimo_ok": "2026-12-21T14:15:19.303739-05:00"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T13:15:17.708168-05:00"
+   "ultimo_ok": "2026-12-21T14:15:19.303739-05:00"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T13:15:17.708168-05:00"
+   "ultimo_ok": "2026-12-21T14:15:19.303739-05:00"
   }
  },
  "ultima_edicion": "2026-12-21T10:44:47.924246-05:00",
