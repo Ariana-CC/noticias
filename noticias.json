@@ -1086,55 +1086,72 @@
      "dominio": "kitco.com"
     }
    ]
+  },
+  {
+   "titulo": "Vortex Metals completa 2.000 kilómetros de geofísica aérea en Illapel y busca nuevas extensiones de cobre, plata y oro",
+   "fecha": "2026-12-20T17:14:31+00:00",
+   "visto": "2026-12-21T10:45:20.157066-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeFdFTVNobmVOaWN5UlZtNmpLX0o2clg2RDdWbUJsVjlLNmJiS0pYdk1GX3VwOVVuODVtNHA5amEwRWYtRktQbWNHczFLNzZtbm8telpianBQNTJsNXdFUWU3OTRFTnVhR3YyZVAxeEQxZUViZWtZYXZmZUgyZWxVeV94NVF1VDZ4RFYtNm9ZNnUwVXdOdE9iMEF0TERnQmJtYnVxckhsX1N1ekdyYTdPaFp5UFFpaHRJZ1oxTk9ZX1ZISnY0UndHcE1BQTJiZDBCOUxTSEM2QQ?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 3,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T10:44:05.405710-05:00"
+   "ultimo_ok": "2026-12-21T10:45:20.157066-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T10:44:05.405710-05:00"
+   "ultimo_ok": "2026-12-21T10:45:20.157066-05:00"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T10:44:05.405710-05:00"
+   "ultimo_ok": "2026-12-21T10:45:20.157066-05:00"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T10:44:05.405710-05:00"
+   "ultimo_ok": "2026-12-21T10:45:20.157066-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T10:44:05.405710-05:00"
+   "ultimo_ok": "2026-12-21T10:45:20.157066-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T10:44:05.405710-05:00"
+   "ultimo_ok": "2026-12-21T10:45:20.157066-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T10:44:05.405710-05:00"
+   "ultimo_ok": "2026-12-21T10:45:20.157066-05:00"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-21T10:44:05.405710-05:00"
+   "ultimo_ok": "2026-12-21T10:45:20.157066-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-21T10:44:05.405710-05:00"
+   "ultimo_ok": "2026-12-21T10:45:20.157066-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-21T10:44:05.405710-05:00"
+   "ultimo_ok": "2026-12-21T10:45:20.157066-05:00"
   }
  },
  "ultima_edicion": "2026-12-21T10:44:47.924246-05:00",
