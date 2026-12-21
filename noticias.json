@@ -2110,36 +2110,121 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Condestable: Rio2 revelará en enero opciones para ampliar su mina de cobre en Cañete",
+   "fecha": "2026-12-21T20:55:38+00:00",
+   "visto": "2026-12-21T16:15:19.979712-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/economia/empresas/condestable-minera-canadiense-eleva-apuesta-por-el-cobre-en-canete-con-plan-de-expansion-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Minem: Exportación de oro sumó US$ 24,216 millones al tercer trimestre del 2026",
+   "fecha": "2026-12-21T21:14:47+00:00",
+   "visto": "2026-12-21T16:15:19.979712-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/mineria/minem-exportacion-de-oro-al-tercer-trimestre-del-2026/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Anglo American reporta que detuvo una nueva descarga en Los Bronces",
+   "fecha": "2026-12-21T21:04:29+00:00",
+   "visto": "2026-12-21T16:15:19.979712-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/internacionales/anglo-american-detuvo-una-nueva-descarga-en-los-bronces/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Rio2 inicia producción comercial en mina de oro Fenix y alista expansiones por US$624 millones en Chile y Perú",
+   "fecha": "2026-12-21T21:06:47+00:00",
+   "visto": "2026-12-21T16:15:19.979712-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRWR6QW5kM1B3VWFCNk9ObVhiY3ZGZzAwVWFMcWJIV0ZJeVFnemtFdFpvbnRXMjZYZHltRnZSQUotcXczcVYzUFJDYzlMRkF4bm45elhVeW5aYXpyUTNPT3hsejNYQlJpUHBDdzJhckVqQ19kZl90MEVSTkZNb3Z4bXJZNkJuSDJkMWxDZW1PZUxzLThsRllwbk1OVFBmcmVLUkc0Y0tZWGVCd0V3aXpuRmJESXVRekk4Mm5GLURuNDZZaERCWGwtRVBjemRtaDJLMmZSbXpvdTJfYjRIbXJNMUNwYlQ?oc=5",
+     "dominio": "bnamericas.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Chinalco fortalece su red de comunicación para mantener sus operaciones",
+   "fecha": "2026-12-21T20:30:05+00:00",
+   "visto": "2026-12-21T16:15:19.979712-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUjFvVTFqenRIeGZmZ18zWWFpeDFOVVBFUGdCZnh6UUlaV0p4bnZvcEFxOXRpY2t4a2FkWGlheTVMdEZDNXgzN2puSTVIZ2RXQ3lrd2ZvWnBiZnZYVzcwR3Exam1WTS11N0R1QmVzelJabnRGRG9sdVhzeGEwVWZCS3VYc2MxdE10LWRqS3pfdTNVUWltNElCRURzNGtudV9RZkIyckk0WkNZdGJVeHRoVDk4RC1sWkVhVHl5dEZIVjhmaGtWdHVDN2VFLWgtaEE3T21GaGF0NndCQUlxaGw3RExVSUJpS2tveGc?oc=5",
+     "dominio": "especial.larepublica.pe"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 14,
+   "fallas": 15,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T15:45:21.168964-05:00"
+   "ultimo_ok": "2026-12-21T16:15:19.979712-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T15:45:21.168964-05:00"
+   "ultimo_ok": "2026-12-21T16:15:19.979712-05:00"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T15:45:21.168964-05:00"
+   "ultimo_ok": "2026-12-21T16:15:19.979712-05:00"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T15:45:21.168964-05:00"
+   "ultimo_ok": "2026-12-21T16:15:19.979712-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T15:45:21.168964-05:00"
+   "ultimo_ok": "2026-12-21T16:15:19.979712-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T15:45:21.168964-05:00"
+   "ultimo_ok": "2026-12-21T16:15:19.979712-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -2162,22 +2247,22 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T15:15:23.147054-05:00"
+   "ultimo_ok": "2026-12-21T16:15:19.979712-05:00"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T15:15:23.147054-05:00"
+   "ultimo_ok": "2026-12-21T16:15:19.979712-05:00"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T15:15:23.147054-05:00"
+   "ultimo_ok": "2026-12-21T16:15:19.979712-05:00"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T15:15:23.147054-05:00"
+   "ultimo_ok": "2026-12-21T16:15:19.979712-05:00"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_ok": "2026-12-21T15:00:30.353856-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
