@@ -1364,55 +1364,174 @@
      "dominio": "semanaeconomica.com"
     }
    ]
+  },
+  {
+   "titulo": "Hemlo Mining mejora sus condiciones de financiamiento y extiende crédito hasta 2030",
+   "fecha": "2026-12-21T16:23:04+00:00",
+   "visto": "2026-12-21T11:45:19.794060-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/canada/hemlo-mining/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Insólito: ejecutivo de Anglo American deja plantado al ministro de Minería en medio de emergencia en Los Bronces y crece la molestia del gobierno con la minera",
+   "fecha": "2026-12-21T16:43:49+00:00",
+   "visto": "2026-12-21T11:45:19.794060-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/medio-ambiente/ejecutivo-de-anglo-american-deja-plantado-a-ministro-de-mineria-en-medio-de",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Arriendo de maquinaria minera: cómo la digitalización ordena operaciones y reduce riesgos",
+   "fecha": "2026-12-21T15:49:00+00:00",
+   "visto": "2026-12-21T11:45:19.794060-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Reporte Minero",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNS1LQ0pqaFR6N0Z1S1BjSnRoWlBCdkQ1NmFZN3NfeDkwUmZaU2s1NF9MMXd0eVhzY0wxQmpnV19XTHAzelh4eksxM2NqeFU2UUNPUnJvQVlOVUlKVVpESlJaVWVxcE5YQWdpOHI4LVJ6QmJPWGRlQWc0dlNRUmNlLTh2NTRqU3lRQWpVYzhTYm45V1NsY2VKTmloRnlnMjJNRXNneE5JV1c0N0JWVjBTZGNCUnBzQQ?oc=5",
+     "dominio": "reporteminero.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Anglo American cae más de 4% en la Bolsa de Londres tras paralización de Los Bronces",
+   "fecha": "2026-12-21T15:36:59+00:00",
+   "visto": "2026-12-21T11:45:19.794060-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORVkxSkZaaU5sYnJTM29HVnV3VlJiWER6MjdrM3JxRGQ2Mlh5bWV1MG1Dc0VneVZTVjFuQVVrajExV1ZFeU9sdlJKQTZxYkZMYmZDdG1QVkluNUJITmk4Ylo4cVloaVJ3dDI2ZTh3VnVXUFdUeFhuSzloRGE1d1hERjllbUZqTzBPZVc3aXhpUTBDdmM3bGlvaGRXb0hqTFNXX3RnWU5OLUY1QQ?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Aldoro Resources detecta 203 metros de alteración hidrotermal en Namibia y apunta a un posible pórfido de cobre y oro",
+   "fecha": "2026-12-21T16:20:45+00:00",
+   "visto": "2026-12-21T11:45:19.794060-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQjZpS0ZRdm1GQTZMWEdRY1RkNFZpSExBdXNZZ2xYUnpLbjRxSE4tYlZoTXRaRmFwVFZoVm9qUFhLT00xWThTNW9EMnRyRHZHLWJuN0J0T2Z6elFNVjZFUXFrSk5RSXh5NUhVM3FRWmZWQi1OSmhFNGFSckVwU2laeGp6TXdXMUtDaTNoZUZCYkhyT0NuSnptVlpIQl9HQi13Q2Y5d09SblBTUm0tWjJjN2RHc2NGQjJJSWRsQVNzMVUyWXY1enZzTmRKbGJVZjVhUE5BQ05PYw?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Endeavour Silver Corp. (EXK) Financials - The Wall Street Journal",
+   "fecha": "2026-12-21T02:22:00+00:00",
+   "visto": "2026-12-21T11:45:19.794060-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQME5CdmxEU3V4TVQxeXRzU19zZjBrbk1CVWFxNkNoVHpiLVY3MVJEODd2OUZLdUw1TEd3SFAzVmdoR1BCLU1WZzFtZGNVeWJpZUtSUTZXekJMd3FUbXdIeVJXRXpKeElUV2YyM1dMVU40dFhlalF4WHRBa2pJMzZmU2JB?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Sigma Lithium Corp. (SGML) Financials - The Wall Street Journal",
+   "fecha": "2026-12-21T02:57:00+00:00",
+   "visto": "2026-12-21T11:45:19.794060-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzcVRCOW93Mk9CaUhSZ0hCdktHSjY4NTBKeTNzSm9aaW5iVFJ2aHhiZnF6VkRPYWV2S3YxZk9CbTloZ042bUk5dHhuRVUtMTVESEhHZWFhWm9KQ040LVY4X0JLLUZBNzJVNFFtWDRURjdFREFOYTRR?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 4,
+   "fallas": 5,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T11:15:21.780614-05:00"
+   "ultimo_ok": "2026-12-21T11:45:19.794060-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T11:15:21.780614-05:00"
+   "ultimo_ok": "2026-12-21T11:45:19.794060-05:00"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T11:15:21.780614-05:00"
+   "ultimo_ok": "2026-12-21T11:45:19.794060-05:00"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T11:15:21.780614-05:00"
+   "ultimo_ok": "2026-12-21T11:45:19.794060-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T11:15:21.780614-05:00"
+   "ultimo_ok": "2026-12-21T11:45:19.794060-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T11:15:21.780614-05:00"
+   "ultimo_ok": "2026-12-21T11:45:19.794060-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T10:45:20.157066-05:00"
+   "ultimo_ok": "2026-12-21T11:45:19.794060-05:00"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-21T10:45:20.157066-05:00"
+   "ultimo_ok": "2026-12-21T11:45:19.794060-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-21T10:45:20.157066-05:00"
+   "ultimo_ok": "2026-12-21T11:45:19.794060-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-21T10:45:20.157066-05:00"
+   "ultimo_ok": "2026-12-21T11:45:19.794060-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
