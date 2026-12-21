@@ -1,0 +1,507 @@
+{
+ "items": [
+  {
+   "titulo": "Zinc peruano para Corea: Simsa renueva contrato de diez años con Korea Zinc",
+   "fecha": "2026-12-21T15:09:50+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/economia/empresas/simsa-firma-contrato-por-diez-anos-con-korea-zinc-tras-reactivar-la-mina-san-vicente-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "Sandvik acuerda compra de empresa peruana de software minero y reforzará su operación",
+   "fecha": "2026-12-21T15:09:26+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/economia/empresas/grupo-sueco-sandvik-acuerda-compra-de-empresa-peruana-ms4m-de-software-para-la-mineria-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "Cobre y oro: tras vaivenes en precios, ¿qué se espera para el 2027? Esto dice el BCRP",
+   "fecha": "2026-12-21T15:05:33+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/economia/mercados/cobre-y-oro-tras-vaivenes-en-los-precios-internacionales-que-se-espera-para-el-2027-esto-dice-el-bcrp-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "Designan a Osterman Bravo como viceministro de Electricidad del Minem: su trayectoria",
+   "fecha": "2026-12-21T13:28:34+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/peru/designan-a-osterman-bravo-viceministro-de-electricidad-del-minem-su-trayectoria-profesional-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "CFO de Southern Perú: “La operación peruana alcanzaría 900,000 toneladas de cobre”",
+   "fecha": "2026-12-21T13:23:24+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [
+    "SCCO"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/g-de-gestion/reportaje/southern-peru-cuatro-iniciativas-para-elevar-su-produccion-a-900000-toneladas-de-cobre-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "Tres acciones top para invertir fuera de minería en la Bolsa de Lima",
+   "fecha": "2026-12-21T00:10:00+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/tu-dinero/bolsa-de-lima-tres-acciones-top-para-invertir-fuera-de-mineria-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "El 80% considera que la minería ilegal representa un grave riesgo para el país, según encuesta de Datum",
+   "fecha": "2026-12-21T15:25:02+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "El Comercio",
+     "url": "https://elcomercio.pe/politica/el-80-considera-que-la-mineria-ilegal-representa-un-grave-riesgo-para-el-pais-noticia/",
+     "dominio": "elcomercio.pe"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "Chile busca contener la emergencia medioambiental en el río Mapocho tras vertidos de una mina de cobre",
+   "fecha": "2026-12-21T12:19:20+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/latinoamerica/chile-busca-contener-la-emergencia-medioambiental-en-el-rio-mapocho-tras-vertidos-de-una-mina-de-cobre-de-anglo-american-noticia/",
+     "dominio": "elcomercio.pe"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "Exportaciones mineras de Santa Cruz sumaron US$3.162 millones, un crecimiento del 50,3%",
+   "fecha": "2026-12-21T15:12:10+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/internacionales/exportaciones-mineras-de-santa-cruz/",
+     "dominio": "rumbominero.com"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "Lithium Ionic recibe aprobación de la licencia ambiental para construir y operar el proyecto de litio Bandeira",
+   "fecha": "2026-12-21T14:50:53+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/internacionales/aprobacion-de-la-licencia-ambiental-proyecto-de-litio-bandeira/",
+     "dominio": "rumbominero.com"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "Minem designa a Osterman Bravo Valdivia como nuevo viceministro de Electricidad",
+   "fecha": "2026-12-21T14:41:35+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/noticias-energia/minem-osterman-bravo-valdivia-viceministro-electricidad/",
+     "dominio": "rumbominero.com"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "Inversiones mineras por US$417 mil millones en Latam impulsarían la logística portuaria",
+   "fecha": "2026-12-21T14:21:18+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/mineria/inversiones-mineras-6/",
+     "dominio": "rumbominero.com"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "Pakistán: Barrick Mining invoca fuerza mayor en el proyecto Reko Diq",
+   "fecha": "2026-12-21T14:20:57+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/internacionales/pakistan-barrick-mining-fuerza-mayor-en-el-proyecto-reko-diq/",
+     "dominio": "rumbominero.com"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "IPoM: La falta de política minera detrás de la caída productiva de Chile",
+   "fecha": "2026-12-21T14:00:57+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/chile/ipom-la-falta-de-politica-minera-detras-de-la-caida-productiva-de-chile/",
+     "dominio": "rumbominero.com"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "Presidente de la CPC califica como \"extraordinariamente grave\" la crisis ambiental generada en Los Bronces y pone el foco en la responsabilidad de Anglo American",
+   "fecha": "2026-12-21T15:05:50+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/economia-y-politica/actualidad/presidente-de-la-cpc-califica-como-extraordinariamente-grave-la-crisis",
+     "dominio": "df.cl"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "Dólar pierde los $ 1.010 mientras el precio del cobre sube al inicio de una semana corta por el feriado de Navidad",
+   "fecha": "2026-12-21T14:35:20+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sxblu",
+     "dominio": "df.cl"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "Anglo American asegura que Los Bronces detuvo descargas anoche y CEO mundial anuncia investigación \"exhaustiva\" de la emergencia",
+   "fecha": "2026-12-21T12:46:30+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/medio-ambiente/ceo-asegura-que-anglo-american-hace-todo-lo-que-esta-a-nuestro-alcance",
+     "dominio": "df.cl"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "El cobre sube por la paralización de las operaciones de Los Bronces por crisis ambiental en Chile",
+   "fecha": "2026-12-21T11:26:43+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/mercados/commodities/el-cobre-sube-por-la-paralizacion-de-las-operaciones-de-los-bronces-por",
+     "dominio": "df.cl"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "Firma de Sigdo Koppers se une con Codelco para tronadura teleoperada en El Teniente y abre centro en Texas",
+   "fecha": "2026-12-21T14:30:14+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/mineria/firma-de-sigdo-koppers-se-une-con-codelco-para-tronadura-teleoperada-en-el",
+     "dominio": "df.cl"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "Paralización de Los Bronces: impacto productivo por la emergencia ambiental se estima en casi US$ 80 millones y afectaría a Codelco",
+   "fecha": "2026-12-21T09:16:42+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/energia/paralizacion-de-la-mina-estiman-impacto-productivo-de-casi-us-80-millones",
+     "dominio": "df.cl"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "Ministro Mas por Los Bronces: califica la situación como \"gravísima\", critica \"poco avance\" de la minera y anuncia comité de expertos",
+   "fecha": "2026-12-20T18:42:32+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/medio-ambiente/ministro-mas-por-los-bronces-califica-la-situacion-como-gravisima",
+     "dominio": "df.cl"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "Ministra Toledo califica como \"negligente e irresponsable\" la respuesta de Anglo American frente a contingencia ambiental",
+   "fecha": "2026-12-20T16:31:12+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/medio-ambiente/ministra-toledo-califica-como-negligente-e-irresponsable-la-respuesta-de",
+     "dominio": "df.cl"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "Chile presses Anglo American for answers over Los Bronces spill",
+   "fecha": "2026-12-21T10:03:00+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://www.mining.com/chile-presses-anglo-american-for-answers-over-los-bronces-spill/",
+     "dominio": "mining.com"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "Barrick invokes force majeure at Reko Diq in Pakistan",
+   "fecha": "2026-12-21T08:49:00+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://www.mining.com/barrick-invokes-force-majeure-at-reko-diq-in-pakistan/",
+     "dominio": "mining.com"
+    }
+   ],
+   "no_alertar": true
+  },
+  {
+   "titulo": "Can Lithium Americas Capitalize on America's Lithium Opportunity?",
+   "fecha": "2026-12-21T13:15:00+00:00",
+   "visto": "2026-12-21T10:41:29.221180-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/energy/articles/lithium-americas-capitalize-americas-lithium-131500646.html?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ],
+   "no_alertar": true
+  }
+ ],
+ "fuentes": {
+  "Semana Económica": {
+   "fallas": 1,
+   "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed"
+  },
+  "Gestión": {
+   "fallas": 0,
+   "ultimo_ok": "2026-12-21T10:41:29.221180-05:00"
+  },
+  "El Comercio": {
+   "fallas": 0,
+   "ultimo_ok": "2026-12-21T10:41:29.221180-05:00"
+  },
+  "Rumbo Minero": {
+   "fallas": 0,
+   "ultimo_ok": "2026-12-21T10:41:29.221180-05:00"
+  },
+  "Diario Financiero": {
+   "fallas": 0,
+   "ultimo_ok": "2026-12-21T10:41:29.221180-05:00"
+  },
+  "Mining.com": {
+   "fallas": 0,
+   "ultimo_ok": "2026-12-21T10:41:29.221180-05:00"
+  },
+  "Yahoo Finance": {
+   "fallas": 0,
+   "ultimo_ok": "2026-12-21T10:41:29.221180-05:00"
+  },
+  "Google News: empresas (inglés)": {
+   "fallas": 0,
+   "ultimo_ok": "2026-12-21T10:41:29.221180-05:00"
+  },
+  "Google News: minería Chile": {
+   "fallas": 1,
+   "ultimo_error": "Google News limitó las consultas (429)"
+  },
+  "Wood Mackenzie y Mining.com": {
+   "fallas": 1,
+   "ultimo_error": "Google News limitó las consultas (429)"
+  },
+  "Kitco y WSJ": {
+   "fallas": 1,
+   "ultimo_error": "Google News limitó las consultas (429)"
+  }
+ },
+ "ultima_edicion": null,
+ "alertas_por_dia": {
+  "2026-12-21": 0
+ },
+ "alertas_activas": true
+}
