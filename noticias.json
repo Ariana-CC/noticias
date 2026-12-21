@@ -2404,56 +2404,107 @@
      "dominio": "kitco.com"
     }
    ]
+  },
+  {
+   "titulo": "Senior Metallurgist at Agnico Eagle",
+   "fecha": "2026-12-21T17:25:58+00:00",
+   "visto": "2026-12-21T18:45:19.716082-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pUnFmTVU2VVZDX2d4SzV5a3lCeHhKMm80NEFEUkZrWmxLZEtSZDRGN1h2emx6c2FYZnhzdEY4Rko3blJ6Wi0wWk9FTXllOGxiUlFsbnpfX2ltOHVKWnJfYUY2OXozYXBs?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Avino Silver & Gold Mines Ltd. (ASM) Financials - The Wall Street Journal",
+   "fecha": "2026-12-21T12:51:00+00:00",
+   "visto": "2026-12-21T18:45:19.716082-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TcjZVUTlrUndwYVN3T1N4WUVNX1p3MVFwNkFKZWJaSVZYWXFFM295aWgyTzUya0V5alhpTXViNlpRQzlzc2cyZjJzOFRuX1FRZUd6MmdaZGJMZ3BoSlJ6eTVMSVcwUmZFSmVPRjRaTk55a2Z2QTBBa1JqS0x4UQ?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Selkirk Copper Mines Inc. (SKRKF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-21T15:10:00+00:00",
+   "visto": "2026-12-21T18:45:19.716082-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQME50ZmxnRklMSlpWcWprMjNVeDVId29RZmozQUNsYU9VVDlqUVdxUnpVWHBDWHJHV3FOWFJLMWIyd1JZUVV2QUNrR3hZMU1yQ2tFTGd5R2JkcXJFMVQyNVZDWEVlc2ZKZi1ZRXlfQWxfM2V0Ry11VVFtb044NTRUbXd6OTg?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 19,
+   "fallas": 20,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T18:15:18.514158-05:00"
+   "ultimo_ok": "2026-12-21T18:45:19.716082-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T18:15:18.514158-05:00",
+   "ultimo_ok": "2026-12-21T18:45:19.716082-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T18:15:18.514158-05:00"
+   "ultimo_ok": "2026-12-21T18:45:19.716082-05:00"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T18:15:18.514158-05:00"
+   "ultimo_ok": "2026-12-21T18:45:19.716082-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T18:15:18.514158-05:00"
+   "ultimo_ok": "2026-12-21T18:45:19.716082-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T18:15:18.514158-05:00"
+   "ultimo_ok": "2026-12-21T18:45:19.716082-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T17:45:18.219156-05:00"
+   "ultimo_ok": "2026-12-21T18:45:19.716082-05:00"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-21T17:45:18.219156-05:00"
+   "ultimo_ok": "2026-12-21T18:45:19.716082-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-21T17:45:18.219156-05:00"
+   "ultimo_ok": "2026-12-21T18:45:19.716082-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-21T17:45:18.219156-05:00"
+   "ultimo_ok": "2026-12-21T18:45:19.716082-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
