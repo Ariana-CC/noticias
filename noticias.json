@@ -1608,55 +1608,157 @@
      "dominio": "latercera.com"
     }
    ]
+  },
+  {
+   "titulo": "Fiscalía interviene cinco inmuebles y penal del Callao en investigación por minería ilegal y delitos ambientales",
+   "fecha": "2026-12-21T17:16:09+00:00",
+   "visto": "2026-12-21T12:45:21.011123-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/actualidad/fiscalia-inmuebles-penal-callao-mineria-ilegal/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gobierno exige presencia del CEO mundial de Anglo American en Chile y advierte nuevos incumplimientos en Los Bronces",
+   "fecha": "2026-12-21T03:19:22+00:00",
+   "visto": "2026-12-21T12:45:21.011123-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONm5sUFRVZUpxU1lMNHRNaG05QmJSTWt4RTBfc19vSFZpVkZ5cnI3RzhyQ2wxa1g2WWVHMzBoVE95QkNhMFJPay1uY3VGTnhjLTBMSEJHMkxqQmMtaWhOQld2eml1RkFvalR5MGVfVVNibmx0QXpqV2szS0EzZEFPUXZpWHdyV2ZnX1ZDRldLb1ByMndoWHhva1JDVk83Zk01Nk5wLTVESlVCbWJZRllMNkVaSVk0V3UwNGpGNFVfR3dBSUdrTmVQZmJrNmZuUHQxZlRWRm5n?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold price slips to near three-week low as rate-hike bets lift yields",
+   "fecha": "2026-12-21T17:19:30+00:00",
+   "visto": "2026-12-21T12:45:21.011123-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWVRqcFQxcmhMQ05HWTBkeVFqc3JVcFNlWWJSUWszN0xQMlRPdzRYMzFfbHNGdGRIYW15TE11Q1JFZVdVLW1IUlJQTjN0Ri11eThrWlVpTXhKak9pTlBtMl9zX21HSnRONmlNX1ZILXBnQ2w3Rm9KNXpxQUgtM0xMX1VsUHM5TF9EUUFXdEJIaURnd1YySXRsdlY3VGMwUQ?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold Futures Fall as Middle East Attacks Keep Inflation Risks High",
+   "fecha": "2026-12-21T15:22:00+00:00",
+   "visto": "2026-12-21T12:45:21.011123-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSUQ5RHk3R0lvN0U2NXRwRzZiekRvV3BLNjB2RTJkc01NTW9FVHYxczBUcFA1b2NuWDlPQm1tVHY5RTFiNWhaZF9LSTlVMFItV2xiQTVpSWFaU01YUlFHNjQteGZOVDUzLVFaZXFPaFhUbWVLdWxDSTNnRTNVRElWRGNKNVZPdlI3aEplMDRsaW53V3JM?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Precious Metals Prices Canada | Gold, Silver, Platinum, Palladium, Rhodium in CAD",
+   "fecha": "2026-12-21T17:21:35+00:00",
+   "visto": "2026-12-21T12:45:21.011123-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqalFQMEJZcTRGQUUtck45dzl5MEtzYmFhZURNVVU1NnFwcXZuNG9MQnhoenNBc28yV2RHU18wM3BuT3RpRnJPQ0FKbkNzMmlLbWxUUmduQjdPUFpGSkt3?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Live Gold Prices | Gold News And Analysis | Mining News",
+   "fecha": "2026-12-21T16:19:00+00:00",
+   "visto": "2026-12-21T12:45:21.011123-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFA4eF9DNUQyRlh0YUZSTHBYTXptRzRsaEVDSllpUzZJcTg1eDZjWV9kMGM2TVZfYzZZd21zTm1n?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 6,
+   "fallas": 7,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T12:15:22.916960-05:00"
+   "ultimo_ok": "2026-12-21T12:45:21.011123-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T12:15:22.916960-05:00"
+   "ultimo_ok": "2026-12-21T12:45:21.011123-05:00"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T12:15:22.916960-05:00"
+   "ultimo_ok": "2026-12-21T12:45:21.011123-05:00"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T12:15:22.916960-05:00"
+   "ultimo_ok": "2026-12-21T12:45:21.011123-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T12:15:22.916960-05:00"
+   "ultimo_ok": "2026-12-21T12:45:21.011123-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T12:15:22.916960-05:00"
+   "ultimo_ok": "2026-12-21T12:45:21.011123-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T11:45:19.794060-05:00"
+   "ultimo_ok": "2026-12-21T12:45:21.011123-05:00"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-21T11:45:19.794060-05:00"
+   "ultimo_ok": "2026-12-21T12:45:21.011123-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-21T11:45:19.794060-05:00"
+   "ultimo_ok": "2026-12-21T12:45:21.011123-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-21T11:45:19.794060-05:00"
+   "ultimo_ok": "2026-12-21T12:45:21.011123-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
