@@ -3784,39 +3784,73 @@
      "dominio": "kitco.com"
     }
    ]
+  },
+  {
+   "titulo": "Equipajes abandonados obligan a evacuar aeropuertos de Antofagasta y Calama en plena alta temporada por viajes de Navidad",
+   "fecha": "2026-12-22T18:10:36+00:00",
+   "visto": "2026-12-22T13:15:33.120893-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/regiones/antofagasta/a-dos-dias-de-navidad-equipajes-abandonados-obligan-a-evacuar-los",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Loreto: Minem licita proyecto de energía solar en Puinahua por S/ 52,6 millones",
+   "fecha": "2026-12-22T17:50:03+00:00",
+   "visto": "2026-12-22T13:15:33.120893-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb2luVTQyalp2bm9PT2JlbzVEeTJFemFsOTBOVU1jdFpoM1V5NFg2QXg1anFtVDhweldEcVJldFlJT29NRFdsWWZUM09DR2RIcUpId3c4Q284WXMwbFRlNG8zc1hJT3lSRURxN2RUV09mSTd0cFItd29kbDdqeVlpTHBDMmYzS3ptQUU2SEV5N2FFaUNySW9vYU5SVWZHQ25YWFFCNnZnZFh0M0hLNUlNQjZnYTdyZE5H?oc=5",
+     "dominio": "rumbominero.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-22T12:15:42.396016-05:00"
+   "ultimo_ok": "2026-12-22T13:15:33.120893-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T12:45:25.231579-05:00"
+   "ultimo_ok": "2026-12-22T13:15:33.120893-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T12:45:25.231579-05:00",
+   "ultimo_ok": "2026-12-22T13:15:33.120893-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-22T12:45:25.231579-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T12:45:25.231579-05:00"
+   "ultimo_ok": "2026-12-22T13:15:33.120893-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T12:45:25.231579-05:00"
+   "ultimo_ok": "2026-12-22T13:15:33.120893-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T12:45:25.231579-05:00"
+   "ultimo_ok": "2026-12-22T13:15:33.120893-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -3840,27 +3874,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T12:15:42.396016-05:00",
+   "ultimo_ok": "2026-12-22T13:15:33.120893-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T12:15:42.396016-05:00",
+   "ultimo_ok": "2026-12-22T13:15:33.120893-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T12:15:42.396016-05:00",
+   "ultimo_ok": "2026-12-22T13:15:33.120893-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T12:15:42.396016-05:00",
+   "ultimo_ok": "2026-12-22T13:15:33.120893-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-22T11:15:21.712602-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-22T13:15:33.120893-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
