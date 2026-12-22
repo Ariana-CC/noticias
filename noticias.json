@@ -2876,39 +2876,56 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Los buenos resultados de Evelyn Inga, clausura tras denuncia de El Comercio y cómo la ciudadanía percibe la minería ilegal",
+   "fecha": "2026-12-22T10:10:00+00:00",
+   "visto": "2026-12-22T05:15:22.280903-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "El Comercio",
+     "url": "https://elcomercio.pe/opinion/columnistas/los-buenos-resultados-de-evelyn-inga-en-la-marcha-atletica-sutran-clausura-centro-de-revision-vehicular-tras-denuncia-hecha-en-informe-de-el-comercio-y-el-80-de-entrevistados-en-encuesta-de-datum-para-america-multimedia-considera-que-la-mineria-ilegal-es-una-grave-amenaza-para-el-peru-noticia/",
+     "dominio": "elcomercio.pe"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 7,
+   "fallas": 8,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-22T01:15:35.749205-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T04:45:21.472928-05:00"
+   "ultimo_ok": "2026-12-22T05:15:22.280903-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T04:45:21.472928-05:00",
+   "ultimo_ok": "2026-12-22T05:15:22.280903-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T04:45:21.472928-05:00",
+   "ultimo_ok": "2026-12-22T05:15:22.280903-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T04:45:21.472928-05:00"
+   "ultimo_ok": "2026-12-22T05:15:22.280903-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T04:45:21.472928-05:00"
+   "ultimo_ok": "2026-12-22T05:15:22.280903-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T04:45:21.472928-05:00"
+   "ultimo_ok": "2026-12-22T05:15:22.280903-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -2931,27 +2948,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T04:15:19.419042-05:00",
+   "ultimo_ok": "2026-12-22T05:15:22.280903-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T04:15:19.419042-05:00",
+   "ultimo_ok": "2026-12-22T05:15:22.280903-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T04:15:19.419042-05:00",
+   "ultimo_ok": "2026-12-22T05:15:22.280903-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T04:15:19.419042-05:00",
+   "ultimo_ok": "2026-12-22T05:15:22.280903-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T04:15:19.419042-05:00",
+   "ultimo_ok": "2026-12-22T05:15:22.280903-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
