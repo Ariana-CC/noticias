@@ -1997,7 +1997,9 @@
    "titulo": "Faraday Copper Corp. (CPPKF) Financials - The Wall Street Journal",
    "fecha": "2026-12-21T17:45:00+00:00",
    "visto": "2026-12-21T14:45:20.210368-05:00",
-   "empresas": [],
+   "empresas": [
+    "SCCO"
+   ],
    "enviado": true,
    "alertado": false,
    "evento": false,
@@ -2099,6 +2101,11 @@
      "fuente": "Kitco",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNS0ySmowVUFBOHhPUWppYUhWa3RwcVZNWDlOT3A3c212T0Nhb05iQWY0ZXJEM3FITFFSNTM0M2w0clR4VGxubWlSZms4eTRIS0lSMW0wanZvQU5zdTB3NTlHdmxSUFE3NnQya3FHZ1BTdlpnWHJBczltemYxUlZIRkxrNnF6aTJrWWdLMUlKUFBLSTMxeWZrQWdxVDRUMDlRN1NGWVRnaEhsRWpiLWMxZkxOUDhVenM?oc=5",
      "dominio": "kitco.com"
+    },
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYV9kcHhlb2RCeUhpNnlQdzBPbEhlUGVWV2VKWVp4NnE4NFNWRGVSWUJWeEJaSExSbmpSbHFvTDZkaWd4MUgxZXpmUEZfaTBwVDdKeWY0TGFhZFRZcXptcXp1VUx0a2l6QTRjbzl1YVpqbHlSdWxSQmYzVUgwSFZuLVQ1LThEUlRtSU4xWDhGSFY4RXRYM2o3Wk9XVjY?oc=5",
+     "dominio": "mining.com"
     }
    ]
   },
@@ -2893,58 +2900,126 @@
      "dominio": "elcomercio.pe"
     }
    ]
+  },
+  {
+   "titulo": "Iván Arenas: Concesiones ociosas, principal cuestionamiento de los mineros informales a la Ley MAPE",
+   "fecha": "2026-12-22T10:30:00+00:00",
+   "visto": "2026-12-22T05:45:21.163279-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/mineria/ivan-arenas-mineros-informales-ley-mape/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold Futures at Lowest in Nearly Three Weeks",
+   "fecha": "2026-12-22T09:26:00+00:00",
+   "visto": "2026-12-22T05:45:21.163279-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbndwZDZ0bXozYVpJVkg4OExHQzc5ZXFBMnducGd2cjNhZFdkSm1rU05iUExZWTIwbjh4QmZCN2hKcWVtV2pxT0xBZXh1N19zUG5ZbWFCOHM5dUsyeldKM3ZCMkhGcTZZTGRjcmFtSk5mUGJHanptU2ZtdkVfR0F2ME5faVdzeUdIeEltMGtCVlZLaVFkS2VHSDRiaXhPTFJJY25jOUZpYm5sSjZiaUk5R3h3?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold Price History: Charts & Historical Data",
+   "fecha": "2026-12-22T09:35:50+00:00",
+   "visto": "2026-12-22T05:45:21.163279-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0NzVhSkFVMmhPa244OVBOazVTaktCQVFIX0pXcldhSXhaMVMzeFVfQWk1Q3RlYzJsZlotZEJ5R282cEVvTGhWWlhCR1VJQ2xEem9aa25mQQ?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Lithium Argentina AG (LAR) Financials - The Wall Street Journal",
+   "fecha": "2026-12-22T00:53:00+00:00",
+   "visto": "2026-12-22T05:45:21.163279-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96UG9FOHRMZkprbmQwVWVRWGVqaF9vODJubXkzRnVhaGVjQ3dsYk5UQktzQmZhT3UtdXNBZ2Zva2VFN0Z0dXBRMkFIRFY1dEZWb1JaLVVSTzdsZWZNeURiRWpScml3WWxCQmtTV0tCNUFKSUE4cHY5QnpPS0hVQQ?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 8,
+   "fallas": 9,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-22T01:15:35.749205-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T05:15:22.280903-05:00"
+   "ultimo_ok": "2026-12-22T05:45:21.163279-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T05:15:22.280903-05:00",
+   "ultimo_ok": "2026-12-22T05:45:21.163279-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T05:15:22.280903-05:00",
+   "ultimo_ok": "2026-12-22T05:45:21.163279-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T05:15:22.280903-05:00"
+   "ultimo_ok": "2026-12-22T05:45:21.163279-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T05:15:22.280903-05:00"
+   "ultimo_ok": "2026-12-22T05:45:21.163279-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T05:15:22.280903-05:00"
+   "ultimo_ok": "2026-12-22T05:45:21.163279-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T04:45:21.472928-05:00"
+   "ultimo_ok": "2026-12-22T05:45:21.163279-05:00"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-22T04:45:21.472928-05:00"
+   "ultimo_ok": "2026-12-22T05:45:21.163279-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-22T04:45:21.472928-05:00"
+   "ultimo_ok": "2026-12-22T05:45:21.163279-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-22T03:45:17.895370-05:00"
+   "ultimo_ok": "2026-12-22T05:45:21.163279-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
