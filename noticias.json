@@ -2489,37 +2489,73 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Minem: Osterman Bravo asume como viceministro de Electricidad tras la renuncia de Santillán",
+   "fecha": "2026-12-21T18:50:20+00:00",
+   "visto": "2026-12-21T20:15:43.025227-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Semana Económica",
+     "url": "https://www.google.com/search?q=site%3Asemanaeconomica.com%20%22Minem%3A%20Osterman%20Bravo%20asume%20como%20viceministro%20de%20Electricidad%20tras%20la%20renuncia%20de%20Santill%C3%A1n%22",
+     "dominio": "semanaeconomica.com"
+    }
+   ]
+  },
+  {
+   "titulo": "La Moneda pierde la confianza en Anglo American, reconoce posibilidad de racionamiento de agua y el principal ejecutivo de la minera arriba a Chile este martes",
+   "fecha": "2026-12-22T01:11:46+00:00",
+   "visto": "2026-12-21T20:15:43.025227-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/economia-y-politica/politica/la-moneda-pierde-la-confianza-en-anglo-american-reconoce-posibilidad-de",
+     "dominio": "df.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 22,
-   "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed"
+   "fallas": 0,
+   "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
+   "ultimo_ok": "2026-12-21T20:15:43.025227-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T19:45:17.572323-05:00"
+   "ultimo_ok": "2026-12-21T20:15:43.025227-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T19:45:17.572323-05:00",
+   "ultimo_ok": "2026-12-21T20:15:43.025227-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
-   "ultimo_ok": "2026-12-21T19:45:17.572323-05:00"
+   "fallas": 1,
+   "ultimo_ok": "2026-12-21T19:45:17.572323-05:00",
+   "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T19:45:17.572323-05:00"
+   "ultimo_ok": "2026-12-21T20:15:43.025227-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T19:45:17.572323-05:00"
+   "ultimo_ok": "2026-12-21T20:15:43.025227-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T19:45:17.572323-05:00"
+   "ultimo_ok": "2026-12-21T20:15:43.025227-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -2541,25 +2577,29 @@
    "ultimo_ok": "2026-12-21T19:45:17.572323-05:00"
   },
   "Google News: empresas Perú": {
-   "fallas": 0,
-   "ultimo_ok": "2026-12-21T19:15:21.004954-05:00"
+   "fallas": 1,
+   "ultimo_ok": "2026-12-21T19:15:21.004954-05:00",
+   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
-   "fallas": 0,
-   "ultimo_ok": "2026-12-21T19:15:21.004954-05:00"
+   "fallas": 1,
+   "ultimo_ok": "2026-12-21T19:15:21.004954-05:00",
+   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SQM%22%20OR%20%22Grupo%20CAP%22%20OR%20%22CAP%20S"
   },
   "Google News: minería Perú": {
-   "fallas": 0,
-   "ultimo_ok": "2026-12-21T19:15:21.004954-05:00"
+   "fallas": 1,
+   "ultimo_ok": "2026-12-21T19:15:21.004954-05:00",
+   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Per%C3%BA%20%28cobre%20OR%20oro%20OR%"
   },
   "El Mercurio y BNamericas": {
-   "fallas": 0,
-   "ultimo_ok": "2026-12-21T19:15:21.004954-05:00"
+   "fallas": 1,
+   "ultimo_ok": "2026-12-21T19:15:21.004954-05:00",
+   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Aelmercurio.com%20OR%20site%3Abnamericas.co"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 5,
+   "fallas": 6,
    "ultimo_ok": "2026-12-21T15:00:30.353856-05:00",
-   "ultimo_error": "Google News limitó las consultas (429)"
+   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asemanaeconomica.com%20%28miner%C3%ADa%20OR%20"
   }
  },
  "ultima_edicion": "2026-12-21T15:01:22.106191-05:00",
