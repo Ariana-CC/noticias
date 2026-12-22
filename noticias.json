@@ -2545,58 +2545,149 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "Southern Copper Corporation (SCCO) Options Chain - Yahoo Finance",
+   "fecha": "2026-12-21T19:12:27+00:00",
+   "visto": "2026-12-21T22:45:16.619720-05:00",
+   "empresas": [
+    "SCCO"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUHlVdEZ5Vm91aGY1czJJeEJoZnA1WXQ0UmM5d1NLWVFJamtacDBGckIyQTFsVF8wSG82T0l2U3IyUjNrRXdnTncxRklVV0g2X2dZOWpSQTA2SlVJUXI0bmJkRHRPVldjbGt4TXlkazVlcXV6Q0ozWThHMVl1SUs2WmMwbHNwNV9NbWM5X1FwdzRsdw?oc=5",
+     "dominio": "ca.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Superintendent Control at Rio Tinto",
+   "fecha": "2026-12-21T13:18:36+00:00",
+   "visto": "2026-12-21T22:45:16.619720-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zQUFaSnRIenYyZl9CRWxBaXNlaEs2MWFranVqaU5WbXc0cW16ZG04bXRqX2l4TFN4MjZWWk5GeVphcUNKQVpCdVlVQ3RrdzdfUDB3ZmxSdEhIOER2N3FqblNQb2FZbndtbUlhNA?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Mining News, Mining Stocks, Junior Mining",
+   "fecha": "2026-12-21T20:46:55+00:00",
+   "visto": "2026-12-21T22:45:16.619720-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5STHBaMjloY2JzLWJYYVpreDFmdnB3cWVTZlRieVJWZEtLV2lGbU5ycHNiNWstUk5hMHJLVjNxX1BKMzZncFdPUm1SdllBbEo5bFpTag?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Hapag-Lloyd AG (HLAGF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-21T16:27:00+00:00",
+   "visto": "2026-12-21T22:45:16.619720-05:00",
+   "empresas": [
+    "HAPAG"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMXJlc1UydVVFN1dJOC03WmtlaHo5MTZyQThQNTY4NXFvZGtuVGRYSHJYM2JBWmlhbHZISjNXMTl0UW9fLXIwOHJzUW1feFE1c2NPTGVfOEJyeTBxSlJ2T1dIeUhMR0ZwV2VZRjlZTTNDWTlvVlNodkNaWHduRTNVbUVjOUg?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Freeport-McMoRan Inc. (FCX) Financials - The Wall Street Journal",
+   "fecha": "2026-12-21T16:26:00+00:00",
+   "visto": "2026-12-21T22:45:16.619720-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aeFdJLUNSSjU1VVlqaGhwNXk2S2I0aTN4MldHVDlhSjBYaURSSUhKUXJUVDdQaGM5LURnSTMwblBnMzZzSVNjX2tQemFELWI1NHJjR0RkaUtOV2VUWUJreGhrTGU3OU5JRXFiZzRjZEtWdVdBT1Y4MEV4a2V0Zw?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-21T22:15:38.149960-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T22:15:38.149960-05:00"
+   "ultimo_ok": "2026-12-21T22:45:16.619720-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T22:15:38.149960-05:00",
+   "ultimo_ok": "2026-12-21T22:45:16.619720-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_ok": "2026-12-21T21:45:36.350829-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T22:15:38.149960-05:00"
+   "ultimo_ok": "2026-12-21T22:45:16.619720-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T22:15:38.149960-05:00"
+   "ultimo_ok": "2026-12-21T22:45:16.619720-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T22:15:38.149960-05:00"
+   "ultimo_ok": "2026-12-21T22:45:16.619720-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-21T21:45:36.350829-05:00"
+   "ultimo_ok": "2026-12-21T22:45:16.619720-05:00"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-21T21:45:36.350829-05:00"
+   "ultimo_ok": "2026-12-21T22:45:16.619720-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-21T21:45:36.350829-05:00"
+   "ultimo_ok": "2026-12-21T22:45:16.619720-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-21T20:45:18.569704-05:00"
+   "ultimo_ok": "2026-12-21T22:45:16.619720-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
