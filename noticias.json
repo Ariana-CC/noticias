@@ -2808,58 +2808,126 @@
      "dominio": "df.cl"
     }
    ]
+  },
+  {
+   "titulo": "Discovery Mining Ltd. (DSVSF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-21T20:40:00+00:00",
+   "visto": "2026-12-22T03:45:17.895370-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96LW9FTWlLbVF3SjhRTFhEajBNWmtVbnlKVU4zTnVjakN3WmI4Y2ltV2Z1YlpkRllRMTdocWZPMUFUTmI5THV2YXVESk9wQTdqeWRiVjJIVmgwdFprY0pHR0Zxb2NWX0ZYRlVGYUpqZmVrajJDaEZxU0wySQ?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "King Copper Discovery Corp. (TBXXF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-21T20:16:00+00:00",
+   "visto": "2026-12-22T03:45:17.895370-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuZllpN0pNdTdtbm5Bc1hzNks4Umtnb1pmeDI0VFVlSVF6b0hKODc1dVNDUTRGVm1US2dVaHo5a1JlcjJZa1RoOXctUVM1bzE1Vm1LbkRvVFk0MDlpbmdNSVJ3N0hlMnRYOTdEMzZLbjBQQS1CZDY4eg?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Evolution Mining Ltd. ADR (EVMNY) Financials - The Wall Street Journal",
+   "fecha": "2026-12-21T20:53:00+00:00",
+   "visto": "2026-12-22T03:45:17.895370-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObHhnWlpueDRUX0hyaFJJc3JLbGx2S2JaLWdCSWRmQ0lSMUNQMUxlY0FpNWhLMVYtdGFvZ3lDNjhXRFR5eDdNck1HUmJhZTh1cjl5ZnB5WkpaVE1QOHo0dEw4UTRPYXBHWG9nZHVmVC05MnRUWE8xTEVYMUhvOHcwSi1XcXI?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Omai Gold Mines Corp. (OMGGF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-21T19:44:00+00:00",
+   "visto": "2026-12-22T03:45:17.895370-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZEtQQTRQb3FNdjVndmNBWWY0S3ZnRjB1VmhVOUxCVFZqdnhiZ2tMYXdMMjJXSTc0TkZ3WnpWNWRieXNCMjh5TDRpSFhMR2MyNFo2ZENOOXR2dWpzRW1uYTVEQVp0eTFZRnRvd1FTZ3dEZ28tb3pOVmlITEFVUzJwbS1sWDdfX2JIODVkSlpPMHJTY3plVnNR?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 4,
+   "fallas": 5,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-22T01:15:35.749205-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T03:15:21.058096-05:00"
+   "ultimo_ok": "2026-12-22T03:45:17.895370-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T03:15:21.058096-05:00",
+   "ultimo_ok": "2026-12-22T03:45:17.895370-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T03:15:21.058096-05:00",
+   "ultimo_ok": "2026-12-22T03:45:17.895370-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T03:15:21.058096-05:00"
+   "ultimo_ok": "2026-12-22T03:45:17.895370-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T03:15:21.058096-05:00"
+   "ultimo_ok": "2026-12-22T03:45:17.895370-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T03:15:21.058096-05:00"
+   "ultimo_ok": "2026-12-22T03:45:17.895370-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T02:45:17.870852-05:00"
+   "ultimo_ok": "2026-12-22T03:45:17.895370-05:00"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-22T02:45:17.870852-05:00"
+   "ultimo_ok": "2026-12-22T03:45:17.895370-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-22T02:45:17.870852-05:00"
+   "ultimo_ok": "2026-12-22T03:45:17.895370-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-22T02:45:17.870852-05:00"
+   "ultimo_ok": "2026-12-22T03:45:17.895370-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
