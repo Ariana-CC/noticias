@@ -3818,59 +3818,127 @@
      "dominio": "rumbominero.com"
     }
    ]
+  },
+  {
+   "titulo": "Seremi de Minería y Sernageomin refuerzan medidas preventivas en faenas de Atacama ante deshielos y eventuales crecidas",
+   "fecha": "2026-12-22T18:26:33+00:00",
+   "visto": "2026-12-22T13:45:20.752730-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVFhGMHNyNWJsQWc1dDRPUk4yeFpHWVhNZXZmYkV4amdoeUY5ay0yVmRyWm1fREhKVDFrWWNRVWl2QnJMTkZhQ1djUDhIS2l0MVhGQ01USk8wY0RqQVZrTHpHZ3hCMVdvdzlsblk5WUxCc01WZG9nZ0lFNEQyVjZrSDlkS2lSMEhVNkN6Uk5OMmRyOGJ5M3ZhbllkcHNXaDF6LTM0am52UFZhQ0U1eWx0dWtHZFZoU2tQMnpseE1ScDluMmpUdXg5SzQ1cUdQU1hnbU9PdndPZWRkQQ?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Prospect Ridge obtiene permiso para habilitar 94 plataformas de perforación y buscar cobre y oro en Camelot",
+   "fecha": "2026-12-22T14:12:44+00:00",
+   "visto": "2026-12-22T13:45:20.752730-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdjZCUi1ldFg1cUJwSDZxa21EWk5kSXFsV2NfMXppTlJkOGlfTVg3ODBsM1RFbnQ3ZlZneFR6SU9EeDFqY0Q2dGQ4OF9jU1BYa0xXcE0wbXRJaUFCYTdXa2VfMjctendJNk1CejlxU0tXT2ZrZjNXWVdBaFVxR2VtaTZFTlQ4SnJBYkhpSGRldXVQVGxGZkgwU3lmcXpVY0FXSUZiSlFhaTlDT254X083TlBxNnZVX2VWZmFRUF9RM0RtaXZZX1M4THNR?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Qué dijo Anglo American y cuándo lo dijo?",
+   "fecha": "2026-12-22T17:25:28+00:00",
+   "visto": "2026-12-22T13:45:20.752730-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xSXhfNTRhYlJjNWVtM2lqdS1nSjZFSGlJWmk0aUJoNUFXc0xEUG5PcmpnUXNnZ0JKeDY3WWxvM3d1MVNCRGp6VlMtdjJQTGhISTZtVUtxU1Z0NDdXbV9wVzVxV2tqWE1qbk9heENLcmk?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "First Majestic Silver Corp. (AG) Financials - The Wall Street Journal",
+   "fecha": "2026-12-22T16:02:13+00:00",
+   "visto": "2026-12-22T13:45:20.752730-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRVduWkpXU0hHLTI3LWFGbmRhTmlIYU5jTldqNndNaDVmcU5ydTFsRWRwUF9tVFYwbEk4RUd3TlpXdlZFREdwb0RPY3lfZm40VlhyR2RGTDdYLTJ6MTlIWGI1V2dGRkYzNWI4Y3dUZDNyRXRsMy1QRWZhZGttMUwtbS11a3czZU9Uci1BNnQtVWVvQ2c?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-22T13:15:33.120893-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T13:15:33.120893-05:00"
+   "ultimo_ok": "2026-12-22T13:45:20.752730-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T13:15:33.120893-05:00",
+   "ultimo_ok": "2026-12-22T13:45:20.752730-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-22T12:45:25.231579-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-22T13:45:20.752730-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T13:15:33.120893-05:00"
+   "ultimo_ok": "2026-12-22T13:45:20.752730-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T13:15:33.120893-05:00"
+   "ultimo_ok": "2026-12-22T13:45:20.752730-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T13:15:33.120893-05:00"
+   "ultimo_ok": "2026-12-22T13:45:20.752730-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T12:45:25.231579-05:00",
+   "ultimo_ok": "2026-12-22T13:45:20.752730-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-22T12:45:25.231579-05:00"
+   "ultimo_ok": "2026-12-22T13:45:20.752730-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-22T12:45:25.231579-05:00"
+   "ultimo_ok": "2026-12-22T13:45:20.752730-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-22T12:45:25.231579-05:00"
+   "ultimo_ok": "2026-12-22T13:45:20.752730-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
