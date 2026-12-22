@@ -4262,39 +4262,73 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Inversión minera creció 39.4% entre enero y octubre, al sumar US$6,295 millones",
+   "fecha": "2026-12-22T21:21:43+00:00",
+   "visto": "2026-12-22T17:15:40.079726-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Semana Económica",
+     "url": "https://www.google.com/search?q=site%3Asemanaeconomica.com%20%22Inversi%C3%B3n%20minera%20creci%C3%B3%2039.4%25%20entre%20enero%20y%20octubre%2C%20al%20sumar%20US%246%2C295%20millones%22",
+     "dominio": "semanaeconomica.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Los Bronces: experto sugiere pruebas integrales y revisión independiente antes de reabrir mina de cobre en Chile",
+   "fecha": "2026-12-22T21:10:11+00:00",
+   "visto": "2026-12-22T17:15:40.079726-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQTVYRTRzT0lGa051VWdMSHlZallPRXNtZGw5UWNkVm1NQThrYmhETTNKN1JSbTRRbmVfMlZERmNTNGxYUTdrWW5IdlY4Y3RfUnVVb09ZUUttVDB1YXZSX2xZRGh6R0MtU0I5RE83ZTgzZ1puQ3pBaGN2ZDBZdExMODl2djVzZ3RFZVBRXzVQQW81TVRJQ0FQSVgweEdCa1RNSG50R3VRMWw1RWpndVNySk51RmhJQjNwM0sydUdtSFBrX0U5eHlGQlhZOEdEdENqdjRFV2xqbUIwSlF0bGxYcjUyQjRheGJu?oc=5",
+     "dominio": "bnamericas.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-22T15:45:32.580843-05:00"
+   "ultimo_ok": "2026-12-22T17:15:40.079726-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T16:45:19.162982-05:00"
+   "ultimo_ok": "2026-12-22T17:15:40.079726-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T16:45:19.162982-05:00",
+   "ultimo_ok": "2026-12-22T17:15:40.079726-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T16:45:19.162982-05:00",
+   "ultimo_ok": "2026-12-22T17:15:40.079726-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T16:45:19.162982-05:00"
+   "ultimo_ok": "2026-12-22T17:15:40.079726-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T16:45:19.162982-05:00"
+   "ultimo_ok": "2026-12-22T17:15:40.079726-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T16:45:19.162982-05:00"
+   "ultimo_ok": "2026-12-22T17:15:40.079726-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -4318,27 +4352,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T16:15:19.373743-05:00",
+   "ultimo_ok": "2026-12-22T17:15:40.079726-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T16:15:19.373743-05:00",
+   "ultimo_ok": "2026-12-22T17:15:40.079726-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T16:15:19.373743-05:00",
+   "ultimo_ok": "2026-12-22T17:15:40.079726-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T16:15:19.373743-05:00",
+   "ultimo_ok": "2026-12-22T17:15:40.079726-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 3,
-   "ultimo_ok": "2026-12-22T14:15:23.593415-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-22T17:15:40.079726-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
