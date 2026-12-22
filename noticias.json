@@ -3206,39 +3206,141 @@
      "dominio": "df.cl"
     }
    ]
+  },
+  {
+   "titulo": "EE. UU.: John Crane suministra equipos para proyecto de litio de 40,000 toneladas anuales en Nevada",
+   "fecha": "2026-12-22T14:43:34+00:00",
+   "visto": "2026-12-22T10:15:17.964311-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/usa/eeuu-john-crane-proyecto-litio-40000-toneladas-nevada/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Puerto Las Losas proyecta otro muelle para captar cargas de la minería argentina",
+   "fecha": "2026-12-22T14:40:49+00:00",
+   "visto": "2026-12-22T10:15:17.964311-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/chile/puerto-las-losas/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Chile: Cámara de Diputados aprueba crear comisión investigadora por derrames de minera Los Bronces",
+   "fecha": "2026-12-22T14:15:45+00:00",
+   "visto": "2026-12-22T10:15:17.964311-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/chile/chile-camara-diputados-comision-derrames-minera-los-bronces/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "SMA desmiente a Anglo American y confirma que Los Bronces sigue descargando 10 litros por segundo",
+   "fecha": "2026-12-22T14:49:15+00:00",
+   "visto": "2026-12-22T10:15:17.964311-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/medio-ambiente/sma-desmiente-a-anglo-american-y-confirma-que-los-bronces-sigue-descargando",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Rio Tinto doubles McEwen Copper stake in $228 million deal",
+   "fecha": "2026-12-22T13:00:00+00:00",
+   "visto": "2026-12-22T10:15:17.964311-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://www.mining.com/rio-tinto-doubles-mcewen-copper-stake-in-228-million-deal/",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Minería ilegal cada vez más conectada con el crimen organizado",
+   "fecha": "2026-12-22T14:17:05+00:00",
+   "visto": "2026-12-22T10:15:17.964311-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "La República",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd0JLRVlpbFZ4Y2wyOUt2Q01XNkJJWjJ2LTRCN2Uzc1dNcDQ4U2xHc202VjdVSi15MTgwUXExMHJfUE95Wk1pYm1JaWZxaE5XTDlYTE9rTzJQakRRTlFBQUdOY05qVlBDRXRjM1I3YzdTcHZvdUtfYURHdmcwSW40NDFWM0dlZ1dWcmtVQ2FtSkNFMEd1clNlNS1DZXlySGN6dVpUR0tMRUItRlVPZVJJdnRCVV9PZE8ybnlpX2RPQ0dxVnhGd2QwcDZUdzg1SmfSAdQBQVVfeXFMUFVzWTFCZUJOMTQza1VtOTlwbF9WMlFfLWNqclBmSmxvQlZDYlNPenpPcy01UkhBLWNfWWZwcDQxOEtIcVNNcWhjNFQyb2RGSzJHaWJkXzFfclV1OXpIcW02V3U5QXJMNzYxR2Q2RThGdzVpSkR1Z3hqWW1icE5xTENqX1lVZFV2RkhySXA1ZXA2YzNsbF8tclBGc2hpNkxMWFp2WTVYSkpfa3JJSWhQYjdZWEdXalFJZmNrX19uelJiRzJJM0RVb2ZlenQ0UVFhMVQ1Sno?oc=5",
+     "dominio": "larepublica.pe"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-22T09:45:32.251352-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T09:45:32.251352-05:00"
+   "ultimo_ok": "2026-12-22T10:15:17.964311-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T09:45:32.251352-05:00",
+   "ultimo_ok": "2026-12-22T10:15:17.964311-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-22T09:15:21.542401-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-22T10:15:17.964311-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T09:45:32.251352-05:00"
+   "ultimo_ok": "2026-12-22T10:15:17.964311-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T09:45:32.251352-05:00"
+   "ultimo_ok": "2026-12-22T10:15:17.964311-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T09:45:32.251352-05:00"
+   "ultimo_ok": "2026-12-22T10:15:17.964311-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 1,
@@ -3262,27 +3364,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T09:15:21.542401-05:00",
+   "ultimo_ok": "2026-12-22T10:15:17.964311-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T09:15:21.542401-05:00",
+   "ultimo_ok": "2026-12-22T10:15:17.964311-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T09:15:21.542401-05:00",
+   "ultimo_ok": "2026-12-22T10:15:17.964311-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T09:15:21.542401-05:00",
+   "ultimo_ok": "2026-12-22T10:15:17.964311-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T09:15:21.542401-05:00",
+   "ultimo_ok": "2026-12-22T10:15:17.964311-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
