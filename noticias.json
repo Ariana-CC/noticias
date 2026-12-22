@@ -3903,59 +3903,93 @@
      "dominio": "df.cl"
     }
    ]
+  },
+  {
+   "titulo": "Prospect Ridge obtiene permiso de perforación por cinco años en su proyecto de cobre y oro Camelot",
+   "fecha": "2026-12-22T19:21:25+00:00",
+   "visto": "2026-12-22T14:45:18.350247-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/internacionales/prospect-ridge/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Mayor inversión, menor producción: estudio cuantifica la paradoja de la minería chilena",
+   "fecha": "2026-12-22T18:37:05+00:00",
+   "visto": "2026-12-22T14:45:18.350247-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdTVlVjQ4MXJ2MjBXQkxIdjI0TDk2c2l4TmJIc1U2S0xrUUNwY2R2QUN2b0dSSGJWc2dyRUZsTjBRbFVPc3o4MjRFekVHelU3ckd5NEJEOFM3MFVzNlZKcHNLcmVLc2ozcWFlM3E1X2ZyT19JcTUwZ3VHUUV1cV9RNC1IbnRCQjFKUjNJUEpaTnlSa0FWc2QwbDFmSFoxY0xVR21RUVlDNmVYMng3S3NQcHJnSTdJVFJ1MGRUQ2llcGxKeWpjTEZR0gHoAUFVX3lxTE9MQVRHMmNDd3A5bGhXZ01mcmxIbWlxUktjd0lrekwzNE1oV0toQ0xDYmlmVmpDVHQzZDJMMmZMVGJURmpsRmFUUFVFeV9rUWt5aTlfRHlfaTNuRk1ySjhZLUFQWGMtSVNCQ1R3OE1MT21rM3Y2bDNkT2FuNmczUERXYXF5NVg2RWhTZ3NLQVNNQWlnTjNla2RCTmZEcWQ4QUhPZ1JNNXAtdU12OWdiN19FMXVkVDNZeGdwNVhYcVhQRVhvUDQzQTA1c19DX0Nyd2l0eDhQR3lWZzJ2WlNGajQxWHhWaUNiQzc?oc=5",
+     "dominio": "latercera.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 3,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-22T13:15:33.120893-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T14:15:23.593415-05:00"
+   "ultimo_ok": "2026-12-22T14:45:18.350247-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T14:15:23.593415-05:00",
+   "ultimo_ok": "2026-12-22T14:45:18.350247-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T14:15:23.593415-05:00",
+   "ultimo_ok": "2026-12-22T14:45:18.350247-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T14:15:23.593415-05:00"
+   "ultimo_ok": "2026-12-22T14:45:18.350247-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T14:15:23.593415-05:00"
+   "ultimo_ok": "2026-12-22T14:45:18.350247-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T14:15:23.593415-05:00"
+   "ultimo_ok": "2026-12-22T14:45:18.350247-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T13:45:20.752730-05:00",
+   "ultimo_ok": "2026-12-22T14:45:18.350247-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-22T13:45:20.752730-05:00"
+   "ultimo_ok": "2026-12-22T14:45:18.350247-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-22T13:45:20.752730-05:00"
+   "ultimo_ok": "2026-12-22T14:45:18.350247-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-22T13:45:20.752730-05:00"
+   "ultimo_ok": "2026-12-22T14:45:18.350247-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
