@@ -3155,39 +3155,73 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "¿Impulsarán la minería? Esto dicen los planes de los nuevos gobernadores en cinco regiones clave",
+   "fecha": "2026-12-22T14:06:22+00:00",
+   "visto": "2026-12-22T09:15:21.542401-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/economia/mineria-y-nuevos-gobernadores-hay-estrategia-para-facilitar-la-actividad-en-el-peru-esto-proponen-las-nuevas-autoridades-regionales-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Anglo American CEO due in Chile today as spill crisis grows",
+   "fecha": "2026-12-22T09:43:00+00:00",
+   "visto": "2026-12-22T09:15:21.542401-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://www.mining.com/anglo-american-ceo-due-in-chile-today-as-spill-crisis-grows/",
+     "dominio": "mining.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-22T08:45:41.060006-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T08:45:41.060006-05:00"
+   "ultimo_ok": "2026-12-22T09:15:21.542401-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T08:45:41.060006-05:00",
+   "ultimo_ok": "2026-12-22T09:15:21.542401-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-22T08:15:20.130671-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-22T09:15:21.542401-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T08:45:41.060006-05:00"
+   "ultimo_ok": "2026-12-22T09:15:21.542401-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T08:45:41.060006-05:00"
+   "ultimo_ok": "2026-12-22T09:15:21.542401-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T08:45:41.060006-05:00"
+   "ultimo_ok": "2026-12-22T09:15:21.542401-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -3210,27 +3244,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T08:15:20.130671-05:00",
+   "ultimo_ok": "2026-12-22T09:15:21.542401-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T08:15:20.130671-05:00",
+   "ultimo_ok": "2026-12-22T09:15:21.542401-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T08:15:20.130671-05:00",
+   "ultimo_ok": "2026-12-22T09:15:21.542401-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T08:15:20.130671-05:00",
+   "ultimo_ok": "2026-12-22T09:15:21.542401-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T08:15:20.130671-05:00",
+   "ultimo_ok": "2026-12-22T09:15:21.542401-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
