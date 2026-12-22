@@ -3006,35 +3006,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 12,
+   "fallas": 13,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-22T01:15:35.749205-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T07:00:24.985967-05:00"
+   "ultimo_ok": "2026-12-22T07:15:21.682744-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T07:00:24.985967-05:00",
+   "ultimo_ok": "2026-12-22T07:15:21.682744-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T07:00:24.985967-05:00",
+   "ultimo_ok": "2026-12-22T07:15:21.682744-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T07:00:24.985967-05:00"
+   "ultimo_ok": "2026-12-22T07:15:21.682744-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T07:00:24.985967-05:00"
+   "ultimo_ok": "2026-12-22T07:15:21.682744-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T07:00:24.985967-05:00"
+   "ultimo_ok": "2026-12-22T07:15:21.682744-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -3057,27 +3057,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T07:00:24.985967-05:00",
+   "ultimo_ok": "2026-12-22T07:15:21.682744-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T07:00:24.985967-05:00",
+   "ultimo_ok": "2026-12-22T07:15:21.682744-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T07:00:24.985967-05:00",
+   "ultimo_ok": "2026-12-22T07:15:21.682744-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T07:00:24.985967-05:00",
+   "ultimo_ok": "2026-12-22T07:15:21.682744-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-22T06:15:19.337704-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-22T07:15:21.682744-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
