@@ -3886,39 +3886,56 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Sonami convocó a directorio extraordinario por la crisis de Anglo American y pide esclarecer responsabilidades de la minera",
+   "fecha": "2026-12-22T19:14:43+00:00",
+   "visto": "2026-12-22T14:15:23.593415-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/mineria/sonami-por-los-bronces-una-mineria-responsable-exige-el-cumplimiento",
+     "dominio": "df.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-22T13:15:33.120893-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T13:45:20.752730-05:00"
+   "ultimo_ok": "2026-12-22T14:15:23.593415-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T13:45:20.752730-05:00",
+   "ultimo_ok": "2026-12-22T14:15:23.593415-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T13:45:20.752730-05:00",
+   "ultimo_ok": "2026-12-22T14:15:23.593415-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T13:45:20.752730-05:00"
+   "ultimo_ok": "2026-12-22T14:15:23.593415-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T13:45:20.752730-05:00"
+   "ultimo_ok": "2026-12-22T14:15:23.593415-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T13:45:20.752730-05:00"
+   "ultimo_ok": "2026-12-22T14:15:23.593415-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -3942,27 +3959,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T13:15:33.120893-05:00",
+   "ultimo_ok": "2026-12-22T14:15:23.593415-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T13:15:33.120893-05:00",
+   "ultimo_ok": "2026-12-22T14:15:23.593415-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T13:15:33.120893-05:00",
+   "ultimo_ok": "2026-12-22T14:15:23.593415-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T13:15:33.120893-05:00",
+   "ultimo_ok": "2026-12-22T14:15:23.593415-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T13:15:33.120893-05:00",
+   "ultimo_ok": "2026-12-22T14:15:23.593415-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
