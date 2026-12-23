@@ -6249,59 +6249,93 @@
      "dominio": "andina.pe"
     }
    ]
+  },
+  {
+   "titulo": "Nueva manifestación frente a las oficinas de minera que contaminó río de Santiago de Chile",
+   "fecha": "2026-12-23T22:46:00+00:00",
+   "visto": "2026-12-23T18:45:21.753395-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZzdqcm1XalJ5NURhVFBwc3UyNW1MS2VYVExrNGVpLVM5Wkkyblc2QWx2SXNNOXZDeVNabkVaTmMwQVM3cWIxQjQ0V2wtNXJnWE0wUUc1RGpnUEZJcWZDQXF6RGcweFl3ZnZnblZXbGJzOXdxSE1oQkhWdTRZZHNZeTJ1di1fdnFFZnVyVXRRNVhPZ0tzSm1DUDN1bXRoMWVzakZLektoT3NGdDFwTFMwT2dLVFJZS3E1Z0ZPMmcwc0c5MUVyTnduVk80NUNXU1c3M2JRWWlWZDF4OEXSAfYBQVVfeXFMTWkxVGxSR25OOTBfMFMtcDRhYjR3Y2w4MWxRd1ZoX2VtQURHR1pNSFMwMmtQZmJaSHRaNVdBM3ZieE1uSXQwYVl6SkRDRElrOGVqNGFvYlFreUxWbFBPQ0tpN000Qk1GZDNYU09MSHlBTzViU1dPMDFLNFlVY3FiTm5MYXNkX3lvQTZrYkw5YTlUXzRjeExZVERCNlZJTlMzdDF1NmJhYkk1UHlka0JHSFQyQzJnRW04TmhpY09wVFVHSU5tNjk0RE5OU0lRMzQ2VzVNSXlBT3k1Y25Fa19IcDdJaDNvT3U5d3BjcERvRG5XNnAtbTd3?oc=5",
+     "dominio": "infobae.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Mine Engineer (NSUR) at Agnico Eagle",
+   "fecha": "2026-12-23T17:30:38+00:00",
+   "visto": "2026-12-23T18:45:21.753395-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaN0hlRHhzbFNWS255Z050MmhnaVVoaDhNSHlkNGsxOGhNdmV0UHNjQjdsTXpWamdPTVpLS2p4YlZRYllYcFlJZHNkQ09nTVljcXNiYzZsdUkzQWZYV1dQdHVxNEZhbDA?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 4,
+   "fallas": 5,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-23T16:15:37.978861-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T18:15:20.456283-05:00"
+   "ultimo_ok": "2026-12-23T18:45:21.753395-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T18:15:20.456283-05:00",
+   "ultimo_ok": "2026-12-23T18:45:21.753395-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-23T18:15:20.456283-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T18:15:20.456283-05:00"
+   "ultimo_ok": "2026-12-23T18:45:21.753395-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T18:15:20.456283-05:00"
+   "ultimo_ok": "2026-12-23T18:45:21.753395-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T18:15:20.456283-05:00"
+   "ultimo_ok": "2026-12-23T18:45:21.753395-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T17:45:18.073246-05:00",
+   "ultimo_ok": "2026-12-23T18:45:21.753395-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-23T17:45:18.073246-05:00"
+   "ultimo_ok": "2026-12-23T18:45:21.753395-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-23T17:45:18.073246-05:00"
+   "ultimo_ok": "2026-12-23T18:45:21.753395-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Akitco.com%20OR%20site%3Awsj.com%29%20%28co",
-   "ultimo_ok": "2026-12-23T17:45:18.073246-05:00"
+   "ultimo_ok": "2026-12-23T18:45:21.753395-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
