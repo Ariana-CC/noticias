@@ -5909,59 +5909,132 @@
      "dominio": "reporteminero.cl"
     }
    ]
+  },
+  {
+   "titulo": "Regulador minero de Chile amplía el cierre de la mina de cobre de Anglo American",
+   "fecha": "2026-12-23T19:08:00+00:00",
+   "visto": "2026-12-23T14:45:17.426934-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Investing.com España",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcXZjZG1BaTdzZHcwVEY5YUR2Y2FOcWs2cVBmQm5uYlV2b1p6TEZpUjVSYUlCZkx1ZkJscDU4QkFPVEs5RWY3RXJUMmFjVmJ5elkyX3VlaFdKNnVxU281dlItVjNCNEFUQ3NfT00yaXpFeWgzMWZCNEpwdV9XdUthcW5iRnZjSXpwdTYzbW5fMEFwZFU4Y21vUHhsanpHcHVabzk2Smx1TlVXZS1CN0NuMjVlSGM3R2t0cG4zemhlakJka0xwVDdKR1NQSGpjWnIwZHc?oc=5",
+     "dominio": "es.investing.com"
+    },
+    {
+     "fuente": "Investing.com México - Finanzas, Bolsa y Forex",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQzl6VXM5a3BtZzFkcUpzQS01RC1LNmdHeTZaMHp2U0NUM3dScFRjcEFfRTMyZ29aWTVFRlY1a1h0a1kyRTFuZGE0YlBpaW93NmNkLWpLVG5ROEJUODhPYjRTWVQxSlN1eEx5Z3dCMERuZEZsYkNFMnNKOUxNUmlmU1VGMlhPS3Uxbll0MWxXV3N6dUFXcFVvMXFPQ1RrQlFzQWRIaEd4enFpc0VDdURCZmNId0I0dXBjd0VfdjYteVlwZG9sS21QTGd3?oc=5",
+     "dominio": "mx.investing.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Sindicatos de Anglo American mantienen reserva frente a crisis de Los Bronces mientras crece la preocupación por el empleo minero",
+   "fecha": "2026-12-23T18:51:09+00:00",
+   "visto": "2026-12-23T14:45:17.426934-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdXRzQ3NrOVdDRnBuRVZFaTBLUTVGTlJITGF0bExhSk44WUpCcWpCR3JYcFN2SWxDdXRWbDdySFBVd0otcW03Q1lRMkVrX0FtTl93bk1SazhhSjB6WTJSSlVOWXp6b0sxSGI1VFR3a0JSempUU2o1aWxvZm5VQjhQTG9RcGxxZ0tNV1VyV1J1T19odlJ2WXlsWnAyLXE0TlF1bDhFMkVSbXBqWENLLWI3Z0VWbGpfU05Dd1dGVEhrODlDUXl5aXVUN3pEYy1XaW0wNTVFLV9BZ2psc29TUEFsbFllenNDZlU?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Los Bronces queda sin fecha de reapertura: clausura aumenta la incertidumbre productiva de Anglo American en Chile",
+   "fecha": "2026-12-23T19:34:27+00:00",
+   "visto": "2026-12-23T14:45:17.426934-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMHVnTk5CWWdnWXR0R1M2LWZOX2ZxakVzQXJ1ZWNMaU9rTEUzMFQzeG5FS0dLVFRwSFM1X3VVcVdhVndKelhmZVpPREd1MjR1Tk1GT0RKSjZuUEtWSk5Sbk42RzhnNUlxMm1PWWpQUlJuMDAxdjdDQWh5UjBaZjYwVlhnN09tWW03UEtKWnV4amh5eGVzNEczVUhoMm5pRnRRVHExOTJHeE5LVjc4MTFLc0FJZk5heU5xUTRLUUlLZ044cDlLZW1NYWFERS10bWxobkE?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Japan more vulnerable to critical minerals supply risks than peers, PwC survey finds",
+   "fecha": "2026-12-23T15:39:30+00:00",
+   "visto": "2026-12-23T14:45:17.426934-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTd3NlZjbnVQanQzR2p3TU50NG4zb3VjTXFCa1lQX3ItT2VIc1Zyalh1OWpDSGcybmhxZUJlUlIzX0VaUmpOSkNvRFYtUDl3UGpzV011SDhBLTYxNnNteFZYVEFYaXRXcmRVNkNRY2x2UFdZbWFBdWs4UGhKM01JNGEwaEplSUJJRTRiaWNsa1RPdEtWWWstUC1jX2hBOU5qVE5GamM5b1IzYi1uekRQcUExcW0zN1JPal80NQ?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 6,
+   "fallas": 7,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-23T11:15:42.368092-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T14:15:21.153115-05:00"
+   "ultimo_ok": "2026-12-23T14:45:17.426934-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T14:15:21.153115-05:00",
+   "ultimo_ok": "2026-12-23T14:45:17.426934-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T14:15:21.153115-05:00",
+   "ultimo_ok": "2026-12-23T14:45:17.426934-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T14:15:21.153115-05:00"
+   "ultimo_ok": "2026-12-23T14:45:17.426934-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T14:15:21.153115-05:00"
+   "ultimo_ok": "2026-12-23T14:45:17.426934-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T14:15:21.153115-05:00"
+   "ultimo_ok": "2026-12-23T14:45:17.426934-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T13:45:19.817360-05:00",
+   "ultimo_ok": "2026-12-23T14:45:17.426934-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-23T13:45:19.817360-05:00"
+   "ultimo_ok": "2026-12-23T14:45:17.426934-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-23T13:45:19.817360-05:00"
+   "ultimo_ok": "2026-12-23T14:45:17.426934-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Akitco.com%20OR%20site%3Awsj.com%29%20%28co",
-   "ultimo_ok": "2026-12-23T13:45:19.817360-05:00"
+   "ultimo_ok": "2026-12-23T14:45:17.426934-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
