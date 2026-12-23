@@ -4644,39 +4644,56 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "A octubre, inversión minera superó los US$6,279 millones ejecutados en todo 2025A octubre, inversión minera superó los US$6,279 millones ejecutados en todo 202",
+   "fecha": "2026-12-23T02:14:58+00:00",
+   "visto": "2026-12-22T21:15:38.510070-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Semana Económica",
+     "url": "https://www.google.com/search?q=site%3Asemanaeconomica.com%20%22A%20octubre%2C%20inversi%C3%B3n%20minera%20super%C3%B3%20los%20US%246%2C279%20millones%20ejecutados%20en%20todo%202025A%20octubre%2C%20inversi%C3%B3n%20minera%20super%C3%B3%20los%20US%246%2C279%20millones%20ejecutados%20en%20todo%20202%22",
+     "dominio": "semanaeconomica.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-22T19:45:29.139216-05:00"
+   "ultimo_ok": "2026-12-22T21:15:38.510070-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T20:45:17.729865-05:00"
+   "ultimo_ok": "2026-12-22T21:15:38.510070-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T20:45:17.729865-05:00",
+   "ultimo_ok": "2026-12-22T21:15:38.510070-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-22T20:45:17.729865-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T20:45:17.729865-05:00"
+   "ultimo_ok": "2026-12-22T21:15:38.510070-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T20:45:17.729865-05:00"
+   "ultimo_ok": "2026-12-22T21:15:38.510070-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T20:45:17.729865-05:00"
+   "ultimo_ok": "2026-12-22T21:15:38.510070-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -4699,29 +4716,29 @@
    "ultimo_ok": "2026-12-22T20:45:17.729865-05:00"
   },
   "Google News: empresas Perú": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-22T20:15:24.269409-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-22T20:15:24.269409-05:00",
-   "ultimo_error": "Google News limitó las consultas (429)"
+   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SQM%22%20OR%20%22Grupo%20CAP%22%20OR%20%22CAP%20S"
   },
   "Google News: minería Perú": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-22T20:15:24.269409-05:00",
-   "ultimo_error": "Google News limitó las consultas (429)"
+   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Per%C3%BA%20%28cobre%20OR%20oro%20OR%"
   },
   "El Mercurio y BNamericas": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-22T20:15:24.269409-05:00",
-   "ultimo_error": "Google News limitó las consultas (429)"
+   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Aelmercurio.com%20OR%20site%3Abnamericas.co"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-22T20:15:24.269409-05:00",
-   "ultimo_error": "Google News limitó las consultas (429)"
+   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asemanaeconomica.com%20%28miner%C3%ADa%20OR%20"
   }
  },
  "ultima_edicion": "2026-12-22T15:01:16.834708-05:00",
