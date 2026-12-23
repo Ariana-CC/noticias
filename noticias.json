@@ -5766,39 +5766,92 @@
      "dominio": "bloomberglinea.com"
     }
    ]
+  },
+  {
+   "titulo": "Southern y US$ 10,000 millones para la puesta en ejecución de cuatro proyectos mineros hacia la próxima década",
+   "fecha": "2026-12-23T17:22:06+00:00",
+   "visto": "2026-12-23T13:15:18.495885-05:00",
+   "empresas": [
+    "SCCO"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Energiminas",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMWmZXRGtOT24weUNucGFQX3QxSTlYbnludjM3OW9Yd0x4RmViWUtvellZSkt0ZGw4WXpkNWd1QXY2blV0c2FPUGhkWFRmYWJ4cm1MVFlLV2JhcHNtWjYtMGZycDZ5Vmdyb053ZUFrRml6dw?oc=5",
+     "dominio": "energiminas.com"
+    }
+   ]
+  },
+  {
+   "titulo": "MINEM propone cambios en los procedimientos mineros",
+   "fecha": "2026-12-23T16:52:32+00:00",
+   "visto": "2026-12-23T13:15:18.495885-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYy1iNnlBTWd1QW8zVWdnQml1VVo3Ri1CR0FIVUw3YnNaZEZxUjRILWt6ZVJOamd1ekIwLTR3ZnF1eDhIQUhPT2hfUGxVX21McENSSFRXRkFaQV92ckhib2Jvd2dwYjhYNEhTV2NwTGNKR0FyZlJsY2hpMGtsdnFQRDVPcmxZaGIwMXdfbmh3T0kzZ3VTTk82NU5TUmIyamVSLWF4bDM5M3BxemgtWFhveDVIZ3pUVmN0SWtCQWxhWVdiWkI3R244ZGFXUEpMT01v?oc=5",
+     "dominio": "especial.larepublica.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Ispacas: el diálogo que impulsa la formalización minera artesanal",
+   "fecha": "2026-12-23T17:30:02+00:00",
+   "visto": "2026-12-23T13:15:18.495885-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNjYzTmszSDNYbzE1VUtMWEdySmIxY0VTSnl3QXY2X0dPbWxONFJhbHI3dENBQzNZODdNTjZTaUtkdHRoUTdtbG1uQm5kakJWMnhReTFzX2wzWVg3NnRPY3MtdmxlSTVhaXZ1bXd0eWNDa3JMMXdvcTJES01DNDFnOWJ5ejhsWXZOc0tESXlqUUd1cVNETDB6WVFPalZfMnZSZ3k5WWNFTEtkOWFsVHJBa01OcHIxVk8teWFJVmZmczU5NXprYU9pLVd6QnFRbXlMcE5QWS12alZTb0lJcUwzeEpB?oc=5",
+     "dominio": "especial.larepublica.pe"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-23T11:15:42.368092-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T12:45:17.943945-05:00"
+   "ultimo_ok": "2026-12-23T13:15:18.495885-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T12:45:17.943945-05:00",
+   "ultimo_ok": "2026-12-23T13:15:18.495885-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T12:45:17.943945-05:00",
+   "ultimo_ok": "2026-12-23T13:15:18.495885-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T12:45:17.943945-05:00"
+   "ultimo_ok": "2026-12-23T13:15:18.495885-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T12:45:17.943945-05:00"
+   "ultimo_ok": "2026-12-23T13:15:18.495885-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T12:45:17.943945-05:00"
+   "ultimo_ok": "2026-12-23T13:15:18.495885-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5822,27 +5875,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T12:15:17.566643-05:00",
+   "ultimo_ok": "2026-12-23T13:15:18.495885-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T12:15:17.566643-05:00",
+   "ultimo_ok": "2026-12-23T13:15:18.495885-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T12:15:17.566643-05:00",
+   "ultimo_ok": "2026-12-23T13:15:18.495885-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T12:15:17.566643-05:00",
+   "ultimo_ok": "2026-12-23T13:15:18.495885-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T12:15:17.566643-05:00",
+   "ultimo_ok": "2026-12-23T13:15:18.495885-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
