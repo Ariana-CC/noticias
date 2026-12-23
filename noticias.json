@@ -5470,59 +5470,212 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "Regulus captará US$ 2.5 millones para su proyecto de cobre y oro AntaKori, en Cajamarca",
+   "fecha": "2026-12-23T16:11:11+00:00",
+   "visto": "2026-12-23T11:45:21.693214-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/economia/empresas/regulus-resources-minera-canadiense-captara-us-25-millones-para-su-proyecto-de-cobre-y-oro-antakori-en-cajamarca-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "EE. UU.: Nevada King amplía potencial de mineralización de oro en el proyecto Atlanta",
+   "fecha": "2026-12-23T16:20:05+00:00",
+   "visto": "2026-12-23T11:45:21.693214-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/usa/eeuu-nevada-king-potencial-mineralizacion-oro-proyecto-atlanta/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gobierno declara estado de emergencia en Condorcanqui por 60 días para frenar la minería ilegal",
+   "fecha": "2026-12-23T15:26:27+00:00",
+   "visto": "2026-12-23T11:45:21.693214-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/mineria/estado-de-emergencia-en-condorcanqui/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Chile: CEO de Anglo American declara como imputado por el caso Los Bronces",
+   "fecha": "2026-12-23T15:15:00+00:00",
+   "visto": "2026-12-23T11:45:21.693214-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/internacionales/chile-ceo-de-anglo-american-imputado-por-el-caso-los-bronces/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Panoro Minerals intercepta 245 metros con 0,89% de cobre desde apenas 11,9 metros de profundidad en Cotabambas, Perú",
+   "fecha": "2026-12-23T16:18:37+00:00",
+   "visto": "2026-12-23T11:45:21.693214-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZUF5N01DMmVTS3hpY2dqYS1zQldPekprdThLRURwVU9FUGh6SmxWMEJqcmJNUDYyd0RlUzBFQzcwZjYtWWlRUFdVbW1NT09ZamZ2eXlLQU1HWkIza1JoQWVjcE5yYURRNExDcDFENWZOTE91R1Y4V2xwcWgtRjBGMU9ySlNOM1pmNjdIZ1BpVlRlVmFnalVnT2tYczVxNE5wRnZGcmtaeEd3LWkxcDdTUU1iZ3dxcFJLZER2OG9zTWw5R1pWemdEaV9WenNPWnQ1VWRF?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "IIMCh aborda litio y salares: hidrogeología y gestión sostenible en cuencas mineras",
+   "fecha": "2026-12-23T15:08:00+00:00",
+   "visto": "2026-12-23T11:45:21.693214-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Reporte Minero",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORXZPelhCc2xWNlU3YjZQdlZYQ3RiblBfVTRMRUphd2FXQWdhbTVVMDlmaVl6SXJRN29waGM0OUdnRWdTZGJlbXRKSzBBZDRWOUxCclhBWEVRdXAwTXZlYXR0V0xBREhPbWsyblUwRGhRNnQwSzVkamhhSnlVRmVyNVJQZ1ZQbS1KYXJiRmlZVDNSMG41N045OXVTbWt1OUVSNnU4bFJhMVYzdw?oc=5",
+     "dominio": "reporteminero.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Deadly Bolivian floods trap 34 gold miners",
+   "fecha": "2026-12-23T15:50:36+00:00",
+   "visto": "2026-12-23T11:45:21.693214-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93czdmSFk1c3piQ3doeHVnd1EyLVBEZXNVMGtQSXJWVGl2aGg2N3UtYzVaTjlxcHpuRFcxTU1wQl9MdW1YcDVkN2hKN1liOFJRLVJxaU5mc3ZOcFVjMnpDTGxxNV9YV2NSQXdENERDUnB6RFRYa29hREV3?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold price at $3,582/oz after U.S. durable goods surprise with -1.6% drop in November",
+   "fecha": "2026-12-23T13:31:58+00:00",
+   "visto": "2026-12-23T11:45:21.693214-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRHRzWUhqbkpKY3dKRUQwUjVyY3hxUmI2N1h1d0V3LXdhR09RdlZ3V0lTamZUTGtzVmRIMHUxZXYxTmIyVUpNSzNVeTY1S2J2d2tadWIwQlJSbnZBenE2M2k1LU5uY0kxSV93N0pqOUg1bFdPQzBYTHMyTWR3UFVRZ2hiTXZTRXd0OHlXR2RNRXZhQTJlWEtBNGg2YXN6Nm9fZWRDVE8wLTVrRFJGV3RxSTRB?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold price dips to $3,574/oz as U.S. new home sales fall 11.1% in November",
+   "fecha": "2026-12-23T15:00:23+00:00",
+   "visto": "2026-12-23T11:45:21.693214-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkYteDNmMXFXYlNyallnTGtJRElEWjZITzh3bXIyN21iUTlfZjJ0dGl0TGd3aXJWeE1SUGp3UGxDRFpxZmRXb2V3eUsxYnNTSnNmZFhkTHA0TkZCV3Q4TVdpMVNTMjlkODJqYTdFT3dDUmVVQ0wtQm1jVFIzXzBoVmhlc3RUYWhuNkRVOEd6MnQtXzNPTFhpVkFNSExTbExpLUVKd2FPNA?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-23T11:15:42.368092-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T11:15:42.368092-05:00"
+   "ultimo_ok": "2026-12-23T11:45:21.693214-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T11:15:42.368092-05:00",
+   "ultimo_ok": "2026-12-23T11:45:21.693214-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 2,
-   "ultimo_ok": "2026-12-23T10:15:22.752760-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-23T11:45:21.693214-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T11:15:42.368092-05:00"
+   "ultimo_ok": "2026-12-23T11:45:21.693214-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T11:15:42.368092-05:00"
+   "ultimo_ok": "2026-12-23T11:45:21.693214-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T11:15:42.368092-05:00"
+   "ultimo_ok": "2026-12-23T11:45:21.693214-05:00"
   },
   "Google News: empresas (inglés)": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-23T09:45:18.749003-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-23T11:45:21.693214-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-23T09:45:18.749003-05:00"
+   "ultimo_ok": "2026-12-23T11:45:21.693214-05:00"
   },
   "Wood Mackenzie y Mining.com": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-23T09:45:18.749003-05:00"
+   "ultimo_ok": "2026-12-23T11:45:21.693214-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Akitco.com%20OR%20site%3Awsj.com%29%20%28co",
-   "ultimo_ok": "2026-12-23T09:45:18.749003-05:00"
+   "ultimo_ok": "2026-12-23T11:45:21.693214-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 1,
