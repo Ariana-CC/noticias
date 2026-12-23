@@ -6002,6 +6002,11 @@
      "fuente": "El Comercio",
      "url": "https://elcomercio.pe/mundo/latinoamerica/chile-cierra-mina-los-bronces-de-anglo-american-por-los-vertidos-toxicos-al-rio-mapocho-noticia/",
      "dominio": "elcomercio.pe"
+    },
+    {
+     "fuente": "El Comercio Perú",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNandMYUVoVno4dGMtLWs1SGcxWktfUDhjRDlkMFY5UHN5YjRCZEdhY3lYSjQ2QWs4RXczNlRqUHE0dWtINFM1czNEOWp2SmtBczQ5REIxdWJEUkxMZDFVbk55TjdQdGY2QUtGb0FfTTNQalJhQ1JGUUpILVVSZUt6dnVma2JWeG13c0FxWW5XQXVYQTVjT19ERW1UWE1wMHBLMkxKY2dRc1JEcUhFRkdWTm5FRW5NUHdiaDVFbTRwWi04NDU1ZmNiR09RSjRIZHVGbVVmQ9IB6AFBVV95cUxOUVFqUkNabjdfYlFuMkRFcnZXR3hPTlVRSng3TnlRbzFIOFpZRkU2SXAtMTNyRlk5N3c4NC1JOTZJbjVUdWVURUlKMHRfT19rTWtHbEJfVXVrOXQ0azBsZzdBZ2lBNGFFTkhwQXIxdExFX29QX3E1OG13dDRhN182ZkNlYm5EaExvNVpucEFZQ2NQYWxFVVZPaVZJQ0JxQjBlTHY0WjR3dGViOHBMT0dyVHlYd0h0TU13VEM5ZXFvNHhVUDRQU20tWUNIdHJUVTJEaWN4UUw4M3Vkelk0eFVPWW5fUEZwekdN?oc=5",
+     "dominio": "elcomercio.pe"
     }
    ]
   },
@@ -6227,39 +6232,56 @@
      "dominio": "rumbominero.com"
     }
    ]
+  },
+  {
+   "titulo": "Chile cierra mina de Anglo American por vertido tóxico que contaminó el río Mapocho",
+   "fecha": "2026-12-23T22:08:00+00:00",
+   "visto": "2026-12-23T18:15:20.456283-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Agencia Andina",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ3JKeW15cFNkWTI2emsxa3BWY3oyNHZYcWFvZ3RFZ0lEcDJpcVZuQjFQSkpQYnpnYWNEQ2Q0elRzNkwwRThxWm5uTnlveTEyaVp6MDNXSUN3LWRRMUNuU0pIYUdQOGptYTNEck9hamU1bkNSS2paZVpiamVIR0N5N3RwRk16dlRiUnl5dWtsRmxTMk9mamJmVDVleTN2ZmFndHNZRmU0QjdjYXZNRDRYa2tNbnp4dVU?oc=5",
+     "dominio": "andina.pe"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-23T16:15:37.978861-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T17:45:18.073246-05:00"
+   "ultimo_ok": "2026-12-23T18:15:20.456283-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T17:45:18.073246-05:00",
+   "ultimo_ok": "2026-12-23T18:15:20.456283-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T17:45:18.073246-05:00",
+   "ultimo_ok": "2026-12-23T18:15:20.456283-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T17:45:18.073246-05:00"
+   "ultimo_ok": "2026-12-23T18:15:20.456283-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T17:45:18.073246-05:00"
+   "ultimo_ok": "2026-12-23T18:15:20.456283-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T17:45:18.073246-05:00"
+   "ultimo_ok": "2026-12-23T18:15:20.456283-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -6282,28 +6304,28 @@
    "ultimo_ok": "2026-12-23T17:45:18.073246-05:00"
   },
   "Google News: empresas Perú": {
-   "fallas": 2,
-   "ultimo_ok": "2026-12-23T15:15:42.699324-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-23T18:15:20.456283-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
-   "fallas": 3,
-   "ultimo_ok": "2026-12-23T15:00:26.251773-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-23T18:15:20.456283-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
-   "fallas": 3,
-   "ultimo_ok": "2026-12-23T15:00:26.251773-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-23T18:15:20.456283-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
-   "fallas": 3,
-   "ultimo_ok": "2026-12-23T15:00:26.251773-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-23T18:15:20.456283-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 4,
-   "ultimo_ok": "2026-12-23T14:15:21.153115-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-23T18:15:20.456283-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
