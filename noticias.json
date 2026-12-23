@@ -4506,57 +4506,127 @@
      "dominio": "bnamericas.com"
     }
    ]
+  },
+  {
+   "titulo": "Freeport-McMoRan Inc. (FCX) Latest Stock News & Headlines - Yahoo Finance",
+   "fecha": "2026-12-21T22:48:04+00:00",
+   "visto": "2026-12-22T19:45:29.139216-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95Zm5nS3V2czBJS2p0Tzd2ODMtalBqNGg5MVRyaDZ6Rm1DZVdLOW80S0I1YUdrUzh3TWxkOUlfMmUzelJOWllUMy1Wd1RNN0NhMWdnMXAtUQ?oc=5",
+     "dominio": "ca.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Selkirk Copper intercepta 6,5 metros con 4,87% de cobre y amplía el potencial mineral de la antigua mina Minto en Canadá",
+   "fecha": "2026-12-23T00:37:49+00:00",
+   "visto": "2026-12-22T19:45:29.139216-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQX1djVV9hSEl4SjhFbTFHa0JNVmVqRGFEcjZkcHg5empmakpNQldhNGhKclZQUlJHM1VJN3kxNFllSk1BOUwzenhoSHh3d3RDNTVKZ2xjVnFRWFFtOVpEd2JaQWhjbEZVdUNZZlhrclAxMV9iYWl3azRzQVdlOXNUNGJISjdJM09nOWZyXzZmZzZGdlRkWThuNWlSSm5wUGp0bjdsY1JzTEtVN1pJSDFCNUsxamN4QjEzeUlxRHJEX0xFVm5BdEpsY01mbUxXVmxIdnFoekNGQ1V3Zw?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Denarius Metals eleva a 658.000 onzas sus recursos indicados de oro en Lomero y redefine el potencial minero del yacimiento español",
+   "fecha": "2026-12-23T00:30:04+00:00",
+   "visto": "2026-12-22T19:45:29.139216-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPclA3UzZSUFh5V0pTU3h6WHZISkNlNFFsLXpUQ3I0VlIwZzdHdU5DdUZvMGZGYTNROWlZRG1Jd1lKd3gtb01qZUxoN0xkTVpzUmlSWmx2QVVPT2l3eWN5QWhnel9PNkdMTDFncVNtNVN0N0xYT1BORXFqWE1Jb2xZY0pCa1pEZ1ZPN2VxQzJVT1V5NDRqRm1sdUF6UHpWSDVWVjRBTlVrUUdocDV0LUJKdFJvOUhmQnVoZ293VFZHSGRoenNzT1ZQR3h0cS1IQ0hpTEhQeHpJenRLdkVQbDBSc0Yzc0ZIUjZDSnc?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Los Bronces: el plan de Anglo American que identificó riesgos de diseño ante el clima extremo",
+   "fecha": "2026-12-22T16:21:05+00:00",
+   "visto": "2026-12-22T19:45:29.139216-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV1VJZGJWOGl3Tms0YldHaDEyck1Dd21CbVlTN2w0S0VxcmN0a29FS2w2T09JcEJUUHBKNUFKRFpaYkI2Z0p5R05hUWctMFpfcmRRLUJFWnZPeGszcDJMcjJYNVpaR1pKZFJBb2twTFd0eUZ2Ukl5d2FoVW9odUpVWllCYVp1T3kzaS1VMnduSVlPbGtkM1ZkYmxXREdLeV9ZZFpqWDhncEJDNzhnTXlIdmxHaWRHZw?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 4,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-22T17:15:40.079726-05:00"
+   "ultimo_ok": "2026-12-22T19:45:29.139216-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T19:15:19.775133-05:00"
+   "ultimo_ok": "2026-12-22T19:45:29.139216-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T19:15:19.775133-05:00",
+   "ultimo_ok": "2026-12-22T19:45:29.139216-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-22T19:15:19.775133-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T19:15:19.775133-05:00"
+   "ultimo_ok": "2026-12-22T19:45:29.139216-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T19:15:19.775133-05:00"
+   "ultimo_ok": "2026-12-22T19:45:29.139216-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T19:15:19.775133-05:00"
+   "ultimo_ok": "2026-12-22T19:45:29.139216-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T18:45:21.857477-05:00",
+   "ultimo_ok": "2026-12-22T19:45:29.139216-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-22T18:45:21.857477-05:00"
+   "ultimo_ok": "2026-12-22T19:45:29.139216-05:00"
   },
   "Wood Mackenzie y Mining.com": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "Google News limitó las consultas (429)",
    "ultimo_ok": "2026-12-22T18:45:21.857477-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "Google News limitó las consultas (429)",
    "ultimo_ok": "2026-12-22T18:45:21.857477-05:00"
   },
