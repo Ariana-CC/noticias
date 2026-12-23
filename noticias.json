@@ -4470,39 +4470,75 @@
      "dominio": "kitco.com"
     }
    ]
+  },
+  {
+   "titulo": "Longueira juega su carta para revertir la nulidad del juicio de SQM y afirma que su defensa fue ignorada por la Corte de Santiago",
+   "fecha": "2026-12-22T23:46:25+00:00",
+   "visto": "2026-12-22T19:15:19.775133-05:00",
+   "empresas": [
+    "SQM"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPWEJ2Sk41aVZGQmQ0RmdKMS1RMGtmdF9BUi1jak9lel9GeWVsQWhaSHpldDFiX2poNUV2R1JpUDR3MUd0OHF2QV9ZOTV0UEhjQWU2LWEwTUFDa21BYzA1VHhuVXZUTFIyRk1TeXZsOHBqeVQxeFJESlBQdHRIeUo1TUpxd3lreXRqNzR0c3FjV0lkcjFwNlE1U0t4YmZuN0xHYTFSejNPSTRMamdfVE1sLVZUazBiSE5tTThpV0NFcG9Ud3Q5QVRGVWRqUDI3VzdyYUdMbFFxNk05ZHJMaDZpQTI2NC1EVUJmWnVyeHdLS1p0aU1QTWFOX2VnQ2VQN0JQel9J0gGkAkFVX3lxTE1jbWhDdmZHLW85T3BEb3c5Q1VLdlQtN2dBbWNhbTZZY0RmdExITUNBVHlwV1YxTzBxaGZGNTJOMFFQYmdDQ2ZiLWZQMWozTHR0M0NTS3RnQ3hkdmE0ckxMR3lrcktneVdlR1c3TmJjaUJDRW9hMkxRMEM1WHA0a04td3Jwb2o0ajBnTV9La2hibTdJbERBRWkyaVR2cjkwM1ZZQWkxc1RyTXp4UFRwSlhKUllIYXhweXdZd0cxZjRZMFBPZzZDUXVuM0h5UUZDcnZnYllzemI4NVBUVWxlMTZZcWozUTVteEVjNllzbGVpcmF4Qno5UjgtV0FlYkJvXzRYWDVKOHp1MF8wQm9KbkkyRmQ1alZXX1V3MDA3N3dtQUdNTUk?oc=5",
+     "dominio": "latercera.com"
+    }
+   ]
+  },
+  {
+   "titulo": "PSJ definirá en 2027 nuevos contratos para construcción de su mina de cobre de US$891 millones en Argentina",
+   "fecha": "2026-12-22T18:46:26+00:00",
+   "visto": "2026-12-22T19:15:19.775133-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQc0FKS2RhMFpCeHJaRFdsTEtQTzhmWDU1Y1FtdUtHZHduOFE4dktTemZwOUhxcEpseXA1Y0Q1bURUeXNVVEhMWmRGQTV1NmxLNUx4S1E0bzZuaHl0THdpYXVQMFMtSDZ2eFNadS1GSV9aeVFjWGhIU3p4SFRlVXh2VVlZUzhtT0dzS0ktRGlHZDc5Y1laRUV2ZkNlVUFyZ29sdGM0U2pVNnhrZVVCQjJrNXlCcTR6eEZTOUNmQjdDbGhpYWpqLURpUjVaV01CMWdIWDlXeEpZSzBwWVNaOWloSw?oc=5",
+     "dominio": "bnamericas.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-22T17:15:40.079726-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T18:45:21.857477-05:00"
+   "ultimo_ok": "2026-12-22T19:15:19.775133-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T18:45:21.857477-05:00",
+   "ultimo_ok": "2026-12-22T19:15:19.775133-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T18:45:21.857477-05:00",
+   "ultimo_ok": "2026-12-22T19:15:19.775133-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T18:45:21.857477-05:00"
+   "ultimo_ok": "2026-12-22T19:15:19.775133-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T18:45:21.857477-05:00"
+   "ultimo_ok": "2026-12-22T19:15:19.775133-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T18:45:21.857477-05:00"
+   "ultimo_ok": "2026-12-22T19:15:19.775133-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -4526,27 +4562,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T18:15:20.480762-05:00",
+   "ultimo_ok": "2026-12-22T19:15:19.775133-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T18:15:20.480762-05:00",
+   "ultimo_ok": "2026-12-22T19:15:19.775133-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T18:15:20.480762-05:00",
+   "ultimo_ok": "2026-12-22T19:15:19.775133-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T18:15:20.480762-05:00",
+   "ultimo_ok": "2026-12-22T19:15:19.775133-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T18:15:20.480762-05:00",
+   "ultimo_ok": "2026-12-22T19:15:19.775133-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
