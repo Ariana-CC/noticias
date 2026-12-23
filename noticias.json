@@ -5980,6 +5980,11 @@
      "fuente": "Kitco",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTd3NlZjbnVQanQzR2p3TU50NG4zb3VjTXFCa1lQX3ItT2VIc1Zyalh1OWpDSGcybmhxZUJlUlIzX0VaUmpOSkNvRFYtUDl3UGpzV011SDhBLTYxNnNteFZYVEFYaXRXcmRVNkNRY2x2UFdZbWFBdWs4UGhKM01JNGEwaEplSUJJRTRiaWNsa1RPdEtWWWstUC1jX2hBOU5qVE5GamM5b1IzYi1uekRQcUExcW0zN1JPal80NQ?oc=5",
      "dominio": "kitco.com"
+    },
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLV9WQm5VbG9ONEtmczZndWNVd2xBUVJNajdOTnFpMFRaTW5qNWJDamRZMjNBNWNmOGQ1ZUhPMGhVRGZrQ3U3TVdVVTREYUFpbU5sbFZ6S0FIU1VQTF8zcWV0R1luSl9fUjNUN1NSZTVPU1pyYnZtYm1GbjI3NEVCUG9qeTBiZHhXT2J0SDAwS3hscWpTOWNIcW5VVmw0YVVsUEdmanIwZ1NWT0hST0F2aQ?oc=5",
+     "dominio": "mining.com"
     }
    ]
   },
@@ -6205,59 +6210,76 @@
      "dominio": "rumbominero.com"
     }
    ]
+  },
+  {
+   "titulo": "CIP Lima reconoce a María del Pilar Benavides por su trayectoria y aporte al sector minero",
+   "fecha": "2026-12-23T22:36:51+00:00",
+   "visto": "2026-12-23T17:45:18.073246-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/mineria/cip-lima-maria-del-pilar-benavides-trayectoria-sector-minero/",
+     "dominio": "rumbominero.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 3,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-23T16:15:37.978861-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T17:15:19.694929-05:00"
+   "ultimo_ok": "2026-12-23T17:45:18.073246-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T17:15:19.694929-05:00",
+   "ultimo_ok": "2026-12-23T17:45:18.073246-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T17:15:19.694929-05:00",
+   "ultimo_ok": "2026-12-23T17:45:18.073246-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T17:15:19.694929-05:00"
+   "ultimo_ok": "2026-12-23T17:45:18.073246-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T17:15:19.694929-05:00"
+   "ultimo_ok": "2026-12-23T17:45:18.073246-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T17:15:19.694929-05:00"
+   "ultimo_ok": "2026-12-23T17:45:18.073246-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T16:45:21.594349-05:00",
+   "ultimo_ok": "2026-12-23T17:45:18.073246-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-23T16:45:21.594349-05:00"
+   "ultimo_ok": "2026-12-23T17:45:18.073246-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-23T16:45:21.594349-05:00"
+   "ultimo_ok": "2026-12-23T17:45:18.073246-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Akitco.com%20OR%20site%3Awsj.com%29%20%28co",
-   "ultimo_ok": "2026-12-23T16:45:21.594349-05:00"
+   "ultimo_ok": "2026-12-23T17:45:18.073246-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 2,
