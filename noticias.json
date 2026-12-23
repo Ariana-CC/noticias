@@ -4661,59 +4661,110 @@
      "dominio": "semanaeconomica.com"
     }
    ]
+  },
+  {
+   "titulo": "Orezone intercepta 7,3 metros con 13,40 g/t de oro y evalúa el potencial de minería subterránea en Bomboré",
+   "fecha": "2026-12-23T00:44:11+00:00",
+   "visto": "2026-12-22T21:45:20.999000-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNWc4MkctblpmUWQ0MGlCU3ozSWNJVmVmRld2S2R5Z2lnVm9DUGhla25BaE80aTJjMVJNWWM0Mi1ncXp4akFoSXJlbXVTMENPT2NCamdmRlNIMWh3eGpPbkZJTUVwd043dGlQdS05eUZXdzA2dHpmMm03cHRQTkUtWjZWdDRsY2ViczRlRzR5ZV9tZHMyTVRBZ1V3dUpzN2trVlgzUlR3VUpUanFoTmM2NWJidWIzNTlqbFFZX2M0Zi1pTGNTZUhNZA?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Jaguar Mining intercepta 8,03 metros con 13,24 g/t de oro y confirma la continuidad del cuerpo mineralizado BA en profundidad",
+   "fecha": "2026-12-22T13:49:55+00:00",
+   "visto": "2026-12-22T21:45:20.999000-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOT3pYTldLV3YxUW90b0dvRkNwamxrOWlINHQ0aV95QklQUzlaYmpEMV82SUxoQVFPbnZzaGdYcEdWLXdseG5FdjJuV3UySmJaS0R5TGFYNFFaeFU1WGVuaXRIQVdUTWhtQ09vWDc5Tl93MFRGRlViaXhKMnd6MThCRndGajJ5eHh3RXhhaFRmWkxYS2NZbEhLVEx2U3ZkdTVUb25WLUFUWjdjSFpsOWVtaGt3elB2d19BOGpDZXdGSGEzbEQ2a3EwQkdic0lmQnVfSU12SWc3aWNiZHhBTzFUaFRB?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Rock Tech Lithium Inc. (RCKTF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-22T16:09:00+00:00",
+   "visto": "2026-12-22T21:45:20.999000-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5VUNvSnhUMV93V1hRbWJ0U0d3ZzQtbHNJYzhUZ1RpcHNZOUFYc3FSQ3NHb3JfM3dZNUFpOWE5N09jUU1pR0NOTEllWWFDOUdLS1VZZ3MzWHY4MHhtZkJhZzFZZnhMNGNuQW0tcHJSLXFYcXR6WmlxUg?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-22T21:15:38.510070-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T21:15:38.510070-05:00"
+   "ultimo_ok": "2026-12-22T21:45:20.999000-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T21:15:38.510070-05:00",
+   "ultimo_ok": "2026-12-22T21:45:20.999000-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-22T20:45:17.729865-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-22T21:45:20.999000-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T21:15:38.510070-05:00"
+   "ultimo_ok": "2026-12-22T21:45:20.999000-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T21:15:38.510070-05:00"
+   "ultimo_ok": "2026-12-22T21:45:20.999000-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T21:15:38.510070-05:00"
+   "ultimo_ok": "2026-12-22T21:45:20.999000-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T20:45:17.729865-05:00",
+   "ultimo_ok": "2026-12-22T21:45:20.999000-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-22T20:45:17.729865-05:00"
+   "ultimo_ok": "2026-12-22T21:45:20.999000-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-22T20:45:17.729865-05:00"
+   "ultimo_ok": "2026-12-22T21:45:20.999000-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-22T20:45:17.729865-05:00"
+   "ultimo_ok": "2026-12-22T21:45:20.999000-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 1,
