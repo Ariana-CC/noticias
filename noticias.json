@@ -5623,39 +5623,107 @@
      "dominio": "kitco.com"
     }
    ]
+  },
+  {
+   "titulo": "Proyecto Elida apunta a actualizar sus recursos minerales en 2027",
+   "fecha": "2026-12-23T17:06:13+00:00",
+   "visto": "2026-12-23T12:15:17.566643-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/mineria/proyecto-elida-apunta-a-actualizar-sus-recursos-minerales-en-2027/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Antamina brindó más de 34 mil atenciones de salud en Áncash durante el 2026",
+   "fecha": "2026-12-23T16:50:24+00:00",
+   "visto": "2026-12-23T12:15:17.566643-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/rse/antamina-atenciones-de-salud-en-ancash-durante-el-2026/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Lundin Mining reorganiza su equipo ejecutivo tras la aprobación de Vicuña",
+   "fecha": "2026-12-23T15:38:24+00:00",
+   "visto": "2026-12-23T12:15:17.566643-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZHFfVFdzdTRmZ1JlS215MnVJc0pSNVpyOUtuX1JiM1g2aTdJNjdVUkdBMFR2aTRrWGpsMnNKaUFyT1g5MWRnSEtDemZ1QWtrR1Z5M3RXOW44NlZJVzAxenZPbjR5aXBDY0E2cDh2ZkdhaW13RmdTXzNmLXBySkk2VkxMVzRCeEJZSnF2Z0RtbUZuRWN1andOWFpyMmd2ZWtNQkszVS1B?oc=5",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Súper RIGI ya es ley: qué proyectos mineros podrían surgir en Argentina",
+   "fecha": "2026-12-23T16:42:54+00:00",
+   "visto": "2026-12-23T12:15:17.566643-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFY4czJVS0lWUGMtOUd0SjNFbEJxejdQNHdJa3pHbk5JVXdRQ0JIV2FiZWNoU0k4WW5kUjU5dklpb2V3SFUzR3JGYzR1OHl1eUlpZ3BGRjQ2ZE5WYVc4bERkdlctYVl0UTZtZk1RSGxWUFQ2bThHeHRxMi1DUDNuT0Yza1gtanJwelJLNzdWWjNwRUlvSU9MY0RMSHNPOXR3UmpSWjB6TFlJSlNWelE?oc=5",
+     "dominio": "bnamericas.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-23T11:15:42.368092-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T11:45:21.693214-05:00"
+   "ultimo_ok": "2026-12-23T12:15:17.566643-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T11:45:21.693214-05:00",
+   "ultimo_ok": "2026-12-23T12:15:17.566643-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T11:45:21.693214-05:00",
+   "ultimo_ok": "2026-12-23T12:15:17.566643-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T11:45:21.693214-05:00"
+   "ultimo_ok": "2026-12-23T12:15:17.566643-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T11:45:21.693214-05:00"
+   "ultimo_ok": "2026-12-23T12:15:17.566643-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T11:45:21.693214-05:00"
+   "ultimo_ok": "2026-12-23T12:15:17.566643-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5678,28 +5746,28 @@
    "ultimo_ok": "2026-12-23T11:45:21.693214-05:00"
   },
   "Google News: empresas Perú": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-23T10:15:22.752760-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-23T12:15:17.566643-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-23T10:15:22.752760-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-23T12:15:17.566643-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-23T10:15:22.752760-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-23T12:15:17.566643-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-23T10:15:22.752760-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-23T12:15:17.566643-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-23T10:15:22.752760-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-23T12:15:17.566643-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
