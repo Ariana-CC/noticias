@@ -5122,59 +5122,76 @@
      "dominio": "df.cl"
     }
    ]
+  },
+  {
+   "titulo": "Exportaciones mineras de Chile alcanzan US$74.150 millones en 2026",
+   "fecha": "2026-12-23T12:46:00+00:00",
+   "visto": "2026-12-23T08:45:18.424763-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Reporte Minero",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTklMVDVrZmdxTkwzQ3o4cWYwZUo5UFZ0ajZhUXZOOVViT1pBRGdMNkR5SEd1WXR5UTlyS3FzQXZNVEFOMklWZE9tN2lSNGZWbms0czZOUFBabDlCNl9sc2VUSUs1WHllNkI5dV9pamZfdFpKTGJrcmZyZnIyZjZYcE5pRTF6NFFzdHJzekRDRm93bFZQSE05ZUx1UW82bHVCOHdJ?oc=5",
+     "dominio": "reporteminero.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-23T07:45:36.291673-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T08:15:19.670717-05:00"
+   "ultimo_ok": "2026-12-23T08:45:18.424763-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T08:15:19.670717-05:00",
+   "ultimo_ok": "2026-12-23T08:45:18.424763-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 2,
-   "ultimo_ok": "2026-12-23T07:15:18.994124-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-23T08:45:18.424763-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T08:15:19.670717-05:00"
+   "ultimo_ok": "2026-12-23T08:45:18.424763-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T08:15:19.670717-05:00"
+   "ultimo_ok": "2026-12-23T08:45:18.424763-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T08:15:19.670717-05:00"
+   "ultimo_ok": "2026-12-23T08:45:18.424763-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T07:45:36.291673-05:00",
+   "ultimo_ok": "2026-12-23T08:45:18.424763-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-23T07:45:36.291673-05:00"
+   "ultimo_ok": "2026-12-23T08:45:18.424763-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-23T07:45:36.291673-05:00"
+   "ultimo_ok": "2026-12-23T08:45:18.424763-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-23T06:45:22.540505-05:00"
+   "ultimo_ok": "2026-12-23T08:45:18.424763-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
