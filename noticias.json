@@ -4784,53 +4784,53 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-22T22:45:39.705908-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T23:15:18.672779-05:00"
+   "ultimo_ok": "2026-12-22T23:45:21.765403-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T23:15:18.672779-05:00",
+   "ultimo_ok": "2026-12-22T23:45:21.765403-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T23:15:18.672779-05:00",
+   "ultimo_ok": "2026-12-22T23:45:21.765403-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T23:15:18.672779-05:00"
+   "ultimo_ok": "2026-12-22T23:45:21.765403-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T23:15:18.672779-05:00"
+   "ultimo_ok": "2026-12-22T23:45:21.765403-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T23:15:18.672779-05:00"
+   "ultimo_ok": "2026-12-22T23:45:21.765403-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T22:45:39.705908-05:00",
+   "ultimo_ok": "2026-12-22T23:45:21.765403-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-22T22:45:39.705908-05:00"
+   "ultimo_ok": "2026-12-22T23:45:21.765403-05:00"
   },
   "Wood Mackenzie y Mining.com": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "Google News limitó las consultas (429)",
    "ultimo_ok": "2026-12-22T22:45:39.705908-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "Google News limitó las consultas (429)",
    "ultimo_ok": "2026-12-22T22:45:39.705908-05:00"
   },
