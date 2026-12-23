@@ -5436,39 +5436,73 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "Brightstar clears way for January gold mining start",
+   "fecha": "2026-12-23T12:34:55+00:00",
+   "visto": "2026-12-23T11:15:42.368092-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://www.mining.com/brightstar-clears-way-for-january-gold-mining-start/",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gunnison Copper sets 2027 Arizona development targets",
+   "fecha": "2026-12-23T12:30:47+00:00",
+   "visto": "2026-12-23T11:15:42.368092-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://www.mining.com/gunnison-copper-sets-2027-arizona-development-targets/",
+     "dominio": "mining.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
    "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-23T10:45:41.606403-05:00"
+   "ultimo_ok": "2026-12-23T11:15:42.368092-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T10:45:41.606403-05:00"
+   "ultimo_ok": "2026-12-23T11:15:42.368092-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T10:45:41.606403-05:00",
+   "ultimo_ok": "2026-12-23T11:15:42.368092-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_ok": "2026-12-23T10:15:22.752760-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T10:45:41.606403-05:00"
+   "ultimo_ok": "2026-12-23T11:15:42.368092-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T10:45:41.606403-05:00"
+   "ultimo_ok": "2026-12-23T11:15:42.368092-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T10:45:41.606403-05:00"
+   "ultimo_ok": "2026-12-23T11:15:42.368092-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 1,
@@ -5491,27 +5525,27 @@
    "ultimo_ok": "2026-12-23T09:45:18.749003-05:00"
   },
   "Google News: empresas Perú": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-23T10:15:22.752760-05:00",
-   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
+   "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-23T10:15:22.752760-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-23T10:15:22.752760-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-23T10:15:22.752760-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-23T10:15:22.752760-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
