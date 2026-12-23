@@ -5819,39 +5819,129 @@
      "dominio": "especial.larepublica.pe"
     }
    ]
+  },
+  {
+   "titulo": "CEO de Anglo American declara ante la fiscalía de Chile por vertido tóxico",
+   "fecha": "2026-12-23T19:09:45+00:00",
+   "visto": "2026-12-23T14:15:21.153115-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/mundo/internacional/ceo-de-anglo-american-declara-ante-la-fiscalia-de-chile-por-vertido-toxico-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Bolivia: más de 30 mineros atrapados sobreviven con bombeo de oxígeno tras riadas por El Niño",
+   "fecha": "2026-12-23T19:04:40+00:00",
+   "visto": "2026-12-23T14:15:21.153115-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/latinoamerica/bolivia-mas-de-30-mineros-atrapados-en-una-mina-reciben-oxigeno-mientras-esperan-su-rescate-sorata-noticia/",
+     "dominio": "elcomercio.pe"
+    },
+    {
+     "fuente": "El Comercio Perú",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTUdUZ2JUQ202NU1BdnlZZEUtaHFEOXVkXzhXdXQzWXdYVVlVakdPMzF6bHRPbUowVUI4dmVQR0JNUk03VnotWjVmU0JVQ24yaTlMTXV6X3UtU3ZHUGd4Tzg2M1BTS3JjU1p5akcyS0ZFT3BCZzVYbTA4NFBZeVpmRF9SeEhXa1k3SGlKUHRyeUo1MjB1TnMzWnhpd0pkUjVWX3VBeVlSSmxQR3pCM1ZnVzBDbFJpNlF2QWV1WVlVZm9mbHFsdGJ1STlSa1JaOWVrclRIRnlBTV94a1dDRjltVTYxd9IB9wFBVV95cUxONEhveE81X0E0czBTbHlnMFk1cS1fZ0dqWlU4QmlwcVE0RHZ1Vl9uSUNfUGRmMGJLczN5SXZFSHhOYzNGaHFDMUFWYjY1cGd1TEkyYUtEZTlTRXpqUVNVZDRmWnhIMVdaUnNjSVVmSUxIT0U4bnRXWVo4dEtDZzdxQVY0aTFvX0t1eTA5QVNvb2h3MzB2Y1JEc0NMa0hCV1dYRFFfVVNMNmY3c1g1NWVJT3ExZkJTYTZBOW5aZmFKb0dBSUVGT3gwV254cHRyaFZjeE5ReHVSbGh3cVpjRWNLbjZYNHhxRjlDdGtHWEpPak1tZW5iSFR3?oc=5",
+     "dominio": "elcomercio.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Candamo: Minem destaca potencial gasífero para la seguridad energética",
+   "fecha": "2026-12-23T18:56:36+00:00",
+   "visto": "2026-12-23T14:15:21.153115-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/hidrocarburos/candamo-minem-destaca-potencial-gasifero-para-la-seguridad-energetica/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Por el Mapocho se protesta en el Támesis: manifestantes llegan a la matriz de Anglo American en Londres",
+   "fecha": "2026-12-23T19:07:49+00:00",
+   "visto": "2026-12-23T14:15:21.153115-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/medio-ambiente/por-el-mapocho-se-protesta-en-el-tamesis-manifestantes-llegan-a-la-matriz",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Regiones peruanas necesitan coordinación multiactor para enfrentar desafíos mineros",
+   "fecha": "2026-12-23T19:05:00+00:00",
+   "visto": "2026-12-23T14:15:21.153115-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Reporte Minero",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY0xoaVlLSEJCVHFscXNRRm1GLVF1RnpZNFJPTjdDVlJwQ05vMVN4ODRKaVVIRHRIVVpHQm1pdzcwNlRIcG5ORkFDV01qdzM5S25lN3dMa3pqSWg2Tm04VEZycWE2VXZSYUVlNDdVTVRaTTZPRi1qem0zekdLNzRPQTJSc19ra3ZwWWlsX1h3bHZFNHBqQ0NMX3NUT3pvUVNYS0stRTQ2X2dNeFU0?oc=5",
+     "dominio": "reporteminero.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 5,
+   "fallas": 6,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-23T11:15:42.368092-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T13:45:19.817360-05:00"
+   "ultimo_ok": "2026-12-23T14:15:21.153115-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T13:45:19.817360-05:00",
+   "ultimo_ok": "2026-12-23T14:15:21.153115-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T13:45:19.817360-05:00",
+   "ultimo_ok": "2026-12-23T14:15:21.153115-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T13:45:19.817360-05:00"
+   "ultimo_ok": "2026-12-23T14:15:21.153115-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T13:45:19.817360-05:00"
+   "ultimo_ok": "2026-12-23T14:15:21.153115-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T13:45:19.817360-05:00"
+   "ultimo_ok": "2026-12-23T14:15:21.153115-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5875,27 +5965,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T13:15:18.495885-05:00",
+   "ultimo_ok": "2026-12-23T14:15:21.153115-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T13:15:18.495885-05:00",
+   "ultimo_ok": "2026-12-23T14:15:21.153115-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T13:15:18.495885-05:00",
+   "ultimo_ok": "2026-12-23T14:15:21.153115-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T13:15:18.495885-05:00",
+   "ultimo_ok": "2026-12-23T14:15:21.153115-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T13:15:18.495885-05:00",
+   "ultimo_ok": "2026-12-23T14:15:21.153115-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
