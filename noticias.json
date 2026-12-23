@@ -4952,39 +4952,73 @@
      "dominio": "rumbominero.com"
     }
    ]
+  },
+  {
+   "titulo": "Reconocen a El Comercio por su especial de El Niño, Inga gana plata en Dublín con récord y muere médico de Supe por dengue",
+   "fecha": "2026-12-23T11:00:00+00:00",
+   "visto": "2026-12-23T06:15:20.251074-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "El Comercio",
+     "url": "https://elcomercio.pe/opinion/columnistas/reconocen-a-el-comercio-por-su-especial-de-el-nino-inga-gana-plata-en-dublin-con-record-y-muere-medico-de-supe-por-dengue-noticia/",
+     "dominio": "elcomercio.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Litio intenta reconquistar espacio en Brasil con el avance de proyectos e iniciativas de financiamiento",
+   "fecha": "2026-12-23T10:21:43+00:00",
+   "visto": "2026-12-23T06:15:20.251074-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOc1FPbG9OTmR4aTg2Q3ZtbkFPbXo4U3FnNzNJNzhmSDFFTFV2VzFMVWdmUjYtMHNRdnhnYnVpa0NVWkxsSnNOc0NTVFFJRlo4MG5FdTNsYVlOcV9KOTNKNEZlWUNoUTRCMnhjNzVZSlNEN29UblYyb01ib25jWVMwdTlpZjFnY2VKZTdlLW8yaGc3cWdUeUVQMW5CWUpuT1haamlZR1dLQ19BZ0M5RHRWUlV0ZGcwa08zY0t0QVZ4UUNxUmhXU2d5Q3hFN3ZEenlBMUtRZVZFMGtjdw?oc=5",
+     "dominio": "bnamericas.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-23T05:45:40.228105-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T05:45:40.228105-05:00"
+   "ultimo_ok": "2026-12-23T06:15:20.251074-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T05:45:40.228105-05:00",
+   "ultimo_ok": "2026-12-23T06:15:20.251074-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T05:45:40.228105-05:00",
+   "ultimo_ok": "2026-12-23T06:15:20.251074-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T05:45:40.228105-05:00"
+   "ultimo_ok": "2026-12-23T06:15:20.251074-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T05:45:40.228105-05:00"
+   "ultimo_ok": "2026-12-23T06:15:20.251074-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T05:45:40.228105-05:00"
+   "ultimo_ok": "2026-12-23T06:15:20.251074-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 1,
@@ -5008,27 +5042,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T05:15:20.575457-05:00",
+   "ultimo_ok": "2026-12-23T06:15:20.251074-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-23T04:15:19.856026-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-23T06:15:20.251074-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-23T04:15:19.856026-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-23T06:15:20.251074-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-23T04:15:19.856026-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-23T06:15:20.251074-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-23T04:15:19.856026-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-23T06:15:20.251074-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
