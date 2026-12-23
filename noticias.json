@@ -4816,39 +4816,90 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "“Necesitamos soluciones, no disculpas”: Gobierno le responde a CEO global de Anglo American tras su llegada a Chile",
+   "fecha": "2026-12-23T01:17:06+00:00",
+   "visto": "2026-12-23T02:15:24.182683-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/mineria/necesitamos-soluciones-no-disculpas-gobierno-le-responde-a-ceo-global",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "SMA y la minera se enfrentan por el fin de las descargas en Los Bronces",
+   "fecha": "2026-12-23T00:45:33+00:00",
+   "visto": "2026-12-23T02:15:24.182683-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/mineria/sma-y-la-minera-se-enfrentan-por-el-fin-de-las-descargas-en-los-bronces",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Los Bronces: “La minería debería reflexionar y capturar todas las lecciones aprendidas” por este episodio",
+   "fecha": "2026-12-23T00:36:31+00:00",
+   "visto": "2026-12-23T02:15:24.182683-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/mineria/los-bronces-la-mineria-deberia-reflexionar-y-capturar-todas-las-lecciones",
+     "dominio": "df.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 6,
+   "fallas": 7,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-22T22:45:39.705908-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T01:45:19.539372-05:00"
+   "ultimo_ok": "2026-12-23T02:15:24.182683-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T01:45:19.539372-05:00",
+   "ultimo_ok": "2026-12-23T02:15:24.182683-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T01:45:19.539372-05:00",
+   "ultimo_ok": "2026-12-23T02:15:24.182683-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T01:45:19.539372-05:00"
+   "ultimo_ok": "2026-12-23T02:15:24.182683-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T01:45:19.539372-05:00"
+   "ultimo_ok": "2026-12-23T02:15:24.182683-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T01:45:19.539372-05:00"
+   "ultimo_ok": "2026-12-23T02:15:24.182683-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -4872,28 +4923,28 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T01:15:19.927735-05:00",
+   "ultimo_ok": "2026-12-23T02:15:24.182683-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T01:15:19.927735-05:00",
+   "ultimo_ok": "2026-12-23T02:15:24.182683-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SQM%22%20OR%20%22Grupo%20CAP%22%20OR%20%22CAP%20S"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T01:15:19.927735-05:00",
+   "ultimo_ok": "2026-12-23T02:15:24.182683-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Per%C3%BA%20%28cobre%20OR%20oro%20OR%"
   },
   "El Mercurio y BNamericas": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-23T01:15:19.927735-05:00",
-   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Aelmercurio.com%20OR%20site%3Abnamericas.co"
+   "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-23T01:15:19.927735-05:00",
-   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asemanaeconomica.com%20%28miner%C3%ADa%20OR%20"
+   "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
  "ultima_edicion": "2026-12-22T15:01:16.834708-05:00",
