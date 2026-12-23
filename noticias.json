@@ -4867,59 +4867,93 @@
      "dominio": "df.cl"
     }
    ]
+  },
+  {
+   "titulo": "Mayfair Gold Corp. (MINE) Financials - The Wall Street Journal",
+   "fecha": "2026-12-22T21:15:00+00:00",
+   "visto": "2026-12-23T03:45:25.201643-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcS1JZGRZVS12QzBIWnd3ZEMyS1p6V3RIYXF3NTdMSWhGU1J4a1NoNko4ZTlYSkdWVmZhUkd3UzBtTDM0RHJLOXlkYmhKeFVxLXBiWkhNaTh6WHdJS3pENXRzUXJNVEFnT2dzTnZhX0Y4dXNINjFsejJfRDZISVlyaGppZw?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Elevra Lithium Ltd. ADR (ELVR) Financials - The Wall Street Journal",
+   "fecha": "2026-12-22T21:42:00+00:00",
+   "visto": "2026-12-23T03:45:25.201643-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOTZfUWl1ZVAyTlo3Nlk0dzZCODVhcmFnOC1nZi1aMGljdmFtRXpSR00tN05iS0lfZXlQSnVyLTRQRHl4VzFuYTVCTl9fREszaTRaNHhQQXRJbDBQdGU2bGo4Vm1udHMzc01Kd1YtQzZaRXI3OTZlbFl6UEwyR0Rlc1ZBTQ?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 9,
+   "fallas": 10,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-22T22:45:39.705908-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T03:15:20.892184-05:00"
+   "ultimo_ok": "2026-12-23T03:45:25.201643-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T03:15:20.892184-05:00",
+   "ultimo_ok": "2026-12-23T03:45:25.201643-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T03:15:20.892184-05:00",
+   "ultimo_ok": "2026-12-23T03:45:25.201643-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T03:15:20.892184-05:00"
+   "ultimo_ok": "2026-12-23T03:45:25.201643-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T03:15:20.892184-05:00"
+   "ultimo_ok": "2026-12-23T03:45:25.201643-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T03:15:20.892184-05:00"
+   "ultimo_ok": "2026-12-23T03:45:25.201643-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T02:45:20.908155-05:00",
+   "ultimo_ok": "2026-12-23T03:45:25.201643-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-23T02:45:20.908155-05:00"
+   "ultimo_ok": "2026-12-23T03:45:25.201643-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-23T02:45:20.908155-05:00"
+   "ultimo_ok": "2026-12-23T03:45:25.201643-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-23T01:45:19.539372-05:00"
+   "ultimo_ok": "2026-12-23T03:45:25.201643-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
