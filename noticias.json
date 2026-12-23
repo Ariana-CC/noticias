@@ -5139,39 +5139,109 @@
      "dominio": "reporteminero.cl"
     }
    ]
+  },
+  {
+   "titulo": "Presidente de Enap acompaña a declarar al CEO global de Anglo American ante la Fiscalía",
+   "fecha": "2026-12-23T14:09:24+00:00",
+   "visto": "2026-12-23T09:15:21.990182-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/medio-ambiente/presidente-de-enap-acompana-a-declarar-al-ceo-global-de-anglo-american-ante",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Aprueban en Antofagasta proyecto por US$ 1.300 millones que combinará energía solar, eólica y baterías",
+   "fecha": "2026-12-23T13:53:21+00:00",
+   "visto": "2026-12-23T09:15:21.990182-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/regiones/antofagasta/aprueban-en-antofagasta-proyecto-por-us-1-300-millones-que-combinara",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "El PIB cayó en seis regiones de Chile durante el tercer trimestre y Antofagasta y Atacama anotaron retrocesos de dos dígitos",
+   "fecha": "2026-12-23T13:49:02+00:00",
+   "visto": "2026-12-23T09:15:21.990182-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/economia-y-politica/macro/el-pib-cayo-en-seis-regiones-de-chile-durante-el-tercer-trimestre-y",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Chilena CAP y minera CMP acuerdan US$250 millones con EDC y CAF",
+   "fecha": "2026-12-23T13:46:11+00:00",
+   "visto": "2026-12-23T09:15:21.990182-05:00",
+   "empresas": [
+    "CAP"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcTUxcmxvQ3ZtQ2xFWi1uNHJCZ2tUUzlLZ0dNYWJPRjQtd3NVS0p5SkZ2NUx0TXRwWWowYzdhRjBRMy1ldFUzSXJaZE9vNTIxbnRGRTllUTFNeG1JS0tvd0pQSDByS3ZWX2lYaVFGeDBqSjI0TTNlTEdzNkxIdHRGcThKazhCWnNrZ19xMWl4Y1g0WWZaUWVUekZ0OFQxS1NRZ01J?oc=5",
+     "dominio": "bnamericas.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 3,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-23T07:45:36.291673-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T08:45:18.424763-05:00"
+   "ultimo_ok": "2026-12-23T09:15:21.990182-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T08:45:18.424763-05:00",
+   "ultimo_ok": "2026-12-23T09:15:21.990182-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T08:45:18.424763-05:00",
+   "ultimo_ok": "2026-12-23T09:15:21.990182-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T08:45:18.424763-05:00"
+   "ultimo_ok": "2026-12-23T09:15:21.990182-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T08:45:18.424763-05:00"
+   "ultimo_ok": "2026-12-23T09:15:21.990182-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T08:45:18.424763-05:00"
+   "ultimo_ok": "2026-12-23T09:15:21.990182-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5195,27 +5265,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T08:15:19.670717-05:00",
+   "ultimo_ok": "2026-12-23T09:15:21.990182-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T08:15:19.670717-05:00",
+   "ultimo_ok": "2026-12-23T09:15:21.990182-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T08:15:19.670717-05:00",
+   "ultimo_ok": "2026-12-23T09:15:21.990182-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T08:15:19.670717-05:00",
+   "ultimo_ok": "2026-12-23T09:15:21.990182-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T08:15:19.670717-05:00",
+   "ultimo_ok": "2026-12-23T09:15:21.990182-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
