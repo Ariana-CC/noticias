@@ -5209,59 +5209,199 @@
      "dominio": "bnamericas.com"
     }
    ]
+  },
+  {
+   "titulo": "Chile: director ejecutivo de Anglo American declara como imputado por derrames tóxicos en el río Mapocho",
+   "fecha": "2026-12-23T14:35:53+00:00",
+   "visto": "2026-12-23T09:45:18.749003-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/latinoamerica/chile-director-ejecutivo-de-anglo-american-declara-como-imputado-por-derrames-toxicos-en-el-rio-mapocho-duncan-wanblad-ultimas-noticia/",
+     "dominio": "elcomercio.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Minem brinda recomendaciones para prevenir accidentes eléctricos durante Navidad y Año Nuevo",
+   "fecha": "2026-12-23T14:34:34+00:00",
+   "visto": "2026-12-23T09:45:18.749003-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/noticias-energia/minem-recomendaciones-accidentes-electricos-navidad-ano-nuevo/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Arica, Iquique y Antofagasta activan vigilancia sanitaria ante masivos contagios de dengue en Perú",
+   "fecha": "2026-12-23T14:41:36+00:00",
+   "visto": "2026-12-23T09:45:18.749003-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/regiones/crisis-por-masiva-ola-de-dengue-en-peru-pone-bajo-vigilancia-sanitaria-a",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Anglo American CEO faces Chile prosecutors over Los Bronces",
+   "fecha": "2026-12-23T11:45:00+00:00",
+   "visto": "2026-12-23T09:45:18.749003-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://www.mining.com/anglo-american-ceo-faces-prosecutors-over-los-bronces/",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Is Southern Copper Stock Paying You Enough For The Swings?",
+   "fecha": "2026-12-23T14:20:11+00:00",
+   "visto": "2026-12-23T09:45:18.749003-05:00",
+   "empresas": [
+    "SCCO"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://www.trefis.com/stock/scco/articles/637933/is-southern-copper-stock-paying-you-enough-for-the-swings/2026-12-23?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Is Freeport-McMoRan Stock Increasing Your Market Risk?",
+   "fecha": "2026-12-23T14:10:03+00:00",
+   "visto": "2026-12-23T09:45:18.749003-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://www.trefis.com/stock/fcx/articles/637932/is-freeport-mcmoran-stock-increasing-your-market-risk/2026-12-23?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Litio y salares: IIMCh aborda el conocimiento del subsuelo y los desafíos para una producción sostenible",
+   "fecha": "2026-12-23T13:32:08+00:00",
+   "visto": "2026-12-23T09:45:18.749003-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Minería Chilena",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYUZoamtOWVpjYTFXdHV2VHFUaEZHVU81Mmxmc3VqTkg5YUVFREJZcnMwdm4yZjVsZE1JUGlmdVZWYVljNnQxMzEyVjJxaDNGaUZJRmJZekVYNVlnVVFPaENyRXJPeEpzVDBoTDQzcnJvZGxjSmkySDYzMEdZcjBpUjc3YldiN1kzWFR2YjQ3SU0wYnF1VFNQcGpNcW5rYy1wbUplM191M2xLVDJScXN3MlNfMHIweEZob2x6UFdlTXk?oc=5",
+     "dominio": "mch.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Pan American Silver Corp. Rt (PAASF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-22T20:53:00+00:00",
+   "visto": "2026-12-23T09:45:18.749003-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wd1FzaU5pWjZtV29wa0tnZ1QzSkhmQjJJMHJJRzR6NU1iTE82VzRTTFFfV2oxQ1RVXzhnMmVpMXZpaEtkRFBNMUFsMFRBRURsaXdTa2JhNFI1TW9IRGRnd3dpTWpUalE3NE83bDBKWWE4Nm5CVDRlTw?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-23T07:45:36.291673-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T09:15:21.990182-05:00"
+   "ultimo_ok": "2026-12-23T09:45:18.749003-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T09:15:21.990182-05:00",
+   "ultimo_ok": "2026-12-23T09:45:18.749003-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T09:15:21.990182-05:00",
+   "ultimo_ok": "2026-12-23T09:45:18.749003-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T09:15:21.990182-05:00"
+   "ultimo_ok": "2026-12-23T09:45:18.749003-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T09:15:21.990182-05:00"
+   "ultimo_ok": "2026-12-23T09:45:18.749003-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T09:15:21.990182-05:00"
+   "ultimo_ok": "2026-12-23T09:45:18.749003-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T08:45:18.424763-05:00",
+   "ultimo_ok": "2026-12-23T09:45:18.749003-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-23T08:45:18.424763-05:00"
+   "ultimo_ok": "2026-12-23T09:45:18.749003-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-23T08:45:18.424763-05:00"
+   "ultimo_ok": "2026-12-23T09:45:18.749003-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-23T08:45:18.424763-05:00"
+   "ultimo_ok": "2026-12-23T09:45:18.749003-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
