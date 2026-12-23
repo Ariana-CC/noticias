@@ -5349,39 +5349,92 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Chile: ministro de Minería y CEO de Anglo American evalúan medidas frente a emergencia en Los Bronces",
+   "fecha": "2026-12-23T15:08:47+00:00",
+   "visto": "2026-12-23T10:15:22.752760-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/chile/chile-mineria-y-ceo-de-anglo-american-emergencias-los-bronces/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Startup chilena MineWatch se adjudica contrato para monitorear cuatro minas de la peruana Buenaventura",
+   "fecha": "2026-12-23T15:02:22+00:00",
+   "visto": "2026-12-23T10:15:22.752760-05:00",
+   "empresas": [
+    "BVN"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/df-lab/innovacion-y-startups/startup-chilena-minewatch-se-adjudica-contrato-para-monitorear-cuatro-minas",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Latin American mining faces an execution test in 2027",
+   "fecha": "2026-12-23T11:43:44+00:00",
+   "visto": "2026-12-23T10:15:22.752760-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://www.mining.com/latin-american-mining-faces-an-execution-test-in-2027/",
+     "dominio": "mining.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 4,
+   "fallas": 5,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-23T07:45:36.291673-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T09:45:18.749003-05:00"
+   "ultimo_ok": "2026-12-23T10:15:22.752760-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T09:45:18.749003-05:00",
+   "ultimo_ok": "2026-12-23T10:15:22.752760-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T09:45:18.749003-05:00",
+   "ultimo_ok": "2026-12-23T10:15:22.752760-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T09:45:18.749003-05:00"
+   "ultimo_ok": "2026-12-23T10:15:22.752760-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T09:45:18.749003-05:00"
+   "ultimo_ok": "2026-12-23T10:15:22.752760-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T09:45:18.749003-05:00"
+   "ultimo_ok": "2026-12-23T10:15:22.752760-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5405,27 +5458,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T09:15:21.990182-05:00",
+   "ultimo_ok": "2026-12-23T10:15:22.752760-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T09:15:21.990182-05:00",
+   "ultimo_ok": "2026-12-23T10:15:22.752760-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T09:15:21.990182-05:00",
+   "ultimo_ok": "2026-12-23T10:15:22.752760-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T09:15:21.990182-05:00",
+   "ultimo_ok": "2026-12-23T10:15:22.752760-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T09:15:21.990182-05:00",
+   "ultimo_ok": "2026-12-23T10:15:22.752760-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
