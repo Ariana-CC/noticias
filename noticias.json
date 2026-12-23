@@ -4784,35 +4784,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 3,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-22T22:45:39.705908-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T23:45:21.765403-05:00"
+   "ultimo_ok": "2026-12-23T00:15:22.826785-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T23:45:21.765403-05:00",
+   "ultimo_ok": "2026-12-23T00:15:22.826785-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T23:45:21.765403-05:00",
+   "ultimo_ok": "2026-12-23T00:15:22.826785-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T23:45:21.765403-05:00"
+   "ultimo_ok": "2026-12-23T00:15:22.826785-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T23:45:21.765403-05:00"
+   "ultimo_ok": "2026-12-23T00:15:22.826785-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T23:45:21.765403-05:00"
+   "ultimo_ok": "2026-12-23T00:15:22.826785-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -4836,33 +4836,33 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T23:15:18.672779-05:00",
+   "ultimo_ok": "2026-12-23T00:15:22.826785-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T23:15:18.672779-05:00",
+   "ultimo_ok": "2026-12-23T00:15:22.826785-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SQM%22%20OR%20%22Grupo%20CAP%22%20OR%20%22CAP%20S"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T23:15:18.672779-05:00",
+   "ultimo_ok": "2026-12-23T00:15:22.826785-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Per%C3%BA%20%28cobre%20OR%20oro%20OR%"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T23:15:18.672779-05:00",
+   "ultimo_ok": "2026-12-23T00:15:22.826785-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Aelmercurio.com%20OR%20site%3Abnamericas.co"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-22T23:15:18.672779-05:00",
+   "ultimo_ok": "2026-12-23T00:15:22.826785-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asemanaeconomica.com%20%28miner%C3%ADa%20OR%20"
   }
  },
  "ultima_edicion": "2026-12-22T15:01:16.834708-05:00",
  "alertas_por_dia": {
-  "2026-12-22": 0
+  "2026-12-23": 0
  },
  "alertas_activas": true
 }
