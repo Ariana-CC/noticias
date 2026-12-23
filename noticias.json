@@ -4523,6 +4523,11 @@
      "fuente": "Yahoo! Finance Canada",
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95Zm5nS3V2czBJS2p0Tzd2ODMtalBqNGg5MVRyaDZ6Rm1DZVdLOW80S0I1YUdrUzh3TWxkOUlfMmUzelJOWllUMy1Wd1RNN0NhMWdnMXAtUQ?oc=5",
      "dominio": "ca.finance.yahoo.com"
+    },
+    {
+     "fuente": "Yahoo Finance Singapore",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBobDlRSTc5Qk12dnNfRWowQnpyQ0x4bnV0Qy1NUzFVbTl2UnBfaEhReW9UWnFmcy1weXM4aVZRZFRXNzhNc1NkUFY4UXJ2TS02OXZvSWc0SQ?oc=5",
+     "dominio": "sg.finance.yahoo.com"
     }
    ]
   },
@@ -5691,59 +5696,129 @@
      "dominio": "bnamericas.com"
     }
    ]
+  },
+  {
+   "titulo": "Chile: Kast destituye al jefe de petrolera estatal ENAP por nexo con minera que contaminó el río Mapocho",
+   "fecha": "2026-12-23T17:24:26+00:00",
+   "visto": "2026-12-23T12:45:17.943945-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/latinoamerica/chile-kast-destituye-al-jefe-de-petrolera-estatal-enap-cristian-muga-por-nexo-con-minera-que-contamino-rio-mapocho-anglo-american-noticia/",
+     "dominio": "elcomercio.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Huánuco: Previsto Central de Hannan Metals suma 1.078 muestras de canal mineralizadas",
+   "fecha": "2026-12-23T17:35:58+00:00",
+   "visto": "2026-12-23T12:45:17.943945-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/mineria/huanuco-previsto-central-de-hannan-metals/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "SQM280121C00027500 Interactive Stock Chart | SQM Jan 2028 27.500 call Stock",
+   "fecha": "2026-12-23T10:40:45+00:00",
+   "visto": "2026-12-23T12:45:17.943945-05:00",
+   "empresas": [
+    "SQM"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrQkZHUlc4bmlzWGFoVlVnbnpEamdiQndxbkhpUTE4UnFXSUkwMC1tTS1FWF83cGxUS2xXRG5Fb3pXZGRJMVZEc3ZXY1l2UnlHTkVjU1I4ZkZmN3g3M2JB?oc=5",
+     "dominio": "finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Quiénes son los dueños de Anglo American, en la mira por un posible desastre ambiental en Chile",
+   "fecha": "2026-12-22T20:43:03+00:00",
+   "visto": "2026-12-23T12:45:17.943945-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Bloomberg Línea",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM1pfMHpoQUxfclNrQ0tHcGI5bEVrMGo2T04xNUFHT1VUUmRIWWRhUkdvMVJRdkc2aVBXRlJZZ0hkOHc2ZFZaUTZQeG9lendTem9rRzFaTGlpUFh0Tmw5WnlCMjcxUDZzVC1Vb1lLbWk3T1FsaTFWeXhZR0p4Qkl0VzVzS3RGMlYxRlFMaEFyRF9ZOU4tRElLOTJFcmlJUWdZY2ZpYkYxalZiRXU2bjcxaTZuVXFaZy02VnVZcTRrUEF5b1dzS1phYnNleFp6dEVWdzhMNWFxcFNwTnBUUm1J0gHzAUFVX3lxTE5wZkVFdTA0Zlo3Sngwa2dIMi1BVno0b2dlclBydE1yOUFDMTZGRDNjN21RbmdhWkhtSWJqckxyY0VKUU1ENzVWQThpcUJWbXVpX1N3eW5yMUUtVXVzRXlMdjFBazZJNE9hTklHTUsxd0E3WGNPeGR3eHBjNWd5bHZqWlYtSEtaY2dOM3FwQnlhMEg0ckZWbW5XdnVOTWJCUkRrSDJUcHlJWFpuTkpHZUNQZm1YbkpoZmxLbzBFOVM2bThPWXZqd0lOWjlQN1FoTWpoUTBncGhhUjk2X0RKdVZoMUpHNVMzMmplVDRYUzJMa1Q5Yw?oc=5",
+     "dominio": "bloomberglinea.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 3,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-23T11:15:42.368092-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T12:15:17.566643-05:00"
+   "ultimo_ok": "2026-12-23T12:45:17.943945-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T12:15:17.566643-05:00",
+   "ultimo_ok": "2026-12-23T12:45:17.943945-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T12:15:17.566643-05:00",
+   "ultimo_ok": "2026-12-23T12:45:17.943945-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T12:15:17.566643-05:00"
+   "ultimo_ok": "2026-12-23T12:45:17.943945-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T12:15:17.566643-05:00"
+   "ultimo_ok": "2026-12-23T12:45:17.943945-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T12:15:17.566643-05:00"
+   "ultimo_ok": "2026-12-23T12:45:17.943945-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T11:45:21.693214-05:00",
+   "ultimo_ok": "2026-12-23T12:45:17.943945-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-23T11:45:21.693214-05:00"
+   "ultimo_ok": "2026-12-23T12:45:17.943945-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-23T11:45:21.693214-05:00"
+   "ultimo_ok": "2026-12-23T12:45:17.943945-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Akitco.com%20OR%20site%3Awsj.com%29%20%28co",
-   "ultimo_ok": "2026-12-23T11:45:21.693214-05:00"
+   "ultimo_ok": "2026-12-23T12:45:17.943945-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
