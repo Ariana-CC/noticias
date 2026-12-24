@@ -6504,59 +6504,76 @@
      "dominio": "iimp.org.pe"
     }
    ]
+  },
+  {
+   "titulo": "North America Lithium & Gold Corp. (NALG) Financials - The Wall Street Journal",
+   "fecha": "2026-12-23T14:43:00+00:00",
+   "visto": "2026-12-23T23:45:38.293501-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUZGJRYUJUeFV6WUpYdF8xM0ZCM1VSdHpBVGZCcUc1ZnB1VEg0NWl4Z2tUejJSZmJuUXF2SUZFT1dJRGdmZFk5ZVgwSlNENUtDUjR3MG14UlZJNUJQbUtCZDBPMjdWU1pWbE5jRFY5VDIyY3FoSW9jMVRn?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 14,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-23T16:15:37.978861-05:00"
+   "ultimo_ok": "2026-12-23T23:45:38.293501-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T23:15:20.154486-05:00"
+   "ultimo_ok": "2026-12-23T23:45:38.293501-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T23:15:20.154486-05:00",
+   "ultimo_ok": "2026-12-23T23:45:38.293501-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-23T23:15:20.154486-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T23:15:20.154486-05:00"
+   "ultimo_ok": "2026-12-23T23:45:38.293501-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T23:15:20.154486-05:00"
+   "ultimo_ok": "2026-12-23T23:45:38.293501-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T23:15:20.154486-05:00"
+   "ultimo_ok": "2026-12-23T23:45:38.293501-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T22:45:20.211147-05:00",
+   "ultimo_ok": "2026-12-23T23:45:38.293501-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-23T22:45:20.211147-05:00"
+   "ultimo_ok": "2026-12-23T23:45:38.293501-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-23T22:45:20.211147-05:00"
+   "ultimo_ok": "2026-12-23T23:45:38.293501-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Akitco.com%20OR%20site%3Awsj.com%29%20%28co",
-   "ultimo_ok": "2026-12-23T22:45:20.211147-05:00"
+   "ultimo_ok": "2026-12-23T23:45:38.293501-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
