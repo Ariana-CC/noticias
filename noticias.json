@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Senior Metallurgist at Agnico Eagle",
-   "fecha": "2026-12-21T17:25:58+00:00",
-   "visto": "2026-12-21T18:45:19.716082-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pUnFmTVU2VVZDX2d4SzV5a3lCeHhKMm80NEFEUkZrWmxLZEtSZDRGN1h2emx6c2FYZnhzdEY4Rko3blJ6Wi0wWk9FTXllOGxiUlFsbnpfX2ltOHVKWnJfYUY2OXozYXBs?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Avino Silver & Gold Mines Ltd. (ASM) Financials - The Wall Street Journal",
-   "fecha": "2026-12-21T12:51:00+00:00",
-   "visto": "2026-12-21T18:45:19.716082-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TcjZVUTlrUndwYVN3T1N4WUVNX1p3MVFwNkFKZWJaSVZYWXFFM295aWgyTzUya0V5alhpTXViNlpRQzlzc2cyZjJzOFRuX1FRZUd6MmdaZGJMZ3BoSlJ6eTVMSVcwUmZFSmVPRjRaTk55a2Z2QTBBa1JqS0x4UQ?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Selkirk Copper Mines Inc. (SKRKF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-21T15:10:00+00:00",
-   "visto": "2026-12-21T18:45:19.716082-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQME50ZmxnRklMSlpWcWprMjNVeDVId29RZmozQUNsYU9VVDlqUVdxUnpVWHBDWHJHV3FOWFJLMWIyd1JZUVV2QUNrR3hZMU1yQ2tFTGd5R2JkcXJFMVQyNVZDWEVlc2ZKZi1ZRXlfQWxfM2V0Ry11VVFtb044NTRUbXd6OTg?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Declaración pública de Codelco División Andina",
    "fecha": "2026-12-22T00:27:27+00:00",
    "visto": "2026-12-21T19:45:17.572323-05:00",
@@ -4961,59 +4910,93 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Retail traders see gold as top metal in 2027, Wall Street experts see potential for silver, with platinum and copper under pressure",
+   "fecha": "2026-12-24T21:01:43+00:00",
+   "visto": "2026-12-24T18:45:21.245807-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWF5T002emxFRnJ4dlNTT3haVXB5Z3BuQk5LLUVkbFBpYnhET1JsWExKeTdkN3M4LUhPd0xkb2JKX0ZhSEZQTlNQQm9uc1RmRFZ3Mnh1T01yM1U1NENkY1RyZ0FHUjBFRGNoeTZmSlVSeUFrd0ZNVzh5Z09WVWlaNklxbVBITGxhRU0wOTZxbEV1NkZWZlNiM0U1RVpYdDhINmpyU2dFbzBnMkZ1LXZVT2NoSFVJdXpnX3c?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold Futures Bounce Back As U.S. Dollar Relents",
+   "fecha": "2026-12-24T21:09:51+00:00",
+   "visto": "2026-12-24T18:45:21.245807-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWHloUVJ3aVlUTFpmbm5yYm12VURXWEd1aXYwejdZVUdhSjRER1FES05tOHdhTFpjaFEySE1RaEJjS3dQY3FXZ1lDbnQ5SDlYVkF3Q2pMdzBSS3d5UkZxZTNsbTdnYWUyR2RLTHdpRkYza0tTMlR1Q3lGQk01OTVSTmRua0tXeG1pRkdzclBzWkRxa2ZPQUt1QlVmVQ?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 5,
+   "fallas": 6,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-24T15:45:33.140395-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T18:15:30.629016-05:00"
+   "ultimo_ok": "2026-12-24T18:45:21.245807-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T18:15:30.629016-05:00",
+   "ultimo_ok": "2026-12-24T18:45:21.245807-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T18:15:30.629016-05:00",
+   "ultimo_ok": "2026-12-24T18:45:21.245807-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T18:15:30.629016-05:00"
+   "ultimo_ok": "2026-12-24T18:45:21.245807-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T18:15:30.629016-05:00"
+   "ultimo_ok": "2026-12-24T18:45:21.245807-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T18:15:30.629016-05:00"
+   "ultimo_ok": "2026-12-24T18:45:21.245807-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T17:45:17.162314-05:00",
+   "ultimo_ok": "2026-12-24T18:45:21.245807-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-24T17:45:17.162314-05:00"
+   "ultimo_ok": "2026-12-24T18:45:21.245807-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-24T17:45:17.162314-05:00"
+   "ultimo_ok": "2026-12-24T18:45:21.245807-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-24T17:45:17.162314-05:00"
+   "ultimo_ok": "2026-12-24T18:45:21.245807-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
