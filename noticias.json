@@ -6674,59 +6674,93 @@
      "dominio": "rumbominero.com"
     }
    ]
+  },
+  {
+   "titulo": "Anglo American Extends Chile Copper Mine Halt as Work on Spills Continues",
+   "fecha": "2026-12-24T08:15:00+00:00",
+   "visto": "2026-12-24T06:45:21.287579-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc2pRUVI0TkhGUGtESUpRUHlzZGxXT2RNaWFJalM0UjIxNTZsdmZXd2g0TTZ5TVJ2bXd1STI3cGJkX2JCRFduTWRrNDRscEVNZ2NSTjFNTEQtMUV1Ym5wUC1oQWh5Z0FWTDl0Z2JRSUZfUFUwMmZqdXZUdGdUb1ZLNm5UcDdlR2dZVUZsV2ZJMG95WEdRNFdLV3FvOVRsVW1pV0FHWjZGYlFfRGZRbVYtVVNkMG8tN1lV?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "St. Augustine Gold & Copper Ltd. (RTLGF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-23T18:37:00+00:00",
+   "visto": "2026-12-24T06:45:21.287579-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1maHNFVzNmNUZwRXJoQ3VxN05YS0M1TG0yc0o5c3M5TG4yMmVOSWxEcDlmejlYelBrNkRhVWFnaGdMd0R0WEMxbVJFeEpMOWNSMVhnU3FFX0lSY1dybkMwTEtzWm5fWGwwb1Q5UHBlQ1NRemtVUnd6Yw?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 4,
+   "fallas": 5,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-24T04:15:36.258920-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T06:15:21.245446-05:00"
+   "ultimo_ok": "2026-12-24T06:45:21.287579-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T06:15:21.245446-05:00",
+   "ultimo_ok": "2026-12-24T06:45:21.287579-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T06:15:21.245446-05:00",
+   "ultimo_ok": "2026-12-24T06:45:21.287579-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T06:15:21.245446-05:00"
+   "ultimo_ok": "2026-12-24T06:45:21.287579-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T06:15:21.245446-05:00"
+   "ultimo_ok": "2026-12-24T06:45:21.287579-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T06:15:21.245446-05:00"
+   "ultimo_ok": "2026-12-24T06:45:21.287579-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T05:45:21.357829-05:00",
+   "ultimo_ok": "2026-12-24T06:45:21.287579-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-24T05:45:21.357829-05:00"
+   "ultimo_ok": "2026-12-24T06:45:21.287579-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-24T05:45:21.357829-05:00"
+   "ultimo_ok": "2026-12-24T06:45:21.287579-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Akitco.com%20OR%20site%3Awsj.com%29%20%28co",
-   "ultimo_ok": "2026-12-24T05:45:21.357829-05:00"
+   "ultimo_ok": "2026-12-24T06:45:21.287579-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
