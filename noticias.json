@@ -6963,39 +6963,90 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "Element 29 extenderá recursos de proyecto Elida y traza plan para Flor de Cobre y Paka",
+   "fecha": "2026-12-24T14:51:58+00:00",
+   "visto": "2026-12-24T10:15:17.575475-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/economia/empresas/element-29-traza-plan-para-proyectos-de-cobre-y-plata-en-peru-tendra-su-ano-mas-activo-en-2027-con-proyectos-en-ancash-y-arequipa-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Codelco, Mitsui y Mitsubishi, los socios incómodos de Los Bronces",
+   "fecha": "2026-12-24T15:06:50+00:00",
+   "visto": "2026-12-24T10:15:17.575475-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/senal-df/el-deal/codelco-mitsui-y-mitsubishi-los-socios-incomodos-de-los-bronces",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Rescate de mineros reabre debate político-le...",
+   "fecha": "2026-12-24T15:06:28+00:00",
+   "visto": "2026-12-24T10:15:17.575475-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNU8yZXN3a3FNSjBUR1hjbzBxYjVrZi1QS3NCMnZmdnQtdkR3bFMwVzAzUGdQQ0NKM3lQb2V4OHN5azliRnBJSEJTYW9CdjlSc1RCNXJ2cWliaUZxQnhiSTNjTG9PalQxbEl0Qk5abmRIUmJYbl9hTFRPblllckd1eWdFQktGRzJSZEpKemZJU3hyMFpGcC04d3NuSzc5MWF0SUl2Z0tFdmMydG15Z05GV19yV19NZWNXWmlldWtEMUxJQQ?oc=5",
+     "dominio": "bnamericas.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-24T09:45:39.974011-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T09:45:39.974011-05:00"
+   "ultimo_ok": "2026-12-24T10:15:17.575475-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T09:45:39.974011-05:00",
+   "ultimo_ok": "2026-12-24T10:15:17.575475-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-24T09:15:21.260942-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-24T10:15:17.575475-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T09:45:39.974011-05:00"
+   "ultimo_ok": "2026-12-24T10:15:17.575475-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T09:45:39.974011-05:00"
+   "ultimo_ok": "2026-12-24T10:15:17.575475-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T09:45:39.974011-05:00"
+   "ultimo_ok": "2026-12-24T10:15:17.575475-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -7019,27 +7070,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T09:15:21.260942-05:00",
+   "ultimo_ok": "2026-12-24T10:15:17.575475-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T09:15:21.260942-05:00",
+   "ultimo_ok": "2026-12-24T10:15:17.575475-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T09:15:21.260942-05:00",
+   "ultimo_ok": "2026-12-24T10:15:17.575475-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-24T08:15:36.824935-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-24T10:15:17.575475-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-24T08:15:36.824935-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-24T10:15:17.575475-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
