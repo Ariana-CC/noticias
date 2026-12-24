@@ -6878,39 +6878,90 @@
      "dominio": "df.cl"
     }
    ]
+  },
+  {
+   "titulo": "Copper Giant presenta primera evaluación económica preliminar de su proyecto de cobre Mocoa",
+   "fecha": "2026-12-24T14:00:00+00:00",
+   "visto": "2026-12-24T09:15:21.260942-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/internacionales/copper-giant-proyecto-mocoa/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Minem: Exportaciones de plata lograron US$ 282 millones al tercer trimestre del 2026",
+   "fecha": "2026-12-24T14:00:00+00:00",
+   "visto": "2026-12-24T09:15:21.260942-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/mineria/minem-exportaciones-de-plata-al-tercer-trimestre-del-2026/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Anglo American extends Los Bronces halt for 15 business days",
+   "fecha": "2026-12-24T08:37:00+00:00",
+   "visto": "2026-12-24T09:15:21.260942-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://www.mining.com/anglo-american-extends-los-bronces-halt-for-15-business-days/",
+     "dominio": "mining.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-24T08:15:36.824935-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T08:45:20.024855-05:00"
+   "ultimo_ok": "2026-12-24T09:15:21.260942-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T08:45:20.024855-05:00",
+   "ultimo_ok": "2026-12-24T09:15:21.260942-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T08:45:20.024855-05:00",
+   "ultimo_ok": "2026-12-24T09:15:21.260942-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T08:45:20.024855-05:00"
+   "ultimo_ok": "2026-12-24T09:15:21.260942-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T08:45:20.024855-05:00"
+   "ultimo_ok": "2026-12-24T09:15:21.260942-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T08:45:20.024855-05:00"
+   "ultimo_ok": "2026-12-24T09:15:21.260942-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -6934,26 +6985,26 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T08:15:36.824935-05:00",
+   "ultimo_ok": "2026-12-24T09:15:21.260942-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T08:15:36.824935-05:00",
+   "ultimo_ok": "2026-12-24T09:15:21.260942-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T08:15:36.824935-05:00",
+   "ultimo_ok": "2026-12-24T09:15:21.260942-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-24T08:15:36.824935-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-24T08:15:36.824935-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
