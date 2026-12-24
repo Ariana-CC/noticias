@@ -1,122 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Pequeña minería: Formalización permitiría incorporar a 300 mil trabajadores",
-   "fecha": "2026-12-21T20:13:45+00:00",
-   "visto": "2026-12-21T15:15:23.147054-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/victor-gobitz-formalizar-la-pequena-mineria-beneficiara-al-pais/",
-     "dominio": "rumbominero.com"
-    },
-    {
-     "fuente": "Reporte Minero",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUFYtQThqNjZaR1p0WkU4N2lLbW1CU1lxdkpnVjhLdHRKaGdMc3BNWXAtdW5keDdBZEtubWptaEpkMjZERmFfNmFlZklFT2NSNUkxcTVsc1FuTDJtXzdxcHVoV0o4RFZ3QW1zVHdzaGJ1QkxQR2pDUWViQlkwaVhQSktveTM5Q2JuTFU0Qk9GYnFuLW1YNzNobUItQmRwd2hkd3U1amhHMUg?oc=5",
-     "dominio": "reporteminero.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Hacia mediados del 2027, se presentaría el proyecto de expansión de Cuajone al Directorio de Southern",
-   "fecha": "2026-12-21T20:45:03+00:00",
-   "visto": "2026-12-21T15:45:21.168964-05:00",
-   "empresas": [
-    "SCCO"
-   ],
-   "enviado": true,
-   "alertado": true,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/mediados-del-2027-proyecto-de-expansion-de-cuajone-southern/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Anglo American suspende mina de cobre en Chile 10 días por contaminación",
-   "fecha": "2026-12-21T08:11:38+00:00",
-   "visto": "2026-12-21T15:45:21.168964-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Investing.com México - Finanzas, Bolsa y Forex",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR1I3NzRWeUFLZ1cyQmdwbWlfZzFBRV91amx3aVd6Y29UREU5clRVOFJLTkRucUpabVhreDNvTldhcWJMMVdJM25tYkFXOGpnbExwbjlvaWM4bzhtNXJuQkwwUmRVSzRLM25jT1FkSDMxR1R6SjdaSHozNHZsd1lNRmplZGpGMFh4ZHg2dWZpbXdYb0dXa2NLOUtmUFJaVHJXa29jUXpock81RWlEOV9LWTU1REEzOENmeE96NzZ1cDl0WDJlLXlJ?oc=5",
-     "dominio": "mx.investing.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Kinross Gold Corp. Rt (KGCRF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-21T18:37:00+00:00",
-   "visto": "2026-12-21T15:45:21.168964-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UMnVGUTRSbmVFWEVSUlpPVVF5UjgzR09NWTdVLWdyc2xpamE2TjBtdFhWcUVrNngxMWVpb1IxSllxU3RCYm85N29oMkozN19XSDAwYThMZWxNV2huUjVadDhVbFBodXloUmd0RnlfN3I4NmZiSVVuSQ?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Iron ore price hits over 4-year low on concerns over swelling stocks",
-   "fecha": "2026-12-21T19:54:26+00:00",
-   "visto": "2026-12-21T15:45:21.168964-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNS0ySmowVUFBOHhPUWppYUhWa3RwcVZNWDlOT3A3c212T0Nhb05iQWY0ZXJEM3FITFFSNTM0M2w0clR4VGxubWlSZms4eTRIS0lSMW0wanZvQU5zdTB3NTlHdmxSUFE3NnQya3FHZ1BTdlpnWHJBczltemYxUlZIRkxrNnF6aTJrWWdLMUlKUFBLSTMxeWZrQWdxVDRUMDlRN1NGWVRnaEhsRWpiLWMxZkxOUDhVenM?oc=5",
-     "dominio": "kitco.com"
-    },
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYV9kcHhlb2RCeUhpNnlQdzBPbEhlUGVWV2VKWVp4NnE4NFNWRGVSWUJWeEJaSExSbmpSbHFvTDZkaWd4MUgxZXpmUEZfaTBwVDdKeWY0TGFhZFRZcXptcXp1VUx0a2l6QTRjbzl1YVpqbHlSdWxSQmYzVUgwSFZuLVQ1LThEUlRtSU4xWDhGSFY4RXRYM2o3Wk9XVjY?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Sociedad Quimica y Minera De Chile S.A. ADR (SQM) Financials - The Wall Street Journal",
-   "fecha": "2026-12-21T13:13:00+00:00",
-   "visto": "2026-12-21T15:45:21.168964-05:00",
-   "empresas": [
-    "SQM"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DZzZsakxmd3l1cXlQTE96MENaNkVUeG5ha3IxbExLVmhZNWtPcjZkWW5Tb0tkS0tyM1JSZXBpRWQtM2NONHpOam9zRGQyVkNPdmd3VkpCQkluUHNPeG56MDJoaTBtSTNrRkplUnRWQms1NjJxNXdJZA?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Condestable: Rio2 revelará en enero opciones para ampliar su mina de cobre en Cañete",
    "fecha": "2026-12-21T20:55:38+00:00",
    "visto": "2026-12-21T16:15:19.979712-05:00",
@@ -5216,59 +5100,95 @@
      "dominio": "elcomercio.pe"
     }
    ]
+  },
+  {
+   "titulo": "Gold Settles Higher as Oil Prices, Dollar Slip",
+   "fecha": "2026-12-24T18:37:00+00:00",
+   "visto": "2026-12-24T15:45:33.140395-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYjNPcDl1LW1BUl9vOXdyNHdvM0Q5V0ozVVFLSmpvem9YWWw0ZUpWbzlaMFZoaEVfdnlaOUk5RlU2Z0d1MkhFbzhubkQtWE5rbHpidVFrWk82NUZKaDlmTTNZNUxmXzhDUFRaZzdBZEhad1ZHRGgxbVhQNFhjT3o5Mkl5Z2M0M1pOWDF5UEpYamRuX1kzT2hqX3ZmT2hsUnZUY011Y2dtczJEUDNkQ0NXaDB3?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Marimaca Copper Corp. (MARIF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-23T21:00:00+00:00",
+   "visto": "2026-12-24T15:45:33.140395-05:00",
+   "empresas": [
+    "SCCO"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zeDdfUkRIaTlGbU5Hc1JYYUJLRFVTVjVGMWxKWG1GcWwxNzRLcUdmc3A2V2V4Z01fT2N0akw1R2Z6Q1BrZjJ1eDB5aTNBRWJHQjdKejNmeXFnVW40TmtTamhVQ3l2cW9ySmRJaXJrVXBaelpPV0FIZXcyTQ?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 9,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-24T11:15:36.040558-05:00"
+   "ultimo_ok": "2026-12-24T15:45:33.140395-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T15:15:21.928342-05:00"
+   "ultimo_ok": "2026-12-24T15:45:33.140395-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T15:15:21.928342-05:00",
+   "ultimo_ok": "2026-12-24T15:45:33.140395-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T15:15:21.928342-05:00",
+   "ultimo_ok": "2026-12-24T15:45:33.140395-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T15:15:21.928342-05:00"
+   "ultimo_ok": "2026-12-24T15:45:33.140395-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T15:15:21.928342-05:00"
+   "ultimo_ok": "2026-12-24T15:45:33.140395-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T15:15:21.928342-05:00"
+   "ultimo_ok": "2026-12-24T15:45:33.140395-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T14:45:21.150685-05:00",
+   "ultimo_ok": "2026-12-24T15:45:33.140395-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-24T14:45:21.150685-05:00"
+   "ultimo_ok": "2026-12-24T15:45:33.140395-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-24T14:45:21.150685-05:00"
+   "ultimo_ok": "2026-12-24T15:45:33.140395-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-24T13:45:19.427982-05:00"
+   "ultimo_ok": "2026-12-24T15:45:33.140395-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
