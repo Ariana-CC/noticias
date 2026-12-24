@@ -1,40 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Cobre sube por suspensión de operaciones de mina Los Bronces en Chile y debilidad del dólar",
-   "fecha": "2026-12-21T17:58:44+00:00",
-   "visto": "2026-12-21T13:15:17.708168-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/internacionales/cobre-suspension-de-operaciones-de-mina-los-bronces-en-chile/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Rio2 alcanza producción comercial en Fenix Gold con recuperación de 75%",
-   "fecha": "2026-12-21T17:33:00+00:00",
-   "visto": "2026-12-21T13:15:17.708168-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Reporte Minero",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR0c2MkpRSkw2TFZlcWxGRWJqZjFFRmcwR09VSXhocm90RFVUNkFBLVFXV1pVTWEtVUhEOGh1ZnU3UkFZeFJyZVRXUDZvREw3czY0T3VSSzFLWDNHRGxndFJSQVNSbllqR3VnT0EzblRVa0xoNTJ4dzdzVmNuYXI0Q01kVG1peml4a3FkTzc4VFNkNzVTYjdxNjJ5R3YyWmRyaTRhMV9Eek40X0k?oc=5",
-     "dominio": "reporteminero.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Kast calls Anglo American CEO Duncan Wanblad to Chile over Los Bronces spill",
    "fecha": "2026-12-21T10:03:00+00:00",
    "visto": "2026-12-21T13:45:21.263750-05:00",
@@ -5490,59 +5456,76 @@
      "dominio": "larepublica.pe"
     }
    ]
+  },
+  {
+   "titulo": "Chile demanda a Anglo American por la contaminación del río Mapocho",
+   "fecha": "2026-12-24T18:34:32+00:00",
+   "visto": "2026-12-24T13:45:19.427982-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/latinoamerica/chile-demanda-a-anglo-american-por-la-contaminacion-del-rio-mapocho-los-bronces-noticia/",
+     "dominio": "elcomercio.pe"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 4,
+   "fallas": 5,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-24T11:15:36.040558-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T13:15:17.324210-05:00"
+   "ultimo_ok": "2026-12-24T13:45:19.427982-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T13:15:17.324210-05:00",
+   "ultimo_ok": "2026-12-24T13:45:19.427982-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T13:15:17.324210-05:00",
+   "ultimo_ok": "2026-12-24T13:45:19.427982-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T13:15:17.324210-05:00"
+   "ultimo_ok": "2026-12-24T13:45:19.427982-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T13:15:17.324210-05:00"
+   "ultimo_ok": "2026-12-24T13:45:19.427982-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T13:15:17.324210-05:00"
+   "ultimo_ok": "2026-12-24T13:45:19.427982-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T12:45:18.649705-05:00",
+   "ultimo_ok": "2026-12-24T13:45:19.427982-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-24T12:45:18.649705-05:00"
+   "ultimo_ok": "2026-12-24T13:45:19.427982-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-24T12:45:18.649705-05:00"
+   "ultimo_ok": "2026-12-24T13:45:19.427982-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Akitco.com%20OR%20site%3Awsj.com%29%20%28co",
-   "ultimo_ok": "2026-12-24T12:45:18.649705-05:00"
+   "ultimo_ok": "2026-12-24T13:45:19.427982-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
