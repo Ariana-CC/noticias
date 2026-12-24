@@ -6521,59 +6521,93 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Gelum Resources identifica tres blancos de exploración de pórfidos de cobre y oro en Chile",
+   "fecha": "2026-12-23T12:13:00+00:00",
+   "visto": "2026-12-24T00:45:21.704411-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Reporte Minero",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcnNYb3NhOVBRb0RJR2RyWGJRdFltcmhpZ0l6LXQ2S3dGenE0RHlvUEM4b3NHTmFhRElKeVNPVWJ4c0h1MmxRSHVGdGF5ZURsVzlwY3AtVmpFSTRUd3pGNEdnWVZNVWdFQ1dJLWRjVEN5US0yeWJZUFh3cXd2bWZPZEc1eXNKb2hLQkpnS0tRbmFreHBOODJ6M0dySGI0WU5feUk1VXctVTExTVNCZWhRdGlVVUZscGhfLVE?oc=5",
+     "dominio": "reporteminero.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Ganfeng Lithium Group Co. Ltd. (GNENF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-23T19:15:00+00:00",
+   "visto": "2026-12-24T00:45:21.704411-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR3Y4TXhsZnNGdVdNRDctZ1FCUmY4YzN5RF9qQUQySkljU3J6TzgzY0FtOVRwTUJFZVRHNG5vRHVOOTNudGFHc3c5OHp0dDg4dGY1dERMUW5TM2JSWEVmYS1SY005ZzZ1TTJWRmlGUllmem1vV1pwREE1UGJWVGJtTg?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-23T23:45:38.293501-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T00:15:20.481561-05:00"
+   "ultimo_ok": "2026-12-24T00:45:21.704411-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T00:15:20.481561-05:00",
+   "ultimo_ok": "2026-12-24T00:45:21.704411-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T00:15:20.481561-05:00",
+   "ultimo_ok": "2026-12-24T00:45:21.704411-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T00:15:20.481561-05:00"
+   "ultimo_ok": "2026-12-24T00:45:21.704411-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T00:15:20.481561-05:00"
+   "ultimo_ok": "2026-12-24T00:45:21.704411-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T00:15:20.481561-05:00"
+   "ultimo_ok": "2026-12-24T00:45:21.704411-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T23:45:38.293501-05:00",
+   "ultimo_ok": "2026-12-24T00:45:21.704411-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-23T23:45:38.293501-05:00"
+   "ultimo_ok": "2026-12-24T00:45:21.704411-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-23T23:45:38.293501-05:00"
+   "ultimo_ok": "2026-12-24T00:45:21.704411-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Akitco.com%20OR%20site%3Awsj.com%29%20%28co",
-   "ultimo_ok": "2026-12-23T23:45:38.293501-05:00"
+   "ultimo_ok": "2026-12-24T00:45:21.704411-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
