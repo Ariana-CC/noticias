@@ -6402,59 +6402,144 @@
      "dominio": "andina.pe"
     }
    ]
+  },
+  {
+   "titulo": "Rescatan a 26 mineros tras más de 40 horas atrapados en una mina inundada en Bolivia",
+   "fecha": "2026-12-24T03:35:06+00:00",
+   "visto": "2026-12-23T22:45:20.211147-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/mundo/internacional/rescatan-a-26-mineros-tras-mas-de-40-horas-atrapados-en-una-mina-inundada-en-bolivia-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Principal Adviser, Business Analysis at Rio Tinto",
+   "fecha": "2026-12-24T01:55:03+00:00",
+   "visto": "2026-12-23T22:45:20.211147-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1iazNuWXB6bTJOTFhHSTlSX1JNWG1ZRFJXU2R2bGdTRThjYVJrcXY3a09PVGprb0FRQVBwNGVKdU5tejZiYW1lWVZySERhdzlwUTBuckNReTcwQmVzMEdjVVB3T2tqR3FNTDUtWjBkYlNfZkM1cFZxb2hXY3ZHdw?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Senior Adviser People at Rio Tinto",
+   "fecha": "2026-12-23T19:55:03+00:00",
+   "visto": "2026-12-23T22:45:20.211147-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xNTNSMGtEZlNxQ0ppdWgzVURmQVpEZHZ5WFRRcGM5VE11aWFfM09Gdm5zZ1hXOWExR2diUkNnRHp4UzQ3SmhJR1M0NlpoWWoyVXJxQzhTdWYyNUE3YnJRTGIwNnpqVkNGa2c4?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Senior Adviser Bus Analysis & Strategy at Rio Tinto",
+   "fecha": "2026-12-24T01:55:02+00:00",
+   "visto": "2026-12-23T22:45:20.211147-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hOEhFcV9HR3F0NGVPWkVGdkFfVDZtTmt0V3h3Yi0wTGR6RzctWHFlTlh1dUpmNEREeEpLV1JRR2lsSDBacS1KMmVOZzNadllwZjRXMHlMS0xXa2JaX2xmQzhGMHAzdjI2YzBBV2lfZzE1Y2UwdW9feUM0al9Bbjg?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Zijin Mining Group Co. Ltd. ADR (ZIJMY) Financials - The Wall Street Journal",
+   "fecha": "2026-12-23T20:58:00+00:00",
+   "visto": "2026-12-23T22:45:20.211147-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS1BLZ2d0SmRDUHRqY0wtU29JUGI3Z25abHJ2b1pCVjdGZHZyZ1NkRjVUOEFmUzRkYWQ5cmYyQS1PallwTDdEc1lMSHc4S3RHbkJsOEpaWkNWWTl6bmdsVnRVaTFOTkNJZDRvbEkwc09uRTNmbURtLThfUXprd2doaHZnOGI?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 12,
+   "fallas": 13,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-23T16:15:37.978861-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T22:15:21.017447-05:00"
+   "ultimo_ok": "2026-12-23T22:45:20.211147-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T22:15:21.017447-05:00",
+   "ultimo_ok": "2026-12-23T22:45:20.211147-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T22:15:21.017447-05:00",
+   "ultimo_ok": "2026-12-23T22:45:20.211147-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T22:15:21.017447-05:00"
+   "ultimo_ok": "2026-12-23T22:45:20.211147-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T22:15:21.017447-05:00"
+   "ultimo_ok": "2026-12-23T22:45:20.211147-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T22:15:21.017447-05:00"
+   "ultimo_ok": "2026-12-23T22:45:20.211147-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-23T21:45:21.637532-05:00",
+   "ultimo_ok": "2026-12-23T22:45:20.211147-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-23T21:45:21.637532-05:00"
+   "ultimo_ok": "2026-12-23T22:45:20.211147-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-23T21:45:21.637532-05:00"
+   "ultimo_ok": "2026-12-23T22:45:20.211147-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Akitco.com%20OR%20site%3Awsj.com%29%20%28co",
-   "ultimo_ok": "2026-12-23T21:45:21.637532-05:00"
+   "ultimo_ok": "2026-12-23T22:45:20.211147-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
