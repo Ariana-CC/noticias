@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Barrick’s Fourmile needs drilling to unlock $4.2 billion value",
-   "fecha": "2026-12-21T21:42:00+00:00",
-   "visto": "2026-12-21T17:15:20.129949-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://www.mining.com/barricks-fourmile-needs-drilling-to-unlock-4-2-billion-value/",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Minería ilegal arrasa 14 mil hectáreas de bosque en la Amazonía peruana",
-   "fecha": "2026-12-21T21:41:02+00:00",
-   "visto": "2026-12-21T17:15:20.129949-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMTFnVnM0dWYyYXFvOEFXY1dwRFhSd29qbFkzYU1MY0RMZXdXSnE1TldiWXRlYlVPTDRaQmJMRFB6VXRTLWlKdFRkTmhGNXdCZk8tVTN3MmIteHZKWFY0emloNnNxanBsbXVXUmFGQ1VNajFsWFJ0Mkx3WEw5a2lCb2RWalVJWnlFaGxhX2tnbXJMVHp4N0tTNllQcDM0a1BMTFJQUC1GUzljR3RuNVpfSUVLQ1RQdklXWjZ2VkVsODVmNDZQcUNQYnNvZXdDQW9PV04yMy0zZTJJc2FDTnpXWkExUUtHUVl4WUFr?oc=5",
-     "dominio": "especial.larepublica.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Cuatro grupos compiten por red ferroviaria Belgrano Cargas en Argentina, clave para logística minera",
-   "fecha": "2026-12-21T20:16:14+00:00",
-   "visto": "2026-12-21T17:15:20.129949-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUGhVcFhfbmZQUTE0ODB0eGZ0bDVDRXJTWFNqQTdvOHRJUkd3dkZEV3ZkYXQtQ1N2Vlo5UlV4LUhvUFhZRTRmdWMxOW5oNmhMVnh4cVBIaHQ0UW51RTdPR19LNlEydHNXMVhvbXlLRW9PLVJJN2htNnoyUXlvbnM0NDBPZTVzLU9JdTY2cndhOEFsLVZ3b3B2ZXlrbTBZaFdnR242TFMyYWlmcm5HOGJPQWlLNF9jOHMzY0xHMjd1UXE3eUgxTFJfbDRNbGJ4RFNDX2s3Vw?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
    "titulo": "CEO de Anglo American rumbo a Chile para afrontar crisis ambiental por derrame minero",
    "fecha": "2026-12-21T22:16:48+00:00",
    "visto": "2026-12-21T17:45:18.219156-05:00",
@@ -4678,6 +4627,11 @@
      "fuente": "Mining.com",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRzZad2lpcUJ2andpSi1uT1JDYk80QXNWQ2szU0poWFhJZzdGVzZrZUZEbzlJMHk4ZmVNdDdQNy1LNXFFYl9ET1JBS3NybUdNdEFpdGdqMC0tekhQcDJ0WWVNUDByNk9ubHNPM3paNXFacl9IMDM3TmYwbEdZQkxsdTc2T3BqM3hnSDRYTGMtd2JQbU83NVNKN0VfamFmTjA0YVE?oc=5",
      "dominio": "mining.com"
+    },
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmVwZ0gzaFdTSUQ5QUw3Zno2QlBaOFFmZDNqa2piY1lobjI3Zm9wSWJ3VVFOZ0ppWEZSbUl0dkk0X0RIQ2VwVGdBdURVTG1QeGVfeW5DU0VUX0NSSWN4Qlk4TERSemthbUJlN29peHpJZXhGTkkxZ3Iwek9idzRObVV5VTJFVVFIalRTbFlYNVdaOGZWVHRSRFRPY21yeEUwaHVnVlpHdjJKbldHMW1WenVORUVlVlZu?oc=5",
+     "dominio": "kitco.com"
     }
    ]
   },
@@ -5022,59 +4976,112 @@
      "dominio": "infobae.com"
     }
    ]
+  },
+  {
+   "titulo": "Anglo American extiende por 15 días hábiles la paralización de Los Bronces y condiciona su reapertura al control de las descargas",
+   "fecha": "2026-12-24T11:19:43+00:00",
+   "visto": "2026-12-24T17:45:17.162314-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVXRBcTBHcTVRQ0lielNtY3dxZ29JcEZzT0NlY1o5SVJkMzZEa0IzUS1YZ3F3N3dVUlAyb2hmcU55OF82VVhabTdrSGVSeng0UnFXTmFmSXVzV0pBcnNvTWtMSjZWMF9vYkxmVDVETkgzLW5ncHVWS1VYS1B6RzNuTWFYbUtfZjdBR21ySU9Ob0lpMHl0clZuQm5MQ3JZOVVzNzgzSVRlaHRoQ19zZWJIYXo3TGx5SGppbTR3dE5wMW1TSThONGVZaFh5bVpMY3Z5RktZMjJWaWltNzRwSURWR3JtbHV5RHc?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Huayou Cobalt unit in advanced talks to buy Andrada Mining for $322 million",
+   "fecha": "2026-12-24T16:52:22+00:00",
+   "visto": "2026-12-24T17:45:17.162314-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOUxjVFd1bTA0Wmt6UDg5TW9LaURyTHFiamI5SFlKUTVWMmxVWWtBTDY2MGdwTEJkRHUxQTliVUhjUmNId3Q3R3cxLTVWVVUwSTFhVzNTV0ZKODB6NXVuUHE4R2dLUEdUaGJ0SFdGakpnT1A3MF96WUt1cWxLdGdGb2doMnVaNURDZE5aUjIzTzJrSEhmZldrdkRPemRXVHVRUnBJV0U4U2IxZHhSb0poSndEeExQUQ?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Sociedad Quimica y Minera De Chile S.A. ADR (SQM) Financials - The Wall Street Journal",
+   "fecha": "2026-12-24T00:31:00+00:00",
+   "visto": "2026-12-24T17:45:17.162314-05:00",
+   "empresas": [
+    "SQM"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY05qVVFGdGNFV3RoVHBJcnBkVkcyN1VzZDRZUWpMOEdKenRHWXNWQVFCd0RGdGVqMjkzcjhRZUNSRXh0emdNcjlPN3lpVG40cU5RV0FUVmF2RTZ2X09kck5SVGVGQjlmcjBudjBkOWd1Z2xYMUtnNEgtbm45ZnU5WG5R?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-24T15:45:33.140395-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T17:15:19.801708-05:00"
+   "ultimo_ok": "2026-12-24T17:45:17.162314-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T17:15:19.801708-05:00",
+   "ultimo_ok": "2026-12-24T17:45:17.162314-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T17:15:19.801708-05:00",
+   "ultimo_ok": "2026-12-24T17:45:17.162314-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T17:15:19.801708-05:00"
+   "ultimo_ok": "2026-12-24T17:45:17.162314-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T17:15:19.801708-05:00"
+   "ultimo_ok": "2026-12-24T17:45:17.162314-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T17:15:19.801708-05:00"
+   "ultimo_ok": "2026-12-24T17:45:17.162314-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T16:45:21.830596-05:00",
+   "ultimo_ok": "2026-12-24T17:45:17.162314-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-24T16:45:21.830596-05:00"
+   "ultimo_ok": "2026-12-24T17:45:17.162314-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-24T16:45:21.830596-05:00"
+   "ultimo_ok": "2026-12-24T17:45:17.162314-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-24T16:45:21.830596-05:00"
+   "ultimo_ok": "2026-12-24T17:45:17.162314-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
