@@ -1,131 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Chile: Kast exige “sanciones ejemplares” para minera por contaminación del río Mapocho",
-   "fecha": "2026-12-21T16:53:48+00:00",
-   "visto": "2026-12-21T12:15:22.916960-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/latinoamerica/chile-jose-antonio-kast-exige-sanciones-ejemplares-para-minera-por-contaminacion-del-rio-mapocho-ultimas-noticia/",
-     "dominio": "elcomercio.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Inacal y Osinergmin suscriben convenio para fortalecer la seguridad energética y minera",
-   "fecha": "2026-12-21T17:04:18+00:00",
-   "visto": "2026-12-21T12:15:22.916960-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/noticias-energia/inacal-osinergmin-convenio-energetica-y-minera/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Jujuy declara estratégico al cobre y apuesta por impulsar su desarrollo minero",
-   "fecha": "2026-12-21T17:04:03+00:00",
-   "visto": "2026-12-21T12:15:22.916960-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/internacionales/jujuy-estrategico-al-cobre/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Rio Tinto eleva al 35,4% participación en McEwen Copper",
-   "fecha": "2026-12-21T16:56:24+00:00",
-   "visto": "2026-12-21T12:15:22.916960-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/internacionales/rio-tinto-eleva-al-354-participacion-en-mcewen-copper/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Proyecto Tía María: Southern prevé completar el montaje de equipos en diciembre de 2027",
-   "fecha": "2026-12-21T16:50:50+00:00",
-   "visto": "2026-12-21T12:15:22.916960-05:00",
-   "empresas": [
-    "SCCO"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/proyecto-tia-maria-montaje-de-equipos-en-diciembre-de-2027/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Southern acelera planes en Perú: ¿qué viene para Tía María, Los Chancas, Michiquillay y Cuajone?",
-   "fecha": "2026-12-21T15:58:34+00:00",
-   "visto": "2026-12-21T12:15:22.916960-05:00",
-   "empresas": [
-    "SCCO"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Gestión",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ2tIVF9VLWcxZzktaHg0ZDBxSlN2aHVlY216MWk4emVVQWFIQl9ScEh5ZTlTdHFFeXItUlNZdFk1a1JRZDFiNnY1NTRsVnRQTjJqSnR2cHRucXJ3b3I5enZEU3kwOHhEN1NheXZBYWUxT2VkTEplb2ZPMS1WR3NSRFc5U3BUY2poSlhYY2xIWTdoQVZUNGpZRFFEaE1DRG5JQ0VleEptVXh5UEswNm52TEVGTXA4dV9DX3FkMDVyYWE0TFBWZFI0Ry03TjBHWVVTS0VV?oc=5",
-     "dominio": "gestion.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "El fallo del TC que resuena en la UDI: Longueira tiene sus derechos políticos al día pese a estar acusado en el caso SQM",
-   "fecha": "2026-12-21T16:30:00+00:00",
-   "visto": "2026-12-21T12:15:22.916960-05:00",
-   "empresas": [
-    "SQM"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "La Tercera",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVVZ0dFFQdGwzOTFyRGRuUjcwdzAzaGdTelVlWTU3dUN3Y2lSbV9oUUJmVVg4SlFRMHBHN2NNM3hsOGl1bE9odGlDVE1JeTg4UXdtOEVleDBMV0VhT0NhS3MwSVNqTGNIY2VvMEJhSWxtdkxRVnc4dGRLcjNKRnI3Z1ZLOEtQTGo1UTdFRENqZm5kZjJiTVk2WlZQaEF5WWxzazZOQlo0ZW9KLWFXeTZjSXZHU05jMThWb0RFd3BMZ1YyamJhLW1aU1hSN2t5WTVjOFV5NDItRUpRWU9BdnZ2Q3hzajA5RDBfd00tZVJTZHhnVU5wVEE?oc=5",
-     "dominio": "latercera.com"
-    }
-   ]
-  },
-  {
    "titulo": "Fiscalía interviene cinco inmuebles y penal del Callao en investigación por minería ilegal y delitos ambientales",
    "fecha": "2026-12-21T17:16:09+00:00",
    "visto": "2026-12-21T12:45:21.011123-05:00",
@@ -5639,59 +5514,110 @@
      "dominio": "portalminero.com"
     }
    ]
+  },
+  {
+   "titulo": "Anglo American extiende por 15 días hábiles cierre de mina de cobre en Chile",
+   "fecha": "2026-12-24T14:07:59+00:00",
+   "visto": "2026-12-24T12:45:18.649705-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeXZGWnNXX1VnWTBTX2dZM183c2tXNXJMaDJVMlZQYjBxZDVZQXBSbGtfeDRFb1doNGtlY2FlMi1HOVBlZk5Zb0JXREZVMUFsa2xBaGZaM2JKMmtaSHFobGxNNWtLblAxaXNwM3Y2ajNrWmRCRkVFRVpjbVk5VkNHOXo3ZWVfQlhmZHBRN1hlbnBSblk?oc=5",
+     "dominio": "es.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Endeavour Silver Corp. (EXK) Financials - The Wall Street Journal",
+   "fecha": "2026-12-23T22:04:00+00:00",
+   "visto": "2026-12-24T12:45:18.649705-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQME5CdmxEU3V4TVQxeXRzU19zZjBrbk1CVWFxNkNoVHpiLVY3MVJEODd2OUZLdUw1TEd3SFAzVmdoR1BCLU1WZzFtZGNVeWJpZUtSUTZXekJMd3FUbXdIeVJXRXpKeElUV2YyM1dMVU40dFhlalF4WHRBa2pJMzZmU2JB?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Atlas Lithium Corp. (ATLX) Financials - The Wall Street Journal",
+   "fecha": "2026-12-23T21:37:00+00:00",
+   "visto": "2026-12-24T12:45:18.649705-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aQzI2aVdzTFdqVU9hS0FuMFNJdVBEajdBX1UzcUs3VnRJVmJwU2M4WERxLVR4V2JvaUF6V3lkZ1lTWm9jalJpSFQ4V0pjdW11cXlTT1FzNmhOMlpYQlE4Nm9CdjdyaFQtNG5sZmQ2ODdSbVFBdkhObWpn?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 3,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-24T11:15:36.040558-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T12:15:21.149434-05:00"
+   "ultimo_ok": "2026-12-24T12:45:18.649705-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T12:15:21.149434-05:00",
+   "ultimo_ok": "2026-12-24T12:45:18.649705-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-24T11:45:19.593476-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-24T12:45:18.649705-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T12:15:21.149434-05:00"
+   "ultimo_ok": "2026-12-24T12:45:18.649705-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T12:15:21.149434-05:00"
+   "ultimo_ok": "2026-12-24T12:45:18.649705-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T12:15:21.149434-05:00"
+   "ultimo_ok": "2026-12-24T12:45:18.649705-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T11:45:19.593476-05:00",
+   "ultimo_ok": "2026-12-24T12:45:18.649705-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-24T11:45:19.593476-05:00"
+   "ultimo_ok": "2026-12-24T12:45:18.649705-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-24T11:45:19.593476-05:00"
+   "ultimo_ok": "2026-12-24T12:45:18.649705-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Akitco.com%20OR%20site%3Awsj.com%29%20%28co",
-   "ultimo_ok": "2026-12-24T11:45:19.593476-05:00"
+   "ultimo_ok": "2026-12-24T12:45:18.649705-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
