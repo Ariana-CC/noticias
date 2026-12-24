@@ -1,76 +1,6 @@
 {
  "items": [
   {
-   "titulo": "“No habrá contemplaciones”: Kast arremete contra minera por contaminación de río en Chile",
-   "fecha": "2026-12-21T19:41:54+00:00",
-   "visto": "2026-12-21T14:45:20.210368-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Gestión",
-     "url": "https://gestion.pe/mundo/internacional/kast-exige-sanciones-ejemplares-para-minera-por-contaminacion-de-rio-en-chile-noticia/",
-     "dominio": "gestion.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "México: Sonora concentra el 77.7% de la producción nacional de cobre",
-   "fecha": "2026-12-21T19:35:05+00:00",
-   "visto": "2026-12-21T14:45:20.210368-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/internacionales/mexico-sonora-produccion-nacional-cobre/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Superintendent, Public Relations & Corporate Affairs at First Quantum",
-   "fecha": "2026-12-21T00:33:02+00:00",
-   "visto": "2026-12-21T14:45:20.210368-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZjNCMDRwTGozSW1aQW9rdklVeC12MGFFYmNrZlU1SURfWEVqOS1oZXlfUFBfNzgwanBHNUo5TzZqY3FsVm9zVHRYb3hWdnZRX25NR3BieXI2SzVtU3k0WkZWUmNBTWpxZHRINWFtdE9QUW5qUFNBWHZHM3FyZ2lzRTRyUG5xN1NRUm1Id29UaEQ?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Faraday Copper Corp. (CPPKF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-21T17:45:00+00:00",
-   "visto": "2026-12-21T14:45:20.210368-05:00",
-   "empresas": [
-    "SCCO"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUml4YU9YVWRxVm5pRW95MzhZcVB0WTNDNXI3OUs0dk1nVWd4QlJnUmU3b25NVnJoc05STjhCTnhScEdHZVUzbllmV0wxbXJSUFBqUl9uS1o5Q2twZG13aXQ1Um05TE53TE9WRjlDNlZsZHc3dHNnUXV6cER4c3pBaEhaSWhfdGlhUzFCZG13NzVNMzJyWnYw?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Pequeña minería: Formalización permitiría incorporar a 300 mil trabajadores",
    "fecha": "2026-12-21T20:13:45+00:00",
    "visto": "2026-12-21T15:15:23.147054-05:00",
@@ -5290,54 +5220,54 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 6,
+   "fallas": 7,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-24T11:15:36.040558-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T14:15:19.950679-05:00"
+   "ultimo_ok": "2026-12-24T14:45:21.150685-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T14:15:19.950679-05:00",
+   "ultimo_ok": "2026-12-24T14:45:21.150685-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T14:15:19.950679-05:00",
+   "ultimo_ok": "2026-12-24T14:45:21.150685-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T14:15:19.950679-05:00"
+   "ultimo_ok": "2026-12-24T14:45:21.150685-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T14:15:19.950679-05:00"
+   "ultimo_ok": "2026-12-24T14:45:21.150685-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T14:15:19.950679-05:00"
+   "ultimo_ok": "2026-12-24T14:45:21.150685-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T13:45:19.427982-05:00",
+   "ultimo_ok": "2026-12-24T14:45:21.150685-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-24T13:45:19.427982-05:00"
+   "ultimo_ok": "2026-12-24T14:45:21.150685-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-24T13:45:19.427982-05:00"
+   "ultimo_ok": "2026-12-24T14:45:21.150685-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 0,
-   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Akitco.com%20OR%20site%3Awsj.com%29%20%28co",
+   "fallas": 1,
+   "ultimo_error": "Google News limitó las consultas (429)",
    "ultimo_ok": "2026-12-24T13:45:19.427982-05:00"
   },
   "Google News: empresas Perú": {
