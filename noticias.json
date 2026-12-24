@@ -1,108 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Fiscalía interviene cinco inmuebles y penal del Callao en investigación por minería ilegal y delitos ambientales",
-   "fecha": "2026-12-21T17:16:09+00:00",
-   "visto": "2026-12-21T12:45:21.011123-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/actualidad/fiscalia-inmuebles-penal-callao-mineria-ilegal/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Gobierno exige presencia del CEO mundial de Anglo American en Chile y advierte nuevos incumplimientos en Los Bronces",
-   "fecha": "2026-12-21T03:19:22+00:00",
-   "visto": "2026-12-21T12:45:21.011123-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONm5sUFRVZUpxU1lMNHRNaG05QmJSTWt4RTBfc19vSFZpVkZ5cnI3RzhyQ2wxa1g2WWVHMzBoVE95QkNhMFJPay1uY3VGTnhjLTBMSEJHMkxqQmMtaWhOQld2eml1RkFvalR5MGVfVVNibmx0QXpqV2szS0EzZEFPUXZpWHdyV2ZnX1ZDRldLb1ByMndoWHhva1JDVk83Zk01Nk5wLTVESlVCbWJZRllMNkVaSVk0V3UwNGpGNFVfR3dBSUdrTmVQZmJrNmZuUHQxZlRWRm5n?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Gold price slips to near three-week low as rate-hike bets lift yields",
-   "fecha": "2026-12-21T17:19:30+00:00",
-   "visto": "2026-12-21T12:45:21.011123-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWVRqcFQxcmhMQ05HWTBkeVFqc3JVcFNlWWJSUWszN0xQMlRPdzRYMzFfbHNGdGRIYW15TE11Q1JFZVdVLW1IUlJQTjN0Ri11eThrWlVpTXhKak9pTlBtMl9zX21HSnRONmlNX1ZILXBnQ2w3Rm9KNXpxQUgtM0xMX1VsUHM5TF9EUUFXdEJIaURnd1YySXRsdlY3VGMwUQ?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Gold Futures Fall as Middle East Attacks Keep Inflation Risks High",
-   "fecha": "2026-12-21T15:22:00+00:00",
-   "visto": "2026-12-21T12:45:21.011123-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSUQ5RHk3R0lvN0U2NXRwRzZiekRvV3BLNjB2RTJkc01NTW9FVHYxczBUcFA1b2NuWDlPQm1tVHY5RTFiNWhaZF9LSTlVMFItV2xiQTVpSWFaU01YUlFHNjQteGZOVDUzLVFaZXFPaFhUbWVLdWxDSTNnRTNVRElWRGNKNVZPdlI3aEplMDRsaW53V3JM?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Precious Metals Prices Canada | Gold, Silver, Platinum, Palladium, Rhodium in CAD",
-   "fecha": "2026-12-21T17:21:35+00:00",
-   "visto": "2026-12-21T12:45:21.011123-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqalFQMEJZcTRGQUUtck45dzl5MEtzYmFhZURNVVU1NnFwcXZuNG9MQnhoenNBc28yV2RHU18wM3BuT3RpRnJPQ0FKbkNzMmlLbWxUUmduQjdPUFpGSkt3?oc=5",
-     "dominio": "kitco.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Live Gold Prices | Gold News And Analysis | Mining News",
-   "fecha": "2026-12-21T16:19:00+00:00",
-   "visto": "2026-12-21T12:45:21.011123-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFA4eF9DNUQyRlh0YUZSTHBYTXptRzRsaEVDSllpUzZJcTg1eDZjWV9kMGM2TVZfYzZZd21zTm1n?oc=5",
-     "dominio": "kitco.com"
-    }
-   ]
-  },
-  {
    "titulo": "Cobre sube por suspensión de operaciones de mina Los Bronces en Chile y debilidad del dólar",
    "fecha": "2026-12-21T17:58:44+00:00",
    "visto": "2026-12-21T13:15:17.708168-05:00",
@@ -4254,6 +4152,11 @@
      "fuente": "Rumbo Minero",
      "url": "https://www.rumbominero.com/peru/noticias/hidrocarburos/candamo-minem-destaca-potencial-gasifero-para-la-seguridad-energetica/",
      "dominio": "rumbominero.com"
+    },
+    {
+     "fuente": "El Comercio",
+     "url": "https://elcomercio.pe/economia/peru/minem-destaca-el-potencial-gasfitero-de-candamo-para-fortalecer-la-seguridad-energetica-del-pais-l-ultimas-noticia/",
+     "dominio": "elcomercio.pe"
     }
    ]
   },
@@ -5121,6 +5024,11 @@
      "fuente": "El Comercio",
      "url": "https://elcomercio.pe/economia/opinion/cuatro-propuestas-para-avanzar-en-la-formalizacion-minera-por-roque-benavides-opinion-buenaventura-noticia/",
      "dominio": "elcomercio.pe"
+    },
+    {
+     "fuente": "El Comercio Perú",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNDJ0Y1dVc3NnQ21KdXl2dVpVUk5vdE1yaHJHU3pKYUZFY0RhUXNjVl9aUk03aEU3NEVEejhZaXVHNkM3ZDNfMHJQdWNYMnBwVXFXYW5rdE83SWN6XzZIRzdXWVBwZFFOQkh1UERjOVdUUjQzUlpHRmQtVTlvZGUzUHlWQmFYbFhwSGFmajZGeHNxMjR5MVNmVnhJc3NkMFJzSHd6UGNHdll2dWFzRVZTQXNjeGttdFowb29iUlhIRDdyRG8xTUtzNkEySnJTSXpERXJBcEhlVlY1ZDdvSzdV0gHzAUFVX3lxTE1EM1dHTkhYV01HbUY5d0xRUkxpTTU5S0t1S3dqaWpKVE8wdHBnM0pMdVJzZjVyZ1FEbDlKbGVZM3NYYm1iTGhxb3pXY3pKeHdYdzhFaHR6N1dQZnlNaWVid0hYSkt4MjdaUmZJUjFWckh6TzF0T1AtNVhfUWhja3l6bnpHZThiemxwdzZ4NlRyd0tabWd4bGpTUW5HMWN4QjRDZm9VeThMbEsyMHkxOFJHbkRYS0dMOW8wdGZNaWRQYU9US21MX2xjcXdXZlhVRF9tenp2Q1RGUlk4dHpvMmwtUzJXVjRjXzlOYVdVeWVka1lBbw?oc=5",
+     "dominio": "elcomercio.pe"
     }
    ]
   },
@@ -5565,39 +5473,56 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Rescatan con vida a 25 mineros atrapados por una inundación en Bolivia; uno murió durante la emergencia",
+   "fecha": "2026-12-24T17:32:47+00:00",
+   "visto": "2026-12-24T13:15:17.324210-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaGRNYTJyc0MwUGduNUZtTW5yNjRkeE0xNFAwWVg5OFFBVy1sTVJRYkpXT24xbXI1N3l5LXBmLWV0bEpsa0hueHlscEN5YzRMWUdjZ09rMTN0TTVhTkpJMkwwYU5ZZmdscnFBS2lWQk55QWVtRVdWY2g5QTRReUdZTkxkSnFibVZ5REtOeWQ2RWVXQnVrQ25OOFVLTzlseF9TQy1ZbWxsa0VyUDFxV0NuSEZPNWNXclp2RnE5Rm9lRlFIY2ZZSnlfSEk1LXlILU9lOHJmZW1Dck1vQXc3VFlPb3lRT2nSAeoBQVVfeXFMTVE0c2VTeHlpMjhmd3hORE9KYjNNcDkzSDZfQ2E1X2pFZU80bmJZcGYxWENuZTdmS2pPdkhlRkVCdEJ1Q2xVYmktb0hwR0xUbXhEMmZPazFXTkhuNnRnN1ZhZ2dPQkJLalkwYm8tVDRKQnlXRHE4UjdWR1k1UGFtSHVRTFpZWWdlNHNIVXFvaG51cUlVZC1rVW5jSWItbnA3X2QyamgteFhBY2dnOU9LN09sOTV4Wnk3cmtqU2JnSlJGdEd3QTBtUVVVaUJUT0VScU9tYmt2U0Q3M2RPOXJqTHdsVnBjWjRIUVF3?oc=5",
+     "dominio": "larepublica.pe"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-24T11:15:36.040558-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T12:45:18.649705-05:00"
+   "ultimo_ok": "2026-12-24T13:15:17.324210-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T12:45:18.649705-05:00",
+   "ultimo_ok": "2026-12-24T13:15:17.324210-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T12:45:18.649705-05:00",
+   "ultimo_ok": "2026-12-24T13:15:17.324210-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T12:45:18.649705-05:00"
+   "ultimo_ok": "2026-12-24T13:15:17.324210-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T12:45:18.649705-05:00"
+   "ultimo_ok": "2026-12-24T13:15:17.324210-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T12:45:18.649705-05:00"
+   "ultimo_ok": "2026-12-24T13:15:17.324210-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5621,27 +5546,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T12:15:21.149434-05:00",
+   "ultimo_ok": "2026-12-24T13:15:17.324210-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T12:15:21.149434-05:00",
+   "ultimo_ok": "2026-12-24T13:15:17.324210-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T12:15:21.149434-05:00",
+   "ultimo_ok": "2026-12-24T13:15:17.324210-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-24T11:15:36.040558-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-24T13:15:17.324210-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-24T11:15:36.040558-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-24T13:15:17.324210-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
