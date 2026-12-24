@@ -1,267 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Innovación minera: proyecto biotecnológico para el cierre de minas culmina en tiempo récord",
-   "fecha": "2026-12-21T16:12:06+00:00",
-   "visto": "2026-12-21T11:15:21.780614-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/proyecto-biotecnologico-cierre-de-minas/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Producción nacional de plata creció 10.3% en octubre del 2026, con Antamina como líder",
-   "fecha": "2026-12-21T15:55:12+00:00",
-   "visto": "2026-12-21T11:15:21.780614-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/produccion-nacional-de-plata-octubre-del-2026/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Equans presenta su línea de minería en Perú y apunta a fortalecer su presencia en el sector",
-   "fecha": "2026-12-21T15:48:58+00:00",
-   "visto": "2026-12-21T11:15:21.780614-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/actualidad-empresarial/equans-mineria-en-peru/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Nuevo juicio por el caso SQM tiene fecha: parte el 12 de febrero de 2027",
-   "fecha": "2026-12-21T13:40:36+00:00",
-   "visto": "2026-12-21T11:15:21.780614-05:00",
-   "empresas": [
-    "SQM"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "La Tercera",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQXlydTdqMTZKNXVTWTZvSFBWNUlqSno0b3ZJMjAyRFpyMWVZTDE1UlNRQmxHOU5FZHdLRElpamxGYnBTOHVRQlhKR2lqZk92VDhMOGxnR2NsalNkdnJwUG03UlctY1gtUm1US0d4UUE2Y3dkZUduYnhXMGVxZVpIM2tDMDI1NFpzNFlJcEg0TmdoQlZYUkNkd2tNTGFxbVFOYnBEWk1Obl9HNF95WWtpenFxQlVKQdIB1wFBVV95cUxNcDNMNDB2WDFFUHFzSjRDaHZneUhKWGxMMnpCaVNleWdjaHk0MkRNYUlXc2tYUXljY1ZpYkcyLUVhSzQtMnc3VXZtOEVsTmF5MUFkRk5US3czNG81RWNKS0dGUmFQdlhtNGZNaU1nZklFQzFJNmxKMWdlRWlKaGZ5ZnVDUHJ2dGpiWjc2V3pvQ284SUZsNk5KVm13cHhTTkV2bFMzNVZKTGV5SDlObkY1elFNVnBwU1hUM0NIaVh5T05fWTN4X1oxWDdzVGZMWGlzQ2dqcUI1SQ?oc=5",
-     "dominio": "latercera.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Longueira anuncia recurso de amparo tras anulación de absolución en caso SQM y acusa persecución penal",
-   "fecha": "2026-12-20T13:35:36+00:00",
-   "visto": "2026-12-21T11:15:21.780614-05:00",
-   "empresas": [
-    "SQM"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "La Tercera",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQREF2bXUxRDVBbTJXcTJTNzhQVlpzWF9DQWxYSG9vX0wzNmU0ZS1lVi1kSmNuWmFHMnJaYXl6Vzk1Z1NMUUE5WDVZRkxIMnBFalVYSmdBR2JGdWt4cEVOTkw3blpyXzZUazhjM2NUcnJOUXVJckYtQlBlcGVYNUZqSFE2SmN6Q2FyaFRPMGpBSV91UkloUFNUVXprWG1aVFlxbm4xbDk5MU9ndERSdUN3NFctWXBqbGlWRFdxbWRfZUt3c2pDUUNfYmFRbWZUaXpCdTdtdFlqbExPWEpZZ3B30gGAAkFVX3lxTE1ya1FxS1V2Ujl0OFZYS1FDbHZzTGVNYk16SlRwRjRLNTRTelMzUTJUMWx2T2E5MFJHSWNyUzdaUktrSnZYM28zYzN6MzI2XzFXZmpSMjBicWRJY0h1czhjcW5DSzFSMk0zNzYtOVhRV20zS3hUTUNfX3ZtZXlpUE03Z3FRMHp2MDQ0RGZRMU9keTlSZlFjSzJ6NF84ZTZwNFhHMHVDdHJGaHpDUGd3S2tiUDFUQW5fMW0ycXY3M0RyMUtkUkwzYV80UER2YXJmZDZTMmtnMVdPWE14Z1dEX2NQQnBxRW82RU44c1l3LXJrVHk0YzBoRXlkVEkzOEpiYTM?oc=5",
-     "dominio": "latercera.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Minería peruana: proyecto de biotecnología para cierre de minas culmina en tiempo récord",
-   "fecha": "2026-12-21T16:02:22+00:00",
-   "visto": "2026-12-21T11:15:21.780614-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Agencia Andina",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcmkwcXREcHk1VjZISDM4TWcwNGVNR1F0LUhlZkFfcXptaERvMmdRbmpHNGIwVE10TXRqRkp1dnl2eUVzMFcxczN6SENWa09leDhxcG8wTUktWGF4dm51ak5uamV5dzZVdWVrRGI1aU9GSVRpcENRakY3UmFVV1NQUy1JZzRhWk5ud216VHNyMmRTeUhlNVFSSVBCSmFXMXV2dkZEUVVOSHJXZVY1dnREbmNJdkFvSWlqUFQ1a3R0SUx2MUU?oc=5",
-     "dominio": "andina.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Tajos abiertos: mineras en Perú podrán ejecutar cambios en sus concesiones si el Estado no responde en 15 días",
-   "fecha": "2026-12-21T13:00:00+00:00",
-   "visto": "2026-12-21T11:15:21.780614-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTEsxNVU0Y3RubjZJdWJHRHZjaEFNS3ZLTnBTRnU5Vy1TTzlUaHVHa2xxdEdiZUw1czFPVnRHU3Q5WklxQWhRQ2txZlJRcXplTHdvVHR5MF93a195WWRsVEZ6MU4zbEpXb2w1aWw1WFRiWElEMHVZMUc0bUFRRzE5a01aZ3dTSE0tTHVlTG9pQVJwTnViWkJTR0lfbTZCRlhSQWUwY1JmOXNPckZKRHczWl85NmVkeEt5SnpSMndnYUt3X0JJRldLRUxuV2hyMmdaMl9JdVNTcEY3eXhuNkJUTmpjdlfSAf8BQVVfeXFMTkI5eElreEdMbGRjd0gwSmJXam5xbUJ3WTU0UnhEbmlLSDZfTXRhMzZEV3ZjM0t6VjBjU29tWGlHNnFZVi0tTFBMdEY0bkNPRC1ybUVSYmVoZ3F6ZHpOcFozNURpTDRuSzFEZ01ySXZmUV8xcTE2XzNmQ2hpNUZ4Q1U0elY2Tk1QSWpEblo1WF92SlZFZGliZFBCRFRRbnZ6LTRQcDVkTGhHVms5Zng1X2NQbm5jMU5PWFB1RnZGVDFCUEc5YXFhUWJZVWZoUHh5cG1ucTVGWkdTd25FOVNOM0Y0elBpM0I5ODVkaHBVbF9iUlZXX0xoMTU0WWkwcXdj?oc=5",
-     "dominio": "infobae.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Minería ilegal: Destruyen cuatro dragas en el río Nanay",
-   "fecha": "2026-12-21T13:27:00+00:00",
-   "visto": "2026-12-21T11:15:21.780614-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ2JkRU81QmZkcVdORkE3TEIydWdCYUR6RGpFOE5BcGN5VHVtMFVFVzdPYS1XdUJ5WnNkRndKZ0dkU3I0RzVkX3JWVzN4eC1raERCMFhqUXViazFxS0g1aFV1UFhFcDY4Z1lJTFFLN0hLR3JxZm9wd1pyRHpjZkU4d1kzWmVHTUtjeU9HRjVTT3kwZy1KeER3Z1VBNjB5eEpC?oc=5",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Precio del oro cae ante la expectativa de nuevas alzas de tasas de la Fed",
-   "fecha": "2026-12-21T13:07:34+00:00",
-   "visto": "2026-12-21T11:15:21.780614-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQODVrVkFIVzlfQTFiS2JZLTc0NDFRbVIwall2Vm5PdTIxNHN0em90ZFViZXMxckwyV3RlQmZhNzgxeXNsVThMTFdwWkxubjVmelFURWs5NDhaNExJbDJWM04yQjBfTThmMVVDSE45ZE04VW00MXVxZTFPc2llMWs1MTdjLUVzNzZ6dG1CMWFGU25sSUVGOTFhSWFPN2hhX3VfZ195b1hDSTVoWDJ0cmhuR01ISExiaHM2aFgyRUNrbmhzUQ?oc=5",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Anglo American presenta a autoridades plan de trabajo para resolver la contingencia en Los Bronces",
-   "fecha": "2026-12-21T12:50:00+00:00",
-   "visto": "2026-12-21T11:15:21.780614-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVUxoX1VVbm55b01MYUFaY2Q5YmJYSVVXblM5WE9RdW5rMG02S1QwbVRxcmFsNGVfOTgyeDM4eXU4bUhoYnpjTWotcm1jZGpLdXJaMTE5WmZlMUtidFB1dVFrOHFjRm9PZnZPOTMtaDg3X2lGUEk4bDJnc0xyRUFPdld6bVktVm8yOXliOG1PTjlqanJBaEx6MVEyemdwRUJZcG14V3A5alRZQzNpZTdwYUYyZ3pHalZhV0pjclR2SExuUHZGX1phVmpyRVFXNDVQTXZ5cEVPa2hKenM?oc=5",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Rio2 alcanza producción comercial en la mina de oro Fenix en Chile",
-   "fecha": "2026-12-21T13:13:00+00:00",
-   "visto": "2026-12-21T11:15:21.780614-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Investing.com España",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYXlXcEw0WlU0b0xlekFHekN3ekd0a3ZhWUpDSGdZX3BiUHNwYzNxUlU3UkFpOHB2X3VGWjREejIxLXhDbFRkWEt5Y056b3lQYmJJZjUySFhmNEZTTThpVVhTYnc3c3AybWJvSFBfRnMtaDJGV0gtUnlTQUtqNWxUeUQyZG1NUHAyendhSEd3azZlZ2NaVW9ZT3ltUEtfMS03SWRtYUhxTXotd0J1eU9wcmoydUVjMDJydzV3eDZoTQ?oc=5",
-     "dominio": "es.investing.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Proceso del caso SQM",
-   "fecha": "2026-12-20T14:12:07+00:00",
-   "visto": "2026-12-21T11:15:21.780614-05:00",
-   "empresas": [
-    "SQM"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Diario El Mercurio |",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWGxVOExOQTdyTWRYRS1YLV9KUWtKSTlfVy1TYzFENWFUZXowY0VqeFBqcGpBc21ETVlFaEthY2NzMEtLVmdHRExWTUJOSWVIRG0xYmg4dnhYdExhN045VEc2UHNtQ2NlZHJYb214Z0Rpb1NhM204SUhIblBHNmlOWE5R?oc=5",
-     "dominio": "elmercurio.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Gestora argentina Integra pone la mira en minera con proyecto de tierras raras en Brasil",
-   "fecha": "2026-12-21T11:13:38+00:00",
-   "visto": "2026-12-21T11:15:21.780614-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRzhfZm1zcXl2dmdKeUI1Uk02Uk9mRWgxMm50NlpHSFQ2T1dtWmZIczFNandCQzJKTTVmUGZTZ1hQd2pwT2VGRGlQQVFxWHdsVFdJbU1IV04zVTNya01BeS1mNzdXVmx3bExmcGR2Q2ZMcm1yUnozdkI5QjhmeUhwS0dSLW5XOGhXU0U0SElxb3NFUkVCa1JFbTFYM0ZYNkVocXJUZXUyS1JFZ0h2T1lUQWZnNFRBeXpZYUNGclFRV1R1QmdscXc?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Cómo El Niño ya afecta a las mineras latinoamericanas y puede elevar las exigencias de ingeniería",
-   "fecha": "2026-12-21T11:40:43+00:00",
-   "visto": "2026-12-21T11:15:21.780614-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQclpEaU5jUHdrV0xzbUlocjhxeW1KUktpWHpDendkZVRSbjJzTTczWEZaZU9GcnVuM3VhVlBXWmtsMTg0Z2xFM1dzdlpXMG9CT2ttTXhwTUlodjQwWGUxbXk5dGxhWDRxdHd1Wm9nTG8yOFFTOUg4QWtBcXFla0VfdWhxRGNidE4tRDBDYTZMWXF1Vlczenl3RzZxRmoyV3dqLTNVVGd6NDVZdWJDcndyLVp0a2JsVm5KbHo5bHVneTlFR1oxdEktVkowLWdBYnBqWGk2dA?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Perú al 2027: Un año de definiciones para la minería peruana",
-   "fecha": "2026-12-20T07:43:14+00:00",
-   "visto": "2026-12-21T11:15:21.780614-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Semana Económica",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcGo3QU5Vak1YYWFqcDdLLWlyRVFLX1E0M2JvVkE2cXl1NnRfeV8zUkxEdnRSZ25pSUs1dXhfZXBGTXR3WXVlLTRQbmdOa1JpTWV1dXMtcnVGNmdrdlEwaV9tVzRmZ2xobTl5ZTJrbVE0akIyenVaMVRVNDlXd2FFWHlUTzR0STI0MnRFOGFkU203WXJhWlhJdXI5NkJBd3A2QkY0SWVvajd0ZUpPcnAzaFZPYw?oc=5",
-     "dominio": "semanaeconomica.com"
-    }
-   ]
-  },
-  {
    "titulo": "Hemlo Mining mejora sus condiciones de financiamiento y extiende crédito hasta 2030",
    "fecha": "2026-12-21T16:23:04+00:00",
    "visto": "2026-12-21T11:45:19.794060-05:00",
@@ -5900,39 +5639,107 @@
      "dominio": "bnamericas.com"
     }
    ]
+  },
+  {
+   "titulo": "Simsa asegura venta de zinc a Korea Zinc por diez años tras reactivar la mina San Vicente",
+   "fecha": "2026-12-24T11:30:00+00:00",
+   "visto": "2026-12-24T11:15:36.040558-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/economia/empresas/simsa-firma-contrato-por-diez-anos-con-korea-zinc-tras-reactivar-la-mina-san-vicente-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Gobierno se querella por Ley de Seguridad del Estado contra Anglo American por contaminación de agua y aconseja no consumir y vender lechugas regadas por el río Mapocho",
+   "fecha": "2026-12-24T16:12:52+00:00",
+   "visto": "2026-12-24T11:15:36.040558-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/economia-y-politica/pais/gobierno-se-querella-por-ley-de-seguridad-del-estado-contra-anglo-american",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "The record, the plunge and the heists: Most popular stories of gold’s worst year since 2013",
+   "fecha": "2026-12-24T16:01:24+00:00",
+   "visto": "2026-12-24T11:15:36.040558-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://www.mining.com/gold-price-most-popular-stories-2026/",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Sector minero peruano destina US$ 778 millones a equipamiento durante los primeros diez meses de 2026",
+   "fecha": "2026-12-24T14:50:48+00:00",
+   "visto": "2026-12-24T11:15:36.040558-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Instituto de Ingenieros de Minas del Perú - IIMP",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOWxTWDROWm11WXJxQWNubzNaQXRod2J2ZFhXdXJFazhQSDdtb1UtSnMtUXBpWEhpdjRXRDZvVmx5NXBCRGVfbzhaVWdjR2JUa3BFX2VxeGVhVmRZS1lZcXNRUFJHY29oSTlaMmJrV1dTMjhHa1dsUzJrVlQwblZSSmVsVDl2OG5XUGJIODFaYmNpdWc3bUQ2cmQtUVVRUWJJOU81YVg2TFhNZC16bzFXc21kT3ZpV3BBbHNEbFR0eWdZNjJqWVFycy1PX1U4WlRYM1E0?oc=5",
+     "dominio": "iimp.org.pe"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-24T09:45:39.974011-05:00"
+   "ultimo_ok": "2026-12-24T11:15:36.040558-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T10:45:22.454891-05:00"
+   "ultimo_ok": "2026-12-24T11:15:36.040558-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T10:45:22.454891-05:00",
+   "ultimo_ok": "2026-12-24T11:15:36.040558-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-24T10:45:22.454891-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T10:45:22.454891-05:00"
+   "ultimo_ok": "2026-12-24T11:15:36.040558-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T10:45:22.454891-05:00"
+   "ultimo_ok": "2026-12-24T11:15:36.040558-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T10:45:22.454891-05:00"
+   "ultimo_ok": "2026-12-24T11:15:36.040558-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5956,27 +5763,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T10:15:17.575475-05:00",
+   "ultimo_ok": "2026-12-24T11:15:36.040558-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T10:15:17.575475-05:00",
+   "ultimo_ok": "2026-12-24T11:15:36.040558-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T10:15:17.575475-05:00",
+   "ultimo_ok": "2026-12-24T11:15:36.040558-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T10:15:17.575475-05:00",
+   "ultimo_ok": "2026-12-24T11:15:36.040558-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T10:15:17.575475-05:00",
+   "ultimo_ok": "2026-12-24T11:15:36.040558-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
