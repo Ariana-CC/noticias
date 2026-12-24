@@ -5707,59 +5707,93 @@
      "dominio": "iimp.org.pe"
     }
    ]
+  },
+  {
+   "titulo": "Barrick Mining Corp. (B) Financials - The Wall Street Journal",
+   "fecha": "2026-12-24T09:46:00+00:00",
+   "visto": "2026-12-24T11:45:19.593476-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XRHB1bjM5eVpraExiMG10YmxxbFpna1dLOUlXYkR0WnVndDJ5WXJVbVczTVlkZmJ1SjByWWxEblY4Yks5LUkxZE1IM2R4UlRicFhqcWZEdXdYSjV5NGo5ME52Rmo1SHdXVFphREVFSDlkQ2c?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Goldgroup Mining Inc. (GORO) Financials - The Wall Street Journal",
+   "fecha": "2026-12-24T06:58:00+00:00",
+   "visto": "2026-12-24T11:45:19.593476-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUGNwaUtFV3JYaHA2NWs5Q2lRUWZDb3FjYmlONy1jX1lEVFR3cVV4c2l3WEdmTjd2YzhkUS1JWTlyM2NGQUFqZnNYZjZfNUFyRl8ydWhZR1kycDE2Q2xNR21RNUlkb2Ixdi1zT3V3OHA4aGs1VXVOTW1SVS16Y2ZVMDFQcw?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-24T11:15:36.040558-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T11:15:36.040558-05:00"
+   "ultimo_ok": "2026-12-24T11:45:19.593476-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T11:15:36.040558-05:00",
+   "ultimo_ok": "2026-12-24T11:45:19.593476-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-24T10:45:22.454891-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-24T11:45:19.593476-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T11:15:36.040558-05:00"
+   "ultimo_ok": "2026-12-24T11:45:19.593476-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T11:15:36.040558-05:00"
+   "ultimo_ok": "2026-12-24T11:45:19.593476-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T11:15:36.040558-05:00"
+   "ultimo_ok": "2026-12-24T11:45:19.593476-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T10:45:22.454891-05:00",
+   "ultimo_ok": "2026-12-24T11:45:19.593476-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-24T10:45:22.454891-05:00"
+   "ultimo_ok": "2026-12-24T11:45:19.593476-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-24T10:45:22.454891-05:00"
+   "ultimo_ok": "2026-12-24T11:45:19.593476-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Akitco.com%20OR%20site%3Awsj.com%29%20%28co",
-   "ultimo_ok": "2026-12-24T10:45:22.454891-05:00"
+   "ultimo_ok": "2026-12-24T11:45:19.593476-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
