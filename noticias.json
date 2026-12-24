@@ -1,91 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Condestable: Rio2 revelará en enero opciones para ampliar su mina de cobre en Cañete",
-   "fecha": "2026-12-21T20:55:38+00:00",
-   "visto": "2026-12-21T16:15:19.979712-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Gestión",
-     "url": "https://gestion.pe/economia/empresas/condestable-minera-canadiense-eleva-apuesta-por-el-cobre-en-canete-con-plan-de-expansion-noticia/",
-     "dominio": "gestion.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Minem: Exportación de oro sumó US$ 24,216 millones al tercer trimestre del 2026",
-   "fecha": "2026-12-21T21:14:47+00:00",
-   "visto": "2026-12-21T16:15:19.979712-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/minem-exportacion-de-oro-al-tercer-trimestre-del-2026/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Anglo American reporta que detuvo una nueva descarga en Los Bronces",
-   "fecha": "2026-12-21T21:04:29+00:00",
-   "visto": "2026-12-21T16:15:19.979712-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/internacionales/anglo-american-detuvo-una-nueva-descarga-en-los-bronces/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Rio2 inicia producción comercial en mina de oro Fenix y alista expansiones por US$624 millones en Chile y Perú",
-   "fecha": "2026-12-21T21:06:47+00:00",
-   "visto": "2026-12-21T16:15:19.979712-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRWR6QW5kM1B3VWFCNk9ObVhiY3ZGZzAwVWFMcWJIV0ZJeVFnemtFdFpvbnRXMjZYZHltRnZSQUotcXczcVYzUFJDYzlMRkF4bm45elhVeW5aYXpyUTNPT3hsejNYQlJpUHBDdzJhckVqQ19kZl90MEVSTkZNb3Z4bXJZNkJuSDJkMWxDZW1PZUxzLThsRllwbk1OVFBmcmVLUkc0Y0tZWGVCd0V3aXpuRmJESXVRekk4Mm5GLURuNDZZaERCWGwtRVBjemRtaDJLMmZSbXpvdTJfYjRIbXJNMUNwYlQ?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Chinalco fortalece su red de comunicación para mantener sus operaciones",
-   "fecha": "2026-12-21T20:30:05+00:00",
-   "visto": "2026-12-21T16:15:19.979712-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUjFvVTFqenRIeGZmZ18zWWFpeDFOVVBFUGdCZnh6UUlaV0p4bnZvcEFxOXRpY2t4a2FkWGlheTVMdEZDNXgzN2puSTVIZ2RXQ3lrd2ZvWnBiZnZYVzcwR3Exam1WTS11N0R1QmVzelJabnRGRG9sdVhzeGEwVWZCS3VYc2MxdE10LWRqS3pfdTNVUWltNElCRURzNGtudV9RZkIyckk0WkNZdGJVeHRoVDk4RC1sWkVhVHl5dEZIVjhmaGtWdHVDN2VFLWgtaEE3T21GaGF0NndCQUlxaGw3RExVSUJpS2tveGc?oc=5",
-     "dominio": "especial.larepublica.pe"
-    }
-   ]
-  },
-  {
    "titulo": "Ero Copper faces extended Brazil mine shutdown",
    "fecha": "2026-12-21T21:26:00+00:00",
    "visto": "2026-12-21T16:45:22.242946-05:00",
@@ -4192,6 +4107,11 @@
      "fuente": "Revista Digital Minera REDIMIN",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMHY3aTd5VFF4S1IxV0VQS2FxNzY3cnNtbFBwemJKRXZaQmd4SkNYa2JHSlVEWVFzVU5ybmYtX2dXZUwwTF9rYWRabjlOVjZiMHJTbU8xbU5HakhHWmpHT1cwSUFPR2JkTFRrdFU5LTl5eFZXYndMWFZuUXNIc2xfWWFFMmxFR3dFSHRiYXZLTWt5T0ZIWVl1Q09xZkNhUFBuQVUyYXp1WGM3dTQ4aVpodFlpY1BMeUdjZTFXdWNic3dJWklfWlFfcWctdEtIZVplWWpaTDVDdUpCaXlPNzM2bkVPSGs?oc=5",
      "dominio": "redimin.cl"
+    },
+    {
+     "fuente": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUkZGVG1WLXQtdkQtNHFCMWQ1ZVNHVlhCSVR3YmlxMWwxYndVQ1F4NFR2MTZjNTlmYjc3UG80MEFONjFyc0dlYnZfQWZwMWFkd2Zremc4RXR4VnJyM3c2aG54Sk5INmFyMVp1R1RCcWw3OEswVG9hRzFXMTlwZkhaTDcwLUZYQVVtQ044V1dWMU55ajJHT3ZDdFZfTVdLbjh2eXhpejVWb0hVV0Jramlrc3ZjbU1BSHhacmhpdWYxQkhrNGp2MU5pYmpKbHJSR2hldDFLSEw0dlM4dHE1aHVWU29obEdRMGlWaW1zdklRX1g?oc=5",
+     "dominio": "latercera.com"
     }
    ]
   },
@@ -5136,39 +5056,90 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Producción minera peruana registró recuperación mensual de oro y plata en octubre",
+   "fecha": "2026-12-24T20:39:09+00:00",
+   "visto": "2026-12-24T16:15:22.120029-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Agencia Andina",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON1RKT1lQQnc3a3Y0WWk2eDFkM1d5cnFHcERPWnM0V0FzZll5UXl2QkI0Ym5lS1ozczl4TkQxMWw2RDdKVDlYNUQ3N2pUdEdFRm9OVF9FNXUxY3dDczg1Tzh0LW9CXzJMMlFzeVJ1V0xfd3FublhBaDNnbEh1VTdyRU5GSjJUTldnbGZQTXB2ZTh1ZTVyaFBpNF92d1c2SzBEN2JlVWJtWEczd3V1bTE1dHBYdlN3Q05HZGc0NWlJRQ?oc=5",
+     "dominio": "andina.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Cerro de Pasco Resources identifica nuevas zonas de cobre y oro en relaves de Quiulacocha",
+   "fecha": "2026-12-24T14:55:48+00:00",
+   "visto": "2026-12-24T16:15:22.120029-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Instituto de Ingenieros de Minas del Perú - IIMP",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR2JOS0pkeXprT1ZZNkxKZUl5X2kxbnNZNG1BWHIyYTNmZHhQa1dZcEZQaW5TR1ZQX29VOW9SbUVJQUwtMGFZc0JDdjlFcGxuY1diQlRuSUE4aExudU94dGh1cXFqcktIcjd2VWNoTEtjSXBmRDVNMjkwcXMwYU5RMzl6NF9GbGJENUtVWm5Sa19falNjb0dUR0VCeVV0N2FmdGZ0clhBT1M1NzJ0MTJUZ0V2RVFlYkdiQ294emJldjZ5V1lR?oc=5",
+     "dominio": "iimp.org.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Nuevo RIGI para minería de cobre: solicitaron el ingreso al régimen del proyecto Taca Taca con una inversión de USD 5.600 millones",
+   "fecha": "2026-12-23T21:49:00+00:00",
+   "visto": "2026-12-24T16:15:22.120029-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPTWM3OWdqczJPb3dIMmQ2VEZaSk1DOHB2aWtxaUl4bEhDdGNZZEE0TF9mcXJVc1k3dFkzaTN0NDdJT08xdDlTbjZ6dzk3a3B4TjJRSURKaEY2TUNiR0dXR2RzbXRpWVdhMWlXMjlEc053Zy05X0xSWUJka1FnUnIwajJKMkVsYjRtZUc3RnRvd1VuQ1JvVHl5LU9fbnlWbXRzSEVlNlBjbG5zaGxWU1ZiSlJzRUkzMEJqT0dPVUlsNlp6WUtsdjc1YWg3RkZJcDE5Y0Rpc1hQSkY0bFA5WXMxc2ZaVTBtX2lwQ3ZPZDQ2N3N1TjBqaXpYZUk5X09KUUxVaTFV0gGeAkFVX3lxTE53NHlXdE8yZjRIYlZFQlJfNUxnRmdaQjdZZzF1MEFjOE9qSnlSWGNLTUE0dnhOcWIzQlFlVmM4a2VZQVlZWDVXQktTZ3VRV2FDQnQ2Z0pvMFBEVlZrVVVWNzY4Nzd4UXdaM0NETEw5a2xnNV9PWVl1YkliRE4zbVQ4WlpudmVxZWNIbXlQZUFPUHZ0YWZiZy1wb3NidWdQekxxdVpncnJadFFlRkRXVVBGcnBkS0UtcWVETXo2TTZtVUJvNE1ub3dlVENUTk1WUU1YaGhRRjdVb3hnY0J3elMyZlcyUG5VX0JOakVXUnhWbTBueXlZQXMxcjljMlFNaFlYSU94bjdDajRQaWxPU1Q5bDIyX2ZyTkhCSUs3R1E?oc=5",
+     "dominio": "infobae.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-24T15:45:33.140395-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T15:45:33.140395-05:00"
+   "ultimo_ok": "2026-12-24T16:15:22.120029-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T15:45:33.140395-05:00",
+   "ultimo_ok": "2026-12-24T16:15:22.120029-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T15:45:33.140395-05:00",
+   "ultimo_ok": "2026-12-24T16:15:22.120029-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T15:45:33.140395-05:00"
+   "ultimo_ok": "2026-12-24T16:15:22.120029-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T15:45:33.140395-05:00"
+   "ultimo_ok": "2026-12-24T16:15:22.120029-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T15:45:33.140395-05:00"
+   "ultimo_ok": "2026-12-24T16:15:22.120029-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5192,27 +5163,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T15:15:21.928342-05:00",
+   "ultimo_ok": "2026-12-24T16:15:22.120029-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T15:15:21.928342-05:00",
+   "ultimo_ok": "2026-12-24T16:15:22.120029-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T15:15:21.928342-05:00",
+   "ultimo_ok": "2026-12-24T16:15:22.120029-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T15:15:21.928342-05:00",
+   "ultimo_ok": "2026-12-24T16:15:22.120029-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T15:15:21.928342-05:00",
+   "ultimo_ok": "2026-12-24T16:15:22.120029-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
