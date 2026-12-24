@@ -6572,59 +6572,93 @@
      "dominio": "andina.pe"
     }
    ]
+  },
+  {
+   "titulo": "Gold price falls as US rate-hike bets persist despite soft inflation data",
+   "fecha": "2026-12-24T05:04:47+00:00",
+   "visto": "2026-12-24T03:45:22.175390-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSWVtLV9McUhvTGxSc2xiSWoteTJoOU1UZEE5Qmttb2hNTlh0SEFLdVV1Q3pEWHl5ZjZmN01Va1Q0UUpTNkI4SGhDSkZvNkkyYUI4V19qZ25jbC1Qd2xqcFpqVE5aY3l3Sksxa0hlZGkyYWF2UmZaSmROa0VzZVo0ZFFoTFJpNkVTUUFlRXctbHFkWVUwTHgzY29yUlZKeTQ0V2lj?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Ares Strategic Mining Inc. (ARSMF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-23T18:55:00+00:00",
+   "visto": "2026-12-24T03:45:22.175390-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQODV5c2dDeGRvUWZ4d0o2a1Z3UEp2Q0VqamhaNVQxSnd1endLS1JBLVpZaElIT2ZncFc1ZmVsamVydE1lb3hKR2pHZWhJcGZjR1l6ZDRkeWdpTFl0bExzbmhWSk9NYUxpLWJmREtzamQ5M29jd1RiRS1NbTE1YUY3dkh0d2s?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-24T01:45:36.699722-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T03:15:21.106180-05:00"
+   "ultimo_ok": "2026-12-24T03:45:22.175390-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T03:15:21.106180-05:00",
+   "ultimo_ok": "2026-12-24T03:45:22.175390-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T03:15:21.106180-05:00",
+   "ultimo_ok": "2026-12-24T03:45:22.175390-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T03:15:21.106180-05:00"
+   "ultimo_ok": "2026-12-24T03:45:22.175390-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T03:15:21.106180-05:00"
+   "ultimo_ok": "2026-12-24T03:45:22.175390-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T03:15:21.106180-05:00"
+   "ultimo_ok": "2026-12-24T03:45:22.175390-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T02:45:22.703956-05:00",
+   "ultimo_ok": "2026-12-24T03:45:22.175390-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-24T02:45:22.703956-05:00"
+   "ultimo_ok": "2026-12-24T03:45:22.175390-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-24T02:45:22.703956-05:00"
+   "ultimo_ok": "2026-12-24T03:45:22.175390-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Akitco.com%20OR%20site%3Awsj.com%29%20%28co",
-   "ultimo_ok": "2026-12-24T02:45:22.703956-05:00"
+   "ultimo_ok": "2026-12-24T03:45:22.175390-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
