@@ -1,59 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Fiscalía citará a declarar a CEO mundial de Anglo American por crisis en Los Bronces",
-   "fecha": "2026-12-22T19:59:48+00:00",
-   "visto": "2026-12-22T15:00:25.055258-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/empresas/medio-ambiente/fiscalia-citara-a-declarar-a-ceo-mundial-de-anglo-american-por-crisis-en",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Caso SQM: Contesse recurre de amparo ante la Corte de San Miguel y acusa daño personal tras anulación del juicio que lo absolvió",
-   "fecha": "2026-12-22T19:27:38+00:00",
-   "visto": "2026-12-22T15:00:25.055258-05:00",
-   "empresas": [
-    "SQM"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "La Tercera",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxON3JTQ2M2QV9nWTNOU09Scy01bm00U2NrX1ZGMlQ3RUxZNm9wSDM3SzV2LVpLaHoyZ0NfX05WN3dJQ1ZqeWwxcUE4WDhtUzRHT25BQnJTcnVHUGI0ZGkzU1c2eEsxN2drRmtwbERYTXBZeWE0UEpjb2U3eGFhUTJXTzdPRXh6UG94Q1YwampyZmJzcERYWDJkNk16SlpNYXF0dDFPQ290NDUtWHpQSGZzRHJJcHlTZzQxS3pUdV9hemh1OGc4M1dzNUhiZ25PYS1jclo3Nk0wTVRUQ0VQeUxUM1VlR1JyMlRFX1F4SnZGVmV2VmZ3TnJ6SVhTLWlvOXAt0gGiAkFVX3lxTE93MWdiN2JTcTJiVkY5emxOeThORk1POUFFY256RXdvZlJPSEktdVg4dW0tYW02a1VOY1pib1k3Q1ZsSUMwa00xNk5ZRWpRY1huNGN1NENUTEtFRWNBSE9Xb2tldWVWb1hQaFNqampWaWVKUTk0cmw0LWZTbmhOYXp5LW9wQTlVNTV1UTdMbVE2VV9WQjBHSkIxaXctaGlGUFZaeXVld1BQNG5XbXFocFctTlNILVQ5eFpFdlZWMC1CVm83ZnRvcUE2ampTbGQ2ZXZNb3ZPSDAzdXpucFJFNC1uM0NIYU9PVnZEWW9ubDYxdFNZN3JFVTQxVndzV1lhZTBURFBjdWhRckZGSzdoalNsbGpGelpweEtqWl8zQ1Q4dmln?oc=5",
-     "dominio": "latercera.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Chile exige soluciones al CEO de Anglo American por Los Bronces: \"No disculpas\"",
-   "fecha": "2026-12-22T19:32:39+00:00",
-   "visto": "2026-12-22T15:00:25.055258-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTkxsdU5Yd3hoZThyT2lKd19jOFhpcGptWERqdkZxZ0lPdXpDNzB3bERkeExGM29EUEdxTFJ4M0hUM0NJNUxUXzd0bXJoeFZTZU5hdjQzY2VYQ2g3ZGtHZFN1cFdZM0J4TjRtUktEU3Rvc2lPU09GdkRaSGJxLWlPdkI3VHh3N1h2T2tQX29wU1hYUDVjYS1samVIZ0htWGMteE1mUWJ5NWpZYThUNUl2MU5YcGdNYzRz?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
    "titulo": "Antamina: Valle de Culebras estrena bodega vitivinícola en Huarmey",
    "fecha": "2026-12-22T20:11:01+00:00",
    "visto": "2026-12-22T15:15:20.755784-05:00",
@@ -3813,7 +3760,7 @@
    "fecha": "2026-12-24T14:38:00+00:00",
    "visto": "2026-12-25T07:45:19.371355-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3830,7 +3777,7 @@
    "fecha": "2026-12-24T16:00:00+00:00",
    "visto": "2026-12-25T09:45:18.344972-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3847,7 +3794,7 @@
    "fecha": "2026-12-25T00:35:47+00:00",
    "visto": "2026-12-25T09:45:18.344972-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": true,
    "evento_alerta": true,
@@ -3864,7 +3811,7 @@
    "fecha": "2026-12-24T16:24:44+00:00",
    "visto": "2026-12-25T09:45:18.344972-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3881,7 +3828,7 @@
    "fecha": "2026-12-25T11:45:14+00:00",
    "visto": "2026-12-25T10:45:20.636057-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3898,7 +3845,7 @@
    "fecha": "2026-12-25T15:46:00+00:00",
    "visto": "2026-12-25T11:45:21.015194-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": true,
    "evento_alerta": true,
@@ -3915,7 +3862,7 @@
    "fecha": "2026-12-25T16:40:25+00:00",
    "visto": "2026-12-25T11:45:21.015194-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3932,7 +3879,7 @@
    "fecha": "2026-12-24T07:40:40+00:00",
    "visto": "2026-12-25T11:45:21.015194-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3949,7 +3896,7 @@
    "fecha": "2026-12-24T17:57:00+00:00",
    "visto": "2026-12-25T11:45:21.015194-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3966,7 +3913,7 @@
    "fecha": "2026-12-25T09:53:10+00:00",
    "visto": "2026-12-25T11:45:21.015194-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3983,7 +3930,7 @@
    "fecha": "2026-12-25T10:35:57+00:00",
    "visto": "2026-12-25T11:45:21.015194-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4000,7 +3947,7 @@
    "fecha": "2026-12-25T09:31:04+00:00",
    "visto": "2026-12-25T11:45:21.015194-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4017,7 +3964,7 @@
    "fecha": "2026-12-25T16:03:15+00:00",
    "visto": "2026-12-25T12:15:22.453812-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4034,7 +3981,7 @@
    "fecha": "2026-12-25T17:13:02+00:00",
    "visto": "2026-12-25T12:15:22.453812-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4051,7 +3998,7 @@
    "fecha": "2026-12-24T18:57:42+00:00",
    "visto": "2026-12-25T12:45:22.307349-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4068,7 +4015,7 @@
    "fecha": "2026-12-24T10:40:36+00:00",
    "visto": "2026-12-25T12:45:22.307349-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4085,7 +4032,7 @@
    "fecha": "2026-12-25T18:41:23+00:00",
    "visto": "2026-12-25T13:45:16.664820-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4107,7 +4054,7 @@
    "fecha": "2026-12-25T19:11:36+00:00",
    "visto": "2026-12-25T14:45:20.020698-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4124,7 +4071,7 @@
    "fecha": "2026-12-25T19:41:20+00:00",
    "visto": "2026-12-25T14:45:20.020698-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": true,
    "evento_alerta": true,
@@ -4141,7 +4088,7 @@
    "fecha": "2026-12-24T21:58:00+00:00",
    "visto": "2026-12-25T14:45:20.020698-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4156,35 +4103,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 9,
+   "fallas": 10,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-25T10:15:38.042645-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T14:45:20.020698-05:00"
+   "ultimo_ok": "2026-12-25T15:00:28.356870-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T14:45:20.020698-05:00",
+   "ultimo_ok": "2026-12-25T15:00:28.356870-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T14:45:20.020698-05:00",
+   "ultimo_ok": "2026-12-25T15:00:28.356870-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T14:45:20.020698-05:00"
+   "ultimo_ok": "2026-12-25T15:00:28.356870-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T14:45:20.020698-05:00"
+   "ultimo_ok": "2026-12-25T15:00:28.356870-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T14:45:20.020698-05:00"
+   "ultimo_ok": "2026-12-25T15:00:28.356870-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -4208,31 +4155,31 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T14:15:20.495942-05:00",
+   "ultimo_ok": "2026-12-25T15:00:28.356870-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T14:15:20.495942-05:00",
+   "ultimo_ok": "2026-12-25T15:00:28.356870-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-25T14:15:20.495942-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-25T14:15:20.495942-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-25T14:15:20.495942-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
- "ultima_edicion": "2026-12-25T07:01:16.891447-05:00",
+ "ultima_edicion": "2026-12-25T15:01:02.963393-05:00",
  "alertas_por_dia": {
   "2026-12-25": 0
  },
