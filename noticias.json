@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Los Bronces: emergencia, fiscalización y el futuro de la minería",
-   "fecha": "2026-12-21T23:10:27+00:00",
-   "visto": "2026-12-22T02:15:20.373293-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/opinion/columnistas/los-bronces-emergencia-fiscalizacion-y-el-futuro-de-la-mineria",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Expertos apuntan a que la crisis impactará en la recuperación de la producción de cobre en 2027",
-   "fecha": "2026-12-22T00:04:17+00:00",
-   "visto": "2026-12-22T02:15:20.373293-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/economia-y-politica/macro/expertos-apuntan-a-que-la-crisis-impactara-en-la-recuperacion-de-la",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Mercado castiga cierre de Los Bronces y acción de Anglo American cae 3,4% en la Bolsa de Londres",
-   "fecha": "2026-12-21T23:15:28+00:00",
-   "visto": "2026-12-22T02:15:20.373293-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/mercados/bolsa-monedas/mercado-castiga-cierre-de-los-bronces-y-accion-de-anglo-american-cae-3-4",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Discovery Mining Ltd. (DSVSF) Financials - The Wall Street Journal",
    "fecha": "2026-12-21T20:40:00+00:00",
    "visto": "2026-12-22T03:45:17.895370-05:00",
@@ -4861,59 +4810,110 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "China copper smelters group does not set TC/RCs guidance for eighth quarter, sources say",
+   "fecha": "2026-12-24T16:57:31+00:00",
+   "visto": "2026-12-25T02:45:31.275892-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSVFrVEk4bHNoWlpxNFBXVmx4dWpYdlhMRjJzYjktVDc3V3EyM2h1N2l2bHNqdk85dUZWQzBFZlVFS3B2ZlNsNDBKS3cxbTNZQ3VYbjgxeVNORFFuR3R4U29FRVduNEZZeE41ek93TkhYckVnWmxQdE8wQnhCVnlvelFtOTBOUUUyQTdDdS1OZFBTcjB5azktX2NkU3B4QkM3TDJmZUZCV3lZM0hRdkxxenVWNm41ejdhWmd0YTBn?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Silver Price Today | Price of Silver Per Ounce | 24 Hour Spot Chart",
+   "fecha": "2026-12-24T21:52:29+00:00",
+   "visto": "2026-12-25T02:45:31.275892-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yMEZVZlBMcVNiamZhXy0zc09ncWhlZDByYTFoUnhVWTBZUExUVXdKYzFGNkUzdGg5cG9EUXZUVXJuaVRITHE1bnhtbw?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Precious Metals Prices Canada | Gold, Silver, Platinum, Palladium, Rhodium in CAD",
+   "fecha": "2026-12-24T22:19:34+00:00",
+   "visto": "2026-12-25T02:45:31.275892-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqalFQMEJZcTRGQUUtck45dzl5MEtzYmFhZURNVVU1NnFwcXZuNG9MQnhoenNBc28yV2RHU18wM3BuT3RpRnJPQ0FKbkNzMmlLbWxUUmduQjdPUFpGSkt3?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 10,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-24T21:15:34.224397-05:00"
+   "ultimo_ok": "2026-12-25T02:45:31.275892-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T02:15:19.231652-05:00"
+   "ultimo_ok": "2026-12-25T02:45:31.275892-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T02:15:19.231652-05:00",
+   "ultimo_ok": "2026-12-25T02:45:31.275892-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-25T02:15:19.231652-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T02:15:19.231652-05:00"
+   "ultimo_ok": "2026-12-25T02:45:31.275892-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T02:15:19.231652-05:00"
+   "ultimo_ok": "2026-12-25T02:45:31.275892-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T02:15:19.231652-05:00"
+   "ultimo_ok": "2026-12-25T02:45:31.275892-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T01:45:23.480187-05:00",
+   "ultimo_ok": "2026-12-25T02:45:31.275892-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-25T01:45:23.480187-05:00"
+   "ultimo_ok": "2026-12-25T02:45:31.275892-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-25T01:45:23.480187-05:00"
+   "ultimo_ok": "2026-12-25T02:45:31.275892-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T01:45:23.480187-05:00"
+   "ultimo_ok": "2026-12-25T02:45:31.275892-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
