@@ -3864,59 +3864,163 @@
      "dominio": "redimin.cl"
     }
    ]
+  },
+  {
+   "titulo": "Freeport McMoRan (FCX) Stock Fair Value Edges Lower As Analysts Trim Multiples",
+   "fecha": "2026-12-25T23:09:23+00:00",
+   "visto": "2026-12-25T18:45:20.031256-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/freeport-mcmoran-fcx-stock-fair-230923647.html?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Congreso Geológico Chileno reúne 856 investigaciones y abre nuevas líneas de exploración minera",
+   "fecha": "2026-12-25T23:09:05+00:00",
+   "visto": "2026-12-25T18:45:20.031256-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLXRHRk1iU0x1OGFmbTBqb1JMRzFzdDltODNxbGRjR1lRRUJSQWhYZlRjV2NDMm03c2VQU2RkZTlXNnZrbkVyNlhOcXYxS0l4WFhqTklBNlM2OGljWTl3UWlrOFBSUjQzWFgtb2txNVRWU2ZoT1FBLWlxVlpnanh0ZU9yRXh4VFFRNVR5cjNEWXhBVzc1Vk1udlpGa2lUQ2dmYU40clA1NmpicjJrdG5abkFfZFJFaVdRMXc?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Analizan 11.874 terremotos y localizan tres zonas con potencial minero oculto en el norte de Chile",
+   "fecha": "2026-12-25T23:04:19+00:00",
+   "visto": "2026-12-25T18:45:20.031256-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTWpxNVlyZ21Yd3BodVc3aU1SMHZVdVo2eGdmcjhNUUNpX2l0bWkyN0hIODhORlZUOHFtckVHQUZsRFJPb2VzLVM0OHJJS0U5OC10RXZ3elo3NVFwVVdnUGF6VTZncDZmdzIyOWE3Qk1pcU9WR2F1YVY2TnpvVjRaU2hyZzJPREdjd0VSa19tMlNCa09lYnBoMGlsandjRkF0NEV4cl8xMGRfT1hxcklld2haVGdsUUVFUXNjb0t3?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Japón endurece las normas para desechar baterías de litio tras registrar más de 39.000 incidentes",
+   "fecha": "2026-12-25T22:43:58+00:00",
+   "visto": "2026-12-25T18:45:20.031256-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcXFfbVVwbGFmOXZRZW1BVko2TUtfNjNZbVlwX0t0YkktdldWb29uODZEWVRPczhfZmhILVM0bG5ucWF1blF6cFZma2NzOEZtM01TcjN5TFpSZXE4MktjeXlDcTZxY1hxRmhfUWdsZ2t5cUg0ZnE0MVczVG14bnpCQkNaeGI3dlFqb1h5SXUxc1RZQmNuRENZY3lLUUF4NFR3UEoxV09rR2ZxeGttZWlDNzJwRkNiYkZaV1M1dA?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Antofagasta Minerals busca trabajadores para cuatro mineras: revisa 10 ofertas laborales y postula",
+   "fecha": "2026-12-25T19:21:36+00:00",
+   "visto": "2026-12-25T18:45:20.031256-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZlZabk5iUE83WnJwdjFYQzZfdkNyVS1GZkpoeHFKYnRNNGlnMzU4RXhINmlsT3hnRTFialRtNnNIVG9lSFJVaTl0bG1seVA0RkVXalFzSGZ0LXNuR3YxM1RvNmhWMWFSOXRmQmFFZ2Fia0dNc1k3TkRxbjVkTTgtbnYyZUVJb25xWXV0ZERyeDlzbGFnUWxLSXpfWlpFS2dSZG1IeE8xX3BIcGJWWkl3?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Gobierno formaliza querella contra Anglo American por envenenamiento de aguas e imputa dolo eventual a ejecutivos de Los Bronces",
+   "fecha": "2026-12-25T16:54:40+00:00",
+   "visto": "2026-12-25T18:45:20.031256-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWl9EYjN5YkxyenFYdEZYcDFxcEZxRUo1N3BEemtPUW93b1NYTlNzYVJleUR5ZGhDWGxCdmtEOGVpeWx1ME5xaEdGZTVFVkRmbC1WaVdfX1k3UW56X1ZRbWJ6X25ic2llV1VtUlFiblVhT0lHU0dJU1RaUXIwMHJqSnlBOF9lV3hMNWpIcTBRa0NFbTE2S0RnZ1JSeVFXc21FQ2RTNHJKbVlVTUFGbXplSkQyUmtmVjRpYVhYRGFzMXpNUlpteV95cVpkQUdGMXB3d2JBdHhoNmdpbUhFcm1QR3JuRnk2UQ?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-25T17:45:28.448135-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T18:15:22.564698-05:00"
+   "ultimo_ok": "2026-12-25T18:45:20.031256-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T18:15:22.564698-05:00",
+   "ultimo_ok": "2026-12-25T18:45:20.031256-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T18:15:22.564698-05:00",
+   "ultimo_ok": "2026-12-25T18:45:20.031256-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T18:15:22.564698-05:00"
+   "ultimo_ok": "2026-12-25T18:45:20.031256-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T18:15:22.564698-05:00"
+   "ultimo_ok": "2026-12-25T18:45:20.031256-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T18:15:22.564698-05:00"
+   "ultimo_ok": "2026-12-25T18:45:20.031256-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T17:45:28.448135-05:00",
+   "ultimo_ok": "2026-12-25T18:45:20.031256-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T17:45:28.448135-05:00"
+   "ultimo_ok": "2026-12-25T18:45:20.031256-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T17:45:28.448135-05:00"
+   "ultimo_ok": "2026-12-25T18:45:20.031256-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T17:45:28.448135-05:00"
+   "ultimo_ok": "2026-12-25T18:45:20.031256-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
