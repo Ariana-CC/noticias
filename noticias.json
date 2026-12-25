@@ -1,125 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Minem se reunió con ProInversión para el desarrollo del proyecto Sitgas",
-   "fecha": "2026-12-22T21:30:48+00:00",
-   "visto": "2026-12-22T16:45:19.162982-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "El Comercio",
-     "url": "https://elcomercio.pe/economia/minem-se-reunio-con-proinversion-para-el-desarrollo-del-proyecto-sitgas-noticia/",
-     "dominio": "elcomercio.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "MAPE Law Passed: Will Informal Mining in Peru Come to an End?",
-   "fecha": "2026-12-22T21:30:02+00:00",
-   "visto": "2026-12-22T16:45:19.162982-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/rumbo-minero-tv-internacional/mape-law-passed-will-informal-mining-in-peru-come-to-an-end/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Ingresos fiscales mineros en Perú crecen 73,2% a octubre de 2026",
-   "fecha": "2026-12-22T21:28:56+00:00",
-   "visto": "2026-12-22T16:45:19.162982-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/ingresos-fiscales-mineros-en-peru-crecen-732-a-octubre-de-2026/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Enami: Planta El Salado logra su mayor producción de cobre en 5 años",
-   "fecha": "2026-12-22T21:25:08+00:00",
-   "visto": "2026-12-22T16:45:19.162982-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/chile/enami-planta-el-salado-logra-mayor-produccion-cobre-5-anos/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Cumbre reservada de la gran minería por crisis en Los Bronces: se advierte golpe reputacional al sector",
-   "fecha": "2026-12-22T21:36:26+00:00",
-   "visto": "2026-12-22T16:45:19.162982-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/empresas/mineria/sonami-convoca-a-directorio-extraordinario-por-la-crisis-de-anglo-american",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Cambria Gold Mines Inc. (CAMVF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-22T16:15:00+00:00",
-   "visto": "2026-12-22T16:45:19.162982-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xdkMyUUpPa0JXazB2N1V6SGk2UUhWX2U3TUFHUVlBbUN5VEZoeGhIZlREeGp1SXFhRXRCY2RqemdxSVhwV3VEYS1sQXhXeUttbWRhYVhaRDBGdFkwUC0yOHFZVTU5Ull6ZkJQN1ZBWm9GWXJGYmZTcA?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Endeavour Mining PLC (EDVMF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-22T15:25:00+00:00",
-   "visto": "2026-12-22T16:45:19.162982-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0eGs3LW51OG00TXE2ZXBEWXRCYXFQeE50Z2hmSHcxcXctNWxocTNUaXNUUy1kYl9vbXl6YUV0Q01lczNtQ1FpN1F3OW55alZRN0NYdGhTS3MwWGxFajZRMEhwTkd4cFB3VDF0eHI5RFQ1Q3dOSWRfY1B1dw?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Inversión minera creció 39.4% entre enero y octubre, al sumar US$6,295 millones",
    "fecha": "2026-12-22T21:21:43+00:00",
    "visto": "2026-12-22T17:15:40.079726-05:00",
@@ -3968,59 +3849,144 @@
      "dominio": "df.cl"
     }
    ]
+  },
+  {
+   "titulo": "Minem inicia masificación del gas natural en Ayacucho con proyecto que beneficiará inicialmente a más de 62 mil habitantes",
+   "fecha": "2026-12-25T21:33:56+00:00",
+   "visto": "2026-12-25T16:45:19.879891-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "El Comercio",
+     "url": "https://elcomercio.pe/economia/peru/minem-inicia-masificacion-del-gas-natural-en-ayacucho-con-proyecto-que-beneficiara-inicialmente-a-mas-de-62-mil-habitantes-l-ultimas-noticia/",
+     "dominio": "elcomercio.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Producir una tonelada de cobre en Chile exige US$317 adicionales de gasto operacional",
+   "fecha": "2026-12-25T21:33:44+00:00",
+   "visto": "2026-12-25T16:45:19.879891-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPREg2RHNSQWJCaUJ5LXNRTXl2RDlycTVxYXpoWUFxcGZZNGhjYVlvX0RQczdmMEUtbjcxcE11Nko1Q28wUThLQjB3M2FsaGJHTFJodElDVENmTzcyRlRkYnNSOC04S2tUYnhVTW41WVJ0Yk1LY201OVlFa2tNbjI4akNiakd0bzlSVEl6a0J2Qk1rY1EybVZPVGxfalVxOUVfRFNYc0F1SUUxakYz?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Mina de cobre en Australia combinará energía solar y baterías para operar durante el día y la noche",
+   "fecha": "2026-12-25T21:19:41+00:00",
+   "visto": "2026-12-25T16:45:19.879891-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTUxaWXBVcW41ZWVBNUlXV0l1eWU0Y3d3Ty1oZjdPclF5ZzFkRWRiUWZXV1dwSGJ4aFhfLURRRWx6UHRzeU1Mb3g0cnRDa1pkU3kwV3AwUzhiNkFUWGdfemh0U1dKcWhHbmJYRmtOSHVTdzlxQUtGZHkzNmkzUW9samlwbzFvd0lfQWoyMmlPQXItNV9sS1VobmpCNko3Nm5qU1k4UjBPNTRaZFAtS0MxMENlUnJiT3FfUzRBX3lzcw?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "NorthWest Copper extiende la mineralización de Kwanika y abre opciones para ampliar su futuro rajo",
+   "fecha": "2026-12-25T21:31:01+00:00",
+   "visto": "2026-12-25T16:45:19.879891-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa0pmZkprQnpEYmY3dm5SQjlOSUFZZl9XemVTazZVNXQ3SG0tT2hoZXlQc3BaUW5iaXJBYm1RTDJlVlRpMnZpNGhQdnUybUE4aDBfNGlrUmwwV0xvVnJrLU1GZXM1YnplSURpRjlXSXlXcjRVYW5TVEpQT2ktSU9HMFl3WUlrWS1scmFSTFJVRzlXdHUzOTFqcjk1NXJSSjcwSTUtR240cTZaVHNEOEtCUER2S0IxMXVVMm9JN1Nn?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Escondida busca construir una concentradora de US$5.150 millones para reemplazar la histórica planta Los Colorados",
+   "fecha": "2026-12-25T21:22:49+00:00",
+   "visto": "2026-12-25T16:45:19.879891-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb1ZqdlJRMHA3UmlCSmhZWnNsSzBzcERkaVhzc2VyNlU1QzZzUFNrcjFKRVVHNWEtUVlFY25HblZYenhsMDNielNReklpVXk5aXZLdXJLNzV2SUM1QWhWRWVFVV9yTFB0ZmstZVNCV3pkcm5yVVBoN3Axc0ZGRXlDTS1fMXRNbG1UVm94SUNmRnJKNER5ZG15a3lveEdURjc4ZVdBemxDbnRpSTFRTzdpS3VLa19lVnRFWHprUXROTm9qQUYtb25ZZ0xyTDBGcVU1TEc4?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 13,
+   "fallas": 14,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-25T10:15:38.042645-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T16:15:22.652021-05:00"
+   "ultimo_ok": "2026-12-25T16:45:19.879891-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T16:15:22.652021-05:00",
+   "ultimo_ok": "2026-12-25T16:45:19.879891-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T16:15:22.652021-05:00",
+   "ultimo_ok": "2026-12-25T16:45:19.879891-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T16:15:22.652021-05:00"
+   "ultimo_ok": "2026-12-25T16:45:19.879891-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T16:15:22.652021-05:00"
+   "ultimo_ok": "2026-12-25T16:45:19.879891-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T16:15:22.652021-05:00"
+   "ultimo_ok": "2026-12-25T16:45:19.879891-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T15:45:21.181879-05:00",
+   "ultimo_ok": "2026-12-25T16:45:19.879891-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T15:45:21.181879-05:00"
+   "ultimo_ok": "2026-12-25T16:45:19.879891-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T15:45:21.181879-05:00"
+   "ultimo_ok": "2026-12-25T16:45:19.879891-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T15:45:21.181879-05:00"
+   "ultimo_ok": "2026-12-25T16:45:19.879891-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
