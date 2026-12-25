@@ -4948,39 +4948,56 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "Cobre, zinc y plomo suben en cotización internacional de metales",
+   "fecha": "2026-12-25T00:29:37+00:00",
+   "visto": "2026-12-24T23:15:19.698227-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Agencia Andina",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGlpS0t1cDhTUmlYeDhFci1vcHFoWHhxa19Dc2FZY2F3MDVQOUh5dE80U1NUSl9VeGxYck1wUldlQzVpcjBfMkxMWGoxbWo0S1FSWFBQV1JZc1E0TVkxaTZpQ0pDV1N2UTRmbmNvYko4Vm1jb1hBcFdGTTBaX2xJYWR5blJEVXNTTkF5LWxSNlRTS2lRSUdKbjNFeGV3MEdFVXZ6cm1iOA?oc=5",
+     "dominio": "andina.pe"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-24T21:15:34.224397-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T22:45:19.607460-05:00"
+   "ultimo_ok": "2026-12-24T23:15:19.698227-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T22:45:19.607460-05:00",
+   "ultimo_ok": "2026-12-24T23:15:19.698227-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T22:45:19.607460-05:00",
+   "ultimo_ok": "2026-12-24T23:15:19.698227-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T22:45:19.607460-05:00"
+   "ultimo_ok": "2026-12-24T23:15:19.698227-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T22:45:19.607460-05:00"
+   "ultimo_ok": "2026-12-24T23:15:19.698227-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T22:45:19.607460-05:00"
+   "ultimo_ok": "2026-12-24T23:15:19.698227-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5004,27 +5021,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T22:15:20.309711-05:00",
+   "ultimo_ok": "2026-12-24T23:15:19.698227-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T22:15:20.309711-05:00",
+   "ultimo_ok": "2026-12-24T23:15:19.698227-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T22:15:20.309711-05:00",
+   "ultimo_ok": "2026-12-24T23:15:19.698227-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T22:15:20.309711-05:00",
+   "ultimo_ok": "2026-12-24T23:15:19.698227-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T22:15:20.309711-05:00",
+   "ultimo_ok": "2026-12-24T23:15:19.698227-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
