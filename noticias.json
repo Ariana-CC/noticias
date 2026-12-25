@@ -4954,39 +4954,73 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Anglo American admite “vulnerabilidad” y despliega recursos para estabilizar la emergencia en Chile",
+   "fecha": "2026-12-25T02:02:48+00:00",
+   "visto": "2026-12-24T21:15:34.224397-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/latinoamerica/rio-mapocho-anglo-american-admite-vulnerabilidad-y-despliega-recursos-para-estabilizar-la-emergencia-en-chile-los-bronces-santiago-ultimas-noticia/",
+     "dominio": "elcomercio.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Extensión de cierre de Los Bronces en Chile tensiona recuperación del cobre para 2027",
+   "fecha": "2026-12-24T15:59:45+00:00",
+   "visto": "2026-12-24T21:15:34.224397-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaTJNODdWNWc1cng1YVB2YUZRTkcwM1dDeV9pOEZQYnVfa1N3LVI1TjhDVGxLbjBsbG5aWURYbTE3MW9ITEl4RE9YMWVTYlYyV3lpNm5URXg4dFdtREY1YkNhdWozYkwxaFdWaUhuSU9HYy04ZHRiTkczVGtlb3R3anFKQTJBb2g0UUN4QTRsQ040QnhSelRvSXJwSzRFc1NZRC0zOHZxLWwzUDVIZjBHSy03aDV0SEpzLVlzWnBIQ0NNVldyU0pDUUp0LXRBNGtT?oc=5",
+     "dominio": "bnamericas.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-24T19:45:36.203497-05:00"
+   "ultimo_ok": "2026-12-24T21:15:34.224397-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T20:45:17.384547-05:00"
+   "ultimo_ok": "2026-12-24T21:15:34.224397-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T20:45:17.384547-05:00",
+   "ultimo_ok": "2026-12-24T21:15:34.224397-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-24T20:45:17.384547-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T20:45:17.384547-05:00"
+   "ultimo_ok": "2026-12-24T21:15:34.224397-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T20:45:17.384547-05:00"
+   "ultimo_ok": "2026-12-24T21:15:34.224397-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T20:45:17.384547-05:00"
+   "ultimo_ok": "2026-12-24T21:15:34.224397-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5010,27 +5044,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T20:15:20.625220-05:00",
+   "ultimo_ok": "2026-12-24T21:15:34.224397-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T20:15:20.625220-05:00",
+   "ultimo_ok": "2026-12-24T21:15:34.224397-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T20:15:20.625220-05:00",
+   "ultimo_ok": "2026-12-24T21:15:34.224397-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T20:15:20.625220-05:00",
+   "ultimo_ok": "2026-12-24T21:15:34.224397-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T20:15:20.625220-05:00",
+   "ultimo_ok": "2026-12-24T21:15:34.224397-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
