@@ -1,108 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Inversión minera creció 39.4% entre enero y octubre, al sumar US$6,295 millones",
-   "fecha": "2026-12-22T21:21:43+00:00",
-   "visto": "2026-12-22T17:15:40.079726-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Semana Económica",
-     "url": "https://www.google.com/search?q=site%3Asemanaeconomica.com%20%22Inversi%C3%B3n%20minera%20creci%C3%B3%2039.4%25%20entre%20enero%20y%20octubre%2C%20al%20sumar%20US%246%2C295%20millones%22",
-     "dominio": "semanaeconomica.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Los Bronces: experto sugiere pruebas integrales y revisión independiente antes de reabrir mina de cobre en Chile",
-   "fecha": "2026-12-22T21:10:11+00:00",
-   "visto": "2026-12-22T17:15:40.079726-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQTVYRTRzT0lGa051VWdMSHlZallPRXNtZGw5UWNkVm1NQThrYmhETTNKN1JSbTRRbmVfMlZERmNTNGxYUTdrWW5IdlY4Y3RfUnVVb09ZUUttVDB1YXZSX2xZRGh6R0MtU0I5RE83ZTgzZ1puQ3pBaGN2ZDBZdExMODl2djVzZ3RFZVBRXzVQQW81TVRJQ0FQSVgweEdCa1RNSG50R3VRMWw1RWpndVNySk51RmhJQjNwM0sydUdtSFBrX0U5eHlGQlhZOEdEdENqdjRFV2xqbUIwSlF0bGxYcjUyQjRheGJu?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Atlas Critical Minerals logra 97% de extracción de tierras raras magnéticas en pruebas",
-   "fecha": "2026-12-22T22:15:26+00:00",
-   "visto": "2026-12-22T17:45:19.973627-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/internacionales/atlas-critical-minerals-extraccion-de-tierras-raras-magneticas/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Standard Lithium Ltd. (SLI) Financials - The Wall Street Journal",
-   "fecha": "2026-12-22T15:26:00+00:00",
-   "visto": "2026-12-22T17:45:19.973627-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42azl4NnRMVXotSzh3RUpCMmMzaTZCQTVlRS1OV3BhU2pRZU84TEMxWnNwSmpnNGFwM2tMY3VmUVVvMU13NjR3TzBEb0E2blpHd0tLdnJUSEFjZGh5LWhfUGRkaGdydk5rdDN6ajNRUDNDNXZDb3BDYw?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Copper One Resources Corp. (CEXYF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-22T18:45:00+00:00",
-   "visto": "2026-12-22T17:45:19.973627-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN1AxUGN5Tkd4ZUIybGFwbWVlZGx3QThFa2l5cElVY0cxa3hMU1h6RjE2Vm9oMkRqQUJQSHZ5SDhENUppUlJ5UnRPLWRvaDlMc1g5dTVZRWVTZ2UxcGo4T0U2Qzg4Wi1uSTUyaW5tclhqSGJDekc1SWU4TWdxOUhuLQ?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Silver Scott Mines Inc. (SILS) Financials - The Wall Street Journal",
-   "fecha": "2026-12-22T17:38:00+00:00",
-   "visto": "2026-12-22T17:45:19.973627-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa2EzZGpCa0hpenAyY2FhTU1ERGdWY3lRb1IzLTNjQXJIelB2YWNGOWN3dFY4dUxTSnRFMGVma003a18zdHBUdncwWURUSDR2Mk5iVkRBZzdqYmJQNGFMdTdfQ3RvTDREdlM0WmhqUXRIb3BrRWFnYXEyeEJGMUdhYXpXR1Y3RVp6TzVybnhLb3dFaXNmQ3c?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Freeport-McMoRan (FCX) Falls More Steeply Than Broader Market: What Investors Need to Know",
    "fecha": "2026-12-22T21:50:05+00:00",
    "visto": "2026-12-22T18:15:20.480762-05:00",
@@ -3934,59 +3832,163 @@
      "dominio": "redimin.cl"
     }
    ]
+  },
+  {
+   "titulo": "Why Freeport McMoRan (FCX) Is Back In The Spotlight",
+   "fecha": "2026-12-25T22:07:49+00:00",
+   "visto": "2026-12-25T17:45:28.448135-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-freeport-mcmoran-fcx-back-220749572.html?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "El cobre que Chile dejó en sus relaves y que todavía puede recuperar",
+   "fecha": "2026-12-25T22:35:47+00:00",
+   "visto": "2026-12-25T17:45:28.448135-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVWpPZmFLQWIyVlI1czJJdUNhRDVXeEhFUDUybF9ac0VaQlVJLXpHU0ZBSzdtZ0M2S1ZEVHQ3NGJNckc1UHUtM3FzZ2hoNkFfNDRuTXN5NXhrb2Q5MnZaMUhvdzU1UE9aRXZwalBDMzY3cWdiQlRRa0NTWUk4SERNcmRjck1DeUxIZm9ud0trQ1B1dkRTakE?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "La minería chilena podría reducir en 316 millones de m³ su demanda anual de agua externa",
+   "fecha": "2026-12-25T22:29:41+00:00",
+   "visto": "2026-12-25T17:45:28.448135-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZHRsaEt6amE3NmpSWk0wNUJGVUNRM3poNDhhanctS2NKNDlXY2k2NXpnZGNQbUNpSnZZU0dlakxrZngxYjRPT2FzX1FNTGgwYTFmak9Ca05JemdYaUk5Z0ZhOWdYTlk3cFpTMjBKSG5ndUh6YjdTMDdJdUllbmRKS2IyN25PZEhPT0UzOTdMdjJBMUNDamRsOHNDTHl0QVJ0a1NNeWtScVNnek0zWHBB?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Hot Chili extiende la mineralización de cobre y oro desde superficie hasta zonas profundas en Atacama",
+   "fecha": "2026-12-25T22:33:55+00:00",
+   "visto": "2026-12-25T17:45:28.448135-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc1ZCazBvWHROMkVDa0JXM0Fhby1ROHRJSWUtUnY4TkY0MEZRTHNNa204MExVQTU5TkNmQWZBeUl5aTR4MGx2WnJySUROM01CZWRRRTVhckViLXZmUC1WN0JpZnlZMGNQTV8zbHRBQVBKX0haeG9HeGFtSVNaMXgwTkxnQ1V6MTVpSWhYWHRJLUhiRmlGZnUxNV9FdjdTa2FiaDRUZTVsR0VvbW8tSGRZVFBQZG9IV3c1NWlqSnNKS2d6dw?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Great Southern Copper detecta sulfuros de cobre en nuevas perforaciones en Coquimbo",
+   "fecha": "2026-12-25T22:42:37+00:00",
+   "visto": "2026-12-25T17:45:28.448135-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY0g4SmpxY0pPSkRjaGs1WnktN3VoQUNCcGhHS19nNDFDNVdWTkhfWXBEMUlEcDUwajd2T2xCdWJoeUoxR0RZU3hXRTdtaWk2S284QzFkTmRMV1ROb0hIbUVhYjNxVmVEb1BUVGo3SjZTLUpkTHFyRFRJMTU2RlN6NUo0Q250MGNvTmhMNWtaR2QxNXZnQ2pIV2tZQ3FBTXExQkg5Y3ZQSUpVdw?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Reducir la resistencia de los caminos mineros puede ahorrar miles de litros de diésel por camión",
+   "fecha": "2026-12-25T22:34:06+00:00",
+   "visto": "2026-12-25T17:45:28.448135-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdjBWOWVUdURJTjFFNmhJT0VpTVRnNWRFLVBPSW1jbFJzaG9PenVSOWxzVTFMOExDVW5OcDN3OGFhcXozTnozVHo5WVJnRlhwUi1nOXJNc3V3cEdqdHNlTnRWcjJiUC1aMEVBd2xSa0JHQUpydnRLSkhSYndNa1Mwek1mMTJLQk1JVTRnbnV4aEFiRm5iYnh2WTZ2QWJCQ1hNN1RzbGlKYWtkd2tOYmQ3bC1SMTF3WGIyanVF?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 15,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-25T10:15:38.042645-05:00"
+   "ultimo_ok": "2026-12-25T17:45:28.448135-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T17:15:21.285762-05:00"
+   "ultimo_ok": "2026-12-25T17:45:28.448135-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T17:15:21.285762-05:00",
+   "ultimo_ok": "2026-12-25T17:45:28.448135-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-25T17:15:21.285762-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T17:15:21.285762-05:00"
+   "ultimo_ok": "2026-12-25T17:45:28.448135-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T17:15:21.285762-05:00"
+   "ultimo_ok": "2026-12-25T17:45:28.448135-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T17:15:21.285762-05:00"
+   "ultimo_ok": "2026-12-25T17:45:28.448135-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T16:45:19.879891-05:00",
+   "ultimo_ok": "2026-12-25T17:45:28.448135-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T16:45:19.879891-05:00"
+   "ultimo_ok": "2026-12-25T17:45:28.448135-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T16:45:19.879891-05:00"
+   "ultimo_ok": "2026-12-25T17:45:28.448135-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T16:45:19.879891-05:00"
+   "ultimo_ok": "2026-12-25T17:45:28.448135-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
