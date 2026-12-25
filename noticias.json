@@ -1,74 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Seremi de Minería y Sernageomin refuerzan medidas preventivas en faenas de Atacama ante deshielos y eventuales crecidas",
-   "fecha": "2026-12-22T18:26:33+00:00",
-   "visto": "2026-12-22T13:45:20.752730-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVFhGMHNyNWJsQWc1dDRPUk4yeFpHWVhNZXZmYkV4amdoeUY5ay0yVmRyWm1fREhKVDFrWWNRVWl2QnJMTkZhQ1djUDhIS2l0MVhGQ01USk8wY0RqQVZrTHpHZ3hCMVdvdzlsblk5WUxCc01WZG9nZ0lFNEQyVjZrSDlkS2lSMEhVNkN6Uk5OMmRyOGJ5M3ZhbllkcHNXaDF6LTM0am52UFZhQ0U1eWx0dWtHZFZoU2tQMnpseE1ScDluMmpUdXg5SzQ1cUdQU1hnbU9PdndPZWRkQQ?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Prospect Ridge obtiene permiso para habilitar 94 plataformas de perforación y buscar cobre y oro en Camelot",
-   "fecha": "2026-12-22T14:12:44+00:00",
-   "visto": "2026-12-22T13:45:20.752730-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdjZCUi1ldFg1cUJwSDZxa21EWk5kSXFsV2NfMXppTlJkOGlfTVg3ODBsM1RFbnQ3ZlZneFR6SU9EeDFqY0Q2dGQ4OF9jU1BYa0xXcE0wbXRJaUFCYTdXa2VfMjctendJNk1CejlxU0tXT2ZrZjNXWVdBaFVxR2VtaTZFTlQ4SnJBYkhpSGRldXVQVGxGZkgwU3lmcXpVY0FXSUZiSlFhaTlDT254X083TlBxNnZVX2VWZmFRUF9RM0RtaXZZX1M4THNR?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "¿Qué dijo Anglo American y cuándo lo dijo?",
-   "fecha": "2026-12-22T17:25:28+00:00",
-   "visto": "2026-12-22T13:45:20.752730-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xSXhfNTRhYlJjNWVtM2lqdS1nSjZFSGlJWmk0aUJoNUFXc0xEUG5PcmpnUXNnZ0JKeDY3WWxvM3d1MVNCRGp6VlMtdjJQTGhISTZtVUtxU1Z0NDdXbV9wVzVxV2tqWE1qbk9heENLcmk?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "First Majestic Silver Corp. (AG) Financials - The Wall Street Journal",
-   "fecha": "2026-12-22T16:02:13+00:00",
-   "visto": "2026-12-22T13:45:20.752730-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRVduWkpXU0hHLTI3LWFGbmRhTmlIYU5jTldqNndNaDVmcU5ydTFsRWRwUF9tVFYwbEk4RUd3TlpXdlZFREdwb0RPY3lfZm40VlhyR2RGTDdYLTJ6MTlIWGI1V2dGRkYzNWI4Y3dUZDNyRXRsMy1QRWZhZGttMUwtbS11a3czZU9Uci1BNnQtVWVvQ2c?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Sonami convocó a directorio extraordinario por la crisis de Anglo American y pide esclarecer responsabilidades de la minera",
    "fecha": "2026-12-22T19:14:43+00:00",
    "visto": "2026-12-22T14:15:23.593415-05:00",
@@ -4213,41 +4145,46 @@
      "fuente": "El Comercio",
      "url": "https://elcomercio.pe/economia/peru/teck-extenderia-etapa-de-construccion-del-proyecto-zafranal-l-ultimas-noticia/",
      "dominio": "elcomercio.pe"
+    },
+    {
+     "fuente": "El Comercio Perú",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTkF3UWFIRy1YUXY5ZURVOUl2ZDZTNlVOc2h0TlpPWFRab0REUVA1eUhGYTV0YlE4ZER6TXB5UlFia2g3ZzV5TnV0QkNlV1lQSEEzeUZhU1gyb01uLThnZUg3Tk03RTU5RnAwSXg4RFpuUGgwRHM3MldqOGFIM2l3ckJPMFB6ZDZuYVFwa19lcXd3Zjc3ZlhYd2lBTW5wSjlYVkhHbXBmQVp4QjRHZV9yWjAtbHPSAcgBQVVfeXFMT0pIdU4zbUxwdDdsSVhxUUFJSERYbmh3eWN6aERFSF85U3NSUFVPaTBHQjlGd0tLSFhzQ0xCUmJqN2hFa2ZLNUVwZmF0SHBxXzNKMUlWdFdLZjR0ZGJBUlUxb2t5djJIMGpwZ0tBWXdnLUsxTVBmVDAwOUtpa3cwZmhSaDJvOFd3QTg0VVJVYVRSNEsweUQ2T2lzR0lLVFRrX09EQTh0bXVfR0Jza2NkLWxYbVNYN29sZTZqYnNvTGc4U0l0VktfSmk?oc=5",
+     "dominio": "elcomercio.pe"
     }
    ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 7,
+   "fallas": 8,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-25T10:15:38.042645-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T13:45:16.664820-05:00"
+   "ultimo_ok": "2026-12-25T14:15:20.495942-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T13:45:16.664820-05:00",
+   "ultimo_ok": "2026-12-25T14:15:20.495942-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T13:45:16.664820-05:00",
+   "ultimo_ok": "2026-12-25T14:15:20.495942-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T13:45:16.664820-05:00"
+   "ultimo_ok": "2026-12-25T14:15:20.495942-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T13:45:16.664820-05:00"
+   "ultimo_ok": "2026-12-25T14:15:20.495942-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T13:45:16.664820-05:00"
+   "ultimo_ok": "2026-12-25T14:15:20.495942-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -4271,27 +4208,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T13:15:24.403339-05:00",
+   "ultimo_ok": "2026-12-25T14:15:20.495942-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T13:15:24.403339-05:00",
+   "ultimo_ok": "2026-12-25T14:15:20.495942-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T13:15:24.403339-05:00",
+   "ultimo_ok": "2026-12-25T14:15:20.495942-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T13:15:24.403339-05:00",
+   "ultimo_ok": "2026-12-25T14:15:20.495942-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T13:15:24.403339-05:00",
+   "ultimo_ok": "2026-12-25T14:15:20.495942-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
