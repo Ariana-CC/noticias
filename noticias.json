@@ -1,125 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Chile denuncia penalmente a ejecutivos de Anglo American por contaminación del río Mapocho en Santiago",
-   "fecha": "2026-12-22T16:48:35+00:00",
-   "visto": "2026-12-22T12:15:42.396016-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/latinoamerica/chile-denuncia-penalmente-a-ejecutivos-de-anglo-american-por-contaminacion-del-rio-mapocho-en-santiago-los-bronces-noticia/",
-     "dominio": "elcomercio.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Aguas Andinas enfrenta sobrecostos por emergencia de Los Bronces y buscará cobrarlos a la minera sin traspasarlos a los usuarios",
-   "fecha": "2026-12-22T17:02:49+00:00",
-   "visto": "2026-12-22T12:15:42.396016-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/empresas/industria/aguas-andinas-enfrenta-sobrecostos-por-emergencia-de-los-bronces-y-buscara",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Op-Ed: Who would spend billions mining asteroid gold, only to crash its price?",
-   "fecha": "2026-12-22T16:52:01+00:00",
-   "visto": "2026-12-22T12:15:42.396016-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://www.mining.com/op-ed-who-would-spend-billions-mining-asteroid-gold-only-to-crash-its-price/",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Apurímac: Panoro Minerals reporta 245 metros con 1,22% de cobre equivalente en el proyecto Cotabambas",
-   "fecha": "2026-12-22T16:23:06+00:00",
-   "visto": "2026-12-22T12:15:42.396016-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFdLcndXMW14WjVSWVRYQ0pVNkQ5R0dDUVctWUZIVFJtRkVpS083dHROOG1NcTN1eE9oSzFicUk0WDFsM1hYYmhNZGhzTEpHUzlXZzFVLUFMTGVtaVpFTzFFWF96YmhaSVJ4V0JvYkllSTFVZjlzWW5IZkxYWWpseUV0RDVlQTdhaGhYdzFQam4wU0tDZklxZHhGU3JiWE9od3J3?oc=5",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Boliden añade oro y plata con bajas emisiones de carbono a su cartera de metales de transición verdes",
-   "fecha": "2026-12-22T16:50:53+00:00",
-   "visto": "2026-12-22T12:15:42.396016-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1VnJPcXh0NDJkdWc3Q0NRdEdtMEloUkY5SEVrN3ZrbW50dlRPelhReTZucmgtRVRkSDlCMVFXd04zMmtYZExpWDAxTmZvTjBVZjl0TjljZV91NlpOLUlxQVhZcnFpS2hrNDJITHBsQ3k2QW04MVc4?oc=5",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "FQM compra activos cerca de proyecto de cobre Taca Taca en Argentina por hasta US$19 millones",
-   "fecha": "2026-12-22T16:41:21+00:00",
-   "visto": "2026-12-22T12:15:42.396016-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNXdUaFhXX1JNYUNDV20xODJBMFV1THBuQlAzbEJSNGdQVUdJWG5UN091OVo5SEtzUVJ3UVVtSmtycUNWbTJZZUsyT2dvbE9MSzhzWURwLVRWaFJsVVhCZTlyaVhGdkZHQTF4SGNNMHBvaEFRX1FuOFFaU0syTnRJVWV4eWlzLUpkazhHWkxvYWo3cUxnVUpIMXhGV3A0bWxFOWQzd29jbnQwNUxJbUFGcFBuOTMxTGNzanlnV3NzQTQ3LWtud0plcHVsTQ?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
-   "titulo": "G Mining prevé invertir US$970 millones en proyecto de oro en Brasil",
-   "fecha": "2026-12-22T10:26:16+00:00",
-   "visto": "2026-12-22T12:15:42.396016-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMVc4a2xzUWFUZmZ2M0MtaDlLZ3FFUlZJeU5MVkY0azJVU1hVQUJMOE54ZjZjMHIxUDBzVXpvdXBIRTZWdHZScW44NGg3c0JTaGxKWFRhYkl1U0R0UW03MzNCNXZFX0xfQXZ6U3hoMDBqSVFuZ2tBQV9LTmxXOGRERXNTYWtWakoxV1lkeWdDZWtGWjFQeXg0T2dPbThINWhuZmVldm1mQ1FPdw?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
    "titulo": "Cobre en Apurímac: Panoro reporta hallazgo en su proyecto Cotabambas",
    "fecha": "2026-12-22T17:40:57+00:00",
    "visto": "2026-12-22T12:45:25.231579-05:00",
@@ -4487,59 +4368,93 @@
      "dominio": "redimin.cl"
     }
    ]
+  },
+  {
+   "titulo": "Zimbabwe may delay lithium concentrate export ban, grant quotas",
+   "fecha": "2026-12-24T18:57:42+00:00",
+   "visto": "2026-12-25T12:45:22.307349-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdUxIQlFKQXM3SEFqZGp5cTdiTmdIYWlpdUxqQlhsSjh0a1RLTWs1ZGs1TjVlRE5ZTnNYeUl2YzdYSTRQX0kxQTcyY0ItWTZKMDZVSVBXdnBVRzJCc1NRTjI0d3J0V0l1MWs4bnZSbGNkOWhQRGlSM043TS04cUNnVE80cm1sa2FzRXRXZ01MSXVzMmdx?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Trainer at Rio Tinto",
+   "fecha": "2026-12-24T10:40:36+00:00",
+   "visto": "2026-12-25T12:45:22.307349-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pUS1vT09XNFgxUDFuNERpS2c2cHNCX3Etbmx1NjJITzdPZ0JVY3RaYWEyeWdKNllob3k1MTRkVnd2X3VfeC1pRkJRMG50UTVxOGlTQ3Bubi0?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 4,
+   "fallas": 5,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-25T10:15:38.042645-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T12:15:22.453812-05:00"
+   "ultimo_ok": "2026-12-25T12:45:22.307349-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T12:15:22.453812-05:00",
+   "ultimo_ok": "2026-12-25T12:45:22.307349-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T12:15:22.453812-05:00",
+   "ultimo_ok": "2026-12-25T12:45:22.307349-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T12:15:22.453812-05:00"
+   "ultimo_ok": "2026-12-25T12:45:22.307349-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T12:15:22.453812-05:00"
+   "ultimo_ok": "2026-12-25T12:45:22.307349-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T12:15:22.453812-05:00"
+   "ultimo_ok": "2026-12-25T12:45:22.307349-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T11:45:21.015194-05:00",
+   "ultimo_ok": "2026-12-25T12:45:22.307349-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T11:45:21.015194-05:00"
+   "ultimo_ok": "2026-12-25T12:45:22.307349-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T11:45:21.015194-05:00"
+   "ultimo_ok": "2026-12-25T12:45:22.307349-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T11:45:21.015194-05:00"
+   "ultimo_ok": "2026-12-25T12:45:22.307349-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
