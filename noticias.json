@@ -1,142 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Emergencia de Los Bronces podría alterar su evaluación internacional de minería responsable",
-   "fecha": "2026-12-22T17:17:48+00:00",
-   "visto": "2026-12-22T15:45:32.580843-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU0xHeVYzWWRmU0JuYnVlNXMtSDE3SjNWc0Rha3Zzei1TUUJoTHdyZHdWR0lnaklab0RxME5Oa25IM0xQZlZNMDJBeXRHMlctN2RXWHJRQ0p2TDZQbUJBZzNHc3QwdTctRzkwUUxkYU5zN3FDdm0wREt2TDNjYUlENjlvcmdUeHRaVW14Mi1mMTFMeDhxZndsYldnUEFBb21KTHI3MDlIODBWeHdVZ2VHVm1WMEU?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Anglo American CEO arrives in Chile to face spill crisis",
-   "fecha": "2026-12-22T17:36:23+00:00",
-   "visto": "2026-12-22T15:45:32.580843-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOU9HWm8zb29FTE5lVXFhR0E4Rkx4N01GaWVTREZzMWJtMVpMNFphdGZISmVuRFp1SjQ5NTZBYlhGalc0cFNqc2x6YTF5SXVTay0tRl95ajNfTkxhLVJkWU9iSTdFOGdqWFdsSzhmeWUtNHlXMVI3Ykc2UUdhSzY2WXFIaWVKOUZTRWVJ?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Gunnison Copper Corp. ADR (GUNN) Financials - The Wall Street Journal",
-   "fecha": "2026-12-22T19:05:00+00:00",
-   "visto": "2026-12-22T15:45:32.580843-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Rdlh4ZnBPTlRoNW0tWDJsT3l5T2V4RnFoV19PRmJTMU9DWEFHa3pMbHpXVkVlMy0wUTFrMWVhaVhxanZBOUR5bnM1QTVzQjVIRWREVVl1ZVVqclNrNEMxdENnNFlCM2MyNjFpVGZzdGdIRnhCRUE0?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "West Red Lake Gold Mines Ltd. (WRLGF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-21T20:59:00+00:00",
-   "visto": "2026-12-22T15:45:32.580843-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObENUZDVuNS00OXRUMVZieWJDMjE3amNUTFBEcGhjazZyRTF1MEVldHgxTXBqXzFoX3c0MEQ2ejVXRUlPMXlfX3llSjIzMm1Ya1VRSXBFUG1Ndld0OURSN29mQW9QVS1YaFRLS09GajVlRUVJbk5QMHRvSlRvWGNWNQ?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "SITGAS: Minem y ProInversión buscan acelerar proyecto de gasoducto al sur",
-   "fecha": "2026-12-22T20:53:16+00:00",
-   "visto": "2026-12-22T16:15:19.373743-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Gestión",
-     "url": "https://gestion.pe/economia/sitgas-minem-y-proinversion-buscan-acelerar-proyecto-de-gasoducto-al-sur-noticia/",
-     "dominio": "gestion.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Producción de estaño en Perú creció apenas 2,9% de enero a octubre de 2026",
-   "fecha": "2026-12-22T21:05:24+00:00",
-   "visto": "2026-12-22T16:15:19.373743-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/produccion-de-estano-en-peru-de-enero-a-octubre-de-2026/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Minem: Exportación de zinc logró US$ 2,156 millones al tercer trimestre del 2026",
-   "fecha": "2026-12-22T20:50:20+00:00",
-   "visto": "2026-12-22T16:15:19.373743-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/minem-exportacion-de-zinc-al-tercer-trimestre-del-2026/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Goldgroup reporta alentadores resultados de mineralización aurífera en proyecto San Francisco",
-   "fecha": "2026-12-22T20:37:15+00:00",
-   "visto": "2026-12-22T16:15:19.373743-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/mexico/goldgroup-san-francisco/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
    "titulo": "Minem se reunió con ProInversión para el desarrollo del proyecto Sitgas",
    "fecha": "2026-12-22T21:30:48+00:00",
    "visto": "2026-12-22T16:45:19.162982-05:00",
@@ -4087,39 +3951,56 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Los Bronces: Gobierno anuncia primeras pruebas de succión en Pérez Caldera y cita a CEO de Anglo American al Ministerio de Minería",
+   "fecha": "2026-12-25T21:09:51+00:00",
+   "visto": "2026-12-25T16:15:22.652021-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/mineria/gobierno-descarta-vinculo-entre-niveles-de-manganeso-y-emergencia-de-los",
+     "dominio": "df.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 12,
+   "fallas": 13,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-25T10:15:38.042645-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T15:45:21.181879-05:00"
+   "ultimo_ok": "2026-12-25T16:15:22.652021-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T15:45:21.181879-05:00",
+   "ultimo_ok": "2026-12-25T16:15:22.652021-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T15:45:21.181879-05:00",
+   "ultimo_ok": "2026-12-25T16:15:22.652021-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T15:45:21.181879-05:00"
+   "ultimo_ok": "2026-12-25T16:15:22.652021-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T15:45:21.181879-05:00"
+   "ultimo_ok": "2026-12-25T16:15:22.652021-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T15:45:21.181879-05:00"
+   "ultimo_ok": "2026-12-25T16:15:22.652021-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -4143,27 +4024,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T15:15:21.475424-05:00",
+   "ultimo_ok": "2026-12-25T16:15:22.652021-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T15:15:21.475424-05:00",
+   "ultimo_ok": "2026-12-25T16:15:22.652021-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T15:15:21.475424-05:00",
+   "ultimo_ok": "2026-12-25T16:15:22.652021-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T15:15:21.475424-05:00",
+   "ultimo_ok": "2026-12-25T16:15:22.652021-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 2,
-   "ultimo_ok": "2026-12-25T14:15:20.495942-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-25T16:15:22.652021-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
