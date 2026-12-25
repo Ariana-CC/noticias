@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "HSS Administrator I Talent pool I BMA at BHP Group",
-   "fecha": "2026-12-22T01:51:25+00:00",
-   "visto": "2026-12-21T21:45:36.350829-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMnVIT1VpakFNc0hockF3Yk5lV0lveThBeHJ1OXloZmt1eTdjQmljVDBIa2p2bHh5dk41dE5IcEdtSWFkSFRyT294bjRGMnZBYnNvenVUTjU4ZUYzWWN3dkZjU2czbGl1ZlluMUZkVVFzQ1BIT2h6MEEwZVhIcVlfSw?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
    "titulo": "Southern Copper Corporation (SCCO) Options Chain - Yahoo Finance",
    "fecha": "2026-12-21T19:12:27+00:00",
    "visto": "2026-12-21T22:45:16.619720-05:00",
@@ -5009,35 +4992,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-24T21:15:34.224397-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T21:45:19.668878-05:00"
+   "ultimo_ok": "2026-12-24T22:15:20.309711-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T21:45:19.668878-05:00",
+   "ultimo_ok": "2026-12-24T22:15:20.309711-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T21:45:19.668878-05:00",
+   "ultimo_ok": "2026-12-24T22:15:20.309711-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T21:45:19.668878-05:00"
+   "ultimo_ok": "2026-12-24T22:15:20.309711-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T21:45:19.668878-05:00"
+   "ultimo_ok": "2026-12-24T22:15:20.309711-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T21:45:19.668878-05:00"
+   "ultimo_ok": "2026-12-24T22:15:20.309711-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5061,27 +5044,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T21:15:34.224397-05:00",
+   "ultimo_ok": "2026-12-24T22:15:20.309711-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T21:15:34.224397-05:00",
+   "ultimo_ok": "2026-12-24T22:15:20.309711-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T21:15:34.224397-05:00",
+   "ultimo_ok": "2026-12-24T22:15:20.309711-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T21:15:34.224397-05:00",
+   "ultimo_ok": "2026-12-24T22:15:20.309711-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T21:15:34.224397-05:00",
+   "ultimo_ok": "2026-12-24T22:15:20.309711-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
