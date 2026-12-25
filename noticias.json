@@ -1,108 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Congo clears eight miners to resume copper shipments",
-   "fecha": "2026-12-22T15:23:00+00:00",
-   "visto": "2026-12-22T11:45:28.041523-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://www.mining.com/congo-clears-eight-miners-to-resume-copper-shipments/",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Chile: Codelco Andina descarta nuevo incidente operacional en el río Blanco",
-   "fecha": "2026-12-22T16:24:10+00:00",
-   "visto": "2026-12-22T11:45:28.041523-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMFFqZ293cWFUQU5EbThNYV9uRlQ0MmNpUEMyNTZ6YTE1Q00wWE9nQTFZMzItQnBYa2ZwVTNWa05Fd2poZnFRT0JxS3hNalFYUE13enJPVTItbUJVU1hMX1JVZlNvcGd2Yk5XWkMydTRRUXB3WFctZXJUSkI1ZzU1aUx5dzgtX2FYbFdlZ1hNSHNURV81U184QnZXNnFIZE00NUE?oc=5",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Duncan Wanblad: el CEO requerido por Chile que dirigía el negocio del cobre de Anglo en 2008",
-   "fecha": "2026-12-22T15:58:43+00:00",
-   "visto": "2026-12-22T11:45:28.041523-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY3ZXUVhGQjJLS2RreThEMlBzcEdMTXY1djl0aHpvYmlRVWh0UEFsMklqQkJDMmlaLWpyY2tOUkhnbFpSdkRTTXhyTXFyR1VtSVl6ZUFUXzNWcUJhbU5kYzZ0dVRSZlFTNkEtUEQxVE9taGhPb2U1bkk4VWczWVhMOTlzRWUtWVdPQXJTRE91Z3VpeGI5bDY2ajdZdXd5aHo4Q29BR1E5NF96RnMtUU1CVGQ5Rks?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Explosiones, derrumbes y derrames: tres emergencias mineras en India, Sudán y Chile exponen los riesgos de la industria mundial",
-   "fecha": "2026-12-22T16:33:41+00:00",
-   "visto": "2026-12-22T11:45:28.041523-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNXVsN290Z29iQ2E5dTY1YTFHM0xJbjR1VHJTemRSUEZhTEw3VE4zOHRKaGx6Zm5VZzdXUERxNHZWZHJPaFFwUjZGbkhWNE55ejZkTk1xc2NMNjdWMDFKMDJHX09kcFNzYnc4Uy1pZ3dQZkRrM0NZWmtDN1JYQldiMlotVFpYTmtoa0lRSkFXMTZpOVE4UEJOcUVicGJlbG41ZUZCT1dyVDNRMFJzdlFiTUY1dHpYSU9SNkJEX183dnFpN2JjT3JuakVOSWgyVGtqdzY1Q09hb3NNSTRJb0k4bQ?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "More than 30 gold miners killed by collapse in eastern Sudan",
-   "fecha": "2026-12-21T15:10:58+00:00",
-   "visto": "2026-12-22T11:45:28.041523-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa3ZVeDdmRHF6R1RFOGh3TTAyWlUyeWNFbERBWWNwelNkMzJrQ2ZMWk5xMHkzbnVOeC1oYTIyMEhLQnNCVmhRU0VSLWxLZFVSMUJTR2MyS2ZYUEhuMFdGRWM1UktFZndTVGZFMzVON1ViUG42YU4wQUR4dUtRWXdVWk5UaVdUWHhIQldFQU5zTnJhdw?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Highland Copper Co. Inc. (HDRSF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-21T20:58:00+00:00",
-   "visto": "2026-12-22T11:45:28.041523-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ3p0alRmbDJkR1hmcXh5UldveC1ON2M2V3kzSzdBNk9BLUhRMWVUbmFDcTR5cjZKd1JYWm5TSE1PMmdNTVdsRzdEd0JPenEzdEhMbWFZMG1UT2V6MFdXSkN3NUkyMU51aFNwalRsVFVzaHJKMkRHVDBkM2pWSlRTRA?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Chile denuncia penalmente a ejecutivos de Anglo American por contaminación del río Mapocho en Santiago",
    "fecha": "2026-12-22T16:48:35+00:00",
    "visto": "2026-12-22T12:15:42.396016-05:00",
@@ -4555,39 +4453,73 @@
      "dominio": "kitco.com"
     }
    ]
+  },
+  {
+   "titulo": "Madre de Dios: Mafias del oro ven sus finanzas debilitadas tras contundente golpe a la minería ilegal",
+   "fecha": "2026-12-25T16:03:15+00:00",
+   "visto": "2026-12-25T12:15:22.453812-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "La República",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZ1FiZkZlQmxUZkQ0UElXTGs0dHhlZ0JvaGFfLVFqSEN3MlZ6TTllZGpmZmRmVTBtNE1tVHR3bWFMMEJWbk94aUlORFpLTmZSSlROazR0UjBteWZXTzJ1djB6SEx6S1NKQTFYOUxnZ2FlNW5CTXNFcXpGVHRsM0M2cElCZlg2UDA0WldwQ0hiZWdzSFFibkIzOXJNWDBWRkJ5ZGF2UG8xTWlKZFZmeGRTeEtLSVRzZl8tQTQzV3JMNEhmeHQxR3Bub29nY0xIZkxucFBsSTZiSW45Z0VvUy1tS2swM0puNGJMNkNVN3c4bUs0YVZObkFwbU1WVDloV0hB0gGGAkFVX3lxTE9NTU9CLV85TlduMzJiU3BwMDlQem03MXZITEZoY3ZWTUpwRFJjVUNsb0xJaUVHeFBDS1dmdTJNcWEyd1AwYnBfX0Q0NFBKU1NCZngyRGo5aUxRd044TTNxc0Y5VmF4RWtGTEo2VDRFZVlnWUJ2bVFBUnlPTTNFSUY3YUtjLTIyaUpqeTNLRHpqWVJUOVJoRVhTOHduZ3AwWDdLcFV2TnZaYWZQWjJNTnZuUGVwa3RxLWhyaGdHekUyT1JRLWFZMDRyeE9GWnhLdTlrZm5uZFFZU0ZwQVBVbGFjRDVzbTU5MnhrU1BEeEdnczltYXZWUUJLd2tUOXpiS1dPOV96ZHc?oc=5",
+     "dominio": "larepublica.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Hannan amplía la huella mineralizada de Previsto en Perú y acumula 1.078 muestras con presencia de oro, plata o cobre",
+   "fecha": "2026-12-25T17:13:02+00:00",
+   "visto": "2026-12-25T12:15:22.453812-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUWlRTFRVakJaM2p4Y01wN2RPVkY5c05PSDdsNUZXeV91Yk1BdzNvSzJuOVVjOEgtWFRZaUNnbjFCNl9kTWx1SlN1Vi01NDR5MDBYNTZkYkMweGJqU2M5YjM2cXI2bXFCSkw4aTNTOXp1R196aG91U2xoUXBEMFQzcDgxRGNnTDZlMDRTVDlhNDZqQTlwUFZmLS1fS2VWWDRHMkYydDBCVHNLeDAyYS1yY21jcjQwT3hZVmhqN2lqdDJqakItVzFRQTFLMXE3VG80ZDZ4WkF3?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-25T10:15:38.042645-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T11:45:21.015194-05:00"
+   "ultimo_ok": "2026-12-25T12:15:22.453812-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T11:45:21.015194-05:00",
+   "ultimo_ok": "2026-12-25T12:15:22.453812-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T11:45:21.015194-05:00",
+   "ultimo_ok": "2026-12-25T12:15:22.453812-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T11:45:21.015194-05:00"
+   "ultimo_ok": "2026-12-25T12:15:22.453812-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T11:45:21.015194-05:00"
+   "ultimo_ok": "2026-12-25T12:15:22.453812-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T11:45:21.015194-05:00"
+   "ultimo_ok": "2026-12-25T12:15:22.453812-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -4611,27 +4543,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T11:15:20.945991-05:00",
+   "ultimo_ok": "2026-12-25T12:15:22.453812-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T11:15:20.945991-05:00",
+   "ultimo_ok": "2026-12-25T12:15:22.453812-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T11:15:20.945991-05:00",
+   "ultimo_ok": "2026-12-25T12:15:22.453812-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T11:15:20.945991-05:00",
+   "ultimo_ok": "2026-12-25T12:15:22.453812-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T11:15:20.945991-05:00",
+   "ultimo_ok": "2026-12-25T12:15:22.453812-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
