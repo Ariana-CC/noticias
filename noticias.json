@@ -1,40 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Lundin Gold Inc. (LUGDF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-21T20:59:00+00:00",
-   "visto": "2026-12-22T06:45:22.128708-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLXkxZUFIQnVBM3dCNWJDM190VW9pYVlvaEhibjRKUzR2aktmaGxibHBYeTZnOXh3THRmVndWeGtVbVFIQm5OWXZrTG5wUjVuWFZFRy1Na3JIa1luaGxhTzM1SjNtSjg5WFpUVzRMcHpiMV91Zko2SmVRVFllbTUzRw?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Dólar abre al alza mientras el cobre retrocede en medio del conflicto comercial entre EEUU y China",
-   "fecha": "2026-12-22T11:54:42+00:00",
-   "visto": "2026-12-22T07:00:24.985967-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-4e7ps",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Cillóniz: Bonanza minera debe traducirse en un mejor gasto público",
    "fecha": "2026-12-22T12:30:00+00:00",
    "visto": "2026-12-22T07:45:21.140610-05:00",
@@ -4280,7 +4246,7 @@
    "fecha": "2026-12-24T18:37:00+00:00",
    "visto": "2026-12-24T15:45:33.140395-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4299,7 +4265,7 @@
    "empresas": [
     "SCCO"
    ],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4316,7 +4282,7 @@
    "fecha": "2026-12-24T20:39:09+00:00",
    "visto": "2026-12-24T16:15:22.120029-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": true,
    "evento_alerta": true,
@@ -4333,7 +4299,7 @@
    "fecha": "2026-12-24T14:55:48+00:00",
    "visto": "2026-12-24T16:15:22.120029-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4350,7 +4316,7 @@
    "fecha": "2026-12-23T21:49:00+00:00",
    "visto": "2026-12-24T16:15:22.120029-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4367,7 +4333,7 @@
    "fecha": "2026-12-24T11:19:43+00:00",
    "visto": "2026-12-24T17:45:17.162314-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": true,
    "evento_alerta": true,
@@ -4384,7 +4350,7 @@
    "fecha": "2026-12-24T16:52:22+00:00",
    "visto": "2026-12-24T17:45:17.162314-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4408,7 +4374,7 @@
    "empresas": [
     "SQM"
    ],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4425,7 +4391,7 @@
    "fecha": "2026-12-24T21:01:43+00:00",
    "visto": "2026-12-24T18:45:21.245807-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4442,7 +4408,7 @@
    "fecha": "2026-12-24T21:09:51+00:00",
    "visto": "2026-12-24T18:45:21.245807-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4459,7 +4425,7 @@
    "fecha": "2026-12-25T00:00:00+00:00",
    "visto": "2026-12-24T19:15:19.610509-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4476,7 +4442,7 @@
    "fecha": "2026-12-24T18:39:59+00:00",
    "visto": "2026-12-24T20:45:17.384547-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4493,7 +4459,7 @@
    "fecha": "2026-12-24T05:41:46+00:00",
    "visto": "2026-12-24T20:45:17.384547-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4510,7 +4476,7 @@
    "fecha": "2026-12-24T04:31:49+00:00",
    "visto": "2026-12-24T20:45:17.384547-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4527,7 +4493,7 @@
    "fecha": "2026-12-25T02:02:48+00:00",
    "visto": "2026-12-24T21:15:34.224397-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4544,7 +4510,7 @@
    "fecha": "2026-12-24T15:59:45+00:00",
    "visto": "2026-12-24T21:15:34.224397-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": true,
    "evento_alerta": true,
@@ -4561,7 +4527,7 @@
    "fecha": "2026-12-24T21:41:00+00:00",
    "visto": "2026-12-24T21:45:19.668878-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4578,7 +4544,7 @@
    "fecha": "2026-12-24T12:39:00+00:00",
    "visto": "2026-12-24T22:45:19.607460-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": true,
    "evento_alerta": true,
@@ -4595,7 +4561,7 @@
    "fecha": "2026-12-25T03:09:49+00:00",
    "visto": "2026-12-24T22:45:19.607460-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4612,7 +4578,7 @@
    "fecha": "2026-12-25T02:50:48+00:00",
    "visto": "2026-12-24T22:45:19.607460-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4629,7 +4595,7 @@
    "fecha": "2026-12-25T00:29:37+00:00",
    "visto": "2026-12-24T23:15:19.698227-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4646,7 +4612,7 @@
    "fecha": "2026-12-24T08:23:44+00:00",
    "visto": "2026-12-25T01:45:23.480187-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4663,7 +4629,7 @@
    "fecha": "2026-12-24T16:57:31+00:00",
    "visto": "2026-12-25T02:45:31.275892-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": true,
    "evento_alerta": false,
@@ -4680,7 +4646,7 @@
    "fecha": "2026-12-24T21:52:29+00:00",
    "visto": "2026-12-25T02:45:31.275892-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4697,7 +4663,7 @@
    "fecha": "2026-12-24T22:19:34+00:00",
    "visto": "2026-12-25T02:45:31.275892-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4714,7 +4680,7 @@
    "fecha": "2026-12-25T05:40:38+00:00",
    "visto": "2026-12-25T03:45:20.910644-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4731,7 +4697,7 @@
    "fecha": "2026-12-24T21:04:37+00:00",
    "visto": "2026-12-25T06:45:19.689396-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4748,7 +4714,7 @@
    "fecha": "2026-12-24T21:09:17+00:00",
    "visto": "2026-12-25T06:45:19.689396-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4765,7 +4731,7 @@
    "fecha": "2026-12-24T16:33:00+00:00",
    "visto": "2026-12-25T06:45:19.689396-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4780,35 +4746,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 4,
+   "fallas": 5,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-25T04:45:37.164790-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T06:45:19.689396-05:00"
+   "ultimo_ok": "2026-12-25T07:00:25.750578-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T06:45:19.689396-05:00",
+   "ultimo_ok": "2026-12-25T07:00:25.750578-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T06:45:19.689396-05:00",
+   "ultimo_ok": "2026-12-25T07:00:25.750578-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T06:45:19.689396-05:00"
+   "ultimo_ok": "2026-12-25T07:00:25.750578-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T06:45:19.689396-05:00"
+   "ultimo_ok": "2026-12-25T07:00:25.750578-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T06:45:19.689396-05:00"
+   "ultimo_ok": "2026-12-25T07:00:25.750578-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -4832,31 +4798,31 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T06:15:20.096346-05:00",
+   "ultimo_ok": "2026-12-25T07:00:25.750578-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T06:15:20.096346-05:00",
+   "ultimo_ok": "2026-12-25T07:00:25.750578-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T06:15:20.096346-05:00",
+   "ultimo_ok": "2026-12-25T07:00:25.750578-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T06:15:20.096346-05:00",
+   "ultimo_ok": "2026-12-25T07:00:25.750578-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-25T06:15:20.096346-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
- "ultima_edicion": "2026-12-24T15:01:17.180403-05:00",
+ "ultima_edicion": "2026-12-25T07:01:16.891447-05:00",
  "alertas_por_dia": {
   "2026-12-25": 0
  },
