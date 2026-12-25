@@ -1,40 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Huánuco: Fiscalía asesta golpe de más de S/ 8.6 millones a la minería ilegal en Yuyapichis",
-   "fecha": "2026-12-22T16:09:33+00:00",
-   "visto": "2026-12-22T11:15:21.712602-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/actualidad/huanuco-fiscalia-golpe-s-8-6-millones-mineria-ilegal-yuyapichis/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Pasco: Conoce los primeros resultados de la zona de cobre, plata y oro en el proyecto de relaves Quiulacocha",
-   "fecha": "2026-12-22T15:45:44+00:00",
-   "visto": "2026-12-22T11:15:21.712602-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/pasco-proyecto-de-relaves-quiulacocha/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
    "titulo": "Congo clears eight miners to resume copper shipments",
    "fecha": "2026-12-22T15:23:00+00:00",
    "visto": "2026-12-22T11:45:28.041523-05:00",
@@ -4470,59 +4436,178 @@
      "dominio": "kitco.com"
     }
    ]
+  },
+  {
+   "titulo": "Incertidumbre y miedo en cinturón agrícola de Santiago tras derrame minero en río Mapocho",
+   "fecha": "2026-12-25T15:46:00+00:00",
+   "visto": "2026-12-25T11:45:21.015194-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTjQxM3ZZeVQwQWVpdl9uSnp4SlNrdFRzZVlsT2hvNXV4WnNrdEV3SUdtMWpxTEh4b28yTm9ISHhoSGVRZG56cVlsMXJjaXY3a0E1cDU0ZTY5LXFlVGIyUkttLW9VSVpVU29DVmd2bVE1bUI5YW9LRmJJamNsUlZ2WG45dUt0ZG9qWmlBZDVxTEhxMHdxT0UtZDhwMjU5SmlDZjVUZXEwZ2lja1RKVGpURHVLYlZLQy1ZNmp2R2xjVmVodWJOdUxpeGdaU0NOdWdyMDFjT2lWbGVzQdIB9AFBVV95cUxQWHhaVHJBSFlGaVNlMnJEeW11TkNsQ1N6Q3FONkt6aVMtaTIyUTlSaXZnN05PdURKNUNCSE9WSUJaZG1LelIwZXAwSXBxejVmWFg4cmtZZkxJR1QtRDdUdm5ZYV9sX1VWMEVKSy1GNEc4OTNtcDhrU0JlX0p4SHpXU0w1R1p5ZWdJRE9nUkZUc1hFWUNwOW1xNldWWUVzZ3h2cmFJaGRVaXVJWkRYNmRqS09KTEVPUDRONl91ZXJTb2ZMeE1WWVhMZmlHZHktSlhtcktQZHdjMHdFV0RtM05nbXhabEt2bGw4NlRZeDg2c1pxT1RK?oc=5",
+     "dominio": "infobae.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gelum identifica tres objetivos de cobre y oro ocultos en el subsuelo de Atacama y prepara sondajes de 500 metros",
+   "fecha": "2026-12-25T16:40:25+00:00",
+   "visto": "2026-12-25T11:45:21.015194-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUlh4ZDZaRmNON1d6MnFPcUo2TmJrb3JsQUo4clpOd2RWdnJ6R2tmaWdVSmt6WE5VYU1tYWkxNS1NTkRQbG1Mc2owaHVYcVdkV3lyQmlYQmtDemtsSnNQTkpkUXlFNDJCdXJqLXI4b1BTZUluM2hIV09NN014NmZsMW42d3djX2RGbnptRkhZZUZfeG50NzR2UWFOc2hwU2FRNURCRVFXSy01RVZxTjdkbXhoa3JWQmk2c2VXeGFDOG9sZ3k3VVlnMWU5UEdZMEpLNGc?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Lead Principal Commercial Negotiations | BHP Chile at BHP Group",
+   "fecha": "2026-12-24T07:40:40+00:00",
+   "visto": "2026-12-25T11:45:21.015194-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZnNuLTRXX2k4eWhYT1pMUG4zRWdMZkxoZ0E4VkZZaThDcWpndFVPUTBycHRKQ1JRVG1HZFNNeWoyM3lqM3I2UDltbHNUcjE3NUtaYTJubk1WdGYtRTdwd1JJZEZHVjc3UERNWnFxbjgwQlk5TDl3TklmTklRVUlqdGVkV0VsTlB6ajRaMXJ3Slhsb0da?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Wesdome Gold Mines Ltd. (WDOFF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-24T17:57:00+00:00",
+   "visto": "2026-12-25T11:45:21.015194-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQUjVjeGZyVGt0RTVfaGZtOXlQUlJWV0FGcjA4ajZ1OUJCc1F4emd1WlY3QzVha2JmMG9tMkViMzlpOUJ1OGZNalhyUjZzYU12RURsSjd1b1JDVDU2NFJ1ajJ3T3JFS0IwRnNVODBzeUlWUWJpMjBVeA?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold Spot Prices | Silver Prices | Platinum & Palladium",
+   "fecha": "2026-12-25T09:53:10+00:00",
+   "visto": "2026-12-25T11:45:21.015194-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UZW9OY3B0aUpxd0RPZEJjSHhJXzZzd1lZSTZyOHgtMU96OU1fVlpCcENYQ0R4Ylp3OTc5YzdtMzZsdVVJOWNHOEYzVEdZbkdrTHp5VGRR?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold Price Canada Today | Live Gold Price in CAD",
+   "fecha": "2026-12-25T10:35:57+00:00",
+   "visto": "2026-12-25T11:45:21.015194-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMHM0YXN3UkRUdlVZXzdrUjJmSHh5eFZ6Q0pSOVhYV1pLU0VzSXNhWGRVREpJbm9uX3pvSkZsMDNVRmg4a3JPYXlTY2N3OEF5Wm00MA?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Mining News, Mining Stocks, Junior Mining",
+   "fecha": "2026-12-25T09:31:04+00:00",
+   "visto": "2026-12-25T11:45:21.015194-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5STHBaMjloY2JzLWJYYVpreDFmdnB3cWVTZlRieVJWZEtLV2lGbU5ycHNiNWstUk5hMHJLVjNxX1BKMzZncFdPUm1SdllBbEo5bFpTag?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 3,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-25T10:15:38.042645-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T11:15:20.945991-05:00"
+   "ultimo_ok": "2026-12-25T11:45:21.015194-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T11:15:20.945991-05:00",
+   "ultimo_ok": "2026-12-25T11:45:21.015194-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T11:15:20.945991-05:00",
+   "ultimo_ok": "2026-12-25T11:45:21.015194-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T11:15:20.945991-05:00"
+   "ultimo_ok": "2026-12-25T11:45:21.015194-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T11:15:20.945991-05:00"
+   "ultimo_ok": "2026-12-25T11:45:21.015194-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T11:15:20.945991-05:00"
+   "ultimo_ok": "2026-12-25T11:45:21.015194-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T10:45:20.636057-05:00",
+   "ultimo_ok": "2026-12-25T11:45:21.015194-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T10:45:20.636057-05:00"
+   "ultimo_ok": "2026-12-25T11:45:21.015194-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T10:45:20.636057-05:00"
+   "ultimo_ok": "2026-12-25T11:45:21.015194-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T10:45:20.636057-05:00"
+   "ultimo_ok": "2026-12-25T11:45:21.015194-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
