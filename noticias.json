@@ -1,40 +1,6 @@
 {
  "items": [
   {
-   "titulo": "¿Impulsarán la minería? Esto dicen los planes de los nuevos gobernadores en cinco regiones clave",
-   "fecha": "2026-12-22T14:06:22+00:00",
-   "visto": "2026-12-22T09:15:21.542401-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Gestión",
-     "url": "https://gestion.pe/economia/mineria-y-nuevos-gobernadores-hay-estrategia-para-facilitar-la-actividad-en-el-peru-esto-proponen-las-nuevas-autoridades-regionales-noticia/",
-     "dominio": "gestion.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Anglo American CEO due in Chile today as spill crisis grows",
-   "fecha": "2026-12-22T09:43:00+00:00",
-   "visto": "2026-12-22T09:15:21.542401-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://www.mining.com/anglo-american-ceo-due-in-chile-today-as-spill-crisis-grows/",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
    "titulo": "El aterrizaje del CEO global de Anglo American en Chile: ofrece disculpas y asegura que \"hay mucho que hacer para asegurarnos de que esto no pase de nuevo\"",
    "fecha": "2026-12-22T14:32:09+00:00",
    "visto": "2026-12-22T09:45:32.251352-05:00",
@@ -4606,59 +4572,110 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Chuquicamata, el pueblo minero de Chile que quedó sepultado bajo su propio éxito",
+   "fecha": "2026-12-24T16:00:00+00:00",
+   "visto": "2026-12-25T09:45:18.344972-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbzU0cGRVLVZyZkw5TkdLelo4NFBqTWE4R0NnV1FDM3ZpYTdmYVFnS3pxZ1NpVXZ0VXRLNUhWWjZLaC1SQWhOMnpKWnVGZlNRVHZxMlVIM3paT0tvNVJFNEcwNzVsOVBzNlZmbU9MOXdHM3EzSE5ERHdPa1J2TW5EVjZVUUU4dGN3UjBjOUdmRjhWTHI1ZXFzOVhrRFZrV1B1Z2Y0Tzd1VWxMaWVkQWRCakN3Skx4LVlKOVdKNnRpQnJtTW9RMW9LWW52S1FaNVFVVnhxaHVERU5JRTNVMzNtTkpZTnhPakUxWXdsNG1EallwUkk00gH0AUFVX3lxTFBvNTRwZFUtVnJmTDlOR0t6Wjg0UGpNYThHQ2dXUUMzdmlhN2ZhUWdLenFnU2lVdnRVdEs1SFZaNktoLVJBaE4yekpadUZmU1FUdnEyVUgzelpPS281UkU0RzA3NWw5UHM2VmZtT0w5d0czcTNITkREd09rUnZNbkRWNlVRRTh0Y3dSMGM5R2ZGOFZMcjVlcXM5WGtEVmtXUHVnZjRPN3VVbExpZWRBZEJqQ3dKTHgtWUo5V0o2dGlCcm1Nb1Exb0tZbnZLUVo1UVVWeHFodURFTklFM1UzM21OSllOeE9qRTFZd2w0bURqWXBSSTQ?oc=5",
+     "dominio": "infobae.com"
+    }
+   ]
+  },
+  {
+   "titulo": "La minera que pagó una multa récord de 60 millones de dólares canadienses por contaminar ríos: el precedente internacional que revive la crisis del Mapocho",
+   "fecha": "2026-12-25T00:35:47+00:00",
+   "visto": "2026-12-25T09:45:18.344972-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZWZiRG96bnc2NFVLMFpwZHJQQlVGb3dFcGRXYUJ2b3oyeHo3X25ocnhkbVN3eXNhZXd6bjhsVGJudW5KaXgzSG1XV0pZSXRlc2pnNk5oNV83UFVrVzJCb0FLdGlsLXc4TnlMQ1JvdHJ1RGdUaHlJMUY2LWlLN3lVWFdFTXo5Mks2Mlk1Wko4dnB1di0xaTNsOG5JQ1NlMUZOSXE2eHRvR181azNDa3pMY2MtVjFKTTYyYWZ6ZVZxNVFJUnBmaFBUWjY0ZUR4X2tuZk5XMXN6ZEFZTF9hbG8wSV9TclZVckE1SmR0SDJwSFU4QmhaVllNY21NUjduMWhIQl8xYTZIZ3Q?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Gobierno se querella contra Anglo American por Ley de Seguridad del Estado y agudiza crisis judicial por contaminación del Mapocho",
+   "fecha": "2026-12-24T16:24:44+00:00",
+   "visto": "2026-12-25T09:45:18.344972-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQR0hUYjZrWGNGaTNya1JZZF9jV21aU1JweGlGTUZoc0FZQ0RZODA5Q0dweFFSeEJ3YTRpRWwyOFkxTUstZFNqdWRaV3pKS2h5cTVSMFVRRUhNZE4yM2JUV1VpcThhX3c5cDA2WmZQTU9MQ0dTdnVaVXhUX01ZdnltendlSUJUcjVkUGNrb1ZTMFdrVkV4djdMQmJMWERxUmZmSVIzWnZpckk2RHh2TGJ4ZmhBX0hnaGNIUFFhUGdiSlh6QmMyeTlvN01OcEhfR05mRDVGbThHQVM4UmtRcHpLZUV0UzVjTzVP?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 10,
+   "fallas": 11,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-25T04:45:37.164790-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T09:15:19.794320-05:00"
+   "ultimo_ok": "2026-12-25T09:45:18.344972-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T09:15:19.794320-05:00",
+   "ultimo_ok": "2026-12-25T09:45:18.344972-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T09:15:19.794320-05:00",
+   "ultimo_ok": "2026-12-25T09:45:18.344972-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T09:15:19.794320-05:00"
+   "ultimo_ok": "2026-12-25T09:45:18.344972-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T09:15:19.794320-05:00"
+   "ultimo_ok": "2026-12-25T09:45:18.344972-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T09:15:19.794320-05:00"
+   "ultimo_ok": "2026-12-25T09:45:18.344972-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T08:45:19.343386-05:00",
+   "ultimo_ok": "2026-12-25T09:45:18.344972-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T08:45:19.343386-05:00"
+   "ultimo_ok": "2026-12-25T09:45:18.344972-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T08:45:19.343386-05:00"
+   "ultimo_ok": "2026-12-25T09:45:18.344972-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T08:45:19.343386-05:00"
+   "ultimo_ok": "2026-12-25T09:45:18.344972-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
