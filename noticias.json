@@ -1,78 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Freeport-McMoRan (FCX) Falls More Steeply Than Broader Market: What Investors Need to Know",
-   "fecha": "2026-12-22T21:50:05+00:00",
-   "visto": "2026-12-22T18:15:20.480762-05:00",
-   "empresas": [
-    "FCX"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/freeport-mcmoran-fcx-falls-more-215005212.html?.tsrc=rss",
-     "dominio": "feeds.finance.yahoo.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Perú cierra el Reinfo, pero la inversión minera mira el control del oro ilegal",
-   "fecha": "2026-12-22T22:05:54+00:00",
-   "visto": "2026-12-22T18:15:20.480762-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeFRxaEJESUUzQ1J3amtvdG5lVEZoVnFpS25TU2ZKVmFBQ1ZsWjdkTkx2WFVDZld5WXYweTlvUlNJWU8tbzlZN0ZVbzkzOGhxMm9oVU9TOXVYeklLOGFHZXFSekxMdmxZNE1iSHlFQU9nclNFTmNEUnk4QTdrY1BBZy1YbFprZHhYV3oxaEZmMmw5S2ItZDBQQ3hTYXU0VWk3Vy1QODdHRXNjTWhnWDVfMXc5aThzcWs?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
-   "titulo": "MINEM destina S/24,35 millones para remediar 112 pasivos mineros",
-   "fecha": "2026-12-22T21:53:32+00:00",
-   "visto": "2026-12-22T18:15:20.480762-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZThmMFM5WVpJVkFUZHR0M0wxUmg1ZzB0QVA1NTVzRUQzeVYyOXhpcnBzYjR6azZyVUFYR3pvNEREN0pqMW5GTVFEUXhSWWFHeGZBYXo2dmJBUnJHRGQzTWhyYU5UVWtZMUZxeVFaLVkwR3p6NW5vRlJDckYtSWZJSG1XX1RRT0xoQzRMWTFpNEFsLVVKNXgzR21XWUxNMGxxc1JwVnA4WGVTakxtWUFBOHdLeEppRjJZWlN5SzlOak5XYUoxODBqMk4yU2w2SGl3dlI0bWFXMjBPR3BvQjBn?oc=5",
-     "dominio": "especial.larepublica.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Tía María: qué significan las cifras de su estabilidad tributaria",
-   "fecha": "2026-12-22T22:06:36+00:00",
-   "visto": "2026-12-22T18:15:20.480762-05:00",
-   "empresas": [
-    "SCCO"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbF96RzQtY1NHTk13c2V1Nzc1T0gxSXhoeTBkNmJjNmNqT1pwaXpqTG5DOWFhWUVuR0NFcm9ZX3BzVnpMOS1oOU5HQUV6MHJINkZ6YlpZcTZaZG4wRlhDVmkydVlVRmJadE1ZT2RLZEVDU3NEVF9xdVFpRi1XaWF4M2ZNQkUyNDVZc3lHRllnbm1VUWJ2QjRoNTFUOTh4VHlXTlEyZ0Y5dldHMzN1VWVHTWJwOXVVRDBvMHRzM1ZseVpRSFA0bFR4Q19uRDZiTXBOTTlTWkdSRERVdHhYMGFneGVR?oc=5",
-     "dominio": "especial.larepublica.pe"
-    }
-   ]
-  },
-  {
    "titulo": "Gold and silver prices decline for third straight session as investors brace for key PCE data – Kitco PM Report",
    "fecha": "2026-12-22T21:49:29+00:00",
    "visto": "2026-12-22T18:45:21.857477-05:00",
@@ -3940,35 +3868,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-25T17:45:28.448135-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T17:45:28.448135-05:00"
+   "ultimo_ok": "2026-12-25T18:15:22.564698-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T17:45:28.448135-05:00",
+   "ultimo_ok": "2026-12-25T18:15:22.564698-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-25T17:15:21.285762-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-25T18:15:22.564698-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T17:45:28.448135-05:00"
+   "ultimo_ok": "2026-12-25T18:15:22.564698-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T17:45:28.448135-05:00"
+   "ultimo_ok": "2026-12-25T18:15:22.564698-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T17:45:28.448135-05:00"
+   "ultimo_ok": "2026-12-25T18:15:22.564698-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -3992,27 +3920,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T17:15:21.285762-05:00",
+   "ultimo_ok": "2026-12-25T18:15:22.564698-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T17:15:21.285762-05:00",
+   "ultimo_ok": "2026-12-25T18:15:22.564698-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T17:15:21.285762-05:00",
+   "ultimo_ok": "2026-12-25T18:15:22.564698-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T17:15:21.285762-05:00",
+   "ultimo_ok": "2026-12-25T18:15:22.564698-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T17:15:21.285762-05:00",
+   "ultimo_ok": "2026-12-25T18:15:22.564698-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
