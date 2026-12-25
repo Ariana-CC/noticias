@@ -1,74 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Discovery Mining Ltd. (DSVSF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-21T20:40:00+00:00",
-   "visto": "2026-12-22T03:45:17.895370-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96LW9FTWlLbVF3SjhRTFhEajBNWmtVbnlKVU4zTnVjakN3WmI4Y2ltV2Z1YlpkRllRMTdocWZPMUFUTmI5THV2YXVESk9wQTdqeWRiVjJIVmgwdFprY0pHR0Zxb2NWX0ZYRlVGYUpqZmVrajJDaEZxU0wySQ?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "King Copper Discovery Corp. (TBXXF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-21T20:16:00+00:00",
-   "visto": "2026-12-22T03:45:17.895370-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuZllpN0pNdTdtbm5Bc1hzNks4Umtnb1pmeDI0VFVlSVF6b0hKODc1dVNDUTRGVm1US2dVaHo5a1JlcjJZa1RoOXctUVM1bzE1Vm1LbkRvVFk0MDlpbmdNSVJ3N0hlMnRYOTdEMzZLbjBQQS1CZDY4eg?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Evolution Mining Ltd. ADR (EVMNY) Financials - The Wall Street Journal",
-   "fecha": "2026-12-21T20:53:00+00:00",
-   "visto": "2026-12-22T03:45:17.895370-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObHhnWlpueDRUX0hyaFJJc3JLbGx2S2JaLWdCSWRmQ0lSMUNQMUxlY0FpNWhLMVYtdGFvZ3lDNjhXRFR5eDdNck1HUmJhZTh1cjl5ZnB5WkpaVE1QOHo0dEw4UTRPYXBHWG9nZHVmVC05MnRUWE8xTEVYMUhvOHcwSi1XcXI?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Omai Gold Mines Corp. (OMGGF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-21T19:44:00+00:00",
-   "visto": "2026-12-22T03:45:17.895370-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZEtQQTRQb3FNdjVndmNBWWY0S3ZnRjB1VmhVOUxCVFZqdnhiZ2tMYXdMMjJXSTc0TkZ3WnpWNWRieXNCMjh5TDRpSFhMR2MyNFo2ZENOOXR2dWpzRW1uYTVEQVp0eTFZRnRvd1FTZ3dEZ28tb3pOVmlITEFVUzJwbS1sWDdfX2JIODVkSlpPMHJTY3plVnNR?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Los buenos resultados de Evelyn Inga, clausura tras denuncia de El Comercio y cómo la ciudadanía percibe la minería ilegal",
    "fecha": "2026-12-22T10:10:00+00:00",
    "visto": "2026-12-22T05:15:22.280903-05:00",
@@ -4861,59 +4793,76 @@
      "dominio": "kitco.com"
     }
    ]
+  },
+  {
+   "titulo": "Senior Engineer, Underground Mining Projects at South32",
+   "fecha": "2026-12-25T05:40:38+00:00",
+   "visto": "2026-12-25T03:45:20.910644-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQU53TU9SMGVWd2VzNW1xZ2Naa1ZDQkphVXhRdU9ueG9OdzhMdENUSS0tcXZ4UF9XNklFRUJIdGszOWF1YlR3YlZib0hWcnBURTMyRS0ybG9fZG1hblpDQjc3QXN4TTE4eVlpalZibklaczVJUG9saVQ1cG5KYUI1cGJwamxMXzU0?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-25T02:45:31.275892-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T03:15:21.432340-05:00"
+   "ultimo_ok": "2026-12-25T03:45:20.910644-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T03:15:21.432340-05:00",
+   "ultimo_ok": "2026-12-25T03:45:20.910644-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T03:15:21.432340-05:00",
+   "ultimo_ok": "2026-12-25T03:45:20.910644-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T03:15:21.432340-05:00"
+   "ultimo_ok": "2026-12-25T03:45:20.910644-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T03:15:21.432340-05:00"
+   "ultimo_ok": "2026-12-25T03:45:20.910644-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T03:15:21.432340-05:00"
+   "ultimo_ok": "2026-12-25T03:45:20.910644-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T02:45:31.275892-05:00",
+   "ultimo_ok": "2026-12-25T03:45:20.910644-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-25T02:45:31.275892-05:00"
+   "ultimo_ok": "2026-12-25T03:45:20.910644-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-25T02:45:31.275892-05:00"
+   "ultimo_ok": "2026-12-25T03:45:20.910644-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T02:45:31.275892-05:00"
+   "ultimo_ok": "2026-12-25T03:45:20.910644-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
