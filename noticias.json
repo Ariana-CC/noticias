@@ -4988,59 +4988,76 @@
      "dominio": "bnamericas.com"
     }
    ]
+  },
+  {
+   "titulo": "Santacruz Silver Mining Ltd.",
+   "fecha": "2026-12-24T21:41:00+00:00",
+   "visto": "2026-12-24T21:45:19.668878-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9oZG5iUHg2cWFJQzNBV09TV0VabXFZelIxUnhtam1DUnkzdHRLVWpTVF9GNjFJUk1jbFZ2NVVCR1VqZmJwY25GLWtFWkN1SzFfZng3Q2NBbFB6MUgzc3VBZWRTNWtRWng5UlhWRkdYSVJQMGdSS0tUamtn?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-24T21:15:34.224397-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T21:15:34.224397-05:00"
+   "ultimo_ok": "2026-12-24T21:45:19.668878-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T21:15:34.224397-05:00",
+   "ultimo_ok": "2026-12-24T21:45:19.668878-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-24T20:45:17.384547-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-24T21:45:19.668878-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T21:15:34.224397-05:00"
+   "ultimo_ok": "2026-12-24T21:45:19.668878-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T21:15:34.224397-05:00"
+   "ultimo_ok": "2026-12-24T21:45:19.668878-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T21:15:34.224397-05:00"
+   "ultimo_ok": "2026-12-24T21:45:19.668878-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T20:45:17.384547-05:00",
+   "ultimo_ok": "2026-12-24T21:45:19.668878-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-24T20:45:17.384547-05:00"
+   "ultimo_ok": "2026-12-24T21:45:19.668878-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-24T20:45:17.384547-05:00"
+   "ultimo_ok": "2026-12-24T21:45:19.668878-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-24T20:45:17.384547-05:00"
+   "ultimo_ok": "2026-12-24T21:45:19.668878-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
