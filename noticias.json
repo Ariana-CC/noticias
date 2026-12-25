@@ -4725,59 +4725,110 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "Antofagasta Minerals proyecta invertir US$250 millones para explorar el potencial cuprífero de Los Volcanes en Calama",
+   "fecha": "2026-12-24T21:04:37+00:00",
+   "visto": "2026-12-25T06:45:19.689396-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc0Vtci1YNDRLS0hXeHpyenZSYk9VLTk2dG5OLWVtSVJTMUNxQWlaZXFudEp3OGpuaU5lZ2pLSkFVak5KeW5vR0pRVmdIem1WWHBXWVpmSWhmX2VsZnJBRG9kQm5UQlNzT0VweGpqWS10OWFhUkdUdzRHNVRsWG8wMWd0YmZfNnl0NlRqVzloNHhESklucm5nNjV2cmc5YTBBTFpkTU43VURFSnRrRnRhTXlyX0t4a0VMZFQzWmxkLW96LUU5QWUzcXhWeGFIQzRRM3JfQXk4TQ?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold Futures Extend Losses to Three Sessions",
+   "fecha": "2026-12-24T21:09:17+00:00",
+   "visto": "2026-12-25T06:45:19.689396-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbndwZDZ0bXozYVpJVkg4OExHQzc5ZXFBMnducGd2cjNhZFdkSm1rU05iUExZWTIwbjh4QmZCN2hKcWVtV2pxT0xBZXh1N19zUG5ZbWFCOHM5dUsyeldKM3ZCMkhGcTZZTGRjcmFtSk5mUGJHanptU2ZtdkVfR0F2ME5faVdzeUdIeEltMGtCVlZLaVFkS2VHSDRiaXhPTFJJY25jOUZpYm5sSjZiaUk5R3h3?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Rusoro Mining Ltd. (RMLFF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-24T16:33:00+00:00",
+   "visto": "2026-12-25T06:45:19.689396-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVFpISGFUOWpzT05WS0ZsR0I0OXdQSmZtanZGWGFuNUZqa2pwMVc1cVZpS1lHeUIzdzJ2b2NBTVFRUEJNV0ZfQjUxN0IyeS02Y2hjT3RYb21LTUNwcTFnYy1Pc2thckIyb0wxUDByWmdIWXA4OWlPd0JQQ2tzMmdkZA?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-25T04:45:37.164790-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T06:15:20.096346-05:00"
+   "ultimo_ok": "2026-12-25T06:45:19.689396-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T06:15:20.096346-05:00",
+   "ultimo_ok": "2026-12-25T06:45:19.689396-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T06:15:20.096346-05:00",
+   "ultimo_ok": "2026-12-25T06:45:19.689396-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T06:15:20.096346-05:00"
+   "ultimo_ok": "2026-12-25T06:45:19.689396-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T06:15:20.096346-05:00"
+   "ultimo_ok": "2026-12-25T06:45:19.689396-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T06:15:20.096346-05:00"
+   "ultimo_ok": "2026-12-25T06:45:19.689396-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T05:45:19.643494-05:00",
+   "ultimo_ok": "2026-12-25T06:45:19.689396-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T05:45:19.643494-05:00"
+   "ultimo_ok": "2026-12-25T06:45:19.689396-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T05:45:19.643494-05:00"
+   "ultimo_ok": "2026-12-25T06:45:19.689396-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T05:45:19.643494-05:00"
+   "ultimo_ok": "2026-12-25T06:45:19.689396-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
