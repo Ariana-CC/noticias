@@ -1,40 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Minem: Osterman Bravo asume como viceministro de Electricidad tras la renuncia de Santillán",
-   "fecha": "2026-12-21T18:50:20+00:00",
-   "visto": "2026-12-21T20:15:43.025227-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Semana Económica",
-     "url": "https://www.google.com/search?q=site%3Asemanaeconomica.com%20%22Minem%3A%20Osterman%20Bravo%20asume%20como%20viceministro%20de%20Electricidad%20tras%20la%20renuncia%20de%20Santill%C3%A1n%22",
-     "dominio": "semanaeconomica.com"
-    }
-   ]
-  },
-  {
-   "titulo": "La Moneda pierde la confianza en Anglo American, reconoce posibilidad de racionamiento de agua y el principal ejecutivo de la minera arriba a Chile este martes",
-   "fecha": "2026-12-22T01:11:46+00:00",
-   "visto": "2026-12-21T20:15:43.025227-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/economia-y-politica/politica/la-moneda-pierde-la-confianza-en-anglo-american-reconoce-posibilidad-de",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
    "titulo": "HSS Administrator I Talent pool I BMA at BHP Group",
    "fecha": "2026-12-22T01:51:25+00:00",
    "visto": "2026-12-21T21:45:36.350829-05:00",
@@ -4666,6 +4632,11 @@
      "fuente": "Yahoo",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeXZGWnNXX1VnWTBTX2dZM183c2tXNXJMaDJVMlZQYjBxZDVZQXBSbGtfeDRFb1doNGtlY2FlMi1HOVBlZk5Zb0JXREZVMUFsa2xBaGZaM2JKMmtaSHFobGxNNWtLblAxaXNwM3Y2ajNrWmRCRkVFRVpjbVk5VkNHOXo3ZWVfQlhmZHBRN1hlbnBSblk?oc=5",
      "dominio": "es.finance.yahoo.com"
+    },
+    {
+     "fuente": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcDFublBudXR6MW1nb2c5T2pGbmxXZl9BeEJESlVUNVdCU0NEQXFZY0pLSVVfMGEtRGtIazVjVFNjb1BSUkhNOV94X2pHX0F6WGlNcGxHSEVCTmRqNks5dnZKc1lkNTJ2REJRWXhXaEhYQ2pYNlN1dzFIM3VFRzBybnVwcFZzYmJteEJUYU1YVnlHcDNMY01Ha0hRQ29VeFhHUURPQW1Hd2JwUUxCQkNWTGs3N2poaHRqMWxPaWR2UUhSSGhtenc?oc=5",
+     "dominio": "bloomberg.com"
     }
    ]
   },
@@ -4855,6 +4826,11 @@
      "fuente": "Kitco",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOUxjVFd1bTA0Wmt6UDg5TW9LaURyTHFiamI5SFlKUTVWMmxVWWtBTDY2MGdwTEJkRHUxQTliVUhjUmNId3Q3R3cxLTVWVVUwSTFhVzNTV0ZKODB6NXVuUHE4R2dLUEdUaGJ0SFdGakpnT1A3MF96WUt1cWxLdGdGb2doMnVaNURDZE5aUjIzTzJrSEhmZldrdkRPemRXVHVRUnBJV0U4U2IxZHhSb0poSndEeExQUQ?oc=5",
      "dominio": "kitco.com"
+    },
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcGtCcW43RTQ4b2ZVdl9STkdRbFlwRFpDNlhoYXhNZXlkdEwzOFNtX3FzVHhYZmVfLWhvTXB5cDMtY04wR1dsUy1pbnRxSmxkczR0enVtNk1IXzhOdXk5MDMzYnlTZlRpVWNlOU01V1h5NldreHpwNmtKQnJVelFwaDR5N3hYWmlCMjg1bzd5Slc4SXplU0VTZFdrd1BxeGMtekZtQw?oc=5",
+     "dominio": "mining.com"
     }
    ]
   },
@@ -4927,59 +4903,110 @@
      "dominio": "andina.pe"
     }
    ]
+  },
+  {
+   "titulo": "Live Gold Prices | Gold News And Analysis | Mining News | KITCO",
+   "fecha": "2026-12-24T18:39:59+00:00",
+   "visto": "2026-12-24T20:45:17.384547-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE1MSHpVaXo3MDFUeWJjUmJ0NlB6NkktRGxIcDBqMW1vaVlSc3pUbmJ6OTl3cUgzTHUtemc?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
+  },
+  {
+   "titulo": "American Barrick Gold (ABGC.XX) Financials - The Wall Street Journal",
+   "fecha": "2026-12-24T05:41:46+00:00",
+   "visto": "2026-12-24T20:45:17.384547-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOVV4RUE0N1RIUFg0N1R3ZlhIQkpaZ2pBc0VpaHI4YXdLbFpnMDlGNzdhY1FuUnlsWVlzX1FZMUUyVFRRWlB0X3cwY1NjQmFXejBtejB4c1VYVC1YenBMWjE1VXFrdExKM1IxNGJMQ2VsSjNnVlV2UWpQdkRRWkJSd2UyV1NlTnc?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "NRED Intelligent Mining Inc. (NREDF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-24T04:31:49+00:00",
+   "visto": "2026-12-24T20:45:17.384547-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWG5RSkg1Z0JTVlJQMzdIbjBlT29tdFd0UnFfUGZ4OFIxelNvZGtEM3JJb3g2M2JvV0hjN1o3dmFOa0M5a3VHNWMwS3M3cXNXTWJnOEd3SUN0cEVGRjBMRllBSDhiMkpwc3RaN3BKVnhiYVRLM3BDY2NLRDRHUXdaXw?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-24T19:45:36.203497-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T20:15:20.625220-05:00"
+   "ultimo_ok": "2026-12-24T20:45:17.384547-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T20:15:20.625220-05:00",
+   "ultimo_ok": "2026-12-24T20:45:17.384547-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T20:15:20.625220-05:00",
+   "ultimo_ok": "2026-12-24T20:45:17.384547-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T20:15:20.625220-05:00"
+   "ultimo_ok": "2026-12-24T20:45:17.384547-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T20:15:20.625220-05:00"
+   "ultimo_ok": "2026-12-24T20:45:17.384547-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T20:15:20.625220-05:00"
+   "ultimo_ok": "2026-12-24T20:45:17.384547-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T19:45:36.203497-05:00",
+   "ultimo_ok": "2026-12-24T20:45:17.384547-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-24T19:45:36.203497-05:00"
+   "ultimo_ok": "2026-12-24T20:45:17.384547-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-24T19:45:36.203497-05:00"
+   "ultimo_ok": "2026-12-24T20:45:17.384547-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-24T18:45:21.245807-05:00"
+   "ultimo_ok": "2026-12-24T20:45:17.384547-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
