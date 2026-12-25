@@ -1,74 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Declaración pública de Codelco por supuesto nuevo incidente en el río Blanco en Codelco División Andina",
-   "fecha": "2026-12-22T00:31:21+00:00",
-   "visto": "2026-12-21T23:45:18.725640-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWnA4ckoyZ1FXWXRxTG1JU3lSV2ZnWkRpdWlKS1JOZFFULW5Kd3hnWm5XZnFqTEM0NjRZejhybk0yek5vbFk5QldDNTNMUzVpY19KTHNic3p3ZThNdHJSSnQ4Vm9HcUN0OEZURGNfZmFVS1pWbjZzMl9XdXY5SUtob3JremlRY1Zmc1drQ0ZEb0ZESHN4bmg0S1dYYktGVjNXT2k5NkhMSUVoLUJIamVKMlkxQ1pKRk10QzJ4cHhybkJ2Y29h?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Specialist, Category Mngt Mining Contracts at anglogold",
-   "fecha": "2026-12-22T02:17:04+00:00",
-   "visto": "2026-12-21T23:45:18.725640-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc2Etak9lT0Q5OGQyUTdMbWdsb1pTc1o5dWkyOEwtZ2xIVUhQSzVSSm9fd1NDVE8xaHhSUXlMOTRkdHBCNUxraHFhTEFmblEtWXRXVGpEQTdfUDJad21JZU5xTmVZT0c2OVpOdVVDektsR2swY09iSnp1bldnNURIdGswNXRfUQ?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "McFarlane Lake Mining Ltd. (MLMLF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-21T20:59:00+00:00",
-   "visto": "2026-12-21T23:45:18.725640-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51bmViSUhuUmpJRWo5ZlVfWTk2ZEwxdjRob2NjdFgtWFBRRkZLWC1uTDVoY0d0NGVwamJzTFcxZ2pEWUYwcUNHa2lGaDczSnRGbTRVOFRmMHplZTg2YWljU2U0dl84ZldDdC1wMzNEU2lxcFlCUFpndw?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Hecla Mining Co. (HL) Financials - The Wall Street Journal",
-   "fecha": "2026-12-22T00:58:00+00:00",
-   "visto": "2026-12-21T23:45:18.725640-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16bWFSbUZlbmtpU3Yxbjk2ZUkwR01JQl95bERDU3d0V19XZDIxa201akRMNXIyWXdvRERKX3VlNjBKQUdkX0NlaGJ2WS1LdnZxdWhITWpnZVlrUmdKTVZkREptQTQwZWRFT1owMlNrMDdwdkNq?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Hapag-Lloyd AG (ADRs) (US41135Q1040.SG) Seasonal returns chart",
    "fecha": "2026-12-21T16:24:10+00:00",
    "visto": "2026-12-22T00:45:17.805858-05:00",
@@ -4969,35 +4901,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 5,
+   "fallas": 6,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-24T21:15:34.224397-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T23:45:17.406755-05:00"
+   "ultimo_ok": "2026-12-25T00:15:21.240846-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T23:45:17.406755-05:00",
+   "ultimo_ok": "2026-12-25T00:15:21.240846-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T23:45:17.406755-05:00",
+   "ultimo_ok": "2026-12-25T00:15:21.240846-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T23:45:17.406755-05:00"
+   "ultimo_ok": "2026-12-25T00:15:21.240846-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T23:45:17.406755-05:00"
+   "ultimo_ok": "2026-12-25T00:15:21.240846-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T23:45:17.406755-05:00"
+   "ultimo_ok": "2026-12-25T00:15:21.240846-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5021,33 +4953,33 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T23:15:19.698227-05:00",
+   "ultimo_ok": "2026-12-25T00:15:21.240846-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T23:15:19.698227-05:00",
+   "ultimo_ok": "2026-12-25T00:15:21.240846-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T23:15:19.698227-05:00",
+   "ultimo_ok": "2026-12-25T00:15:21.240846-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T23:15:19.698227-05:00",
+   "ultimo_ok": "2026-12-25T00:15:21.240846-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-24T23:15:19.698227-05:00",
+   "ultimo_ok": "2026-12-25T00:15:21.240846-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
  "ultima_edicion": "2026-12-24T15:01:17.180403-05:00",
  "alertas_por_dia": {
-  "2026-12-24": 0
+  "2026-12-25": 0
  },
  "alertas_activas": true
 }
