@@ -1,176 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Cobre en Apurímac: Panoro reporta hallazgo en su proyecto Cotabambas",
-   "fecha": "2026-12-22T17:40:57+00:00",
-   "visto": "2026-12-22T12:45:25.231579-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Gestión",
-     "url": "https://gestion.pe/economia/empresas/cobre-en-apurimac-panoro-minerals-reporta-hallazgo-de-245-metros-en-su-proyecto-cotabambas-que-tambien-contiene-oro-y-plata-noticia/",
-     "dominio": "gestion.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Chile “perdió la confianza” en Anglo American por su manejo de crisis ambiental",
-   "fecha": "2026-12-22T17:25:43+00:00",
-   "visto": "2026-12-22T12:45:25.231579-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Gestión",
-     "url": "https://gestion.pe/mundo/internacional/chile-perdio-la-confianza-en-anglo-american-por-su-manejo-de-crisis-ambiental-noticia/",
-     "dominio": "gestion.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Moana Minerals completa seis campañas marinas en las Islas Cook",
-   "fecha": "2026-12-22T17:25:46+00:00",
-   "visto": "2026-12-22T12:45:25.231579-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/internacionales/moana-minerals-seis-campanas-marinas-en-las-islas-cook/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Chile: Corfo destina 758 millones de pesos a fortalecer el sector minero de Valparaíso",
-   "fecha": "2026-12-22T17:13:09+00:00",
-   "visto": "2026-12-22T12:45:25.231579-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/chile/chile-corfo-758-millones-de-pesos-sector-minero-de-valparaiso/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "InterNexa Perú implementa solución de conectividad para fortalecer las operaciones críticas de Chinalco",
-   "fecha": "2026-12-22T17:08:26+00:00",
-   "visto": "2026-12-22T12:45:25.231579-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/actualidad-empresarial/internexa-chinalco/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Inventus Mining adquiere la mina de oro Golden Rose en Canadá",
-   "fecha": "2026-12-22T17:00:43+00:00",
-   "visto": "2026-12-22T12:45:25.231579-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/internacionales/inventus-mining-adquiere-la-mina-de-oro-golden-rose-en-canada/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Anglo American rebate dichos de la SMA: asegura que descargas se detuvieron y se abre a revisión de experto independiente",
-   "fecha": "2026-12-22T17:35:58+00:00",
-   "visto": "2026-12-22T12:45:25.231579-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/empresas/medio-ambiente/anglo-american-rebate-dichos-de-la-sma-asegura-que-descargas-se-detuvieron",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Lloyds Metals signs term sheet to revive Panguna copper-gold mine",
-   "fecha": "2026-12-22T17:06:00+00:00",
-   "visto": "2026-12-22T12:45:25.231579-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://www.mining.com/lloyds-metals-signs-term-sheet-to-revive-panguna-copper-gold-mine/",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Anglo American pierde en bolsa el equivalente a 20 meses de aportes fiscales de Codelco en un día",
-   "fecha": "2026-12-22T17:19:27+00:00",
-   "visto": "2026-12-22T12:45:25.231579-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGpDejFuSzJWWGp5c0tnNTRYOENULTh0UVFfNjdUeXRKSXZoY0JrbTk2Z0pCVlZscVVfMm5oRkp3TWNDZm1MTHdpeGVvcHdJdS1DZFQxa2FTVUcxUjRqekcxMHN4UnJBY2RzQXA0Yi16THhIcUo0MDA1LVZBQThTQkhUOEQyaFpzVHpFMmw3R05PaFFUWXlIU21KSDVfZm8tcmRucHZYUGRKZURKTlM0Vldn?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Spot gold price reclaims $3,600/oz after Consumer Confidence falls to 92.2",
-   "fecha": "2026-12-22T15:00:35+00:00",
-   "visto": "2026-12-22T12:45:25.231579-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVGZsSjVJZjBDN3FkM20tZ0xVcFVXVUFETHN0WURZR2tVaTBuOEJuekRTSXQ4UjdCbmFZTlNQUWZ6QjlSNVVXZVJkWlpfa1J3SUpJWWxoTFVJdmE3VGNGaERYM2gwNGJyd2RmV1FoTHdxOUdpNUF1YTEyU0JyNHQ4bjVYRzIzQ3pyWW01SWhieVNIZ1lNa1Z5eDQ2RUtvcmhqVl9kWnBHYVhYVEpEaGk2MXNNYw?oc=5",
-     "dominio": "kitco.com"
-    }
-   ]
-  },
-  {
    "titulo": "Equipajes abandonados obligan a evacuar aeropuertos de Antofagasta y Calama en plena alta temporada por viajes de Navidad",
    "fecha": "2026-12-22T18:10:36+00:00",
    "visto": "2026-12-22T13:15:33.120893-05:00",
@@ -4406,35 +4236,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 5,
+   "fallas": 6,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-25T10:15:38.042645-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T12:45:22.307349-05:00"
+   "ultimo_ok": "2026-12-25T13:15:24.403339-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T12:45:22.307349-05:00",
+   "ultimo_ok": "2026-12-25T13:15:24.403339-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T12:45:22.307349-05:00",
+   "ultimo_ok": "2026-12-25T13:15:24.403339-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T12:45:22.307349-05:00"
+   "ultimo_ok": "2026-12-25T13:15:24.403339-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T12:45:22.307349-05:00"
+   "ultimo_ok": "2026-12-25T13:15:24.403339-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T12:45:22.307349-05:00"
+   "ultimo_ok": "2026-12-25T13:15:24.403339-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -4458,27 +4288,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T12:15:22.453812-05:00",
+   "ultimo_ok": "2026-12-25T13:15:24.403339-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T12:15:22.453812-05:00",
+   "ultimo_ok": "2026-12-25T13:15:24.403339-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T12:15:22.453812-05:00",
+   "ultimo_ok": "2026-12-25T13:15:24.403339-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T12:15:22.453812-05:00",
+   "ultimo_ok": "2026-12-25T13:15:24.403339-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T12:15:22.453812-05:00",
+   "ultimo_ok": "2026-12-25T13:15:24.403339-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
