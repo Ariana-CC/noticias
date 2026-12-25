@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Sonami convocó a directorio extraordinario por la crisis de Anglo American y pide esclarecer responsabilidades de la minera",
-   "fecha": "2026-12-22T19:14:43+00:00",
-   "visto": "2026-12-22T14:15:23.593415-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/empresas/mineria/sonami-por-los-bronces-una-mineria-responsable-exige-el-cumplimiento",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Prospect Ridge obtiene permiso de perforación por cinco años en su proyecto de cobre y oro Camelot",
-   "fecha": "2026-12-22T19:21:25+00:00",
-   "visto": "2026-12-22T14:45:18.350247-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/internacionales/prospect-ridge/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Mayor inversión, menor producción: estudio cuantifica la paradoja de la minería chilena",
-   "fecha": "2026-12-22T18:37:05+00:00",
-   "visto": "2026-12-22T14:45:18.350247-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "La Tercera",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdTVlVjQ4MXJ2MjBXQkxIdjI0TDk2c2l4TmJIc1U2S0xrUUNwY2R2QUN2b0dSSGJWc2dyRUZsTjBRbFVPc3o4MjRFekVHelU3ckd5NEJEOFM3MFVzNlZKcHNLcmVLc2ozcWFlM3E1X2ZyT19JcTUwZ3VHUUV1cV9RNC1IbnRCQjFKUjNJUEpaTnlSa0FWc2QwbDFmSFoxY0xVR21RUVlDNmVYMng3S3NQcHJnSTdJVFJ1MGRUQ2llcGxKeWpjTEZR0gHoAUFVX3lxTE9MQVRHMmNDd3A5bGhXZ01mcmxIbWlxUktjd0lrekwzNE1oV0toQ0xDYmlmVmpDVHQzZDJMMmZMVGJURmpsRmFUUFVFeV9rUWt5aTlfRHlfaTNuRk1ySjhZLUFQWGMtSVNCQ1R3OE1MT21rM3Y2bDNkT2FuNmczUERXYXF5NVg2RWhTZ3NLQVNNQWlnTjNla2RCTmZEcWQ4QUhPZ1JNNXAtdU12OWdiN19FMXVkVDNZeGdwNVhYcVhQRVhvUDQzQTA1c19DX0Nyd2l0eDhQR3lWZzJ2WlNGajQxWHhWaUNiQzc?oc=5",
-     "dominio": "latercera.com"
-    }
-   ]
-  },
-  {
    "titulo": "Fiscalía citará a declarar a CEO mundial de Anglo American por crisis en Los Bronces",
    "fecha": "2026-12-22T19:59:48+00:00",
    "visto": "2026-12-22T15:00:25.055258-05:00",
@@ -4152,59 +4101,110 @@
      "dominio": "elcomercio.pe"
     }
    ]
+  },
+  {
+   "titulo": "Codelco busca trabajadores: 11 ofertas laborales para postular a la minería estatal",
+   "fecha": "2026-12-25T19:11:36+00:00",
+   "visto": "2026-12-25T14:45:20.020698-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSk9ORU9QNFluN2k3UDJhR2xhUjkzd2FWVlFjcDhuMjA5NFh2bl9qblRoSVJodXRDdWJfTk9GWjhfRk5FYmVFN3RuU2lwYXA4T2hpaGhOTkVLX3FVc2w3eXNhd2NvbHpCVjhrNjhpYVE5OGJYa3ByY3pvYWJ4QmthQWpSRWdHZlVZeEY4Mi1VWlVZYVdIeEx4aHBwXy1ZTDNsUWt3UTBZMkU?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Minsal restringe la venta de lechugas regadas con agua del Mapocho tras detectar niveles elevados de cobre",
+   "fecha": "2026-12-25T19:41:20+00:00",
+   "visto": "2026-12-25T14:45:20.020698-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPY2pTZ1dnNnJGZE92Z0RycG40dmJqaEptcmdOaFFpRFFZNzBJb1dEQjlZVlFSdFB4MG5CeGhtYmhwcnRLbzRuZ3QzZmpiOU1nZ0Q0NmtkbFFZMHJWSkVySTE3bDVlWnZ0OUV5WkhPMDAyMWdaeXpkTGhBSEdTd0VlMTFHMjFaalUyQms3VHJ3YzFfak5VUk00SnFZa3JLYm1RTmFEVTJkcDNhNmRBSzZ1Wm0wSGh0WnNUMTVYckxTT215ZnIzWlNscw?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "First Majestic Silver Corp. (AG) Financials - The Wall Street Journal",
+   "fecha": "2026-12-24T21:58:00+00:00",
+   "visto": "2026-12-25T14:45:20.020698-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRThoWXZDVFVEcWc4RlZTeThWWUt3WmF3cTBhbUZEazdkdVR5NTQzaEJPcUU5MDhlTnQ5Z1pGel9NbVpyYUk1MXkyLUZ3NXh4MEZsM2FMMnVoVEtRcVAycVJLNHN4WHlBT1ZYc3JONUM4U3hMS2hSeDRqTU90NFdfcg?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 8,
+   "fallas": 9,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-25T10:15:38.042645-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T14:15:20.495942-05:00"
+   "ultimo_ok": "2026-12-25T14:45:20.020698-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T14:15:20.495942-05:00",
+   "ultimo_ok": "2026-12-25T14:45:20.020698-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T14:15:20.495942-05:00",
+   "ultimo_ok": "2026-12-25T14:45:20.020698-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T14:15:20.495942-05:00"
+   "ultimo_ok": "2026-12-25T14:45:20.020698-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T14:15:20.495942-05:00"
+   "ultimo_ok": "2026-12-25T14:45:20.020698-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T14:15:20.495942-05:00"
+   "ultimo_ok": "2026-12-25T14:45:20.020698-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T13:45:16.664820-05:00",
+   "ultimo_ok": "2026-12-25T14:45:20.020698-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T13:45:16.664820-05:00"
+   "ultimo_ok": "2026-12-25T14:45:20.020698-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T13:45:16.664820-05:00"
+   "ultimo_ok": "2026-12-25T14:45:20.020698-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T13:45:16.664820-05:00"
+   "ultimo_ok": "2026-12-25T14:45:20.020698-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
