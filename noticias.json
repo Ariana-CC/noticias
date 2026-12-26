@@ -1,40 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Mayfair Gold Corp. (MINE) Financials - The Wall Street Journal",
-   "fecha": "2026-12-22T21:15:00+00:00",
-   "visto": "2026-12-23T03:45:25.201643-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcS1JZGRZVS12QzBIWnd3ZEMyS1p6V3RIYXF3NTdMSWhGU1J4a1NoNko4ZTlYSkdWVmZhUkd3UzBtTDM0RHJLOXlkYmhKeFVxLXBiWkhNaTh6WHdJS3pENXRzUXJNVEFnT2dzTnZhX0Y4dXNINjFsejJfRDZISVlyaGppZw?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Elevra Lithium Ltd. ADR (ELVR) Financials - The Wall Street Journal",
-   "fecha": "2026-12-22T21:42:00+00:00",
-   "visto": "2026-12-23T03:45:25.201643-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOTZfUWl1ZVAyTlo3Nlk0dzZCODVhcmFnOC1nZi1aMGljdmFtRXpSR00tN05iS0lfZXlQSnVyLTRQRHl4VzFuYTVCTl9fREszaTRaNHhQQXRJbDBQdGU2bGo4Vm1udHMzc01Kd1YtQzZaRXI3OTZlbFl6UEwyR0Rlc1ZBTQ?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Supervisor, Assay Lab at Newmont",
    "fecha": "2026-12-23T02:05:50+00:00",
    "visto": "2026-12-23T04:45:20.878868-05:00",
@@ -3718,35 +3684,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 7,
+   "fallas": 8,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-26T00:15:26.404359-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T03:45:20.750192-05:00"
+   "ultimo_ok": "2026-12-26T04:15:19.662676-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T03:45:20.750192-05:00",
+   "ultimo_ok": "2026-12-26T04:15:19.662676-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T03:45:20.750192-05:00",
+   "ultimo_ok": "2026-12-26T04:15:19.662676-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T03:45:20.750192-05:00"
+   "ultimo_ok": "2026-12-26T04:15:19.662676-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T03:45:20.750192-05:00"
+   "ultimo_ok": "2026-12-26T04:15:19.662676-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T03:45:20.750192-05:00"
+   "ultimo_ok": "2026-12-26T04:15:19.662676-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -3770,27 +3736,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T03:15:17.857289-05:00",
+   "ultimo_ok": "2026-12-26T04:15:19.662676-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T03:15:17.857289-05:00",
+   "ultimo_ok": "2026-12-26T04:15:19.662676-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T03:15:17.857289-05:00",
+   "ultimo_ok": "2026-12-26T04:15:19.662676-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T03:15:17.857289-05:00",
+   "ultimo_ok": "2026-12-26T04:15:19.662676-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T03:15:17.857289-05:00",
+   "ultimo_ok": "2026-12-26T04:15:19.662676-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
