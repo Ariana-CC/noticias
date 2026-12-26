@@ -2700,59 +2700,76 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "Los Bronces produce casi el 4% del cobre chileno y su paralización amenaza la recuperación de 2027",
+   "fecha": "2026-12-26T20:11:04+00:00",
+   "visto": "2026-12-26T15:45:20.012583-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcWl6dGxxNi0weWpzX1BYbzdRbXhmcHJEWXgyd0dDMkZ1SUliRFk5MUtXNkpfdlVkUHBqQ3haS2ZOX1FNUWlJQzhKTV9WN1BQTnBJRUZDTUVvZW1xTG5LOEI5d05CNHBnMGhtcUItMTE2WEY5TnpJbXNldTJoWUtlQzFRY0ZhZ0xJMmZkNS01eXFINno0SndhWEhLN0k3Uzh0SDYtSUdqMHlzUGlNd1U3UFZGbmI3eUU3NWtKUA?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 11,
+   "fallas": 12,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-26T10:15:22.898137-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T15:15:21.697951-05:00"
+   "ultimo_ok": "2026-12-26T15:45:20.012583-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T15:15:21.697951-05:00",
+   "ultimo_ok": "2026-12-26T15:45:20.012583-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T15:15:21.697951-05:00",
+   "ultimo_ok": "2026-12-26T15:45:20.012583-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T15:15:21.697951-05:00"
+   "ultimo_ok": "2026-12-26T15:45:20.012583-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T15:15:21.697951-05:00"
+   "ultimo_ok": "2026-12-26T15:45:20.012583-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T15:15:21.697951-05:00"
+   "ultimo_ok": "2026-12-26T15:45:20.012583-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T14:45:16.731155-05:00",
+   "ultimo_ok": "2026-12-26T15:45:20.012583-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T14:45:16.731155-05:00"
+   "ultimo_ok": "2026-12-26T15:45:20.012583-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T14:45:16.731155-05:00"
+   "ultimo_ok": "2026-12-26T15:45:20.012583-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T14:45:16.731155-05:00"
+   "ultimo_ok": "2026-12-26T15:45:20.012583-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
