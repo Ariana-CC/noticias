@@ -1,208 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Regulador minero de Chile amplía el cierre de la mina de cobre de Anglo American",
-   "fecha": "2026-12-23T19:08:00+00:00",
-   "visto": "2026-12-23T14:45:17.426934-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Investing.com España",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcXZjZG1BaTdzZHcwVEY5YUR2Y2FOcWs2cVBmQm5uYlV2b1p6TEZpUjVSYUlCZkx1ZkJscDU4QkFPVEs5RWY3RXJUMmFjVmJ5elkyX3VlaFdKNnVxU281dlItVjNCNEFUQ3NfT00yaXpFeWgzMWZCNEpwdV9XdUthcW5iRnZjSXpwdTYzbW5fMEFwZFU4Y21vUHhsanpHcHVabzk2Smx1TlVXZS1CN0NuMjVlSGM3R2t0cG4zemhlakJka0xwVDdKR1NQSGpjWnIwZHc?oc=5",
-     "dominio": "es.investing.com"
-    },
-    {
-     "fuente": "Investing.com México - Finanzas, Bolsa y Forex",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQzl6VXM5a3BtZzFkcUpzQS01RC1LNmdHeTZaMHp2U0NUM3dScFRjcEFfRTMyZ29aWTVFRlY1a1h0a1kyRTFuZGE0YlBpaW93NmNkLWpLVG5ROEJUODhPYjRTWVQxSlN1eEx5Z3dCMERuZEZsYkNFMnNKOUxNUmlmU1VGMlhPS3Uxbll0MWxXV3N6dUFXcFVvMXFPQ1RrQlFzQWRIaEd4enFpc0VDdURCZmNId0I0dXBjd0VfdjYteVlwZG9sS21QTGd3?oc=5",
-     "dominio": "mx.investing.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Sindicatos de Anglo American mantienen reserva frente a crisis de Los Bronces mientras crece la preocupación por el empleo minero",
-   "fecha": "2026-12-23T18:51:09+00:00",
-   "visto": "2026-12-23T14:45:17.426934-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdXRzQ3NrOVdDRnBuRVZFaTBLUTVGTlJITGF0bExhSk44WUpCcWpCR3JYcFN2SWxDdXRWbDdySFBVd0otcW03Q1lRMkVrX0FtTl93bk1SazhhSjB6WTJSSlVOWXp6b0sxSGI1VFR3a0JSempUU2o1aWxvZm5VQjhQTG9RcGxxZ0tNV1VyV1J1T19odlJ2WXlsWnAyLXE0TlF1bDhFMkVSbXBqWENLLWI3Z0VWbGpfU05Dd1dGVEhrODlDUXl5aXVUN3pEYy1XaW0wNTVFLV9BZ2psc29TUEFsbFllenNDZlU?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Los Bronces queda sin fecha de reapertura: clausura aumenta la incertidumbre productiva de Anglo American en Chile",
-   "fecha": "2026-12-23T19:34:27+00:00",
-   "visto": "2026-12-23T14:45:17.426934-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMHVnTk5CWWdnWXR0R1M2LWZOX2ZxakVzQXJ1ZWNMaU9rTEUzMFQzeG5FS0dLVFRwSFM1X3VVcVdhVndKelhmZVpPREd1MjR1Tk1GT0RKSjZuUEtWSk5Sbk42RzhnNUlxMm1PWWpQUlJuMDAxdjdDQWh5UjBaZjYwVlhnN09tWW03UEtKWnV4amh5eGVzNEczVUhoMm5pRnRRVHExOTJHeE5LVjc4MTFLc0FJZk5heU5xUTRLUUlLZ044cDlLZW1NYWFERS10bWxobkE?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Japan more vulnerable to critical minerals supply risks than peers, PwC survey finds",
-   "fecha": "2026-12-23T15:39:30+00:00",
-   "visto": "2026-12-23T14:45:17.426934-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTd3NlZjbnVQanQzR2p3TU50NG4zb3VjTXFCa1lQX3ItT2VIc1Zyalh1OWpDSGcybmhxZUJlUlIzX0VaUmpOSkNvRFYtUDl3UGpzV011SDhBLTYxNnNteFZYVEFYaXRXcmRVNkNRY2x2UFdZbWFBdWs4UGhKM01JNGEwaEplSUJJRTRiaWNsa1RPdEtWWWstUC1jX2hBOU5qVE5GamM5b1IzYi1uekRQcUExcW0zN1JPal80NQ?oc=5",
-     "dominio": "kitco.com"
-    },
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLV9WQm5VbG9ONEtmczZndWNVd2xBUVJNajdOTnFpMFRaTW5qNWJDamRZMjNBNWNmOGQ1ZUhPMGhVRGZrQ3U3TVdVVTREYUFpbU5sbFZ6S0FIU1VQTF8zcWV0R1luSl9fUjNUN1NSZTVPU1pyYnZtYm1GbjI3NEVCUG9qeTBiZHhXT2J0SDAwS3hscWpTOWNIcW5VVmw0YVVsUEdmanIwZ1NWT0hST0F2aQ?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Chile cierra mina Los Bronces de Anglo American por los vertidos tóxicos al río Mapocho",
-   "fecha": "2026-12-23T19:55:53+00:00",
-   "visto": "2026-12-23T15:00:26.251773-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/latinoamerica/chile-cierra-mina-los-bronces-de-anglo-american-por-los-vertidos-toxicos-al-rio-mapocho-noticia/",
-     "dominio": "elcomercio.pe"
-    },
-    {
-     "fuente": "El Comercio Perú",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNandMYUVoVno4dGMtLWs1SGcxWktfUDhjRDlkMFY5UHN5YjRCZEdhY3lYSjQ2QWs4RXczNlRqUHE0dWtINFM1czNEOWp2SmtBczQ5REIxdWJEUkxMZDFVbk55TjdQdGY2QUtGb0FfTTNQalJhQ1JGUUpILVVSZUt6dnVma2JWeG13c0FxWW5XQXVYQTVjT19ERW1UWE1wMHBLMkxKY2dRc1JEcUhFRkdWTm5FRW5NUHdiaDVFbTRwWi04NDU1ZmNiR09RSjRIZHVGbVVmQ9IB6AFBVV95cUxOUVFqUkNabjdfYlFuMkRFcnZXR3hPTlVRSng3TnlRbzFIOFpZRkU2SXAtMTNyRlk5N3c4NC1JOTZJbjVUdWVURUlKMHRfT19rTWtHbEJfVXVrOXQ0azBsZzdBZ2lBNGFFTkhwQXIxdExFX29QX3E1OG13dDRhN182ZkNlYm5EaExvNVpucEFZQ2NQYWxFVVZPaVZJQ0JxQjBlTHY0WjR3dGViOHBMT0dyVHlYd0h0TU13VEM5ZXFvNHhVUDRQU20tWUNIdHJUVTJEaWN4UUw4M3Vkelk0eFVPWW5fUEZwekdN?oc=5",
-     "dominio": "elcomercio.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Gobierno despliegan operativo para rescatar a 34 mineros en Sorata",
-   "fecha": "2026-12-23T19:58:06+00:00",
-   "visto": "2026-12-23T15:00:26.251773-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/bolivia/gobierno-despliegan-operativo-para-rescatar-a-34-mineros-en-sorata/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Madre de Dios: Fiscalía destruye maquinaria utilizada para la minería ilegal en Inambari",
-   "fecha": "2026-12-23T19:50:37+00:00",
-   "visto": "2026-12-23T15:00:26.251773-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/actualidad/madre-de-dios-fiscalia-maquinaria-mineria-ilegal-inambari/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Antamina fortalece vínculos de confianza con la comunidad pesquera de Huarmey durante compartir navideño",
-   "fecha": "2026-12-23T19:47:12+00:00",
-   "visto": "2026-12-23T15:00:26.251773-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/rse/antamina-comunidad-huarmey/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Regulus asegura fondos de su mayor accionista para impulsar proyecto de cobre-oro AntaKori en Perú",
-   "fecha": "2026-12-23T19:35:36+00:00",
-   "visto": "2026-12-23T15:00:26.251773-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ2g5NWZ5UDNtcFcwUnZ2eW9sT0lyUmE4NkE3bWRHYTRqSFl2eDBaTWsyUzBIdkUwTlNrdDVld0RyVDBFU3NkTnpsQV9JTldDZE5CNEtRaF9UeWFlVU1pdmpKVFgwZmNvUEdfNl9fWTZ4N2pKTHhJdTlEOFhJMUNtaHhYWE5xUFo4MWw5NG5fdm9aVGhYcnVYYUh1aUFkdXhPa3pjSDZPOEZycEZkZjdFR0J5QVJPaXA5NENlYkhPby03cDB5QWxZeDdJd2g3dF9NY2xJXy1B?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Minería argentina tendrá reglas para vender y comprar créditos de carbono",
-   "fecha": "2026-12-23T19:42:06+00:00",
-   "visto": "2026-12-23T15:00:26.251773-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFFjZEhOOVZyd2lwOUloYmxXVS00NnVDd3VSX2dpZkJFZU5KQmp6SlJPNmlMTXg0SlRNcl95QWxpbzlLOW9MaFpkOHF0SXU4bkRfOWVCWDdtMlBxd0RvRmRILXFnSHBQdXpLTVNOV18zbU1tUzd2QlpKaHJmd2lFWEp4dTRvS0g1TTRVYzJxWnozNEIwdDEtbVlLcWNpbG4xUnpreTY1QmJzYkxlOGpiNFFnSi0?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Exportaciones minerometalúrgicas de México a...",
-   "fecha": "2026-12-23T19:32:15+00:00",
-   "visto": "2026-12-23T15:00:26.251773-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSGVJZ3BkRXpocURMbnVrS1U5MVRFRjhDNGlIYlZGUjR6X0dRcURaN0Fxdk8tVTFPbWhUdkFEUVpyQTc3YWtfQXNwN3FJSVRycVhjZGh3LVViNHhtVjhRVHNHQi1kb2Ria0ptUXpyZTRBQnRjelBNNElOb2k0QnN3Z2tEVjRoNUFnTGdTeWVxa0FTSUhTR2xkYVFTVW5XNl9IaUVISlBBSHNHZEEtXzM3anVDNUFVT3pJaEVFdw?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
    "titulo": "SQM270716C00060000 interactive stock chart | SQM Jul 2027 60.000 call stock",
    "fecha": "2026-12-23T11:56:14+00:00",
    "visto": "2026-12-23T15:45:23.254932-05:00",
@@ -2772,7 +2570,7 @@
    "empresas": [
     "SCCO"
    ],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -2789,7 +2587,7 @@
    "fecha": "2026-12-26T15:05:13+00:00",
    "visto": "2026-12-26T10:15:22.898137-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -2806,7 +2604,7 @@
    "fecha": "2026-12-26T15:17:53+00:00",
    "visto": "2026-12-26T10:45:21.711850-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": true,
    "evento_alerta": true,
@@ -2823,7 +2621,7 @@
    "fecha": "2026-12-26T15:36:22+00:00",
    "visto": "2026-12-26T10:45:21.711850-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": true,
    "evento_alerta": true,
@@ -2840,7 +2638,7 @@
    "fecha": "2026-12-26T15:22:24+00:00",
    "visto": "2026-12-26T11:15:17.451740-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -2857,7 +2655,7 @@
    "fecha": "2026-12-26T16:32:58+00:00",
    "visto": "2026-12-26T11:45:17.698549-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -2874,7 +2672,7 @@
    "fecha": "2026-12-26T15:27:03+00:00",
    "visto": "2026-12-26T12:45:20.790861-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": true,
    "evento_alerta": false,
@@ -2891,7 +2689,7 @@
    "fecha": "2026-12-26T19:07:24+00:00",
    "visto": "2026-12-26T14:45:16.731155-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": true,
    "evento_alerta": true,
@@ -2906,35 +2704,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 9,
+   "fallas": 10,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-26T10:15:22.898137-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T14:45:16.731155-05:00"
+   "ultimo_ok": "2026-12-26T15:00:26.411214-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T14:45:16.731155-05:00",
+   "ultimo_ok": "2026-12-26T15:00:26.411214-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T14:45:16.731155-05:00",
+   "ultimo_ok": "2026-12-26T15:00:26.411214-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T14:45:16.731155-05:00"
+   "ultimo_ok": "2026-12-26T15:00:26.411214-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T14:45:16.731155-05:00"
+   "ultimo_ok": "2026-12-26T15:00:26.411214-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T14:45:16.731155-05:00"
+   "ultimo_ok": "2026-12-26T15:00:26.411214-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -2958,31 +2756,31 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T14:15:21.917512-05:00",
+   "ultimo_ok": "2026-12-26T15:00:26.411214-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T14:15:21.917512-05:00",
+   "ultimo_ok": "2026-12-26T15:00:26.411214-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T14:15:21.917512-05:00",
+   "ultimo_ok": "2026-12-26T15:00:26.411214-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T14:15:21.917512-05:00",
+   "ultimo_ok": "2026-12-26T15:00:26.411214-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T14:15:21.917512-05:00",
+   "ultimo_ok": "2026-12-26T15:00:26.411214-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
- "ultima_edicion": "2026-12-26T07:01:14.138146-05:00",
+ "ultima_edicion": "2026-12-26T15:01:18.048879-05:00",
  "alertas_por_dia": {
   "2026-12-26": 0
  },
