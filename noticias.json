@@ -1,40 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Gold and silver prices decline for third straight session as investors brace for key PCE data – Kitco PM Report",
-   "fecha": "2026-12-22T21:49:29+00:00",
-   "visto": "2026-12-22T18:45:21.857477-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdGNJMlBlWDZwYjZlOWpNZTc3TFpMY3Fzbi1YS0dvbmZwWVBqWWZqUmExVmZJQzVkR05QMGRncGRtTXh5dHNFV2lhQnpnaGkyWWlmNXZsT3VFV0N1MDRvYkNaRU9rUXpvOHhSOFVSekF3SUZGcG0xVE55cGo1TjBIVnFtUUxEcmczbGFTOXFkNHVvUHFQS2RRVHBoaW5NQzR4RTBuREcyWkl1VFN3OHNrXzlVVUQxMDJWbVZZ?oc=5",
-     "dominio": "kitco.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Gold price breaks $3,635 support but holds key Fibonacci level",
-   "fecha": "2026-12-22T23:30:55+00:00",
-   "visto": "2026-12-22T18:45:21.857477-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQampHaHpfUUgxM3hfQ1JaM2VCcW4yaEx3NlhSSHF4eHhPSW9lendCU0I3N25uN09KZlItMXM0XzZxdW1BRmJ0N2YwVVlFbVEzZ3ZsbUhPcnFEemhnSjZGRU9wTGVyUHBkUHJ3ZkJkeDRMNEJvQkU2Y0ZjeHJVZGx1UHRLelFuUlhkVEhxTUZMaHNVa3I1czRmby1ZVEpndw?oc=5",
-     "dominio": "kitco.com"
-    }
-   ]
-  },
-  {
    "titulo": "Longueira juega su carta para revertir la nulidad del juicio de SQM y afirma que su defensa fue ignorada por la Corte de Santiago",
    "fecha": "2026-12-22T23:46:25+00:00",
    "visto": "2026-12-22T19:15:19.775133-05:00",
@@ -3972,35 +3938,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 3,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-25T17:45:28.448135-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T18:45:20.031256-05:00"
+   "ultimo_ok": "2026-12-25T19:15:19.108036-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T18:45:20.031256-05:00",
+   "ultimo_ok": "2026-12-25T19:15:19.108036-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T18:45:20.031256-05:00",
+   "ultimo_ok": "2026-12-25T19:15:19.108036-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T18:45:20.031256-05:00"
+   "ultimo_ok": "2026-12-25T19:15:19.108036-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T18:45:20.031256-05:00"
+   "ultimo_ok": "2026-12-25T19:15:19.108036-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T18:45:20.031256-05:00"
+   "ultimo_ok": "2026-12-25T19:15:19.108036-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -4024,27 +3990,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T18:15:22.564698-05:00",
+   "ultimo_ok": "2026-12-25T19:15:19.108036-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T18:15:22.564698-05:00",
+   "ultimo_ok": "2026-12-25T19:15:19.108036-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T18:15:22.564698-05:00",
+   "ultimo_ok": "2026-12-25T19:15:19.108036-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T18:15:22.564698-05:00",
+   "ultimo_ok": "2026-12-25T19:15:19.108036-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T18:15:22.564698-05:00",
+   "ultimo_ok": "2026-12-25T19:15:19.108036-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
