@@ -1,76 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Chile: Kast destituye al jefe de petrolera estatal ENAP por nexo con minera que contaminó el río Mapocho",
-   "fecha": "2026-12-23T17:24:26+00:00",
-   "visto": "2026-12-23T12:45:17.943945-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/latinoamerica/chile-kast-destituye-al-jefe-de-petrolera-estatal-enap-cristian-muga-por-nexo-con-minera-que-contamino-rio-mapocho-anglo-american-noticia/",
-     "dominio": "elcomercio.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Huánuco: Previsto Central de Hannan Metals suma 1.078 muestras de canal mineralizadas",
-   "fecha": "2026-12-23T17:35:58+00:00",
-   "visto": "2026-12-23T12:45:17.943945-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/huanuco-previsto-central-de-hannan-metals/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "SQM280121C00027500 Interactive Stock Chart | SQM Jan 2028 27.500 call Stock",
-   "fecha": "2026-12-23T10:40:45+00:00",
-   "visto": "2026-12-23T12:45:17.943945-05:00",
-   "empresas": [
-    "SQM"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrQkZHUlc4bmlzWGFoVlVnbnpEamdiQndxbkhpUTE4UnFXSUkwMC1tTS1FWF83cGxUS2xXRG5Fb3pXZGRJMVZEc3ZXY1l2UnlHTkVjU1I4ZkZmN3g3M2JB?oc=5",
-     "dominio": "finance.yahoo.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Quiénes son los dueños de Anglo American, en la mira por un posible desastre ambiental en Chile",
-   "fecha": "2026-12-22T20:43:03+00:00",
-   "visto": "2026-12-23T12:45:17.943945-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Bloomberg Línea",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM1pfMHpoQUxfclNrQ0tHcGI5bEVrMGo2T04xNUFHT1VUUmRIWWRhUkdvMVJRdkc2aVBXRlJZZ0hkOHc2ZFZaUTZQeG9lendTem9rRzFaTGlpUFh0Tmw5WnlCMjcxUDZzVC1Vb1lLbWk3T1FsaTFWeXhZR0p4Qkl0VzVzS3RGMlYxRlFMaEFyRF9ZOU4tRElLOTJFcmlJUWdZY2ZpYkYxalZiRXU2bjcxaTZuVXFaZy02VnVZcTRrUEF5b1dzS1phYnNleFp6dEVWdzhMNWFxcFNwTnBUUm1J0gHzAUFVX3lxTE5wZkVFdTA0Zlo3Sngwa2dIMi1BVno0b2dlclBydE1yOUFDMTZGRDNjN21RbmdhWkhtSWJqckxyY0VKUU1ENzVWQThpcUJWbXVpX1N3eW5yMUUtVXVzRXlMdjFBazZJNE9hTklHTUsxd0E3WGNPeGR3eHBjNWd5bHZqWlYtSEtaY2dOM3FwQnlhMEg0ckZWbW5XdnVOTWJCUkRrSDJUcHlJWFpuTkpHZUNQZm1YbkpoZmxLbzBFOVM2bThPWXZqd0lOWjlQN1FoTWpoUTBncGhhUjk2X0RKdVZoMUpHNVMzMmplVDRYUzJMa1Q5Yw?oc=5",
-     "dominio": "bloomberglinea.com"
-    }
-   ]
-  },
-  {
    "titulo": "Southern y US$ 10,000 millones para la puesta en ejecución de cuatro proyectos mineros hacia la próxima década",
    "fecha": "2026-12-23T17:22:06+00:00",
    "visto": "2026-12-23T13:15:18.495885-05:00",
@@ -3086,59 +3016,76 @@
      "dominio": "redimin.cl"
     }
    ]
+  },
+  {
+   "titulo": "El litio abre una nueva vía para fabricar amoníaco con electricidad y reducir las emisiones",
+   "fecha": "2026-12-26T15:27:03+00:00",
+   "visto": "2026-12-26T12:45:20.790861-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNkVVVUpZNm14OTFjRlVwQkltcUwzX3V6cWozajFTSkptWURYLUQ5c1lVV1NJeHJxS1M0eGVaY1E3Ri05R3pXSlM1azFVQTBUNlVudjIwS1ZRV21tSU85NEo1TWVuTmZON19hSWRnVDlOaEZIcG1UemI3bUJjdm5ZWWtrYnFoMmtVQzdOYlY3cG1RVlhVM2M0NmFmWnVlX3luZ1JoVklKN1FHVm1TTnVRQ0VRLTg?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 4,
+   "fallas": 5,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-26T10:15:22.898137-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T12:15:23.366944-05:00"
+   "ultimo_ok": "2026-12-26T12:45:20.790861-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T12:15:23.366944-05:00",
+   "ultimo_ok": "2026-12-26T12:45:20.790861-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T12:15:23.366944-05:00",
+   "ultimo_ok": "2026-12-26T12:45:20.790861-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T12:15:23.366944-05:00"
+   "ultimo_ok": "2026-12-26T12:45:20.790861-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T12:15:23.366944-05:00"
+   "ultimo_ok": "2026-12-26T12:45:20.790861-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T12:15:23.366944-05:00"
+   "ultimo_ok": "2026-12-26T12:45:20.790861-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T11:45:17.698549-05:00",
+   "ultimo_ok": "2026-12-26T12:45:20.790861-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T11:45:17.698549-05:00"
+   "ultimo_ok": "2026-12-26T12:45:20.790861-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T11:45:17.698549-05:00"
+   "ultimo_ok": "2026-12-26T12:45:20.790861-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T11:45:17.698549-05:00"
+   "ultimo_ok": "2026-12-26T12:45:20.790861-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
