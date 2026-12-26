@@ -1,42 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Longueira juega su carta para revertir la nulidad del juicio de SQM y afirma que su defensa fue ignorada por la Corte de Santiago",
-   "fecha": "2026-12-22T23:46:25+00:00",
-   "visto": "2026-12-22T19:15:19.775133-05:00",
-   "empresas": [
-    "SQM"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "La Tercera",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPWEJ2Sk41aVZGQmQ0RmdKMS1RMGtmdF9BUi1jak9lel9GeWVsQWhaSHpldDFiX2poNUV2R1JpUDR3MUd0OHF2QV9ZOTV0UEhjQWU2LWEwTUFDa21BYzA1VHhuVXZUTFIyRk1TeXZsOHBqeVQxeFJESlBQdHRIeUo1TUpxd3lreXRqNzR0c3FjV0lkcjFwNlE1U0t4YmZuN0xHYTFSejNPSTRMamdfVE1sLVZUazBiSE5tTThpV0NFcG9Ud3Q5QVRGVWRqUDI3VzdyYUdMbFFxNk05ZHJMaDZpQTI2NC1EVUJmWnVyeHdLS1p0aU1QTWFOX2VnQ2VQN0JQel9J0gGkAkFVX3lxTE1jbWhDdmZHLW85T3BEb3c5Q1VLdlQtN2dBbWNhbTZZY0RmdExITUNBVHlwV1YxTzBxaGZGNTJOMFFQYmdDQ2ZiLWZQMWozTHR0M0NTS3RnQ3hkdmE0ckxMR3lrcktneVdlR1c3TmJjaUJDRW9hMkxRMEM1WHA0a04td3Jwb2o0ajBnTV9La2hibTdJbERBRWkyaVR2cjkwM1ZZQWkxc1RyTXp4UFRwSlhKUllIYXhweXdZd0cxZjRZMFBPZzZDUXVuM0h5UUZDcnZnYllzemI4NVBUVWxlMTZZcWozUTVteEVjNllzbGVpcmF4Qno5UjgtV0FlYkJvXzRYWDVKOHp1MF8wQm9KbkkyRmQ1alZXX1V3MDA3N3dtQUdNTUk?oc=5",
-     "dominio": "latercera.com"
-    }
-   ]
-  },
-  {
-   "titulo": "PSJ definirá en 2027 nuevos contratos para construcción de su mina de cobre de US$891 millones en Argentina",
-   "fecha": "2026-12-22T18:46:26+00:00",
-   "visto": "2026-12-22T19:15:19.775133-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQc0FKS2RhMFpCeHJaRFdsTEtQTzhmWDU1Y1FtdUtHZHduOFE4dktTemZwOUhxcEpseXA1Y0Q1bURUeXNVVEhMWmRGQTV1NmxLNUx4S1E0bzZuaHl0THdpYXVQMFMtSDZ2eFNadS1GSV9aeVFjWGhIU3p4SFRlVXh2VVlZUzhtT0dzS0ktRGlHZDc5Y1laRUV2ZkNlVUFyZ29sdGM0U2pVNnhrZVVCQjJrNXlCcTR6eEZTOUNmQjdDbGhpYWpqLURpUjVaV01CMWdIWDlXeEpZSzBwWVNaOWloSw?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
    "titulo": "Freeport-McMoRan Inc. (FCX) Latest Stock News & Headlines - Yahoo Finance",
    "fecha": "2026-12-21T22:48:04+00:00",
    "visto": "2026-12-22T19:45:29.139216-05:00",
@@ -3379,6 +3343,11 @@
      "fuente": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTjQxM3ZZeVQwQWVpdl9uSnp4SlNrdFRzZVlsT2hvNXV4WnNrdEV3SUdtMWpxTEh4b28yTm9ISHhoSGVRZG56cVlsMXJjaXY3a0E1cDU0ZTY5LXFlVGIyUkttLW9VSVpVU29DVmd2bVE1bUI5YW9LRmJJamNsUlZ2WG45dUt0ZG9qWmlBZDVxTEhxMHdxT0UtZDhwMjU5SmlDZjVUZXEwZ2lja1RKVGpURHVLYlZLQy1ZNmp2R2xjVmVodWJOdUxpeGdaU0NOdWdyMDFjT2lWbGVzQdIB9AFBVV95cUxQWHhaVHJBSFlGaVNlMnJEeW11TkNsQ1N6Q3FONkt6aVMtaTIyUTlSaXZnN05PdURKNUNCSE9WSUJaZG1LelIwZXAwSXBxejVmWFg4cmtZZkxJR1QtRDdUdm5ZYV9sX1VWMEVKSy1GNEc4OTNtcDhrU0JlX0p4SHpXU0w1R1p5ZWdJRE9nUkZUc1hFWUNwOW1xNldWWUVzZ3h2cmFJaGRVaXVJWkRYNmRqS09KTEVPUDRONl91ZXJTb2ZMeE1WWVhMZmlHZHktSlhtcktQZHdjMHdFV0RtM05nbXhabEt2bGw4NlRZeDg2c1pxT1RK?oc=5",
      "dominio": "infobae.com"
+    },
+    {
+     "fuente": "El Comercio",
+     "url": "https://elcomercio.pe/mundo/latinoamerica/incertidumbre-y-miedo-en-cinturon-agricola-de-santiago-tras-derrame-minero-en-rio-mapocho-ultimas-noticia/",
+     "dominio": "elcomercio.pe"
     }
    ]
   },
@@ -3934,59 +3903,78 @@
      "dominio": "redimin.cl"
     }
    ]
+  },
+  {
+   "titulo": "Freeport McMoRan (FCX) Stock May Trade At A Discount On Copper Price Rebound",
+   "fecha": "2026-12-26T00:11:49+00:00",
+   "visto": "2026-12-25T19:45:19.639282-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/freeport-mcmoran-fcx-stock-may-001149639.html?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-25T17:45:28.448135-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T19:15:19.108036-05:00"
+   "ultimo_ok": "2026-12-25T19:45:19.639282-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T19:15:19.108036-05:00",
+   "ultimo_ok": "2026-12-25T19:45:19.639282-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T19:15:19.108036-05:00",
+   "ultimo_ok": "2026-12-25T19:45:19.639282-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T19:15:19.108036-05:00"
+   "ultimo_ok": "2026-12-25T19:45:19.639282-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T19:15:19.108036-05:00"
+   "ultimo_ok": "2026-12-25T19:45:19.639282-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T19:15:19.108036-05:00"
+   "ultimo_ok": "2026-12-25T19:45:19.639282-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T18:45:20.031256-05:00",
+   "ultimo_ok": "2026-12-25T19:45:19.639282-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T18:45:20.031256-05:00"
+   "ultimo_ok": "2026-12-25T19:45:19.639282-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T18:45:20.031256-05:00"
+   "ultimo_ok": "2026-12-25T19:45:19.639282-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T18:45:20.031256-05:00"
+   "ultimo_ok": "2026-12-25T19:45:19.639282-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
