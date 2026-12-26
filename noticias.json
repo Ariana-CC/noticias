@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Chile cierra mina de Anglo American por vertido tóxico que contaminó el río Mapocho",
-   "fecha": "2026-12-23T22:08:00+00:00",
-   "visto": "2026-12-23T18:15:20.456283-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Agencia Andina",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ3JKeW15cFNkWTI2emsxa3BWY3oyNHZYcWFvZ3RFZ0lEcDJpcVZuQjFQSkpQYnpnYWNEQ2Q0elRzNkwwRThxWm5uTnlveTEyaVp6MDNXSUN3LWRRMUNuU0pIYUdQOGptYTNEck9hamU1bkNSS2paZVpiamVIR0N5N3RwRk16dlRiUnl5dWtsRmxTMk9mamJmVDVleTN2ZmFndHNZRmU0QjdjYXZNRDRYa2tNbnp4dVU?oc=5",
-     "dominio": "andina.pe"
-    }
-   ]
-  },
-  {
    "titulo": "Nueva manifestación frente a las oficinas de minera que contaminó río de Santiago de Chile",
    "fecha": "2026-12-23T22:46:00+00:00",
    "visto": "2026-12-23T18:45:21.753395-05:00",
@@ -2668,59 +2651,76 @@
      "dominio": "uk.finance.yahoo.com"
     }
    ]
+  },
+  {
+   "titulo": "Precio del cobre se enfrenta a un déficit de inversión minera de US$332.000 millones",
+   "fecha": "2026-12-26T23:18:58+00:00",
+   "visto": "2026-12-26T18:45:19.828986-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "El Comercio",
+     "url": "https://elcomercio.pe/economia/precio-del-cobre-se-enfrenta-a-un-deficit-de-inversion-minera-de-us332000-millones-noticia/",
+     "dominio": "elcomercio.pe"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 17,
+   "fallas": 18,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-26T10:15:22.898137-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T18:15:18.700221-05:00"
+   "ultimo_ok": "2026-12-26T18:45:19.828986-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T18:15:18.700221-05:00",
+   "ultimo_ok": "2026-12-26T18:45:19.828986-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T18:15:18.700221-05:00",
+   "ultimo_ok": "2026-12-26T18:45:19.828986-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T18:15:18.700221-05:00"
+   "ultimo_ok": "2026-12-26T18:45:19.828986-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T18:15:18.700221-05:00"
+   "ultimo_ok": "2026-12-26T18:45:19.828986-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T18:15:18.700221-05:00"
+   "ultimo_ok": "2026-12-26T18:45:19.828986-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T17:45:19.175479-05:00",
+   "ultimo_ok": "2026-12-26T18:45:19.828986-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T17:45:19.175479-05:00"
+   "ultimo_ok": "2026-12-26T18:45:19.828986-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T17:45:19.175479-05:00"
+   "ultimo_ok": "2026-12-26T18:45:19.828986-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T17:45:19.175479-05:00"
+   "ultimo_ok": "2026-12-26T18:45:19.828986-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
