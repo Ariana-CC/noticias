@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Lithium Chile Inc. (LTMCF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-22T20:37:00+00:00",
-   "visto": "2026-12-23T01:45:19.539372-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUkpLV0IyTWx0ZTBXendDM0tPT2xkdHhncjZRSVNSQmVRS2JhdldKNWl2dWNUN3k1d3JhVVgzZ1ZyWjZaMTdDNzZtTmJwTk1BUzVGT3BJd1pwcU1jVUYwd2dfVlRkS1NyVWd6S1kzd0xmdlBWLTJQcjVFQXNMVGUxNA?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "“Necesitamos soluciones, no disculpas”: Gobierno le responde a CEO global de Anglo American tras su llegada a Chile",
    "fecha": "2026-12-23T01:17:06+00:00",
    "visto": "2026-12-23T02:15:24.182683-05:00",
@@ -3786,35 +3769,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-26T00:15:26.404359-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T01:45:18.685543-05:00"
+   "ultimo_ok": "2026-12-26T02:15:19.524954-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T01:45:18.685543-05:00",
+   "ultimo_ok": "2026-12-26T02:15:19.524954-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T01:45:18.685543-05:00",
+   "ultimo_ok": "2026-12-26T02:15:19.524954-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T01:45:18.685543-05:00"
+   "ultimo_ok": "2026-12-26T02:15:19.524954-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T01:45:18.685543-05:00"
+   "ultimo_ok": "2026-12-26T02:15:19.524954-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T01:45:18.685543-05:00"
+   "ultimo_ok": "2026-12-26T02:15:19.524954-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -3838,26 +3821,26 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T01:15:18.717562-05:00",
+   "ultimo_ok": "2026-12-26T02:15:19.524954-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T01:15:18.717562-05:00",
+   "ultimo_ok": "2026-12-26T02:15:19.524954-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T01:15:18.717562-05:00",
+   "ultimo_ok": "2026-12-26T02:15:19.524954-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T01:15:18.717562-05:00",
+   "ultimo_ok": "2026-12-26T02:15:19.524954-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-26T01:15:18.717562-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
