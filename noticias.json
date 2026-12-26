@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "titulo": "“Necesitamos soluciones, no disculpas”: Gobierno le responde a CEO global de Anglo American tras su llegada a Chile",
-   "fecha": "2026-12-23T01:17:06+00:00",
-   "visto": "2026-12-23T02:15:24.182683-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/empresas/mineria/necesitamos-soluciones-no-disculpas-gobierno-le-responde-a-ceo-global",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "SMA y la minera se enfrentan por el fin de las descargas en Los Bronces",
-   "fecha": "2026-12-23T00:45:33+00:00",
-   "visto": "2026-12-23T02:15:24.182683-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/empresas/mineria/sma-y-la-minera-se-enfrentan-por-el-fin-de-las-descargas-en-los-bronces",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Los Bronces: “La minería debería reflexionar y capturar todas las lecciones aprendidas” por este episodio",
-   "fecha": "2026-12-23T00:36:31+00:00",
-   "visto": "2026-12-23T02:15:24.182683-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/empresas/mineria/los-bronces-la-mineria-deberia-reflexionar-y-capturar-todas-las-lecciones",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Mayfair Gold Corp. (MINE) Financials - The Wall Street Journal",
    "fecha": "2026-12-22T21:15:00+00:00",
    "visto": "2026-12-23T03:45:25.201643-05:00",
@@ -3769,55 +3718,55 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 4,
+   "fallas": 5,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-26T00:15:26.404359-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T02:15:19.524954-05:00"
+   "ultimo_ok": "2026-12-26T02:45:19.939327-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T02:15:19.524954-05:00",
+   "ultimo_ok": "2026-12-26T02:45:19.939327-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T02:15:19.524954-05:00",
+   "ultimo_ok": "2026-12-26T02:45:19.939327-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T02:15:19.524954-05:00"
+   "ultimo_ok": "2026-12-26T02:45:19.939327-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T02:15:19.524954-05:00"
+   "ultimo_ok": "2026-12-26T02:45:19.939327-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T02:15:19.524954-05:00"
+   "ultimo_ok": "2026-12-26T02:45:19.939327-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T01:45:18.685543-05:00",
+   "ultimo_ok": "2026-12-26T02:45:19.939327-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T01:45:18.685543-05:00"
+   "ultimo_ok": "2026-12-26T02:45:19.939327-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T01:45:18.685543-05:00"
+   "ultimo_ok": "2026-12-26T02:45:19.939327-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T01:45:18.685543-05:00"
+   "ultimo_ok": "2026-12-26T02:45:19.939327-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
