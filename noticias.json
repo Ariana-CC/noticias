@@ -1,40 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Perú cerrará 2026 con un récord exportador apoyado en el oro y el cobre, pero El Niño y la precariedad laboral amenazan 2027",
-   "fecha": "2026-12-23T11:57:00+00:00",
-   "visto": "2026-12-23T07:15:18.994124-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNEJwYWVYMTNDYmtxVjBNanlzbkxCc05YVWNWRVZjcXhxSTlRclJWWjBwbkp4dXd0b19VTWE1SHlfM0g0bjJnUGpMYjZNM0xyQTJoaE9vZTRiTzJwU3lZbUJjUlJJTHBiVUQtdjRsOEpMZ01JcEM3QXI1cHN2R2xVdzJ3SUJOcUNyV1g2LXZQdlI1X0VocFVrbkJSMkUxd25hODNZRWE2akJDODhMVi1ESTBDazNFUkhydk1DTFhDZGkyVmVOVE9vNjJpTG1ibnoxRW1HNGtxdzVMQmlfODNRY2RVUXJZeVlkNm1DdEFKZElTQ3FSN2dN0gGSAkFVX3lxTE80WE9zVm1WNHU1NUhsdU1fRlJsVG9SdjdqWWNwU3lEOUlUTDMxVng2Vkc3VmZZZlo5RW41Y0o2bTN5TloxQWd2U3ptNWlybUJBWWIwbGFyMk4tdG5tNm04N19lY0FWUmZlaGFFdmFyQ29mak45R2duZmFuZDJFUFZkVkdzSGxwUlBDbmtpMF8yTlAwNjNjV1FhVlZYeWZ6VWljTjV3WVRHVjctWXBZcTd6M3oyRjczR2UwRnBVOUp3aGRLSGM3d0FJeC1FeDhsZFFFekNHM1JCMWdrVDQ1X2xjUEllcmpBU3ZBSFVDcm9URFVxa1gxOXdlS28yc21WVDk1TXktVmdEUHZqNG1DaVFFLVE?oc=5",
-     "dominio": "infobae.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Servicio de inteligencia brasileño comenzará a supervisar operaciones con minerales críticos",
-   "fecha": "2026-12-23T11:19:15+00:00",
-   "visto": "2026-12-23T07:15:18.994124-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTHBPbWhHOC1vVEdhRFdxcWR6RWhna0pOeTJ1WU5qX3RjZmp1cGRIRmlpcFVQR2tIZFVVN1hKMGF3REd3bmh0ZHlxbmRJZWRwSjk3UkE2OXBmRGVxekhNbnNKUWIzREZlS0NNTllzb3RFMnVfMWlvZ0hoODRLZS1FWW1iVTFyOG9xMjFCM3pwOE1VcjRMQ1dXOUJpSVJXaXIxM09BVllYcEVQUTA2V2tHbkR2bzVadGdQbXhFdGx5VThZb0JTenpSWV93QQ?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
    "titulo": "Consejo Minero asegura que Anglo American les comunicó que está desplegando todos sus esfuerzos para resolver emergencia \"sin escatimar recursos económicos\"",
    "fecha": "2026-12-23T12:59:45+00:00",
    "visto": "2026-12-23T08:15:19.670717-05:00",
@@ -3623,35 +3589,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 5,
+   "fallas": 6,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-26T04:45:32.927216-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T07:00:23.246305-05:00"
+   "ultimo_ok": "2026-12-26T07:15:21.481522-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T07:00:23.246305-05:00",
+   "ultimo_ok": "2026-12-26T07:15:21.481522-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T07:00:23.246305-05:00",
+   "ultimo_ok": "2026-12-26T07:15:21.481522-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T07:00:23.246305-05:00"
+   "ultimo_ok": "2026-12-26T07:15:21.481522-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T07:00:23.246305-05:00"
+   "ultimo_ok": "2026-12-26T07:15:21.481522-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T07:00:23.246305-05:00"
+   "ultimo_ok": "2026-12-26T07:15:21.481522-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -3675,27 +3641,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T07:00:23.246305-05:00",
+   "ultimo_ok": "2026-12-26T07:15:21.481522-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T07:00:23.246305-05:00",
+   "ultimo_ok": "2026-12-26T07:15:21.481522-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T07:00:23.246305-05:00",
+   "ultimo_ok": "2026-12-26T07:15:21.481522-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T07:00:23.246305-05:00",
+   "ultimo_ok": "2026-12-26T07:15:21.481522-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T07:00:23.246305-05:00",
+   "ultimo_ok": "2026-12-26T07:15:21.481522-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
