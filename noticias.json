@@ -2672,35 +2672,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 16,
+   "fallas": 17,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-26T10:15:22.898137-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T17:45:19.175479-05:00"
+   "ultimo_ok": "2026-12-26T18:15:18.700221-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T17:45:19.175479-05:00",
+   "ultimo_ok": "2026-12-26T18:15:18.700221-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T17:45:19.175479-05:00",
+   "ultimo_ok": "2026-12-26T18:15:18.700221-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T17:45:19.175479-05:00"
+   "ultimo_ok": "2026-12-26T18:15:18.700221-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T17:45:19.175479-05:00"
+   "ultimo_ok": "2026-12-26T18:15:18.700221-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T17:45:19.175479-05:00"
+   "ultimo_ok": "2026-12-26T18:15:18.700221-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -2724,26 +2724,26 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T17:15:18.764251-05:00",
+   "ultimo_ok": "2026-12-26T18:15:18.700221-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T17:15:18.764251-05:00",
+   "ultimo_ok": "2026-12-26T18:15:18.700221-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T17:15:18.764251-05:00",
+   "ultimo_ok": "2026-12-26T18:15:18.700221-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T17:15:18.764251-05:00",
+   "ultimo_ok": "2026-12-26T18:15:18.700221-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-26T17:15:18.764251-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
