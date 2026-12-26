@@ -1,74 +1,6 @@
 {
  "items": [
   {
-   "titulo": "A octubre, inversión minera superó los US$6,279 millones ejecutados en todo 2025A octubre, inversión minera superó los US$6,279 millones ejecutados en todo 202",
-   "fecha": "2026-12-23T02:14:58+00:00",
-   "visto": "2026-12-22T21:15:38.510070-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Semana Económica",
-     "url": "https://www.google.com/search?q=site%3Asemanaeconomica.com%20%22A%20octubre%2C%20inversi%C3%B3n%20minera%20super%C3%B3%20los%20US%246%2C279%20millones%20ejecutados%20en%20todo%202025A%20octubre%2C%20inversi%C3%B3n%20minera%20super%C3%B3%20los%20US%246%2C279%20millones%20ejecutados%20en%20todo%20202%22",
-     "dominio": "semanaeconomica.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Orezone intercepta 7,3 metros con 13,40 g/t de oro y evalúa el potencial de minería subterránea en Bomboré",
-   "fecha": "2026-12-23T00:44:11+00:00",
-   "visto": "2026-12-22T21:45:20.999000-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNWc4MkctblpmUWQ0MGlCU3ozSWNJVmVmRld2S2R5Z2lnVm9DUGhla25BaE80aTJjMVJNWWM0Mi1ncXp4akFoSXJlbXVTMENPT2NCamdmRlNIMWh3eGpPbkZJTUVwd043dGlQdS05eUZXdzA2dHpmMm03cHRQTkUtWjZWdDRsY2ViczRlRzR5ZV9tZHMyTVRBZ1V3dUpzN2trVlgzUlR3VUpUanFoTmM2NWJidWIzNTlqbFFZX2M0Zi1pTGNTZUhNZA?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Jaguar Mining intercepta 8,03 metros con 13,24 g/t de oro y confirma la continuidad del cuerpo mineralizado BA en profundidad",
-   "fecha": "2026-12-22T13:49:55+00:00",
-   "visto": "2026-12-22T21:45:20.999000-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOT3pYTldLV3YxUW90b0dvRkNwamxrOWlINHQ0aV95QklQUzlaYmpEMV82SUxoQVFPbnZzaGdYcEdWLXdseG5FdjJuV3UySmJaS0R5TGFYNFFaeFU1WGVuaXRIQVdUTWhtQ09vWDc5Tl93MFRGRlViaXhKMnd6MThCRndGajJ5eHh3RXhhaFRmWkxYS2NZbEhLVEx2U3ZkdTVUb25WLUFUWjdjSFpsOWVtaGt3elB2d19BOGpDZXdGSGEzbEQ2a3EwQkdic0lmQnVfSU12SWc3aWNiZHhBTzFUaFRB?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Rock Tech Lithium Inc. (RCKTF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-22T16:09:00+00:00",
-   "visto": "2026-12-22T21:45:20.999000-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5VUNvSnhUMV93V1hRbWJ0U0d3ZzQtbHNJYzhUZ1RpcHNZOUFYc3FSQ3NHb3JfM3dZNUFpOWE5N09jUU1pR0NOTEllWWFDOUdLS1VZZ3MzWHY4MHhtZkJhZzFZZnhMNGNuQW0tcHJSLXFYcXR6WmlxUg?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Ahora: Ministro Mas se reúne esta noche con el CEO global de Anglo American por crisis de Los Bronces",
    "fecha": "2026-12-23T03:33:46+00:00",
    "visto": "2026-12-22T22:45:39.705908-05:00",
@@ -3784,59 +3716,144 @@
      "dominio": "feeds.finance.yahoo.com"
     }
    ]
+  },
+  {
+   "titulo": "Codelco, Collahuasi y Antofagasta Minerals aportan sus expertos para enfrentar la crisis de Los Bronces",
+   "fecha": "2026-12-26T02:03:10+00:00",
+   "visto": "2026-12-25T21:45:22.029007-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYzdkVG1oalctVk9PRHVMcVFadG9kajM3eUctSF93RnNhR1QwSWphU0RpUVE3U2Fwd25La1RmWnJvbjFMNThKcmJvN2oxYzM2SWRKS24yT2hpWUhQVlVkOC1PRFVPZHd2R3laRXBib083a0FYRDA4WmxGYjY0b1FzVmZRVko4dlVQRlh5Sk1oazJINkhvVkhRRG5WZE8tSUNnRWRwNlBhV2tRUDJHV01mRk03Y3VyMmloemg2bkgyTUZrd0k?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Qué ocurre con el sueldo de los trabajadores mineros cuando una faena paraliza su producción?",
+   "fecha": "2026-12-26T02:31:24+00:00",
+   "visto": "2026-12-25T21:45:22.029007-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcHJtdXl3emJzSFNNXzN5TEw3a2dILXVoMElrODM3VHItU0twMTVIU2RIb080dklLZG15a19YV0o2UGtXNmdrYXprWEZ2eFVrZmVSY1ZVc1p1dGFaUHNQR3lCeFlkOUlSbUI3MzcxczBpaDIwMV9YNmtKN09RZUZPaURwal93UUxPUG9PYmRiWC1pZ0Jral9hR0dhSmdFUWxhWHg5T1dFdzVkSm9RdDBKcUR3WHZYQQ?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Cómo obtener la licencia clase D que Codelco valora en su convocatoria de operadores mineros",
+   "fecha": "2026-12-26T02:36:19+00:00",
+   "visto": "2026-12-25T21:45:22.029007-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQXzRaTTdwRi1oVkR2bG5XUEJXMHFmNVBLMWhoWUFuREdMb1FzMUd4aFVVUXFpdGtPdFEwbHRiSERLLU9nblVXclhQdENLeG1USkV6OFNNd2ZkbE91Z2VNN3lzLXVmSVduTkUtU2Zob3R3cm1KNnMwakFhV3RuMTkyNmZYRkVITm1PQ1NTZlRwSzhSNTlkNGFQSnhnUHRlcTlqdmVkLU8tWGR4ZUJORVA5VHVpQVdTdw?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Financial Reporting Specialist at Anglo American",
+   "fecha": "2026-12-26T02:11:17+00:00",
+   "visto": "2026-12-25T21:45:22.029007-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOekhpcnRYY29fbTEzMjQtT2tCYnJ1cDNXWkx2eV9INW1JdWM1Q0twa01lT0hOaS1SMHhJbWZETFhlWUs0WU9LbDJXSkcwUFRfOWJkTHhzV2NaSFdYa3oyWVNjRnl3dVhxTWxGbWdpTzlrbzNfWTNF?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Superintendent HSS Systems at BHP Group",
+   "fecha": "2026-12-26T02:11:15+00:00",
+   "visto": "2026-12-25T21:45:22.029007-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRX0xtR2V6b3FFbXc2aVhLcldZZDd2YjJrWkZmbVFqYXMyVHdCTG1sZzhVek84UERUVUd0MlU1QlJoNDdIRm1JbGRYNXNaTGs0Wllhd0Uxa0JDeWlVV0RBamJwbThFZFcyQTF5Y3V1a0hWQQ?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 7,
+   "fallas": 8,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-25T17:45:28.448135-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T21:15:19.561181-05:00"
+   "ultimo_ok": "2026-12-25T21:45:22.029007-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T21:15:19.561181-05:00",
+   "ultimo_ok": "2026-12-25T21:45:22.029007-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T21:15:19.561181-05:00",
+   "ultimo_ok": "2026-12-25T21:45:22.029007-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T21:15:19.561181-05:00"
+   "ultimo_ok": "2026-12-25T21:45:22.029007-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T21:15:19.561181-05:00"
+   "ultimo_ok": "2026-12-25T21:45:22.029007-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T21:15:19.561181-05:00"
+   "ultimo_ok": "2026-12-25T21:45:22.029007-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T20:45:19.815278-05:00",
+   "ultimo_ok": "2026-12-25T21:45:22.029007-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T20:45:19.815278-05:00"
+   "ultimo_ok": "2026-12-25T21:45:22.029007-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T20:45:19.815278-05:00"
+   "ultimo_ok": "2026-12-25T21:45:22.029007-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T20:45:19.815278-05:00"
+   "ultimo_ok": "2026-12-25T21:45:22.029007-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
