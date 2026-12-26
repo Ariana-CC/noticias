@@ -1,74 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Ahora: Ministro Mas se reúne esta noche con el CEO global de Anglo American por crisis de Los Bronces",
-   "fecha": "2026-12-23T03:33:46+00:00",
-   "visto": "2026-12-22T22:45:39.705908-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/empresas/medio-ambiente/ahora-ministro-mas-se-reune-esta-noche-con-el-ceo-global-de-anglo-american",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "3 Copper Stocks With Pricing Power as Supply Risks Hit the Market",
-   "fecha": "2026-12-23T03:12:20+00:00",
-   "visto": "2026-12-22T22:45:39.705908-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/commodities/articles/3-copper-stocks-pricing-power-031220130.html?.tsrc=rss",
-     "dominio": "feeds.finance.yahoo.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Run Plant Engineer Metals at Rio Tinto",
-   "fecha": "2026-12-23T02:47:48+00:00",
-   "visto": "2026-12-22T22:45:39.705908-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mX3FCd0RpQnMxMjV3U094NXV2dHRJYUt1bzZzaUhqTnJJOXdacmo0Tkt1cGZBRnF4aGpLRXR4LURseTdrMUJBSzZESFp5VTRhQkIyNE9UOFRPZ01XcU5zRHFLbmpkcVQ4bExYaHE3MW0?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Sr Engineer at Rio Tinto",
-   "fecha": "2026-12-23T02:40:48+00:00",
-   "visto": "2026-12-22T22:45:39.705908-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Idkg3anFDbEJPT3dHOElZU3VJVVg2ZEZ2VXdIRDhIbkpnSG9mT3pUUWVPMEF4QzNyRDROTGI1OUxQa21TSWdaX25DaV9yVkh5VE4xLUt1a1lROUpjdVE?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
    "titulo": "Freeport-McMoRan Inc. (FCX) options chain",
    "fecha": "2026-12-23T01:13:55+00:00",
    "visto": "2026-12-23T00:45:17.788207-05:00",
@@ -3856,35 +3788,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 10,
+   "fallas": 11,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-25T17:45:28.448135-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T22:45:16.839506-05:00"
+   "ultimo_ok": "2026-12-25T23:15:21.338761-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T22:45:16.839506-05:00",
+   "ultimo_ok": "2026-12-25T23:15:21.338761-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T22:45:16.839506-05:00",
+   "ultimo_ok": "2026-12-25T23:15:21.338761-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T22:45:16.839506-05:00"
+   "ultimo_ok": "2026-12-25T23:15:21.338761-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T22:45:16.839506-05:00"
+   "ultimo_ok": "2026-12-25T23:15:21.338761-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T22:45:16.839506-05:00"
+   "ultimo_ok": "2026-12-25T23:15:21.338761-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -3908,27 +3840,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T22:15:22.106913-05:00",
+   "ultimo_ok": "2026-12-25T23:15:21.338761-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T22:15:22.106913-05:00",
+   "ultimo_ok": "2026-12-25T23:15:21.338761-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T22:15:22.106913-05:00",
+   "ultimo_ok": "2026-12-25T23:15:21.338761-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T22:15:22.106913-05:00",
+   "ultimo_ok": "2026-12-25T23:15:21.338761-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T22:15:22.106913-05:00",
+   "ultimo_ok": "2026-12-25T23:15:21.338761-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
