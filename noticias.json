@@ -1,74 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Structural Geology Expert at Agnico Eagle",
-   "fecha": "2026-12-22T17:42:01+00:00",
-   "visto": "2026-12-22T20:45:17.729865-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoNTZ4eTFoZFRveXh3bmNPMEtOTW1jMzRScmdsajV4WExzWmtoTWR3QWg5ZGhtTnl3N19weDRDRXdVeGJoY0hESnBBYlFIaEVhSV9menY0QURfMTBkcU1heEdDajJzTk41LWdaX2JmTnM?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Senior Engineer or Engineer, Mining at Elk Valley Resources",
-   "fecha": "2026-12-21T20:34:32+00:00",
-   "visto": "2026-12-22T20:45:17.729865-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zSzJWM0tiTTlmeXNPRHJEQlRGSUpiMjNZZDZkQUdiUExIWW03allNSmFOT3RfSnFIQmdGTUlpVkREYlljdHUwZ0l2NGhOeXh4aWJtY3Vnd2VaNEVUTUlmc1ZoYTlFZkFPT0R6dDlVSXdrYWZRYlhobkZiUF8?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "China’s Lock on Critical Minerals Is an Achilles’ Heel for U.S. Policymakers",
-   "fecha": "2026-12-22T03:47:00+00:00",
-   "visto": "2026-12-22T20:45:17.729865-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbTB1Y09adXpCcjVsblRnRjFVYUVlRHN2dWh2eHpDZmdpTUhlUDA4UUt5QnlTZ2dEQ0pTbGNGLWZXUDM0R3I3WER5ejdIM2lMelNtS0xGVkg5SF9RR1RFeWdNMXAwdFhZdDRxZG1zMFd0R28tRzA3ZFNVdnlQV0NYaDhyX2pWRjcwdEZnU0xjcFY3ZjBFZHB1aUV6MUZpODQ1V3M4NXlrT0JCN3VsZ294OXNpNA?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Silver Storm Mining Ltd. (SVRSF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-22T17:13:00+00:00",
-   "visto": "2026-12-22T20:45:17.729865-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51UVVoZ0lWR0dNZnpmU192YzFDTWlES2FhR09fbGltZlRzWHlneThfOVdoc0lvUm1tNWFCOUVYekh0WnRnWlc1aUZIRjZtSVJHemxxNHNzNDlCYWNzTFlZdWRIbDBzamptYUNfX0h4cGpKdUdBbFpKaw?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "A octubre, inversión minera superó los US$6,279 millones ejecutados en todo 2025A octubre, inversión minera superó los US$6,279 millones ejecutados en todo 202",
    "fecha": "2026-12-23T02:14:58+00:00",
    "visto": "2026-12-22T21:15:38.510070-05:00",
@@ -3856,55 +3788,55 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 5,
+   "fallas": 6,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-25T17:45:28.448135-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T20:15:21.568937-05:00"
+   "ultimo_ok": "2026-12-25T20:45:19.815278-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T20:15:21.568937-05:00",
+   "ultimo_ok": "2026-12-25T20:45:19.815278-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T20:15:21.568937-05:00",
+   "ultimo_ok": "2026-12-25T20:45:19.815278-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T20:15:21.568937-05:00"
+   "ultimo_ok": "2026-12-25T20:45:19.815278-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T20:15:21.568937-05:00"
+   "ultimo_ok": "2026-12-25T20:45:19.815278-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T20:15:21.568937-05:00"
+   "ultimo_ok": "2026-12-25T20:45:19.815278-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-25T19:45:19.639282-05:00",
+   "ultimo_ok": "2026-12-25T20:45:19.815278-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T19:45:19.639282-05:00"
+   "ultimo_ok": "2026-12-25T20:45:19.815278-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T19:45:19.639282-05:00"
+   "ultimo_ok": "2026-12-25T20:45:19.815278-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-25T19:45:19.639282-05:00"
+   "ultimo_ok": "2026-12-25T20:45:19.815278-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
