@@ -1,40 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Minem entrega resoluciones de autorización a mineros artesanales de Apurímac",
-   "fecha": "2026-12-23T21:54:37+00:00",
-   "visto": "2026-12-23T17:15:19.694929-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/portada2/minem-mineros-artesanales-de-apurimac/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "CIP Lima reconoce a María del Pilar Benavides por su trayectoria y aporte al sector minero",
-   "fecha": "2026-12-23T22:36:51+00:00",
-   "visto": "2026-12-23T17:45:18.073246-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/cip-lima-maria-del-pilar-benavides-trayectoria-sector-minero/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
    "titulo": "Chile cierra mina de Anglo American por vertido tóxico que contaminó el río Mapocho",
    "fecha": "2026-12-23T22:08:00+00:00",
    "visto": "2026-12-23T18:15:20.456283-05:00",
@@ -2683,59 +2649,78 @@
      "dominio": "larepublica.pe"
     }
    ]
+  },
+  {
+   "titulo": "SQM270716C00060000 interactive stock chart | SQM Jul 2027 60.000 call stock",
+   "fecha": "2026-12-26T19:31:37+00:00",
+   "visto": "2026-12-26T17:45:19.175479-05:00",
+   "empresas": [
+    "SQM"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance UK",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoWFNZcnFtT05lT3A5UjUyRFhzeGVlM2NpakFYdG9fWlZ1TENCYWFVdFp5SEs4Q1hXMnVYQ1ZQS0d4N3dNcEhOOUdtVll6c1luZ28zaHZyaEFXNFd6Y2diMmU3RQ?oc=5",
+     "dominio": "uk.finance.yahoo.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 15,
+   "fallas": 16,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-26T10:15:22.898137-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T17:15:18.764251-05:00"
+   "ultimo_ok": "2026-12-26T17:45:19.175479-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T17:15:18.764251-05:00",
+   "ultimo_ok": "2026-12-26T17:45:19.175479-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T17:15:18.764251-05:00",
+   "ultimo_ok": "2026-12-26T17:45:19.175479-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T17:15:18.764251-05:00"
+   "ultimo_ok": "2026-12-26T17:45:19.175479-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T17:15:18.764251-05:00"
+   "ultimo_ok": "2026-12-26T17:45:19.175479-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T17:15:18.764251-05:00"
+   "ultimo_ok": "2026-12-26T17:45:19.175479-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T16:45:18.996553-05:00",
+   "ultimo_ok": "2026-12-26T17:45:19.175479-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T16:45:18.996553-05:00"
+   "ultimo_ok": "2026-12-26T17:45:19.175479-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T16:45:18.996553-05:00"
+   "ultimo_ok": "2026-12-26T17:45:19.175479-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T16:45:18.996553-05:00"
+   "ultimo_ok": "2026-12-26T17:45:19.175479-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
