@@ -1,40 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Supervisor, Assay Lab at Newmont",
-   "fecha": "2026-12-23T02:05:50+00:00",
-   "visto": "2026-12-23T04:45:20.878868-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yejYwd3B6X1N1ajFTWHY5ZVVhQXpTSHhCQVhYWjRhVnN0YV9YOTVJS2lhdXJheGZkQk5PTmxPWVp3cTdKTDVabHZXX2llNXdpc1R0amoxaHlBRnEyTDk0S0hSdG1RR21JSFE?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Western Copper & Gold Corp. (WRN) Financials - The Wall Street Journal",
-   "fecha": "2026-12-23T00:38:00+00:00",
-   "visto": "2026-12-23T04:45:20.878868-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14RlptNXAxamV2Ukc2aVc4RkxvbmVVN3FZR3BaNWNWcWxDNFQxalhrVnRNWEl0RnFyTDNGUDhrY3R6bkVaeFpXc3Y1djljTElPQjY2ZDdVekJCQlpmWC0ySTRVRzdOUE9COURBTXlCNFE5eEtFZnc?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Iván Arenas: Minería ilegal arrasó más de 152 mil hectáreas de bosques amazónicos en 2026",
    "fecha": "2026-12-23T10:30:00+00:00",
    "visto": "2026-12-23T05:45:40.228105-05:00",
@@ -3680,59 +3646,78 @@
      "dominio": "infobae.com"
     }
    ]
+  },
+  {
+   "titulo": "SQM270115C00120000 interactive stock chart | SQM Jan 2027 120.000 call stock",
+   "fecha": "2026-12-26T02:17:23+00:00",
+   "visto": "2026-12-26T04:45:32.927216-05:00",
+   "empresas": [
+    "SQM"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance Australia",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQc2JHcGt6MWJEWDhSZ180bzgzdTZOS3pDdVZnV1lPejZZOUl0cnFiNE9JcjVFVXVvby1BazdqMUlYOGgwZmxRUnNfaHBia0V1eDVvUkhLNjdoSmE1TmdEdUhUSQ?oc=5",
+     "dominio": "au.finance.yahoo.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 8,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-26T00:15:26.404359-05:00"
+   "ultimo_ok": "2026-12-26T04:45:32.927216-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T04:15:19.662676-05:00"
+   "ultimo_ok": "2026-12-26T04:45:32.927216-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T04:15:19.662676-05:00",
+   "ultimo_ok": "2026-12-26T04:45:32.927216-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-26T04:15:19.662676-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T04:15:19.662676-05:00"
+   "ultimo_ok": "2026-12-26T04:45:32.927216-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T04:15:19.662676-05:00"
+   "ultimo_ok": "2026-12-26T04:45:32.927216-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T04:15:19.662676-05:00"
+   "ultimo_ok": "2026-12-26T04:45:32.927216-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T03:45:20.750192-05:00",
+   "ultimo_ok": "2026-12-26T04:45:32.927216-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T03:45:20.750192-05:00"
+   "ultimo_ok": "2026-12-26T04:45:32.927216-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T03:45:20.750192-05:00"
+   "ultimo_ok": "2026-12-26T04:45:32.927216-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T03:45:20.750192-05:00"
+   "ultimo_ok": "2026-12-26T04:45:32.927216-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
