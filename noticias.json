@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Exportaciones mineras de Chile alcanzan US$74.150 millones en 2026",
-   "fecha": "2026-12-23T12:46:00+00:00",
-   "visto": "2026-12-23T08:45:18.424763-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Reporte Minero",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTklMVDVrZmdxTkwzQ3o4cWYwZUo5UFZ0ajZhUXZOOVViT1pBRGdMNkR5SEd1WXR5UTlyS3FzQXZNVEFOMklWZE9tN2lSNGZWbms0czZOUFBabDlCNl9sc2VUSUs1WHllNkI5dV9pamZfdFpKTGJrcmZyZnIyZjZYcE5pRTF6NFFzdHJzekRDRm93bFZQSE05ZUx1UW82bHVCOHdJ?oc=5",
-     "dominio": "reporteminero.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Presidente de Enap acompaña a declarar al CEO global de Anglo American ante la Fiscalía",
    "fecha": "2026-12-23T14:09:24+00:00",
    "visto": "2026-12-23T09:15:21.990182-05:00",
@@ -3574,55 +3557,55 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 8,
+   "fallas": 9,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-26T04:45:32.927216-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T08:15:22.737425-05:00"
+   "ultimo_ok": "2026-12-26T08:45:19.961972-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T08:15:22.737425-05:00",
+   "ultimo_ok": "2026-12-26T08:45:19.961972-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T08:15:22.737425-05:00",
+   "ultimo_ok": "2026-12-26T08:45:19.961972-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T08:15:22.737425-05:00"
+   "ultimo_ok": "2026-12-26T08:45:19.961972-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T08:15:22.737425-05:00"
+   "ultimo_ok": "2026-12-26T08:45:19.961972-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T08:15:22.737425-05:00"
+   "ultimo_ok": "2026-12-26T08:45:19.961972-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T07:45:20.542572-05:00",
+   "ultimo_ok": "2026-12-26T08:45:19.961972-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T07:45:20.542572-05:00"
+   "ultimo_ok": "2026-12-26T08:45:19.961972-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T07:45:20.542572-05:00"
+   "ultimo_ok": "2026-12-26T08:45:19.961972-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T07:45:20.542572-05:00"
+   "ultimo_ok": "2026-12-26T08:45:19.961972-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
