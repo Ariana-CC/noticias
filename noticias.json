@@ -1,74 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Precio del oro rebota 0,3% a la espera de la inflación de EE. UU.",
-   "fecha": "2026-12-23T11:36:03+00:00",
-   "visto": "2026-12-23T06:45:22.540505-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/internacionales/precio-del-oro-rebota-03-a-la-espera-de-la-inflacion-de-ee-uu/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Lithium & Boron Technology Inc. (LBTI) Financials - The Wall Street Journal",
-   "fecha": "2026-12-22T15:45:00+00:00",
-   "visto": "2026-12-23T06:45:22.540505-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yT0VtM2N3N1Itc1V1dWdEellJYmJtMHlwQjNYWFNWYlhCU0dxOHNyR19OTjI1UnMxX2thTzJ0RUlVWVV3TC03cU9ucU1wV2Fkal9XMk5Cc3dueERsa05xSlJodWx5bDdVNmh4alVOdWpOb3hsa1ZzQzVn?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Minería ilegal: Elio Riera advierte vacíos legales en nuevo marco penal",
-   "fecha": "2026-12-23T11:55:00+00:00",
-   "visto": "2026-12-23T07:00:28.286550-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/mineria-ilegal-elio-riera-advierte-vacios-legales-en-nuevo-marco-penal/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Climate risks could cut Chile copper projects value by 58%",
-   "fecha": "2026-12-23T12:00:00+00:00",
-   "visto": "2026-12-23T07:00:28.286550-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://www.mining.com/climate-risks-could-cut-chile-copper-project-value-by-58/",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
    "titulo": "Perú cerrará 2026 con un récord exportador apoyado en el oro y el cobre, pero El Niño y la precariedad laboral amenazan 2027",
    "fecha": "2026-12-23T11:57:00+00:00",
    "visto": "2026-12-23T07:15:18.994124-05:00",
@@ -3119,7 +3051,7 @@
    "fecha": "2026-12-25T21:09:51+00:00",
    "visto": "2026-12-25T16:15:22.652021-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": true,
    "evento_alerta": true,
@@ -3136,7 +3068,7 @@
    "fecha": "2026-12-25T21:33:56+00:00",
    "visto": "2026-12-25T16:45:19.879891-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3153,7 +3085,7 @@
    "fecha": "2026-12-25T21:33:44+00:00",
    "visto": "2026-12-25T16:45:19.879891-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3170,7 +3102,7 @@
    "fecha": "2026-12-25T21:19:41+00:00",
    "visto": "2026-12-25T16:45:19.879891-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3187,7 +3119,7 @@
    "fecha": "2026-12-25T21:31:01+00:00",
    "visto": "2026-12-25T16:45:19.879891-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3204,7 +3136,7 @@
    "fecha": "2026-12-25T21:22:49+00:00",
    "visto": "2026-12-25T16:45:19.879891-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3223,7 +3155,7 @@
    "empresas": [
     "FCX"
    ],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3240,7 +3172,7 @@
    "fecha": "2026-12-25T22:35:47+00:00",
    "visto": "2026-12-25T17:45:28.448135-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3257,7 +3189,7 @@
    "fecha": "2026-12-25T22:29:41+00:00",
    "visto": "2026-12-25T17:45:28.448135-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": true,
    "evento_alerta": true,
@@ -3274,7 +3206,7 @@
    "fecha": "2026-12-25T22:33:55+00:00",
    "visto": "2026-12-25T17:45:28.448135-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3291,7 +3223,7 @@
    "fecha": "2026-12-25T22:42:37+00:00",
    "visto": "2026-12-25T17:45:28.448135-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3308,7 +3240,7 @@
    "fecha": "2026-12-25T22:34:06+00:00",
    "visto": "2026-12-25T17:45:28.448135-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3327,7 +3259,7 @@
    "empresas": [
     "FCX"
    ],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3344,7 +3276,7 @@
    "fecha": "2026-12-25T23:09:05+00:00",
    "visto": "2026-12-25T18:45:20.031256-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3361,7 +3293,7 @@
    "fecha": "2026-12-25T23:04:19+00:00",
    "visto": "2026-12-25T18:45:20.031256-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3378,7 +3310,7 @@
    "fecha": "2026-12-25T22:43:58+00:00",
    "visto": "2026-12-25T18:45:20.031256-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3395,7 +3327,7 @@
    "fecha": "2026-12-25T19:21:36+00:00",
    "visto": "2026-12-25T18:45:20.031256-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3412,7 +3344,7 @@
    "fecha": "2026-12-25T16:54:40+00:00",
    "visto": "2026-12-25T18:45:20.031256-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3431,7 +3363,7 @@
    "empresas": [
     "FCX"
    ],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3448,7 +3380,7 @@
    "fecha": "2026-12-26T02:03:10+00:00",
    "visto": "2026-12-25T21:45:22.029007-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3465,7 +3397,7 @@
    "fecha": "2026-12-26T02:31:24+00:00",
    "visto": "2026-12-25T21:45:22.029007-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": true,
    "evento_alerta": true,
@@ -3482,7 +3414,7 @@
    "fecha": "2026-12-26T02:36:19+00:00",
    "visto": "2026-12-25T21:45:22.029007-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": true,
    "evento_alerta": true,
@@ -3499,7 +3431,7 @@
    "fecha": "2026-12-26T02:11:17+00:00",
    "visto": "2026-12-25T21:45:22.029007-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3516,7 +3448,7 @@
    "fecha": "2026-12-26T02:11:15+00:00",
    "visto": "2026-12-25T21:45:22.029007-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3533,7 +3465,7 @@
    "fecha": "2026-12-26T03:01:44+00:00",
    "visto": "2026-12-25T22:45:16.839506-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": true,
    "evento_alerta": true,
@@ -3550,7 +3482,7 @@
    "fecha": "2026-12-26T02:51:01+00:00",
    "visto": "2026-12-25T22:45:16.839506-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": true,
    "evento_alerta": true,
@@ -3567,7 +3499,7 @@
    "fecha": "2026-12-25T14:00:22+00:00",
    "visto": "2026-12-25T22:45:16.839506-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3584,7 +3516,7 @@
    "fecha": "2026-12-26T05:12:00+00:00",
    "visto": "2026-12-26T00:45:18.624622-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": true,
    "evento_alerta": false,
@@ -3603,7 +3535,7 @@
    "empresas": [
     "SQM"
    ],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3620,7 +3552,7 @@
    "fecha": "2026-12-26T10:51:00+00:00",
    "visto": "2026-12-26T06:15:20.635409-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3637,7 +3569,7 @@
    "fecha": "2026-12-26T10:40:00+00:00",
    "visto": "2026-12-26T06:15:20.635409-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3654,7 +3586,7 @@
    "fecha": "2026-12-25T21:25:26+00:00",
    "visto": "2026-12-26T06:15:20.635409-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3671,7 +3603,7 @@
    "fecha": "2026-12-26T11:36:56+00:00",
    "visto": "2026-12-26T06:45:16.061041-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -3680,41 +3612,46 @@
      "fuente": "El Comercio",
      "url": "https://elcomercio.pe/politica/actualidad/una-finca-en-medio-de-la-nada-la-historia-de-los-mineros-ilegales-colombianos-que-crearon-un-pueblo-en-el-rio-nanay-noticia/",
      "dominio": "elcomercio.pe"
+    },
+    {
+     "fuente": "El Comercio Perú",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNDZaREtsRjF0RzFZa25IZzB1c1JfdkJFS0VVNlcyQ0JWVzNTcnJycGtxN1I2T0RSTVVFdEE0bEN3bGdIYkJiTzJQYm1wc3QtLVhwZEVCQ2NfNzMzeUoxbFBSTjNad2I0RE1LZzRwdmRZMk52ZjZTVExkWWgwVi1HNGZ2eXhpNUJfNW8teWlDWWI0R3U1NzNxWjJWWmx4Q1h2TlRfTEV3dkRWbFMtdlBJcHJ6Z2ozdWIzTFBYcGU3YWdxOVJ3TzdvMU5aS2xPeklUTU5vSWVJX3ktMlNXcnhyTGtaR0xCZnpzb2xXeGROSTRxY01lTzFoc0VB?oc=5",
+     "dominio": "elcomercio.pe"
     }
    ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 4,
+   "fallas": 5,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-26T04:45:32.927216-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T06:45:16.061041-05:00"
+   "ultimo_ok": "2026-12-26T07:00:23.246305-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T06:45:16.061041-05:00",
+   "ultimo_ok": "2026-12-26T07:00:23.246305-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T06:45:16.061041-05:00",
+   "ultimo_ok": "2026-12-26T07:00:23.246305-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T06:45:16.061041-05:00"
+   "ultimo_ok": "2026-12-26T07:00:23.246305-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T06:45:16.061041-05:00"
+   "ultimo_ok": "2026-12-26T07:00:23.246305-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T06:45:16.061041-05:00"
+   "ultimo_ok": "2026-12-26T07:00:23.246305-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -3738,31 +3675,31 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T06:15:20.635409-05:00",
+   "ultimo_ok": "2026-12-26T07:00:23.246305-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T06:15:20.635409-05:00",
+   "ultimo_ok": "2026-12-26T07:00:23.246305-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T06:15:20.635409-05:00",
+   "ultimo_ok": "2026-12-26T07:00:23.246305-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T06:15:20.635409-05:00",
+   "ultimo_ok": "2026-12-26T07:00:23.246305-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T06:15:20.635409-05:00",
+   "ultimo_ok": "2026-12-26T07:00:23.246305-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
- "ultima_edicion": "2026-12-25T15:01:02.963393-05:00",
+ "ultima_edicion": "2026-12-26T07:01:14.138146-05:00",
  "alertas_por_dia": {
   "2026-12-26": 0
  },
