@@ -2653,59 +2653,127 @@
      "dominio": "infobae.com"
     }
    ]
+  },
+  {
+   "titulo": "Tribunal ambiental de Chile ordena extender paralización de mina de cobre de Anglo American hasta 15 de enero",
+   "fecha": "2026-12-26T22:25:40+00:00",
+   "visto": "2026-12-27T14:45:17.310477-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbWU0bl9qZ0hSWV9kRU9qTHVCZVBYQzRHYnBRdU15R1gzVllBa2ZOM2w3d0hBXy1HZkFvaUZva2tBbG5PLVpRQkNEZkJNVWplS1hvN0hxUk9hbVdwLUl3cE5HMl9RRkhMNjB5QUVfemY4Vnhfd0VvX05OUkhjbldvRC1qSmp2c2pKM3NvbHQxS1BwcjE5WV9rUQ?oc=5",
+     "dominio": "es.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Cómo Los Bronces obtiene concentrados y láminas de cobre a partir de la roca",
+   "fecha": "2026-12-27T18:49:57+00:00",
+   "visto": "2026-12-27T14:45:17.310477-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaFJCSG1xNHM3NGlWLUtwcFhma1RyekRzTE9kd0FKYm9ocTRtTk8tdTVRUWN2eVJaRXlid1ozbmlrT05iVlZNZHRiVlRXamFhdjhQZWdGYnZoT0F6enM3UjFMdUVvNV9PVzlCdnhMaEc4bUFSXzFKY0x3MHllTTBwWW1NcTJ4c0pLTHZHZlh3cFI4WUQwTGZ5REEwU19wX3Bw?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "El cobre puede cortocircuitar la celda de electrorrefinación al crecer sobre el cátodo",
+   "fecha": "2026-12-27T18:47:24+00:00",
+   "visto": "2026-12-27T14:45:17.310477-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQWpvSUNNMDBLUGVpcGllSlhZLU8tWWpCaHg0WjdJRWhURWQyX05lX1pHbUZzWFRqQUVZdzBHMTdwdWVHQTQwelF3VlNrWE90NzhDYnNwSW5zRS1IT01abzhFR0pDY1RqLWFPdGJXeUlNMXJKMXhHS1A1ZFZEZHNfdVZWdXZjSHdkUVRhcm5HZE9sX1NyUGNQTUwxOUdBYnYxQlk2dEkwT21jUjZpcFE?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Chile to review Anglo-Codelco copper deal after mine spills",
+   "fecha": "2026-12-27T18:54:49+00:00",
+   "visto": "2026-12-27T14:45:17.310477-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTzQtbEZPZ0ktSkJNRkNEUWFnb2lDYnBhQ2FTcHBTN0hEVDlEUEhublctano5MG1zODFlcVQtU2gxSVZ3Q2hiZWg3eTd4QVdrZU01U3BpUjlqOXV5T2Q2cl9DemxYQUVBd3ppOVhsNXpBYmdKU09lY21fZl9rS3dScHNiSVJ1bTJyRUNScVBVcFU?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 7,
+   "fallas": 8,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-27T10:45:40.749966-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T14:15:17.869616-05:00"
+   "ultimo_ok": "2026-12-27T14:45:17.310477-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T14:15:17.869616-05:00",
+   "ultimo_ok": "2026-12-27T14:45:17.310477-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-27T13:45:21.112526-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-27T14:45:17.310477-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T14:15:17.869616-05:00"
+   "ultimo_ok": "2026-12-27T14:45:17.310477-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T14:15:17.869616-05:00"
+   "ultimo_ok": "2026-12-27T14:45:17.310477-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T14:15:17.869616-05:00"
+   "ultimo_ok": "2026-12-27T14:45:17.310477-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T13:45:21.112526-05:00",
+   "ultimo_ok": "2026-12-27T14:45:17.310477-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T13:45:21.112526-05:00"
+   "ultimo_ok": "2026-12-27T14:45:17.310477-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T13:45:21.112526-05:00"
+   "ultimo_ok": "2026-12-27T14:45:17.310477-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T13:45:21.112526-05:00"
+   "ultimo_ok": "2026-12-27T14:45:17.310477-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
