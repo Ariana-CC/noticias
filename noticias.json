@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Producción nacional de molibdeno creció apenas 1.2% de enero a octubre del 2026, con Southern como líder",
-   "fecha": "2026-12-24T13:00:00+00:00",
-   "visto": "2026-12-24T08:15:36.824935-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/produccion-nacional-de-molibdeno-de-enero-a-octubre-del-2026/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "¿Y si Santiago Montt hubiese sido ministro de Minería? Su rol en la tragedia causada por BHP en Brasil",
-   "fecha": "2026-12-24T13:00:30+00:00",
-   "visto": "2026-12-24T08:15:36.824935-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/df-mas/coffee-break/y-si-santiago-montt-hubiese-sido-ministro-de-mineria-su-rol-en-la",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Qué podría frenar US$61.000 millones en inversiones mineras en 2027",
-   "fecha": "2026-12-24T12:08:03+00:00",
-   "visto": "2026-12-24T08:15:36.824935-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOTIxaEdxZlVPYnBlYVhrOTR2S2h5XzFSUld5YXZDWmRFWndkb1hOYU1vaTJpMGMtZ1dQVnJNNlRUUExLRG1rWVNrRlhfdlhlanZNTjVjMTZSQ0pJTmM0X0k1VnZnUVZka29PMjZyNm1ybENya3JYc2R4ZllHdFRreE9RTXlqQUxGODlwRzY2bzFUVkZHaWN1Nk5kWVNKYkJLbm5ueVUybw?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
    "titulo": "Primera querella de particulares contra Anglo American por emergencia en Los Bronces representa a 2.600 afectados del agro y el comercio",
    "fecha": "2026-12-24T13:40:06+00:00",
    "visto": "2026-12-24T08:45:20.024855-05:00",
@@ -2718,55 +2667,55 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 5,
+   "fallas": 6,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-27T06:15:32.635943-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T08:15:19.477767-05:00"
+   "ultimo_ok": "2026-12-27T08:45:18.019701-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T08:15:19.477767-05:00",
+   "ultimo_ok": "2026-12-27T08:45:18.019701-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T08:15:19.477767-05:00",
+   "ultimo_ok": "2026-12-27T08:45:18.019701-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T08:15:19.477767-05:00"
+   "ultimo_ok": "2026-12-27T08:45:18.019701-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T08:15:19.477767-05:00"
+   "ultimo_ok": "2026-12-27T08:45:18.019701-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T08:15:19.477767-05:00"
+   "ultimo_ok": "2026-12-27T08:45:18.019701-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T07:45:19.881310-05:00",
+   "ultimo_ok": "2026-12-27T08:45:18.019701-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T07:45:19.881310-05:00"
+   "ultimo_ok": "2026-12-27T08:45:18.019701-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T07:45:19.881310-05:00"
+   "ultimo_ok": "2026-12-27T08:45:18.019701-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T07:45:19.881310-05:00"
+   "ultimo_ok": "2026-12-27T08:45:18.019701-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
