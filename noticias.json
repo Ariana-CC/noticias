@@ -1,62 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Anglo American extiende por 15 días hábiles cierre de mina de cobre en Chile",
-   "fecha": "2026-12-24T14:07:59+00:00",
-   "visto": "2026-12-24T12:45:18.649705-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeXZGWnNXX1VnWTBTX2dZM183c2tXNXJMaDJVMlZQYjBxZDVZQXBSbGtfeDRFb1doNGtlY2FlMi1HOVBlZk5Zb0JXREZVMUFsa2xBaGZaM2JKMmtaSHFobGxNNWtLblAxaXNwM3Y2ajNrWmRCRkVFRVpjbVk5VkNHOXo3ZWVfQlhmZHBRN1hlbnBSblk?oc=5",
-     "dominio": "es.finance.yahoo.com"
-    },
-    {
-     "fuente": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcDFublBudXR6MW1nb2c5T2pGbmxXZl9BeEJESlVUNVdCU0NEQXFZY0pLSVVfMGEtRGtIazVjVFNjb1BSUkhNOV94X2pHX0F6WGlNcGxHSEVCTmRqNks5dnZKc1lkNTJ2REJRWXhXaEhYQ2pYNlN1dzFIM3VFRzBybnVwcFZzYmJteEJUYU1YVnlHcDNMY01Ha0hRQ29VeFhHUURPQW1Hd2JwUUxCQkNWTGs3N2poaHRqMWxPaWR2UUhSSGhtenc?oc=5",
-     "dominio": "bloomberg.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Endeavour Silver Corp. (EXK) Financials - The Wall Street Journal",
-   "fecha": "2026-12-23T22:04:00+00:00",
-   "visto": "2026-12-24T12:45:18.649705-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQME5CdmxEU3V4TVQxeXRzU19zZjBrbk1CVWFxNkNoVHpiLVY3MVJEODd2OUZLdUw1TEd3SFAzVmdoR1BCLU1WZzFtZGNVeWJpZUtSUTZXekJMd3FUbXdIeVJXRXpKeElUV2YyM1dMVU40dFhlalF4WHRBa2pJMzZmU2JB?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Atlas Lithium Corp. (ATLX) Financials - The Wall Street Journal",
-   "fecha": "2026-12-23T21:37:00+00:00",
-   "visto": "2026-12-24T12:45:18.649705-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aQzI2aVdzTFdqVU9hS0FuMFNJdVBEajdBX1UzcUs3VnRJVmJwU2M4WERxLVR4V2JvaUF6V3lkZ1lTWm9jalJpSFQ4V0pjdW11cXlTT1FzNmhOMlpYQlE4Nm9CdjdyaFQtNG5sZmQ2ODdSbVFBdkhObWpn?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Rescatan con vida a 25 mineros atrapados por una inundación en Bolivia; uno murió durante la emergencia",
    "fecha": "2026-12-24T17:32:47+00:00",
    "visto": "2026-12-24T13:15:17.324210-05:00",
@@ -2539,59 +2483,144 @@
      "dominio": "larepublica.pe"
     }
    ]
+  },
+  {
+   "titulo": "La SMA ordenó parar Los Bronces por 10 días y Minería planteó revisar el acuerdo con Codelco",
+   "fecha": "2026-12-27T16:44:39+00:00",
+   "visto": "2026-12-27T12:45:20.251843-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONEpXODJSNEdGOEV5STZBSWRlcFRnNUxUaThLSUNjU1ppN29oODdRYWpaZHVoZDgtS0ZudEw4OHlFRmVVeVlOTU5OTG1aVVZkc3kxd05zQWY5bXlNeXpDSzdPTWczWGYwLVR3MWdSZF9Ya1BJV2JQZFdqUWYtZzFSeEsxRUhCSVNhc1hSVUFYTXMzUVFBNEpsN2tpQjlfX0lKeHRybkQ5b3lXc2VZQ0RpR1ZvelplUQ?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Daniel Mas anticipa revisión del acuerdo entre Codelco y Anglo American tras crisis de Los Bronces",
+   "fecha": "2026-12-27T17:16:59+00:00",
+   "visto": "2026-12-27T12:45:20.251843-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRG9iejBCaTRkYkVjSnZ3c3JYSjZ4NlFoc21JajZWYzFpQ3ZyRnRBNVVpTjhUYzNuMVlSQTZsekRkNF9QU0w0T29VUjYzWVpaNFhiQl9Ld0FvZEpBNjItTkxHOF9Ycm50MVljRWI0b2xWSE5KSHNmX29SMmxmNjlGQ3hCaHpIU25FaVJxbC1wQ3R3dmtCX1pzek5RWVlxdVFMTGhORk1BRlZERmZGRXJwMjRfY1Q0VzRHOFVwdXBn?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Banco Central prevé que el PIB de Chile caiga 0,5% en 2026 pese al crecimiento del PIB no minero",
+   "fecha": "2026-12-27T16:45:25+00:00",
+   "visto": "2026-12-27T12:45:20.251843-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdF9CZ281N3p6c29BOExwSXk0VnREMV9fWXNNLWs2Ny1rZ3VPb2N3Q1BYc3ozOXo3aUUzc3VhTVgzckhmSHNZazRld25VNFVLTFRlUnJMcXRRQ2R4RDZDYnEzT3F0RDBWcUN0bzN5ZU9TY25TTE55bFV2Qk45bl9CeGJFa01Wa3F5WTliVEhIMTN0cGNpSG5Yc3QzZk1WUENqMDQ2SF9wUHh5S1Vkbjc4WTVhVWxOdkV1Rmc?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Huayou negocia por Andrada Mining con una posible prima del 70%, pero aún no presenta una oferta firme",
+   "fecha": "2026-12-27T16:50:26+00:00",
+   "visto": "2026-12-27T12:45:20.251843-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbkZwZ3JIN2RSODdBV2c3ZTNRdWx1Wm1hSFpIVnI2cG5KOWtFMGhNbU5tdXVIZzZQcktWS2NBTFltRWZGRWk4Zzl2VlZ5Zjg2UERfVHVMbXBidEc4R2hFSGxQbjlfR1FfLVZUc0hSOExKb3dPajRVLU1KdFVCRTRqMUVGaUhiNGdRWmhEbVZIVnVidlhwME0wMW1TZURieV9pNlRGOWRBRzNIVXdUOEJBWVFGMWtyX3F2ODhwX21iazk?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Anglo American Extends Chile Copper Mine Halt as Work on Spills Continues",
+   "fecha": "2026-12-27T15:17:10+00:00",
+   "visto": "2026-12-27T12:45:20.251843-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc2pRUVI0TkhGUGtESUpRUHlzZGxXT2RNaWFJalM0UjIxNTZsdmZXd2g0TTZ5TVJ2bXd1STI3cGJkX2JCRFduTWRrNDRscEVNZ2NSTjFNTEQtMUV1Ym5wUC1oQWh5Z0FWTDl0Z2JRSUZfUFUwMmZqdXZUdGdUb1ZLNm5UcDdlR2dZVUZsV2ZJMG95WEdRNFdLV3FvOVRsVW1pV0FHWjZGYlFfRGZRbVYtVVNkMG8tN1lV?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-27T10:45:40.749966-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T12:15:21.926144-05:00"
+   "ultimo_ok": "2026-12-27T12:45:20.251843-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T12:15:21.926144-05:00",
+   "ultimo_ok": "2026-12-27T12:45:20.251843-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T12:15:21.926144-05:00",
+   "ultimo_ok": "2026-12-27T12:45:20.251843-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T12:15:21.926144-05:00"
+   "ultimo_ok": "2026-12-27T12:45:20.251843-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T12:15:21.926144-05:00"
+   "ultimo_ok": "2026-12-27T12:45:20.251843-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T12:15:21.926144-05:00"
+   "ultimo_ok": "2026-12-27T12:45:20.251843-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T11:45:18.152693-05:00",
+   "ultimo_ok": "2026-12-27T12:45:20.251843-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T11:45:18.152693-05:00"
+   "ultimo_ok": "2026-12-27T12:45:20.251843-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T11:45:18.152693-05:00"
+   "ultimo_ok": "2026-12-27T12:45:20.251843-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T11:45:18.152693-05:00"
+   "ultimo_ok": "2026-12-27T12:45:20.251843-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
