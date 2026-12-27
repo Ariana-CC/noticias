@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Primera querella de particulares contra Anglo American por emergencia en Los Bronces representa a 2.600 afectados del agro y el comercio",
-   "fecha": "2026-12-24T13:40:06+00:00",
-   "visto": "2026-12-24T08:45:20.024855-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/regiones/cerca-de-2-600-afectados-del-agro-y-el-comercio-encabezan-primera-querella",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Contraloría pone bajo la lupa los relaves mineros de todo el país por El Niño",
-   "fecha": "2026-12-24T13:44:27+00:00",
-   "visto": "2026-12-24T08:45:20.024855-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/empresas/actualidad/contraloria-pone-bajo-la-lupa-los-relaves-mineros-de-todo-el-pais-por-el",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Litio: el desplome que obliga a rehacer las cuentas de 2027",
-   "fecha": "2026-12-24T13:17:04+00:00",
-   "visto": "2026-12-24T08:45:20.024855-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/senal-df/el-deal/litio-el-desplome-que-obliga-a-rehacer-las-cuentas-de-2027",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Copper Giant presenta primera evaluación económica preliminar de su proyecto de cobre Mocoa",
    "fecha": "2026-12-24T14:00:00+00:00",
    "visto": "2026-12-24T09:15:21.260942-05:00",
@@ -2663,39 +2612,56 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "Los Bronces: Gobierno ve un menor riesgo de racionamiento de agua y exige a Anglo American acelerar compensaciones",
+   "fecha": "2026-12-27T14:08:32+00:00",
+   "visto": "2026-12-27T09:15:18.750504-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/mineria/gobierno-ve-un-menor-riesgo-de-racionamiento-de-agua-y-exige-a-anglo",
+     "dominio": "df.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 6,
+   "fallas": 7,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-27T06:15:32.635943-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T08:45:18.019701-05:00"
+   "ultimo_ok": "2026-12-27T09:15:18.750504-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T08:45:18.019701-05:00",
+   "ultimo_ok": "2026-12-27T09:15:18.750504-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T08:45:18.019701-05:00",
+   "ultimo_ok": "2026-12-27T09:15:18.750504-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T08:45:18.019701-05:00"
+   "ultimo_ok": "2026-12-27T09:15:18.750504-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T08:45:18.019701-05:00"
+   "ultimo_ok": "2026-12-27T09:15:18.750504-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T08:45:18.019701-05:00"
+   "ultimo_ok": "2026-12-27T09:15:18.750504-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -2719,27 +2685,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T08:15:19.477767-05:00",
+   "ultimo_ok": "2026-12-27T09:15:18.750504-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T08:15:19.477767-05:00",
+   "ultimo_ok": "2026-12-27T09:15:18.750504-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T08:15:19.477767-05:00",
+   "ultimo_ok": "2026-12-27T09:15:18.750504-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T08:15:19.477767-05:00",
+   "ultimo_ok": "2026-12-27T09:15:18.750504-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T08:15:19.477767-05:00",
+   "ultimo_ok": "2026-12-27T09:15:18.750504-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
