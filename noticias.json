@@ -1,45 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Los Bronces aporta el 26% de la producción de cobre y el 15% del EBITDA global de Anglo American: el peso económico de su clausura",
-   "fecha": "2026-12-24T01:07:05+00:00",
-   "visto": "2026-12-23T20:45:19.714166-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMHY3aTd5VFF4S1IxV0VQS2FxNzY3cnNtbFBwemJKRXZaQmd4SkNYa2JHSlVEWVFzVU5ybmYtX2dXZUwwTF9rYWRabjlOVjZiMHJTbU8xbU5HakhHWmpHT1cwSUFPR2JkTFRrdFU5LTl5eFZXYndMWFZuUXNIc2xfWWFFMmxFR3dFSHRiYXZLTWt5T0ZIWVl1Q09xZkNhUFBuQVUyYXp1WGM3dTQ4aVpodFlpY1BMeUdjZTFXdWNic3dJWklfWlFfcWctdEtIZVplWWpaTDVDdUpCaXlPNzM2bkVPSGs?oc=5",
-     "dominio": "redimin.cl"
-    },
-    {
-     "fuente": "La Tercera",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUkZGVG1WLXQtdkQtNHFCMWQ1ZVNHVlhCSVR3YmlxMWwxYndVQ1F4NFR2MTZjNTlmYjc3UG80MEFONjFyc0dlYnZfQWZwMWFkd2Zremc4RXR4VnJyM3c2aG54Sk5INmFyMVp1R1RCcWw3OEswVG9hRzFXMTlwZkhaTDcwLUZYQVVtQ044V1dWMU55ajJHT3ZDdFZfTVdLbjh2eXhpejVWb0hVV0Jramlrc3ZjbU1BSHhacmhpdWYxQkhrNGp2MU5pYmpKbHJSR2hldDFLSEw0dlM4dHE1aHVWU29obEdRMGlWaW1zdklRX1g?oc=5",
-     "dominio": "latercera.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Op-Ed: Critical minerals are still China’s trump card with Trump",
-   "fecha": "2026-12-22T19:45:04+00:00",
-   "visto": "2026-12-23T20:45:19.714166-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLXpMNUVkRGxCSTFERHVzSTJyYkF4SWxwcFNiN3g1SW9XcFNvekpZSDhuZ1Z2TWZraXNDYnlfZWdrMWd2ZDJia1FjTzhzeVkxeHVnWHlVbXBONWdTcWVTdVB0VEp3dUZzOE8tajFnenBzX0w2R0d3bm9CampXMEYxQ3NaN3JyWTJPbUhpM3RPWGJndkJJ?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
    "titulo": "Consulting Engineer, Long Term Planning at Newmont",
    "fecha": "2026-12-24T02:01:01+00:00",
    "visto": "2026-12-23T21:45:21.637532-05:00",
@@ -2724,59 +2685,195 @@
      "dominio": "redimin.cl"
     }
    ]
+  },
+  {
+   "titulo": "Mineswaps busca productores mineros en Chile para vincularlos con compradores internacionales",
+   "fecha": "2026-12-27T01:27:35+00:00",
+   "visto": "2026-12-26T20:45:32.090829-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRUQwZmZjaXF2S080VGNzdUYzT2pQVGlZUzlmQ3FQTmdabHRiRDNXVDdValpPeVB3ZVF5TmJpeVo3T3hGOWRuOHB5OHlZN0FGemd4c1NDUEdNNWhSMEI2cUREUGZlYkR0ZmRvSzNDazRPZzlXbVl2clJoRExad1JjVDN4SlBqSEdCZm5SSW1zZmlBOXYwRGFsb2VyM0dUemc0WW51NkR5a0t2a0VEbDhZanpfT2VJZ2c?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Aduanas de la República Democrática del Congo autoriza a siete mineras a volver a exportar cobre",
+   "fecha": "2026-12-27T01:10:58+00:00",
+   "visto": "2026-12-26T20:45:32.090829-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdWRXMnJJa29wMEJLNDhOT1E1N2JLMjg4bDRwLUpnX0JSTzF0NlpsbWNUNnFXbXNIMW9RUy02LWJHZ2xPLS1aM0pERVE5RURXMlFnQ2lqY0hEYlV4UUZZcjJHOXFNd0FWWmY3UVUtei1KOF80T2tkdkdzTDhMQmlhSExYeTd5TFQ4UnJJQW5EbzdHanR6SEh4cmxTcDQySS0zR2xoNDRmR042SGdmMmRxWm00dUN6WXBXT2xn?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Huayou Cobalt negocia una posible oferta de US$322 millones por Andrada Mining",
+   "fecha": "2026-12-27T01:14:28+00:00",
+   "visto": "2026-12-26T20:45:32.090829-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLVE2Z0ZMeDk1Ymc1Sm9waGdpN3ZsQWdJbHhESzRCME1yWVF0bkQ4Um1uRVBrZUxKZlg1bkZtbzNMNWxVcjRhajc2YW4xTlotYmZzQ29sSUVFVTRDc1RXZDUzWFdnRmx4RkVjUlJvc0ZMWlJwTzlOa3FxRWxlQ05fWkVIU2dSN0NLZk82eFlfMGlkcUdhTExvT05HVXRaQTFMYWFj?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Los Bronces: la SMA formula tres cargos contra Anglo American por la emergencia ambiental",
+   "fecha": "2026-12-27T01:19:07+00:00",
+   "visto": "2026-12-26T20:45:32.090829-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU3RfTHhBeGpDMHc0SlQ5d0VpaDQ0YW5uTGI2N0pIRE8wekFFUmw5UFZmNUtOV0ZGcEFpUTFzbno3Q3FiUHd4TEN3TGZwUF9CUDJzY3BZUC1uZVVDbVJvSWl2aUxyR2pjRF93TlhhbGRrQWNEbUdzLXJ3Qk9KY1hqUk5lbUlQS0hQVjgwTGlFcEt1aG5TcXF3WW5zcHdFSVFUaXZnYjEtVWEtR3ZCRXUwaA?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Mineras buscan tierras raras en residuos ante el dominio de China",
+   "fecha": "2026-12-27T01:09:37+00:00",
+   "visto": "2026-12-26T20:45:32.090829-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMFBzQ2dlZTNncGk4dGlITnBIS3BLakdibHZlRlB4WE40Z3Z3Y3I5TzJwQm1sTmFQcUxNNlc5VWdlQ0xjbkFRUWE0YXpERUZMT3puU0hVQURYVEpBLU1FVHVyN1FKaV8tN01sVW5GR0Q5Zk9GWlA0TjIzT0puQ3FqMU1KNmpGMHdJUzZVOGZoQ0dWQQ?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Rui Costa liderará Minas y Energía de Brasil con más atribuciones sobre minerales críticos",
+   "fecha": "2026-12-27T01:08:01+00:00",
+   "visto": "2026-12-26T20:45:32.090829-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVW8xOVoyRGxfeTJqdjh4S2FsVUlnRHR5WE5XVGk1bU0xWGg2WFpmdXNDWDY1dFpJZnB6dHRxZmFKQ1VyRE54Wk5QV0xGU0RKQmF3OFpBNldrYmNMWERUeWx3aXdUZWV2Nng4eW13dXNpNmlrd3VVSk5aaEhmcTV2WkVVQk1sbmNIeHN5X29ET0FPNENKWGw5YkZYX1hvYkxpTzVtTUFzS0JoNEZseGhxTU1GOA?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Anglo American pidió rechazar casi 20 solicitudes cautelares del CDE por Los Bronces",
+   "fecha": "2026-12-27T01:24:17+00:00",
+   "visto": "2026-12-26T20:45:32.090829-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYkthYV9mcE5tZHN1cWhsa2hvRFNrSWtReXlHTklONHpsVjZ5Sy00ZHdheTl3M1ZxU2RNUGVzSFJxV3pMTDJSU2t4Unh3NDUxNF9nVFpZdTNOVVBfb0hVVjVlMHZmbjN2cTZROEpMYzZ4QThjbmctSWxLRGR2bllvTF8zalJGai1yd3VDZnoweHVOZEU0cWVkUFYwdTJqZkZUT3RGS3FwQnVWbkE?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "IRH America dice que buscará oportunidades en Bolívar en medio de la demanda por Siembra Minera",
+   "fecha": "2026-12-27T01:21:51+00:00",
+   "visto": "2026-12-26T20:45:32.090829-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc09qLVpmZi1yVE5VTll5LXlVbm9rZnk3RHBsMnhsRnRldFVKME03VTNmTlVTMnVqWGloWWxCczYwenJCRE82M3lySC1lVkZZU2hLcDNFUXFjclU3ZVRMTjA1dHJWbVRiUmFRcXh4ZEdsb0d1UkxPTmFqLTMybGFwYXdLSnVaNmxQeHhITDd6aHVOZkd5Uldvbjl3VEdNczNCQXRQeFRlSEdyTlU5a3VUTVhPNzNTTloxOXc?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-26T19:15:31.382619-05:00"
+   "ultimo_ok": "2026-12-26T20:45:32.090829-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T20:15:18.894566-05:00"
+   "ultimo_ok": "2026-12-26T20:45:32.090829-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T20:15:18.894566-05:00",
+   "ultimo_ok": "2026-12-26T20:45:32.090829-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-26T20:15:18.894566-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T20:15:18.894566-05:00"
+   "ultimo_ok": "2026-12-26T20:45:32.090829-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T20:15:18.894566-05:00"
+   "ultimo_ok": "2026-12-26T20:45:32.090829-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T20:15:18.894566-05:00"
+   "ultimo_ok": "2026-12-26T20:45:32.090829-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T19:45:17.523553-05:00",
+   "ultimo_ok": "2026-12-26T20:45:32.090829-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T19:45:17.523553-05:00"
+   "ultimo_ok": "2026-12-26T20:45:32.090829-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T19:45:17.523553-05:00"
+   "ultimo_ok": "2026-12-26T20:45:32.090829-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T18:45:19.828986-05:00"
+   "ultimo_ok": "2026-12-26T20:45:32.090829-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
