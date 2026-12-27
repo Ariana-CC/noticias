@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Nueva manifestación frente a las oficinas de minera que contaminó río de Santiago de Chile",
-   "fecha": "2026-12-23T22:46:00+00:00",
-   "visto": "2026-12-23T18:45:21.753395-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZzdqcm1XalJ5NURhVFBwc3UyNW1MS2VYVExrNGVpLVM5Wkkyblc2QWx2SXNNOXZDeVNabkVaTmMwQVM3cWIxQjQ0V2wtNXJnWE0wUUc1RGpnUEZJcWZDQXF6RGcweFl3ZnZnblZXbGJzOXdxSE1oQkhWdTRZZHNZeTJ1di1fdnFFZnVyVXRRNVhPZ0tzSm1DUDN1bXRoMWVzakZLektoT3NGdDFwTFMwT2dLVFJZS3E1Z0ZPMmcwc0c5MUVyTnduVk80NUNXU1c3M2JRWWlWZDF4OEXSAfYBQVVfeXFMTWkxVGxSR25OOTBfMFMtcDRhYjR3Y2w4MWxRd1ZoX2VtQURHR1pNSFMwMmtQZmJaSHRaNVdBM3ZieE1uSXQwYVl6SkRDRElrOGVqNGFvYlFreUxWbFBPQ0tpN000Qk1GZDNYU09MSHlBTzViU1dPMDFLNFlVY3FiTm5MYXNkX3lvQTZrYkw5YTlUXzRjeExZVERCNlZJTlMzdDF1NmJhYkk1UHlka0JHSFQyQzJnRW04TmhpY09wVFVHSU5tNjk0RE5OU0lRMzQ2VzVNSXlBT3k1Y25Fa19IcDdJaDNvT3U5d3BjcERvRG5XNnAtbTd3?oc=5",
-     "dominio": "infobae.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Mine Engineer (NSUR) at Agnico Eagle",
-   "fecha": "2026-12-23T17:30:38+00:00",
-   "visto": "2026-12-23T18:45:21.753395-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaN0hlRHhzbFNWS255Z050MmhnaVVoaDhNSHlkNGsxOGhNdmV0UHNjQjdsTXpWamdPTVpLS2p4YlZRYllYcFlJZHNkQ09nTVljcXNiYzZsdUkzQWZYV1dQdHVxNEZhbDA?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Chile: cientos de personas protestan contra Anglo American por los vertidos tóxicos en el río Mapocho",
-   "fecha": "2026-12-23T23:55:47+00:00",
-   "visto": "2026-12-23T19:15:19.132609-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/latinoamerica/rio-mapocho-chile-cientos-de-personas-protestan-contra-anglo-american-por-los-vertidos-toxicos-en-el-cauce-santiago-los-bronces-ultimas-noticia/",
-     "dominio": "elcomercio.pe"
-    }
-   ]
-  },
-  {
    "titulo": "Los Bronces aporta el 26% de la producción de cobre y el 15% del EBITDA global de Anglo American: el peso económico de su clausura",
    "fecha": "2026-12-24T01:07:05+00:00",
    "visto": "2026-12-23T20:45:19.714166-05:00",
@@ -2668,39 +2617,73 @@
      "dominio": "elcomercio.pe"
     }
    ]
+  },
+  {
+   "titulo": "Emanuel Ibarra: “Anglo American ha estado lejos de actuar con el estándar técnico de la gran minería”",
+   "fecha": "2026-12-26T23:26:06+00:00",
+   "visto": "2026-12-26T19:15:31.382619-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/df-mas/personaje/emanuel-ibarra-anglo-american-ha-estado-lejos-de-actuar-con-el-estandar",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Laurence Golborne, ex ministro de Minería y caso los Bronces: “Le hace un daño tremendo al sector. Pagan justos por pecadores”",
+   "fecha": "2026-12-27T00:00:48+00:00",
+   "visto": "2026-12-26T19:15:31.382619-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/laurence-golborne-ex-ministro-de-mineria-y-caso-los-bronces-le-hace-un",
+     "dominio": "df.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 18,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-26T10:15:22.898137-05:00"
+   "ultimo_ok": "2026-12-26T19:15:31.382619-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T18:45:19.828986-05:00"
+   "ultimo_ok": "2026-12-26T19:15:31.382619-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T18:45:19.828986-05:00",
+   "ultimo_ok": "2026-12-26T19:15:31.382619-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-26T18:45:19.828986-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T18:45:19.828986-05:00"
+   "ultimo_ok": "2026-12-26T19:15:31.382619-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T18:45:19.828986-05:00"
+   "ultimo_ok": "2026-12-26T19:15:31.382619-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T18:45:19.828986-05:00"
+   "ultimo_ok": "2026-12-26T19:15:31.382619-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -2723,29 +2706,29 @@
    "ultimo_ok": "2026-12-26T18:45:19.828986-05:00"
   },
   "Google News: empresas Perú": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-26T18:15:18.700221-05:00",
-   "ultimo_error": "Google News limitó las consultas (429)"
+   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-26T18:15:18.700221-05:00",
-   "ultimo_error": "Google News limitó las consultas (429)"
+   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SQM%22%20OR%20%22Grupo%20CAP%22%20OR%20%22CAP%20S"
   },
   "Google News: minería Perú": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-26T18:15:18.700221-05:00",
-   "ultimo_error": "Google News limitó las consultas (429)"
+   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Per%C3%BA%20%28cobre%20OR%20oro%20OR%"
   },
   "El Mercurio y BNamericas": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-26T18:15:18.700221-05:00",
-   "ultimo_error": "Google News limitó las consultas (429)"
+   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Aelmercurio.com%20OR%20site%3Abnamericas.co"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_ok": "2026-12-26T17:15:18.764251-05:00",
-   "ultimo_error": "Google News limitó las consultas (429)"
+   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asemanaeconomica.com%20%28miner%C3%ADa%20OR%20"
   }
  },
  "ultima_edicion": "2026-12-26T15:01:18.048879-05:00",
