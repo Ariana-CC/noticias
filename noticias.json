@@ -1,40 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Retail traders see gold as top metal in 2027, Wall Street experts see potential for silver, with platinum and copper under pressure",
-   "fecha": "2026-12-24T21:01:43+00:00",
-   "visto": "2026-12-24T18:45:21.245807-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWF5T002emxFRnJ4dlNTT3haVXB5Z3BuQk5LLUVkbFBpYnhET1JsWExKeTdkN3M4LUhPd0xkb2JKX0ZhSEZQTlNQQm9uc1RmRFZ3Mnh1T01yM1U1NENkY1RyZ0FHUjBFRGNoeTZmSlVSeUFrd0ZNVzh5Z09WVWlaNklxbVBITGxhRU0wOTZxbEV1NkZWZlNiM0U1RVpYdDhINmpyU2dFbzBnMkZ1LXZVT2NoSFVJdXpnX3c?oc=5",
-     "dominio": "kitco.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Gold Futures Bounce Back As U.S. Dollar Relents",
-   "fecha": "2026-12-24T21:09:51+00:00",
-   "visto": "2026-12-24T18:45:21.245807-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWHloUVJ3aVlUTFpmbm5yYm12VURXWEd1aXYwejdZVUdhSjRER1FES05tOHdhTFpjaFEySE1RaEJjS3dQY3FXZ1lDbnQ5SDlYVkF3Q2pMdzBSS3d5UkZxZTNsbTdnYWUyR2RLTHdpRkYza0tTMlR1Q3lGQk01OTVSTmRua0tXeG1pRkdzclBzWkRxa2ZPQUt1QlVmVQ?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Minem articula acciones para implementar nueva Ley de Pequeña Minería y Minería Artesanal",
    "fecha": "2026-12-25T00:00:00+00:00",
    "visto": "2026-12-24T19:15:19.610509-05:00",
@@ -2593,59 +2559,110 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "La flotación concentra el cobre, pero deja la mayor parte de la roca molida como relave",
+   "fecha": "2026-12-27T23:03:14+00:00",
+   "visto": "2026-12-27T18:45:21.814800-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ0hyeGhkSkRKZ0xQcjQ0cGpmcUJWZWR0bHJ3S1U4ZFZ2YzZqYkJyX19YdnNPTjZCdi1la3FVLWZpY0UzZlVhbTl6WVlWUmd1MzEtbTNxd3UtRFhSM19zbmlCWm0xZ2N5SzkxVVlqaURQMDlKRjNhUnBzMzJEWW9mbndlZ0JYVXY3c2ZOaXk4VFNfMUlDWFMyNHgtcWN4eXM1bmFyTDBWcmFmNDlfUkE?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Los Bronces descargó al estero San Francisco una solución que seguía ácida tras disolver cobre",
+   "fecha": "2026-12-27T18:52:32+00:00",
+   "visto": "2026-12-27T18:45:21.814800-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObVk1ZnF5NHJYTU03RDc4cVppLWtXSG5wMjZKUTBjUmJRMUYzM0NJNlBlTC12VS1KeWhuX0FGSzBoaTNIYlY3QmNDbENsTDl2RnJpblBpMndRQlA0al9ENjhWS0dXZG5KSFFqdzlsQmlpRVVHUjZMLXRWUjBKc2RZeHlIUGU1dEtDM1hCNlFzSVFtQ1lwYkpIclNpRkNJSjBVdE9VQlRPOGRPc3JLZ0R5WEQyY1R0OFUw?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Los Bronces convierte cobre disuelto en placas de metal con ayuda de la electricidad",
+   "fecha": "2026-12-27T23:03:47+00:00",
+   "visto": "2026-12-27T18:45:21.814800-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTUxS3FtSE9TZ2lqM01oVEhXSm1EUVRkVjdmNVd1X3NSUmExNFVzNXhkR3RYUVN3bGQwZlVNS0xjcjhmN1R6bUlPUnIzU2ZyTU4zU2EyQ2NiNXY1NVJYWHNiTGhuYkJPS0g1Z1ZyV19zNDFCalZfTnlRVTZ6RXhmVzMyN3BBbDYxZm9LSEZYdldpamVxU0FzLVpGYUJDcVA5S3V4dHE4UFlMcEk?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-27T18:15:32.252372-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T18:15:32.252372-05:00"
+   "ultimo_ok": "2026-12-27T18:45:21.814800-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T18:15:32.252372-05:00",
+   "ultimo_ok": "2026-12-27T18:45:21.814800-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-27T17:45:23.615023-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-27T18:45:21.814800-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T18:15:32.252372-05:00"
+   "ultimo_ok": "2026-12-27T18:45:21.814800-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T18:15:32.252372-05:00"
+   "ultimo_ok": "2026-12-27T18:45:21.814800-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T18:15:32.252372-05:00"
+   "ultimo_ok": "2026-12-27T18:45:21.814800-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T17:45:23.615023-05:00",
+   "ultimo_ok": "2026-12-27T18:45:21.814800-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T17:45:23.615023-05:00"
+   "ultimo_ok": "2026-12-27T18:45:21.814800-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T17:45:23.615023-05:00"
+   "ultimo_ok": "2026-12-27T18:45:21.814800-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T17:45:23.615023-05:00"
+   "ultimo_ok": "2026-12-27T18:45:21.814800-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 1,
