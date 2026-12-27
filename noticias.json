@@ -1,40 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Las claves del interrogatorio a Duncan Wanblad de Anglo American y los próximos pasos de la Fiscalía por crisis ambiental en Los Bronces",
-   "fecha": "2026-12-24T09:21:23+00:00",
-   "visto": "2026-12-24T04:45:24.285390-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/empresas/mineria/las-claves-del-interrogatorio-a-duncan-wanblad-y-los-proximos-pasos-de-la",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Idaho Copper Corp. Wt (COPR.WT) Financials - The Wall Street Journal",
-   "fecha": "2026-12-23T21:10:00+00:00",
-   "visto": "2026-12-24T04:45:24.285390-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUT1NUVkhNeG14bHg4WXROLVZDbGlscU15dXVHQ3JqbnJMRGcyZU1pYVNyQzZidGgzZEZidXVtdWVKT0duajlySVBaSnNWem9nRzU2Nm91TTlhbmdfV1FHakVTbVhJc3psaENUcW5jWjdfaS14S0c0ZGNVTQ?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Inversión privada en Perú: ¿llegó el turno de la parte no minera de “brillar”?",
    "fecha": "2026-12-24T10:43:00+00:00",
    "visto": "2026-12-24T06:15:21.245446-05:00",
@@ -2893,35 +2859,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 16,
+   "fallas": 17,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-26T20:45:32.090829-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T04:45:19.012436-05:00"
+   "ultimo_ok": "2026-12-27T05:15:23.278131-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T04:45:19.012436-05:00",
+   "ultimo_ok": "2026-12-27T05:15:23.278131-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-27T04:45:19.012436-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T04:45:19.012436-05:00"
+   "ultimo_ok": "2026-12-27T05:15:23.278131-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T04:45:19.012436-05:00"
+   "ultimo_ok": "2026-12-27T05:15:23.278131-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T04:45:19.012436-05:00"
+   "ultimo_ok": "2026-12-27T05:15:23.278131-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -2945,26 +2911,26 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T04:15:21.364263-05:00",
+   "ultimo_ok": "2026-12-27T05:15:23.278131-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T04:15:21.364263-05:00",
+   "ultimo_ok": "2026-12-27T05:15:23.278131-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SQM%22%20OR%20%22Grupo%20CAP%22%20OR%20%22CAP%20S"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T04:15:21.364263-05:00",
+   "ultimo_ok": "2026-12-27T05:15:23.278131-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Per%C3%BA%20%28cobre%20OR%20oro%20OR%"
   },
   "El Mercurio y BNamericas": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-27T04:15:21.364263-05:00",
-   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Aelmercurio.com%20OR%20site%3Abnamericas.co"
+   "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-27T04:15:21.364263-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
