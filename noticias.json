@@ -1,64 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Anglo American extiende por 15 días hábiles la paralización de Los Bronces y condiciona su reapertura al control de las descargas",
-   "fecha": "2026-12-24T11:19:43+00:00",
-   "visto": "2026-12-24T17:45:17.162314-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVXRBcTBHcTVRQ0lielNtY3dxZ29JcEZzT0NlY1o5SVJkMzZEa0IzUS1YZ3F3N3dVUlAyb2hmcU55OF82VVhabTdrSGVSeng0UnFXTmFmSXVzV0pBcnNvTWtMSjZWMF9vYkxmVDVETkgzLW5ncHVWS1VYS1B6RzNuTWFYbUtfZjdBR21ySU9Ob0lpMHl0clZuQm5MQ3JZOVVzNzgzSVRlaHRoQ19zZWJIYXo3TGx5SGppbTR3dE5wMW1TSThONGVZaFh5bVpMY3Z5RktZMjJWaWltNzRwSURWR3JtbHV5RHc?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Huayou Cobalt unit in advanced talks to buy Andrada Mining for $322 million",
-   "fecha": "2026-12-24T16:52:22+00:00",
-   "visto": "2026-12-24T17:45:17.162314-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOUxjVFd1bTA0Wmt6UDg5TW9LaURyTHFiamI5SFlKUTVWMmxVWWtBTDY2MGdwTEJkRHUxQTliVUhjUmNId3Q3R3cxLTVWVVUwSTFhVzNTV0ZKODB6NXVuUHE4R2dLUEdUaGJ0SFdGakpnT1A3MF96WUt1cWxLdGdGb2doMnVaNURDZE5aUjIzTzJrSEhmZldrdkRPemRXVHVRUnBJV0U4U2IxZHhSb0poSndEeExQUQ?oc=5",
-     "dominio": "kitco.com"
-    },
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcGtCcW43RTQ4b2ZVdl9STkdRbFlwRFpDNlhoYXhNZXlkdEwzOFNtX3FzVHhYZmVfLWhvTXB5cDMtY04wR1dsUy1pbnRxSmxkczR0enVtNk1IXzhOdXk5MDMzYnlTZlRpVWNlOU01V1h5NldreHpwNmtKQnJVelFwaDR5N3hYWmlCMjg1bzd5Slc4SXplU0VTZFdrd1BxeGMtekZtQw?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Sociedad Quimica y Minera De Chile S.A. ADR (SQM) Financials - The Wall Street Journal",
-   "fecha": "2026-12-24T00:31:00+00:00",
-   "visto": "2026-12-24T17:45:17.162314-05:00",
-   "empresas": [
-    "SQM"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY05qVVFGdGNFV3RoVHBJcnBkVkcyN1VzZDRZUWpMOEdKenRHWXNWQVFCd0RGdGVqMjkzcjhRZUNSRXh0emdNcjlPN3lpVG40cU5RV0FUVmF2RTZ2X09kck5SVGVGQjlmcjBudjBkOWd1Z2xYMUtnNEgtbm45ZnU5WG5R?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Retail traders see gold as top metal in 2027, Wall Street experts see potential for silver, with platinum and copper under pressure",
    "fecha": "2026-12-24T21:01:43+00:00",
    "visto": "2026-12-24T18:45:21.245807-05:00",
@@ -2655,55 +2597,55 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-27T16:45:23.420110-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T17:15:19.388737-05:00"
+   "ultimo_ok": "2026-12-27T17:45:23.615023-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T17:15:19.388737-05:00",
+   "ultimo_ok": "2026-12-27T17:45:23.615023-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T17:15:19.388737-05:00",
+   "ultimo_ok": "2026-12-27T17:45:23.615023-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T17:15:19.388737-05:00"
+   "ultimo_ok": "2026-12-27T17:45:23.615023-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T17:15:19.388737-05:00"
+   "ultimo_ok": "2026-12-27T17:45:23.615023-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T17:15:19.388737-05:00"
+   "ultimo_ok": "2026-12-27T17:45:23.615023-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T16:45:23.420110-05:00",
+   "ultimo_ok": "2026-12-27T17:45:23.615023-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T16:45:23.420110-05:00"
+   "ultimo_ok": "2026-12-27T17:45:23.615023-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T16:45:23.420110-05:00"
+   "ultimo_ok": "2026-12-27T17:45:23.615023-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T15:45:21.293137-05:00"
+   "ultimo_ok": "2026-12-27T17:45:23.615023-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
