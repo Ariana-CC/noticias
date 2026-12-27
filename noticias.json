@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Chile demanda a Anglo American por la contaminación del río Mapocho",
-   "fecha": "2026-12-24T18:34:32+00:00",
-   "visto": "2026-12-24T13:45:19.427982-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "El Comercio",
-     "url": "https://elcomercio.pe/mundo/latinoamerica/chile-demanda-a-anglo-american-por-la-contaminacion-del-rio-mapocho-los-bronces-noticia/",
-     "dominio": "elcomercio.pe"
-    }
-   ]
-  },
-  {
    "titulo": "Gold Settles Higher as Oil Prices, Dollar Slip",
    "fecha": "2026-12-24T18:37:00+00:00",
    "visto": "2026-12-24T15:45:33.140395-05:00",
@@ -2568,59 +2551,144 @@
      "dominio": "infobae.com"
     }
    ]
+  },
+  {
+   "titulo": "Chile revisará acuerdo entre Anglo y Codelco tras los derrames contaminantes en mina",
+   "fecha": "2026-12-27T17:54:55+00:00",
+   "visto": "2026-12-27T13:45:21.112526-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Bloomberg Línea",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOGVyWngtZ1c1cXBZVXUtVnAxNXY3T0oyNkdKZjlETU12NlZmSzh3UGRNYmZJRE44ZXNLSDl2azJOZjlhTUpiYWpBNTRUZkJZTGdJZ1pXOGhkVkRtazBEaWFxVUJlLURuV2lOMzBMeWlWcFRFQlJHMFZBNlNxcW1yNkVHVUNNRDEwZ1Q5RGF2UUNpMUdBZnNiNjU0SzNhR2dNeFNZTzZHaXhvUGhjVUI2WF9OM3V1QXFsbGVpYjdfRDVRU1dZclFraHIwY05qbEtSN2fSAeYBQVVfeXFMUHJzRlJPcGFGMC1YT0tBalNmVENRdVZhWXEtYWpaT2JxbzdaWkhRRnllcU5PV3BxS2JwcHRGcVAxZDNQYUtEd0pGXzlsdkxneDc1SmdSeFRRQndZcXNJbDFSOV80d19sQ2RWWllaSVV4bmdZem9Rb1pvTFFkVDRlRGMzWG1WOTVsdVJJVkdFM2lyRTZNNTgzR0g2aU9qUDlQajRrX1EzSHlMRlBhdXNNd25TYUI2N0Z4bTVfNlBMRmdUU0FOQ3ZyLWJtcWFILTRZMGRwZnMtMFoxdjFsYTFjRXk2NWQ1aFE?oc=5",
+     "dominio": "bloomberglinea.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Codelco revisó en El Teniente los controles para el barro que puede irrumpir en las galerías",
+   "fecha": "2026-12-27T18:00:18+00:00",
+   "visto": "2026-12-27T13:45:21.112526-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ2gybUxUOXdfaTZ0Z3pVajM0d2F0RDM4LWhyeG1scHZFWmlLRE9qdUk2ZFBrVE5ocUdXYTZTYnctanV4dktoeEdlc3NZa3VBbUltRTd6eVJ4LTlXMk9yZV9YOEpVSFJNQnNEYUZhUXJkcWVnNi1UNUlva1BTaXB6UjJUbTdRZC1lNGJVOGtrTUVfRkJUM0pOaUF0ZVZvdHg1YWdBWmV1V1VDRHZuY0hVRXVfdHR4QQ?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "El mineral puede obstruir los mismos piques por los que baja en El Teniente",
+   "fecha": "2026-12-27T18:29:50+00:00",
+   "visto": "2026-12-27T13:45:21.112526-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZHNpb0Z5VnZWY3RDcFFzYXJXdlFRcDRXRlU2cnhNU1k2VkRXUDE4enVDbkpSOW5fbGNCTE9VdWl6V3AwVlV2M3ZJSVYxalNMdF8zOHR5WVZ4eEdmOHg3VlZmTDBud3d2TkRoMXF5N2swLVlHcTJ1VEFJeUJPSHF0Nm1VaFAyYmt1eG9xaWtGMXRFc2YzT2tEc1RZTk1Kbzg?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Potrerillos recupera cobre de sus propias escorias y lo devuelve a la fundición",
+   "fecha": "2026-12-27T18:37:49+00:00",
+   "visto": "2026-12-27T13:45:21.112526-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX2R4R1hOdlB2YzNtNk5xSnB1dWhlUWNqZEk1b0hSTXpSV3M5eERMTG9pWV96ekhFQTJJYnZ3LWxLTGx6RnI3MlQwaFBSU0dfQ1B4VC00OHBVZXItWDh1VWZCRlhsXzlpemE5VG9FMU9XZmNRQVJzeWFQOUE2NjlhTFR4dkdQV2xwc0JjaGlSTXVIUUsxT2RKWnpWRDhfZEc0N0dXTw?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Las cámaras miden la espuma de flotación, pero no miden directamente la recuperación de cobre",
+   "fecha": "2026-12-27T18:35:53+00:00",
+   "visto": "2026-12-27T13:45:21.112526-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYWlvTXAzOW5CdjFEZGJWZERxSnI3WDdiQkF3cEQtdml5V0k1cGwxSmlVbXpIN3F6YlZLR3YtZ3czcWlka0RlV2d5SC11RW81MXNwazBZdTI5UmJEbExQbTBmeXZDalo5bHpTX1QwWEZ1eTBTM2V2SVpjRE56em85YmxZOXFNSmdqVWdLOFZZdWpYaHdibHZ3cnBxaXpXVmRIV2dmdFBCODhBNWNwRWlKb3B5QUVRQQ?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 5,
+   "fallas": 6,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-27T10:45:40.749966-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T13:15:20.811732-05:00"
+   "ultimo_ok": "2026-12-27T13:45:21.112526-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T13:15:20.811732-05:00",
+   "ultimo_ok": "2026-12-27T13:45:21.112526-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T13:15:20.811732-05:00",
+   "ultimo_ok": "2026-12-27T13:45:21.112526-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T13:15:20.811732-05:00"
+   "ultimo_ok": "2026-12-27T13:45:21.112526-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T13:15:20.811732-05:00"
+   "ultimo_ok": "2026-12-27T13:45:21.112526-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T13:15:20.811732-05:00"
+   "ultimo_ok": "2026-12-27T13:45:21.112526-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T12:45:20.251843-05:00",
+   "ultimo_ok": "2026-12-27T13:45:21.112526-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T12:45:20.251843-05:00"
+   "ultimo_ok": "2026-12-27T13:45:21.112526-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T12:45:20.251843-05:00"
+   "ultimo_ok": "2026-12-27T13:45:21.112526-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T12:45:20.251843-05:00"
+   "ultimo_ok": "2026-12-27T13:45:21.112526-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
