@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Rescatan con vida a 25 mineros atrapados por una inundación en Bolivia; uno murió durante la emergencia",
-   "fecha": "2026-12-24T17:32:47+00:00",
-   "visto": "2026-12-24T13:15:17.324210-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaGRNYTJyc0MwUGduNUZtTW5yNjRkeE0xNFAwWVg5OFFBVy1sTVJRYkpXT24xbXI1N3l5LXBmLWV0bEpsa0hueHlscEN5YzRMWUdjZ09rMTN0TTVhTkpJMkwwYU5ZZmdscnFBS2lWQk55QWVtRVdWY2g5QTRReUdZTkxkSnFibVZ5REtOeWQ2RWVXQnVrQ25OOFVLTzlseF9TQy1ZbWxsa0VyUDFxV0NuSEZPNWNXclp2RnE5Rm9lRlFIY2ZZSnlfSEk1LXlILU9lOHJmZW1Dck1vQXc3VFlPb3lRT2nSAeoBQVVfeXFMTVE0c2VTeHlpMjhmd3hORE9KYjNNcDkzSDZfQ2E1X2pFZU80bmJZcGYxWENuZTdmS2pPdkhlRkVCdEJ1Q2xVYmktb0hwR0xUbXhEMmZPazFXTkhuNnRnN1ZhZ2dPQkJLalkwYm8tVDRKQnlXRHE4UjdWR1k1UGFtSHVRTFpZWWdlNHNIVXFvaG51cUlVZC1rVW5jSWItbnA3X2QyamgteFhBY2dnOU9LN09sOTV4Wnk3cmtqU2JnSlJGdEd3QTBtUVVVaUJUT0VScU9tYmt2U0Q3M2RPOXJqTHdsVnBjWjRIUVF3?oc=5",
-     "dominio": "larepublica.pe"
-    }
-   ]
-  },
-  {
    "titulo": "Chile demanda a Anglo American por la contaminación del río Mapocho",
    "fecha": "2026-12-24T18:34:32+00:00",
    "visto": "2026-12-24T13:45:19.427982-05:00",
@@ -2568,39 +2551,56 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Mineras pagarán hasta S/0,3966 por metro cúbico de agua en zonas con escasez desde 2027",
+   "fecha": "2026-12-27T17:08:00+00:00",
+   "visto": "2026-12-27T13:15:20.811732-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ0U1X1pubkhud1UzWXJMYXozUmdtVXIxU1l0REtJNWNYZXRZZzJOUjhvUTlTajA4elc5MVM0ejRnOGNjUGdFbUV2a0R3WkJONkNydjhMVGhlNDUzbTNZRVBCLUlqU1V4NDE2c182VXhEeVFHeWJ2VXA5YmJLNFFpaHprVHBBazNWcE9zc0RMNTJDM0FVSk5iSlFqTG13ZVA5Y1RrYV9vWFl2SXNrWVd0bDk1c2R1STRFRkQydFh2MTBJTzlC?oc=5",
+     "dominio": "infobae.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 4,
+   "fallas": 5,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-27T10:45:40.749966-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T12:45:20.251843-05:00"
+   "ultimo_ok": "2026-12-27T13:15:20.811732-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T12:45:20.251843-05:00",
+   "ultimo_ok": "2026-12-27T13:15:20.811732-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T12:45:20.251843-05:00",
+   "ultimo_ok": "2026-12-27T13:15:20.811732-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T12:45:20.251843-05:00"
+   "ultimo_ok": "2026-12-27T13:15:20.811732-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T12:45:20.251843-05:00"
+   "ultimo_ok": "2026-12-27T13:15:20.811732-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T12:45:20.251843-05:00"
+   "ultimo_ok": "2026-12-27T13:15:20.811732-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -2624,27 +2624,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T12:15:21.926144-05:00",
+   "ultimo_ok": "2026-12-27T13:15:20.811732-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T12:15:21.926144-05:00",
+   "ultimo_ok": "2026-12-27T13:15:20.811732-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T12:15:21.926144-05:00",
+   "ultimo_ok": "2026-12-27T13:15:20.811732-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T12:15:21.926144-05:00",
+   "ultimo_ok": "2026-12-27T13:15:20.811732-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T12:15:21.926144-05:00",
+   "ultimo_ok": "2026-12-27T13:15:20.811732-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
