@@ -2651,57 +2651,125 @@
      "dominio": "df.cl"
     }
    ]
+  },
+  {
+   "titulo": "Cobre cae 0,4% en Londres y cierra en US$11.899,50 por tonelada",
+   "fecha": "2026-12-27T00:25:38+00:00",
+   "visto": "2026-12-26T19:45:17.523553-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbEdPaFJKbHpBb0luemd6Z25GZS1TcE9EeE9TTzUxeUtPVW1jT25xMklYM05QaEk5NTNRRFVvT0dPNWhpaXVxSTZrbTEzSWFnYmpQdlBnSjRBTFIwV0NfeU44Wl9Sa1FTRTZUaG4tbTlvckRIQWdBS01OZDJsVDZvc1o0bEc0ZkpZMnpIVnRR?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Glencore estudia producir cobalto metálico en la mina Mutanda, en la República Democrática del Congo",
+   "fecha": "2026-12-27T00:26:20+00:00",
+   "visto": "2026-12-26T19:45:17.523553-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNmlUZS02RnE3M0pkakpUTEl5TEpuNTB6Nnc2X1g3cWE4RTllT3JIWFBLMjBlVWQ3RGwwT3lITVRvbDlhdU1fNURXSW1MSzU3R29UblJzaWVDbHFWYkcwaHFZa2V2VDdkXzk0Ujkybm1Cdm1ZTllqcFRhN0Zwbi1aMGVTaGtvMDgtc3MzMkh2N3hjdkhLdGlibkV4Smo1eHpjaUx2WDhNT3ZxVU1jNHpLWnE4aXZwSFQwZzExUnlHWQ?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "El oro al contado sube 0,4% intradía a US$3.639,41 por onza el 24 de diciembre",
+   "fecha": "2026-12-27T00:20:45+00:00",
+   "visto": "2026-12-26T19:45:17.523553-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNC1ielNhaEJLWW9SN3p6U0RVangzLU9mUGpMaGRDQUtWblptQkdPbUhPcHpFd3RxdVNXLUZOUzFCSWdZcl9ZRWRxRlFjNmRNSTMwY3R0WnJwblJDcUNZWjU0b3dFVUpJdTFsbktwMmJLR1kzdllBazlZenRoMlR0Z3FGQzdrSzA2N19QalJqM0RiN050ZEM1M0lobGpva21GZXc?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "China planea regular la capacidad de fabricar paneles solares y baterías de litio en 2027",
+   "fecha": "2026-12-27T00:43:47+00:00",
+   "visto": "2026-12-26T19:45:17.523553-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWkp6bnd4M2h0NzJtSXpiUTZXaWhaWmxFLXJiaktUdUc3aXl2T19MQ1FBelk4MDFWVHZRNjlDVkZnTlMwZFRmaG1FRzI0cXp0OWZVY21Id3BtWjNqYzRPVkRaYmUwdUNoR2JjRDRETW1vS0JvaW9ONmNiLTZIemhfWVloVFp4czFFTWk3emJyTGZqamxhTWNmLUdoT0RvNjM1M3JZSUdGdmZUZGttemZFYVZn?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-26T19:15:31.382619-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T19:15:31.382619-05:00"
+   "ultimo_ok": "2026-12-26T19:45:17.523553-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T19:15:31.382619-05:00",
+   "ultimo_ok": "2026-12-26T19:45:17.523553-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-26T18:45:19.828986-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-26T19:45:17.523553-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T19:15:31.382619-05:00"
+   "ultimo_ok": "2026-12-26T19:45:17.523553-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T19:15:31.382619-05:00"
+   "ultimo_ok": "2026-12-26T19:45:17.523553-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T19:15:31.382619-05:00"
+   "ultimo_ok": "2026-12-26T19:45:17.523553-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T18:45:19.828986-05:00",
+   "ultimo_ok": "2026-12-26T19:45:17.523553-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T18:45:19.828986-05:00"
+   "ultimo_ok": "2026-12-26T19:45:17.523553-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-26T18:45:19.828986-05:00"
+   "ultimo_ok": "2026-12-26T19:45:17.523553-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "Google News limitó las consultas (429)",
    "ultimo_ok": "2026-12-26T18:45:19.828986-05:00"
   },
