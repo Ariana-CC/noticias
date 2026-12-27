@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Glencore studies cobalt metal plant as Congo restricts exports",
-   "fecha": "2026-12-23T23:54:34+00:00",
-   "visto": "2026-12-24T07:45:21.371619-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDR4V2Q3RktLVFhMcVhuWnZ2RG5zY0w1T2Q4bWJYS00wY0Rvd1hSbzN2cnhpbVpYMzZJLTBWZ0wzZkdlZThHS1V4ajRwRTl6ZTBIS2FBNVQwNUJ1UjFEVnBJeXRweEZMQnJjYldyVVJsbjB6M19Cek1fRGtlUy1BdEY4dGR0LWRsWTh5Ylc2UlRDNlZf?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
    "titulo": "Producción nacional de molibdeno creció apenas 1.2% de enero a octubre del 2026, con Southern como líder",
    "fecha": "2026-12-24T13:00:00+00:00",
    "visto": "2026-12-24T08:15:36.824935-05:00",
@@ -2735,35 +2718,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 4,
+   "fallas": 5,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-27T06:15:32.635943-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T07:45:19.881310-05:00"
+   "ultimo_ok": "2026-12-27T08:15:19.477767-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T07:45:19.881310-05:00",
+   "ultimo_ok": "2026-12-27T08:15:19.477767-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T07:45:19.881310-05:00",
+   "ultimo_ok": "2026-12-27T08:15:19.477767-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T07:45:19.881310-05:00"
+   "ultimo_ok": "2026-12-27T08:15:19.477767-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T07:45:19.881310-05:00"
+   "ultimo_ok": "2026-12-27T08:15:19.477767-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T07:45:19.881310-05:00"
+   "ultimo_ok": "2026-12-27T08:15:19.477767-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -2787,27 +2770,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T07:15:20.363636-05:00",
+   "ultimo_ok": "2026-12-27T08:15:19.477767-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T07:15:20.363636-05:00",
+   "ultimo_ok": "2026-12-27T08:15:19.477767-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T07:15:20.363636-05:00",
+   "ultimo_ok": "2026-12-27T08:15:19.477767-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T07:15:20.363636-05:00",
+   "ultimo_ok": "2026-12-27T08:15:19.477767-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 4,
-   "ultimo_ok": "2026-12-27T04:15:21.364263-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-27T08:15:19.477767-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
