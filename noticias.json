@@ -1,96 +1,6 @@
 {
  "items": [
   {
-   "titulo": "SEA recomienda aprobar inversión de US$ 5.150 millones de BHP para reemplazar histórica planta de Escondida",
-   "fecha": "2026-12-24T14:34:20+00:00",
-   "visto": "2026-12-24T09:45:39.974011-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/regiones/antofagasta/empresas/sea-recomienda-aprobar-inversion-de-us-5-150-millones-de-bhp-para",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Ownership of logistics firm Access World reverts to Glencore, sources say",
-   "fecha": "2026-12-24T14:39:37+00:00",
-   "visto": "2026-12-24T09:45:39.974011-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRzZad2lpcUJ2andpSi1uT1JDYk80QXNWQ2szU0poWFhJZzdGVzZrZUZEbzlJMHk4ZmVNdDdQNy1LNXFFYl9ET1JBS3NybUdNdEFpdGdqMC0tekhQcDJ0WWVNUDByNk9ubHNPM3paNXFacl9IMDM3TmYwbEdZQkxsdTc2T3BqM3hnSDRYTGMtd2JQbU83NVNKN0VfamFmTjA0YVE?oc=5",
-     "dominio": "mining.com"
-    },
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmVwZ0gzaFdTSUQ5QUw3Zno2QlBaOFFmZDNqa2piY1lobjI3Zm9wSWJ3VVFOZ0ppWEZSbUl0dkk0X0RIQ2VwVGdBdURVTG1QeGVfeW5DU0VUX0NSSWN4Qlk4TERSemthbUJlN29peHpJZXhGTkkxZ3Iwek9idzRObVV5VTJFVVFIalRTbFlYNVdaOGZWVHRSRFRPY21yeEUwaHVnVlpHdjJKbldHMW1WenVORUVlVlZu?oc=5",
-     "dominio": "kitco.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Element 29 extenderá recursos de proyecto Elida y traza plan para Flor de Cobre y Paka",
-   "fecha": "2026-12-24T14:51:58+00:00",
-   "visto": "2026-12-24T10:15:17.575475-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Gestión",
-     "url": "https://gestion.pe/economia/empresas/element-29-traza-plan-para-proyectos-de-cobre-y-plata-en-peru-tendra-su-ano-mas-activo-en-2027-con-proyectos-en-ancash-y-arequipa-noticia/",
-     "dominio": "gestion.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Codelco, Mitsui y Mitsubishi, los socios incómodos de Los Bronces",
-   "fecha": "2026-12-24T15:06:50+00:00",
-   "visto": "2026-12-24T10:15:17.575475-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/senal-df/el-deal/codelco-mitsui-y-mitsubishi-los-socios-incomodos-de-los-bronces",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Rescate de mineros reabre debate político-le...",
-   "fecha": "2026-12-24T15:06:28+00:00",
-   "visto": "2026-12-24T10:15:17.575475-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNU8yZXN3a3FNSjBUR1hjbzBxYjVrZi1QS3NCMnZmdnQtdkR3bFMwVzAzUGdQQ0NKM3lQb2V4OHN5azliRnBJSEJTYW9CdjlSc1RCNXJ2cWliaUZxQnhiSTNjTG9PalQxbEl0Qk5abmRIUmJYbl9hTFRPblllckd1eWdFQktGRzJSZEpKemZJU3hyMFpGcC04d3NuSzc5MWF0SUl2Z0tFdmMydG15Z05GV19yV19NZWNXWmlldWtEMUxJQQ?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
    "titulo": "Simsa asegura venta de zinc a Korea Zinc por diez años tras reactivar la mina San Vicente",
    "fecha": "2026-12-24T11:30:00+00:00",
    "visto": "2026-12-24T11:15:36.040558-05:00",
@@ -2582,35 +2492,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-27T09:45:34.004696-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T09:45:34.004696-05:00"
+   "ultimo_ok": "2026-12-27T10:15:22.205596-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T09:45:34.004696-05:00",
+   "ultimo_ok": "2026-12-27T10:15:22.205596-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-27T09:15:18.750504-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-27T10:15:22.205596-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T09:45:34.004696-05:00"
+   "ultimo_ok": "2026-12-27T10:15:22.205596-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T09:45:34.004696-05:00"
+   "ultimo_ok": "2026-12-27T10:15:22.205596-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T09:45:34.004696-05:00"
+   "ultimo_ok": "2026-12-27T10:15:22.205596-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -2634,26 +2544,26 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T09:15:18.750504-05:00",
+   "ultimo_ok": "2026-12-27T10:15:22.205596-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T09:15:18.750504-05:00",
+   "ultimo_ok": "2026-12-27T10:15:22.205596-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T09:15:18.750504-05:00",
+   "ultimo_ok": "2026-12-27T10:15:22.205596-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T09:15:18.750504-05:00",
+   "ultimo_ok": "2026-12-27T10:15:22.205596-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-27T09:15:18.750504-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
