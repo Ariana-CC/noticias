@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Producción minera peruana registró recuperación mensual de oro y plata en octubre",
-   "fecha": "2026-12-24T20:39:09+00:00",
-   "visto": "2026-12-24T16:15:22.120029-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Agencia Andina",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON1RKT1lQQnc3a3Y0WWk2eDFkM1d5cnFHcERPWnM0V0FzZll5UXl2QkI0Ym5lS1ozczl4TkQxMWw2RDdKVDlYNUQ3N2pUdEdFRm9OVF9FNXUxY3dDczg1Tzh0LW9CXzJMMlFzeVJ1V0xfd3FublhBaDNnbEh1VTdyRU5GSjJUTldnbGZQTXB2ZTh1ZTVyaFBpNF92d1c2SzBEN2JlVWJtWEczd3V1bTE1dHBYdlN3Q05HZGc0NWlJRQ?oc=5",
-     "dominio": "andina.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Cerro de Pasco Resources identifica nuevas zonas de cobre y oro en relaves de Quiulacocha",
-   "fecha": "2026-12-24T14:55:48+00:00",
-   "visto": "2026-12-24T16:15:22.120029-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Instituto de Ingenieros de Minas del Perú - IIMP",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR2JOS0pkeXprT1ZZNkxKZUl5X2kxbnNZNG1BWHIyYTNmZHhQa1dZcEZQaW5TR1ZQX29VOW9SbUVJQUwtMGFZc0JDdjlFcGxuY1diQlRuSUE4aExudU94dGh1cXFqcktIcjd2VWNoTEtjSXBmRDVNMjkwcXMwYU5RMzl6NF9GbGJENUtVWm5Sa19falNjb0dUR0VCeVV0N2FmdGZ0clhBT1M1NzJ0MTJUZ0V2RVFlYkdiQ294emJldjZ5V1lR?oc=5",
-     "dominio": "iimp.org.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Nuevo RIGI para minería de cobre: solicitaron el ingreso al régimen del proyecto Taca Taca con una inversión de USD 5.600 millones",
-   "fecha": "2026-12-23T21:49:00+00:00",
-   "visto": "2026-12-24T16:15:22.120029-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPTWM3OWdqczJPb3dIMmQ2VEZaSk1DOHB2aWtxaUl4bEhDdGNZZEE0TF9mcXJVc1k3dFkzaTN0NDdJT08xdDlTbjZ6dzk3a3B4TjJRSURKaEY2TUNiR0dXR2RzbXRpWVdhMWlXMjlEc053Zy05X0xSWUJka1FnUnIwajJKMkVsYjRtZUc3RnRvd1VuQ1JvVHl5LU9fbnlWbXRzSEVlNlBjbG5zaGxWU1ZiSlJzRUkzMEJqT0dPVUlsNlp6WUtsdjc1YWg3RkZJcDE5Y0Rpc1hQSkY0bFA5WXMxc2ZaVTBtX2lwQ3ZPZDQ2N3N1TjBqaXpYZUk5X09KUUxVaTFV0gGeAkFVX3lxTE53NHlXdE8yZjRIYlZFQlJfNUxnRmdaQjdZZzF1MEFjOE9qSnlSWGNLTUE0dnhOcWIzQlFlVmM4a2VZQVlZWDVXQktTZ3VRV2FDQnQ2Z0pvMFBEVlZrVVVWNzY4Nzd4UXdaM0NETEw5a2xnNV9PWVl1YkliRE4zbVQ4WlpudmVxZWNIbXlQZUFPUHZ0YWZiZy1wb3NidWdQekxxdVpncnJadFFlRkRXVVBGcnBkS0UtcWVETXo2TTZtVUJvNE1ub3dlVENUTk1WUU1YaGhRRjdVb3hnY0J3elMyZlcyUG5VX0JOakVXUnhWbTBueXlZQXMxcjljMlFNaFlYSU94bjdDajRQaWxPU1Q5bDIyX2ZyTkhCSUs3R1E?oc=5",
-     "dominio": "infobae.com"
-    }
-   ]
-  },
-  {
    "titulo": "Anglo American extiende por 15 días hábiles la paralización de Los Bronces y condiciona su reapertura al control de las descargas",
    "fecha": "2026-12-24T11:19:43+00:00",
    "visto": "2026-12-24T17:45:17.162314-05:00",
@@ -2706,53 +2655,53 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 12,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-27T10:45:40.749966-05:00"
+   "ultimo_ok": "2026-12-27T16:45:23.420110-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T16:15:19.763288-05:00"
+   "ultimo_ok": "2026-12-27T16:45:23.420110-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T16:15:19.763288-05:00",
+   "ultimo_ok": "2026-12-27T16:45:23.420110-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-27T16:15:19.763288-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T16:15:19.763288-05:00"
+   "ultimo_ok": "2026-12-27T16:45:23.420110-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T16:15:19.763288-05:00"
+   "ultimo_ok": "2026-12-27T16:45:23.420110-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T16:15:19.763288-05:00"
+   "ultimo_ok": "2026-12-27T16:45:23.420110-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T15:45:21.293137-05:00",
+   "ultimo_ok": "2026-12-27T16:45:23.420110-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T15:45:21.293137-05:00"
+   "ultimo_ok": "2026-12-27T16:45:23.420110-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T15:45:21.293137-05:00"
+   "ultimo_ok": "2026-12-27T16:45:23.420110-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "Google News limitó las consultas (429)",
    "ultimo_ok": "2026-12-27T15:45:21.293137-05:00"
   },
