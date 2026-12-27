@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Apurímac: Minem autoriza inicio de actividades a asociación de mineros artesanales",
-   "fecha": "2026-12-24T08:00:11+00:00",
-   "visto": "2026-12-24T03:15:21.106180-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Agencia Andina",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQU3NjVFlURlF0d1BBVGZxdTZORk95bjZQbHVWeVFES2VLaEp3MmdJZnd0Vk5ZckNFVUVjRlZ2OVc3TXlZd1RVYmR4STExOHdtTmxaMTZqMlFzNE5CdEtWejBIMURFb3FDRXJOV2VUOF9TT1NfYVEwVlg5VGxPQjFEemgycmZOUkN3SjB0a1hZV0Z2VE8tWHloRFNfYUZUNVgzNmdEREo2UXdDTmt4YlNTUGlsaWpQcGRGaEtueDc0UQ?oc=5",
-     "dominio": "andina.pe"
-    }
-   ]
-  },
-  {
    "titulo": "Gold price falls as US rate-hike bets persist despite soft inflation data",
    "fecha": "2026-12-24T05:04:47+00:00",
    "visto": "2026-12-24T03:45:22.175390-05:00",
@@ -2944,35 +2927,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 12,
+   "fallas": 13,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-26T20:45:32.090829-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T02:45:20.345284-05:00"
+   "ultimo_ok": "2026-12-27T03:15:24.270700-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T02:45:20.345284-05:00",
+   "ultimo_ok": "2026-12-27T03:15:24.270700-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T02:45:20.345284-05:00",
+   "ultimo_ok": "2026-12-27T03:15:24.270700-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T02:45:20.345284-05:00"
+   "ultimo_ok": "2026-12-27T03:15:24.270700-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T02:45:20.345284-05:00"
+   "ultimo_ok": "2026-12-27T03:15:24.270700-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T02:45:20.345284-05:00"
+   "ultimo_ok": "2026-12-27T03:15:24.270700-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -2996,27 +2979,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T02:15:20.568037-05:00",
+   "ultimo_ok": "2026-12-27T03:15:24.270700-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T02:15:20.568037-05:00",
+   "ultimo_ok": "2026-12-27T03:15:24.270700-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SQM%22%20OR%20%22Grupo%20CAP%22%20OR%20%22CAP%20S"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T02:15:20.568037-05:00",
+   "ultimo_ok": "2026-12-27T03:15:24.270700-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Per%C3%BA%20%28cobre%20OR%20oro%20OR%"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T02:15:20.568037-05:00",
+   "ultimo_ok": "2026-12-27T03:15:24.270700-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Aelmercurio.com%20OR%20site%3Abnamericas.co"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-27T01:15:17.011875-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-27T03:15:24.270700-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
