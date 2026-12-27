@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Rio2 proyecta ampliar la producción de cobre de la mina Condestable y extender sus operaciones hasta el 2041",
-   "fecha": "2026-12-23T21:53:35+00:00",
-   "visto": "2026-12-23T23:15:20.154486-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Instituto de Ingenieros de Minas del Perú - IIMP",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQS18wREludElsN2hfV0VxelRkd0tvWWlOd0JuRXd4X0RENGVNYkdtM3ZFWENWeFZhMGlkVWp4Y09FQl9BbVZjb3lBbTdadklBSEZQcng1Wi1FclM2MVpRRklhSFJVTkpKajhBTFVCUk82QlV6SHU1UEtEckhjcnhIbDhqUmJVQlBLUUtXVndEUUxJQnBvX3g0RWMtQjNlUTFkSHVBMXBCdGxZdHRraFhVREg4WHRZZWZQOUc1NzVzdW1hbEkta3N6Vy1FdEtITXZYQ2FlRjJOY0JmVlhOUFE?oc=5",
-     "dominio": "iimp.org.pe"
-    }
-   ]
-  },
-  {
    "titulo": "North America Lithium & Gold Corp. (NALG) Financials - The Wall Street Journal",
    "fecha": "2026-12-23T14:43:00+00:00",
    "visto": "2026-12-23T23:45:38.293501-05:00",
@@ -2995,35 +2978,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 4,
+   "fallas": 5,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-26T20:45:32.090829-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T22:45:20.381767-05:00"
+   "ultimo_ok": "2026-12-26T23:15:22.819195-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T22:45:20.381767-05:00",
+   "ultimo_ok": "2026-12-26T23:15:22.819195-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T22:45:20.381767-05:00",
+   "ultimo_ok": "2026-12-26T23:15:22.819195-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T22:45:20.381767-05:00"
+   "ultimo_ok": "2026-12-26T23:15:22.819195-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T22:45:20.381767-05:00"
+   "ultimo_ok": "2026-12-26T23:15:22.819195-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T22:45:20.381767-05:00"
+   "ultimo_ok": "2026-12-26T23:15:22.819195-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -3047,27 +3030,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T22:15:24.384098-05:00",
+   "ultimo_ok": "2026-12-26T23:15:22.819195-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T22:15:24.384098-05:00",
+   "ultimo_ok": "2026-12-26T23:15:22.819195-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SQM%22%20OR%20%22Grupo%20CAP%22%20OR%20%22CAP%20S"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T22:15:24.384098-05:00",
+   "ultimo_ok": "2026-12-26T23:15:22.819195-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Per%C3%BA%20%28cobre%20OR%20oro%20OR%"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T22:15:24.384098-05:00",
+   "ultimo_ok": "2026-12-26T23:15:22.819195-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Aelmercurio.com%20OR%20site%3Abnamericas.co"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-26T22:15:24.384098-05:00",
+   "ultimo_ok": "2026-12-26T23:15:22.819195-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
