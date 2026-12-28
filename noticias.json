@@ -3470,59 +3470,246 @@
      "dominio": "redimin.cl"
     }
    ]
+  },
+  {
+   "titulo": "Minera Pangea implementa metodología Lean Six Sigma para mejorar su eficiencia operativa",
+   "fecha": "2026-12-28T16:43:47+00:00",
+   "visto": "2026-12-28T11:45:19.767808-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/internacionales/minera-pangea-metodologia-lean-six-sigma-eficiencia-operativa/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Alamos Gold invierte en nuevos proyectos mineros para aumentar su producción de oro hacia 2030",
+   "fecha": "2026-12-28T16:24:09+00:00",
+   "visto": "2026-12-28T11:45:19.767808-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/internacionales/alamos-gold-proyectos-mineros-produccion-oro-2030/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold, Silver Or Copper For $100,000 In 2027?",
+   "fecha": "2026-12-28T16:20:06+00:00",
+   "visto": "2026-12-28T11:45:19.767808-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://www.trefis.com/stock/gld/articles/638359/gold-silver-or-copper-for-100-000-in-2027/2026-12-28?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Chile: Anglo American prepara ayuda urgente mientras mina de cobre Los Bronces sigue paralizada",
+   "fecha": "2026-12-28T15:47:55+00:00",
+   "visto": "2026-12-28T11:45:19.767808-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY19Edm15V2Z4OG1YZlNjTUZWZGVMZ0Y4dEx4cWtqX0J3ajU4MGxlS1ZqeVNvd0tjNjBSeEJFa3dXTHdpS3d0LVM1NTlzLTYwWmswQ3dLaksyazlpSWpNTURxajdLb3AwODhfVm5FdnhyNzhMdndsdC1OZVB5a2FIemtDQnpOU1pQMlRyM0t2aWNuNlRFWkxnRHMwVlNFV3ZrVE5NNlFZM3R3WFBWR0gyY1FkS25LcC10QXZNZ3RYUTR4M1dnM0RYelM1QnMyMlJh?oc=5",
+     "dominio": "bnamericas.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Chile produjo cerca del 23% del concentrado de cobre mundial y el 4,2% del cobre fundido en 2025",
+   "fecha": "2026-12-28T16:01:44+00:00",
+   "visto": "2026-12-28T11:45:19.767808-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNFZ4ejA5cU54eWx5VkpOZHN0bXlLSXgtaGdoTVRhRE9wOUJkeUhCU0FDajlyY1lSZ3FsMnREZzdmc2VIZE5DQ1g4Vjc4YTh2MWsxZGV4UlM3NUhrdkJBMFBxNXEzSWZWY09URGttRXoxeEJXc0UtZzM1cDhrMlhjX1U0T2dHWnVaTjBuQVhJU0dnMVRleU1BNXJodEg5R2gzQ3l5NWFVMjU1WXF0dHlCc1pfaGloT0Zt?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Un sondaje puede cortar cientos de metros con cobre sin demostrar que haya una mina viable",
+   "fecha": "2026-12-28T15:59:26+00:00",
+   "visto": "2026-12-28T11:45:19.767808-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRmtxbkFSUlZLdUNjNktQTE80RzdYeklUN3c0dG5vU2dmV0Jld0UwT1VZajQ0M0V1OGxOcHhxcEtkekRsWFlhU0tNUTVHX3Y1N3JVVVU1MS1IRE9PREIwb3Rfd1ktbUZPWGtiZjd6VDBkZ2NIWTVkU1R3N1gtOVN3bU5QZXJwbVA1WkFnOWpJNjhKWFNoWWRTNGVHNWtFdXZDUklGdmJnRjZoU2R5b2I2eUV5QQ?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Recuperar un kilo de cobre requeriría 203 kilos de mineral con ley de 0,58% y una recuperación del 85%",
+   "fecha": "2026-12-28T15:45:41+00:00",
+   "visto": "2026-12-28T11:45:19.767808-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSVdCMlVad0x6XzNMajdEUTRvSEQzZEZvTzdWOGZlMkdTd2RodHpsSE82VV9lUE9KMlp6OS12RE5zYmZsT1RLUFk2MHFXOGg0OGt6amNRa18xLTZxeEc5TlRPRkdpNURVNnFsMzNNUDgxc2dUY1NrQlZvNDRjWGN5Rm80ODFwWmwtaVpoclRpcTRNRmZIaXhUV3kwcXJ0dmQyVldhR3NOSzBUUXMyOXBrc0N5WFhldmNZZS1JYlpYUTc?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "El molibdeno se separa por flotación y el oro y la plata pueden quedar en el barro de refinación",
+   "fecha": "2026-12-28T16:00:07+00:00",
+   "visto": "2026-12-28T11:45:19.767808-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX1RSd1RibHdFRHpZdThQODktZVl0OWpvbWhwQ1FuMkFyZXdkaHc5b0V1dlM4V0wzcG1XdkNucUJCSGpRR0d6dU5JdTJGQUZFYzBtMnRSUmhoQnN4OU5mejB2T01wWVF4WnU5bFk3ZTdoQlp2TGMtYXlkeE43MEVWR05kVHNEdHlTeU9FVG56VlpYNVNRVV9URXlDSGVMT0R3Mlg1S0xEQW9nYmtMejgzci0xR3U1TDNKWGZr?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Codelco Andina cambió el chancado y el transporte para seguir usando la misma concentradora",
+   "fecha": "2026-12-28T15:46:34+00:00",
+   "visto": "2026-12-28T11:45:19.767808-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR1dyOEhUckl1OGpaOFFJRmx4MDV0bGo2XzNmQkpxUmNka0pRbzdLTV8zbGV3RHZGRGhwYzgzTzJFRm9ubjdvTUdfYkpzTzBCUXowazFOcmtkdHN3MDNqT0JOMXdwSkxZZVlka1JSbndmdm54YVNFcldXMGxRaEpwdVpHRXdIQmI3eUVSYWoxamU0TFMtWGFFQi00YTM2ZXRnS1o0Y0h4TDVKY1RNb0RxTE1jV1Y?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "El Ferrocarril Teniente 5 aún lleva mineral a Sewell con locomotoras eléctricas de los años 60",
+   "fecha": "2026-12-28T15:44:48+00:00",
+   "visto": "2026-12-28T11:45:19.767808-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWmMzYmEtQzVobFloTGxXdktGcHhlVmxCaEZfRi1TMDZFLXE1RWNFVWdHWDZuUFNtS0JxaF9uOVJKZ0xRRDIybUQtZXdXQzZ3YkRCejR1Y2dYSVhrMklnSDBtRDBVdUtRZzV6SFQxMG9hQnhuUXo1XzFpVlN3MDV5RktxeW81eGxPVE9zWVcwaXlqU09GdjVsd2NTRUYtZmd3ekVHa2o4YjJ3M0REMVJFNEF5NEd0WEV6?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Live Gold Prices | Gold News And Analysis | Mining News",
+   "fecha": "2026-12-28T13:30:00+00:00",
+   "visto": "2026-12-28T11:45:19.767808-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1UdkpOblNuTlgtTFlrNDlxT3I2Y1dkQlQ0YmlQSzNvbURzWmJtNUxxeDF1VzF3LW1TbmtkazE4VzFNYWw4bDRR?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-28T10:45:32.708219-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T11:15:20.395271-05:00"
+   "ultimo_ok": "2026-12-28T11:45:19.767808-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T11:15:20.395271-05:00",
+   "ultimo_ok": "2026-12-28T11:45:19.767808-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T11:15:20.395271-05:00",
+   "ultimo_ok": "2026-12-28T11:45:19.767808-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T11:15:20.395271-05:00"
+   "ultimo_ok": "2026-12-28T11:45:19.767808-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T11:15:20.395271-05:00"
+   "ultimo_ok": "2026-12-28T11:45:19.767808-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T11:15:20.395271-05:00"
+   "ultimo_ok": "2026-12-28T11:45:19.767808-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T10:45:32.708219-05:00",
+   "ultimo_ok": "2026-12-28T11:45:19.767808-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T10:45:32.708219-05:00"
+   "ultimo_ok": "2026-12-28T11:45:19.767808-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T10:45:32.708219-05:00"
+   "ultimo_ok": "2026-12-28T11:45:19.767808-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T10:45:32.708219-05:00"
+   "ultimo_ok": "2026-12-28T11:45:19.767808-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
