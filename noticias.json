@@ -2639,39 +2639,73 @@
      "dominio": "redimin.cl"
     }
    ]
+  },
+  {
+   "titulo": "Ley MAPE: Miguel Torres espera primeros resultados de formalización minera en tres meses",
+   "fecha": "2026-12-28T11:12:25+00:00",
+   "visto": "2026-12-28T06:15:19.931396-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/mineria/ley-mape-miguel-torres-espera-primeros-resultados-de-formalizacion-minera-en-tres-meses/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Diana Salazar, de London Mining Network, sobre caso Los Bronces: “Volver al estado inicial anterior a la contaminación es muy difícil”",
+   "fecha": "2026-12-28T10:00:00+00:00",
+   "visto": "2026-12-28T06:15:19.931396-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVVk2VHhkOTFneDkwWEYzN0xRZ3Q5a2U1RVZLZFZ1clpXQkI1c3RiN21XdE1QWndKR3NxVWF1em5HX3ZnWS13Nk80Z2dMRWRZNm9wVG1TY1NWeE10a0I5QTlWWXQ5dXdCR05NSXNqdlBVVTdDa3MxVkVDa2ZnLV9SajhHM2k0dUxMb3VGUGlXQVl3RGlRZkZLQ0dVZ0ZndjNhMWRlTlpWM0dzQWx2WGNTR0dlWk1CaUhIWVZaRUt6M3BIYnc5TjdzT1ZNZTk0Mlh0d3RrSWhlSVpZOWM2MmUyMWl1OUV1UEtLTDAzMUpDN1lyZEgzaTFINklRRGNYS3fSAaACQVVfeXFMTkFReTlvcmlrTGFIcFE2a0FCV08yM2ktcVlGcnU3QThMN2picllaV0wwY0Q5ZUxING0yWENvT0E1QzBROURhZjRKb0R2WWtCYVl6SHh3Z0NSZmNGQURGQ3JQT0lLNVZlZkJJSkh3R3p1TmRPU0c4TEJSbl91ckUycktVb1d3dGtsRXp0RWJYWnYwU2VQTkx1eWc0eUdfSTZPaGkwMVFrUTRpRlR2Rjcwb3dUUjFPYUp1dGd4am9MWGdlZXZ4S2w2b2VaZjNLMVd1T1ZtMEJrSTRGeGZ1bjRqNXdOVFFrTVZaNk5vRWF4c0M4M2R4eTZySkMxb2lmckRidnloRmdWQWliUnlnTUMyZWt1dk9YSDV1TldxTzNQNTI3?oc=5",
+     "dominio": "latercera.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 14,
+   "fallas": 15,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-27T22:45:38.760894-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T05:45:19.343240-05:00"
+   "ultimo_ok": "2026-12-28T06:15:19.931396-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T05:45:19.343240-05:00",
+   "ultimo_ok": "2026-12-28T06:15:19.931396-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T05:45:19.343240-05:00",
+   "ultimo_ok": "2026-12-28T06:15:19.931396-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T05:45:19.343240-05:00"
+   "ultimo_ok": "2026-12-28T06:15:19.931396-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T05:45:19.343240-05:00"
+   "ultimo_ok": "2026-12-28T06:15:19.931396-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T05:45:19.343240-05:00"
+   "ultimo_ok": "2026-12-28T06:15:19.931396-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -2695,27 +2729,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T05:15:22.207998-05:00",
+   "ultimo_ok": "2026-12-28T06:15:19.931396-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-28T04:15:18.862861-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-28T06:15:19.931396-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-28T04:15:18.862861-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-28T06:15:19.931396-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-28T04:15:18.862861-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-28T06:15:19.931396-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-28T04:15:18.862861-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-28T06:15:19.931396-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
