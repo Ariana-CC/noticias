@@ -2950,39 +2950,107 @@
      "dominio": "redimin.cl"
     }
    ]
+  },
+  {
+   "titulo": "Chile: precios de productores mineros caen 7,7% en noviembre por descenso del cobre",
+   "fecha": "2026-12-28T13:59:24+00:00",
+   "visto": "2026-12-28T09:15:23.503391-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/chile/chile-precios-de-productores-mineros-caen-77-en-noviembre-por-descenso-del-cobre/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Inversión privada en Perú: ¿llegó el turno de la parte no minera de “brillar” en el 2027? | ECONOMIA",
+   "fecha": "2026-12-28T13:42:04+00:00",
+   "visto": "2026-12-28T09:15:23.503391-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUTVsaDNLQk9aMEE3Q2pKeDJiZ0tPQTVIUGZTZ01jWUdtZmRMN2xpSDBKa3ZDZl9ya25QclIxVXRzX1c5NVp1TDZuOHZXd2I0TzQzLXpHWU1WQU42ZDdWeDF1ODNkNDF6NHJNOUlwWlBBYTZFUGZWR1ctZkxKd1RYNElHQ3VSTjJJWG9fbThqamgtb21YYnMxdUVYcUhmc1ZwY1pJTEZfdGFkTDFkWmhOSkNsV0s1eW14OUFra1F3?oc=5",
+     "dominio": "gestion.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Honey Badger intercepta plata, oro y zinc a 285 metros de profundidad en Sunrise Lake",
+   "fecha": "2026-12-28T13:37:02+00:00",
+   "visto": "2026-12-28T09:15:23.503391-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTVdicGQyTWEtcF9yVFZKaVgtanBrRDBLNjJlb2R0RjBtVGhrajcyc1FwcldKbHdDNG41R3FZQkxUQVJqVU9PY3l5YnNSMS03WUYzSEppQXZFZmJHdEVsenVJQzRoWUctaFFEbXhNWWpvODR2dllkdTk5SGxMSWhXVHZNcDE4YnFjanVKR3JEVFVINC1PZ0ZSczM3VjRueU1pRkZKcEtuc0N5Qmc?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Leviathan Metals detecta indicios de cobre en la mayoría de sus 29 sondajes bajo el Kalahari",
+   "fecha": "2026-12-28T13:19:15+00:00",
+   "visto": "2026-12-28T09:15:23.503391-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdmZINW1RZkRGMGh2MXZQVHpqZG5MY2VRR0l3b3d2SVIxZ1hSX05KVHFpNHRHZTBIRWhOV3FlU0Z3THZoTkxma3MwbjR3OUFiUnEySFVNWDNCY1BrSk4tR3JSX0xaUmhLU1hrTUdwT05LcmhIZXVyMEVFd0lyUzEydHA5YTlYODBxVF8wb1M4Ukk0cXZnS2IybnFOR3JzYnhFYXkzVVV3dXhMTkxVY3dJTzBHc3RZZw?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-28T07:15:39.843407-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T08:45:18.158623-05:00"
+   "ultimo_ok": "2026-12-28T09:15:23.503391-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T08:45:18.158623-05:00",
+   "ultimo_ok": "2026-12-28T09:15:23.503391-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T08:45:18.158623-05:00",
+   "ultimo_ok": "2026-12-28T09:15:23.503391-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T08:45:18.158623-05:00"
+   "ultimo_ok": "2026-12-28T09:15:23.503391-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T08:45:18.158623-05:00"
+   "ultimo_ok": "2026-12-28T09:15:23.503391-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T08:45:18.158623-05:00"
+   "ultimo_ok": "2026-12-28T09:15:23.503391-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -3006,27 +3074,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T08:15:27.143964-05:00",
+   "ultimo_ok": "2026-12-28T09:15:23.503391-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T08:15:27.143964-05:00",
+   "ultimo_ok": "2026-12-28T09:15:23.503391-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T08:15:27.143964-05:00",
+   "ultimo_ok": "2026-12-28T09:15:23.503391-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T08:15:27.143964-05:00",
+   "ultimo_ok": "2026-12-28T09:15:23.503391-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T08:15:27.143964-05:00",
+   "ultimo_ok": "2026-12-28T09:15:23.503391-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
