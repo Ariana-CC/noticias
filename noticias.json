@@ -2627,39 +2627,56 @@
      "dominio": "redimin.cl"
     }
    ]
+  },
+  {
+   "titulo": "Desde el invierno altiplánico en el norte a los deshielos en la zona central: el clima pone a la producción minera bajo presión en 2027",
+   "fecha": "2026-12-28T00:48:25+00:00",
+   "visto": "2026-12-27T20:15:24.234395-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/mineria/desde-el-invierno-altiplanico-en-el-norte-a-los-deshielos-en-la-zona",
+     "dominio": "df.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-27T19:15:28.856293-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T19:45:20.612845-05:00"
+   "ultimo_ok": "2026-12-27T20:15:24.234395-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T19:45:20.612845-05:00",
+   "ultimo_ok": "2026-12-27T20:15:24.234395-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T19:45:20.612845-05:00",
+   "ultimo_ok": "2026-12-27T20:15:24.234395-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T19:45:20.612845-05:00"
+   "ultimo_ok": "2026-12-27T20:15:24.234395-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T19:45:20.612845-05:00"
+   "ultimo_ok": "2026-12-27T20:15:24.234395-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T19:45:20.612845-05:00"
+   "ultimo_ok": "2026-12-27T20:15:24.234395-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -2683,27 +2700,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T19:15:28.856293-05:00",
+   "ultimo_ok": "2026-12-27T20:15:24.234395-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T19:15:28.856293-05:00",
+   "ultimo_ok": "2026-12-27T20:15:24.234395-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SQM%22%20OR%20%22Grupo%20CAP%22%20OR%20%22CAP%20S"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T19:15:28.856293-05:00",
+   "ultimo_ok": "2026-12-27T20:15:24.234395-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Per%C3%BA%20%28cobre%20OR%20oro%20OR%"
   },
   "El Mercurio y BNamericas": {
-   "fallas": 2,
-   "ultimo_ok": "2026-12-27T17:15:19.388737-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-27T20:15:24.234395-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 3,
-   "ultimo_ok": "2026-12-27T16:15:19.763288-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-27T20:15:24.234395-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
