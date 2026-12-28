@@ -1,28 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Teck extendería etapa de construcción del proyecto Zafranal",
-   "fecha": "2026-12-25T18:41:23+00:00",
-   "visto": "2026-12-25T13:45:16.664820-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "El Comercio",
-     "url": "https://elcomercio.pe/economia/peru/teck-extenderia-etapa-de-construccion-del-proyecto-zafranal-l-ultimas-noticia/",
-     "dominio": "elcomercio.pe"
-    },
-    {
-     "fuente": "El Comercio Perú",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTkF3UWFIRy1YUXY5ZURVOUl2ZDZTNlVOc2h0TlpPWFRab0REUVA1eUhGYTV0YlE4ZER6TXB5UlFia2g3ZzV5TnV0QkNlV1lQSEEzeUZhU1gyb01uLThnZUg3Tk03RTU5RnAwSXg4RFpuUGgwRHM3MldqOGFIM2l3ckJPMFB6ZDZuYVFwa19lcXd3Zjc3ZlhYd2lBTW5wSjlYVkhHbXBmQVp4QjRHZV9yWjAtbHPSAcgBQVVfeXFMT0pIdU4zbUxwdDdsSVhxUUFJSERYbmh3eWN6aERFSF85U3NSUFVPaTBHQjlGd0tLSFhzQ0xCUmJqN2hFa2ZLNUVwZmF0SHBxXzNKMUlWdFdLZjR0ZGJBUlUxb2t5djJIMGpwZ0tBWXdnLUsxTVBmVDAwOUtpa3cwZmhSaDJvOFd3QTg0VVJVYVRSNEsweUQ2T2lzR0lLVFRrX09EQTh0bXVfR0Jza2NkLWxYbVNYN29sZTZqYnNvTGc4U0l0VktfSmk?oc=5",
-     "dominio": "elcomercio.pe"
-    }
-   ]
-  },
-  {
    "titulo": "Codelco busca trabajadores: 11 ofertas laborales para postular a la minería estatal",
    "fecha": "2026-12-25T19:11:36+00:00",
    "visto": "2026-12-25T14:45:20.020698-05:00",
@@ -3562,59 +3540,127 @@
      "dominio": "rumbominero.com"
     }
    ]
+  },
+  {
+   "titulo": "Anglo American mantendrá paralizada mina Los Bronces hasta cumplir exigencias ambientales",
+   "fecha": "2026-12-28T18:43:34+00:00",
+   "visto": "2026-12-28T13:45:19.508440-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/chile/anglo-american-mantendra-paralizada-mina-los-bronces-hasta-cumplir-exigencias-ambientales/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Capstone Copper fortalece producción sostenible de cobre en sus operaciones de Atacama y Antofagasta",
+   "fecha": "2026-12-28T18:25:43+00:00",
+   "visto": "2026-12-28T13:45:19.508440-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/chile/capstone-copper-fortalece-produccion-sostenible-de-cobre-en-sus-operaciones-de-atacama-y-antofagasta/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Sigma Lithium Corp. (SGML) Financials - The Wall Street Journal",
+   "fecha": "2026-12-28T12:04:00+00:00",
+   "visto": "2026-12-28T13:45:19.508440-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VRGN1ZDhFR0I5VHVYWUJwLVQtUXE4dVlsQ05xOTlyT1NqMEhDUFlCRDFzWHNvWmhMSGxmeGwyeTFGNGtWUmRtZlplZE1rR09LUWd0ODlobVNSQlpab2I0b3lkdHAxazNoV1l6eUc3X2hWdVdZUno4X3ctOUZJUQ?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold down but not out: Standard Chartered sees prices averaging $4,500 in Q1 2027",
+   "fecha": "2026-12-28T17:47:38+00:00",
+   "visto": "2026-12-28T13:45:19.508440-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOWdDcVFDNXA2emN3ampMSEx1Nm9VX3hyR1MxNWFoNllLcTlWMEVlQXI2Mzh6dWE0LTc4ZzhEajVwSmZ2NFV5ZmJYSVBjNXZJaXU5X0EtMzF5YTgxVVRVRTdSYlhQSENWVjk3QmVueVVtUXc0UXBnWjNtN3Q2UDNXTlMwTHppN3BjRmRPSXRibTdTaDFDLVlhckRsMFRpN3J3bHg4SFpqd0dYS3V4UUpWR3dCcGR6bC1U?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 5,
+   "fallas": 6,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-28T10:45:32.708219-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T13:15:25.419743-05:00"
+   "ultimo_ok": "2026-12-28T13:45:19.508440-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T13:15:25.419743-05:00",
+   "ultimo_ok": "2026-12-28T13:45:19.508440-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T13:15:25.419743-05:00",
+   "ultimo_ok": "2026-12-28T13:45:19.508440-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T13:15:25.419743-05:00"
+   "ultimo_ok": "2026-12-28T13:45:19.508440-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T13:15:25.419743-05:00"
+   "ultimo_ok": "2026-12-28T13:45:19.508440-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T13:15:25.419743-05:00"
+   "ultimo_ok": "2026-12-28T13:45:19.508440-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T12:45:21.222747-05:00",
+   "ultimo_ok": "2026-12-28T13:45:19.508440-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T12:45:21.222747-05:00"
+   "ultimo_ok": "2026-12-28T13:45:19.508440-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T12:45:21.222747-05:00"
+   "ultimo_ok": "2026-12-28T13:45:19.508440-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T12:45:21.222747-05:00"
+   "ultimo_ok": "2026-12-28T13:45:19.508440-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
