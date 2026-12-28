@@ -2661,57 +2661,91 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "Las consecuencias empresariales del peor momento de Anglo American en Chile",
+   "fecha": "2026-12-27T10:00:00+00:00",
+   "visto": "2026-12-27T23:45:17.751057-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMk5WNjczbVhmWjk4U2VDdmJVRElfSEZSSWNtSHF3dVpqMHJJcm1zRmt3SWhnUDJNVmRINDRGQnlubUExNXpvR2dNalFNVzVUWUtzdzNCclh5ZGs1X3o5Z1lzdFNUeVlQRWppazhGalI3Tjh4WHVYdGpXcHZFR0w4aE5OVU1zSWp0VXRXNTVDZkhQcC1LT0lQSWxrdGw4cU5VblVScmp1R0dzb1c2TFlxcHBMenNLTVk?oc=5",
+     "dominio": "latercera.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Business Analyst Mining Operations at Vale",
+   "fecha": "2026-12-28T03:51:20+00:00",
+   "visto": "2026-12-27T23:45:17.751057-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuUFRSdEpZbE9lN3BVdklPeFdQNE95M3I3RzVnNFY5X1BOUE9VYlltUnUwdEZpeEVnYUU4MDBNNDI0UDU1cmFvR1IzOGhGbWNCSzhSdXZocUxWaXMzc09yVWFhLS1Vc0pMUGY1N0JaWWxiN1BhZHVKZmppMlM?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-27T22:45:38.760894-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T23:15:20.268942-05:00"
+   "ultimo_ok": "2026-12-27T23:45:17.751057-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T23:15:20.268942-05:00",
+   "ultimo_ok": "2026-12-27T23:45:17.751057-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T23:15:20.268942-05:00",
+   "ultimo_ok": "2026-12-27T23:45:17.751057-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T23:15:20.268942-05:00"
+   "ultimo_ok": "2026-12-27T23:45:17.751057-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T23:15:20.268942-05:00"
+   "ultimo_ok": "2026-12-27T23:45:17.751057-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T23:15:20.268942-05:00"
+   "ultimo_ok": "2026-12-27T23:45:17.751057-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T22:45:38.760894-05:00",
+   "ultimo_ok": "2026-12-27T23:45:17.751057-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T22:45:38.760894-05:00"
+   "ultimo_ok": "2026-12-27T23:45:17.751057-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T22:45:38.760894-05:00"
+   "ultimo_ok": "2026-12-27T23:45:17.751057-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "Google News limitó las consultas (429)",
    "ultimo_ok": "2026-12-27T22:45:38.760894-05:00"
   },
