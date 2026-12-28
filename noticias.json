@@ -2593,59 +2593,93 @@
      "dominio": "redimin.cl"
     }
    ]
+  },
+  {
+   "titulo": "El método de cámaras y pilares deja mineral bajo tierra para sostener el techo de la mina",
+   "fecha": "2026-12-27T17:57:37+00:00",
+   "visto": "2026-12-27T19:45:20.612845-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaUtVQjBTeVhGTk5XMEFJOVRIakExLThKQVlpcDJjNGRsQVlyNGZLb29fOC1mYklPOWMwd0lVck1oMG13STFyNmFVNVU0cHNWX19TSXFVSzNiR3RKUUF5ck8wWU9UdzFFNkg4aHM2bU5EaENwbmxtWFYwRGhLSjh0Rlp1cjBVbDVjb2o3OFBUdXhfUlgtRXF6NTlBRks1cjk1X2g4a21NSGJlS2dhSF83RFpB?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Metso acuerda comprar TOMRA Mining, que usa sensores para separar roca antes de la molienda",
+   "fecha": "2026-12-27T18:10:24+00:00",
+   "visto": "2026-12-27T19:45:20.612845-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ1BqU2dvRC1IWGNSR1V5bUpBd0FBb09wUzY5YXdzdUJTaXZUQ1NEYldFMXR1UkNCR3ZFOW1wTmprdGpuMURHcE9YLXQzWjB0YmFnZGw0MTZraWJjUzRtTDd0MzJkY1FYSmJNS3p2V0VUcEpYUWhDMEtLT01HSVhNbmtYbkF2Z005UDduYkkySlVNaVpET0k4VzdPSGpoWHFhS0VVMF9jek5UeDdTRURzajlEWQ?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-27T19:15:28.856293-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T19:15:28.856293-05:00"
+   "ultimo_ok": "2026-12-27T19:45:20.612845-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T19:15:28.856293-05:00",
+   "ultimo_ok": "2026-12-27T19:45:20.612845-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-27T18:45:21.814800-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-27T19:45:20.612845-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T19:15:28.856293-05:00"
+   "ultimo_ok": "2026-12-27T19:45:20.612845-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T19:15:28.856293-05:00"
+   "ultimo_ok": "2026-12-27T19:45:20.612845-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T19:15:28.856293-05:00"
+   "ultimo_ok": "2026-12-27T19:45:20.612845-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T18:45:21.814800-05:00",
+   "ultimo_ok": "2026-12-27T19:45:20.612845-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T18:45:21.814800-05:00"
+   "ultimo_ok": "2026-12-27T19:45:20.612845-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T18:45:21.814800-05:00"
+   "ultimo_ok": "2026-12-27T19:45:20.612845-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T18:45:21.814800-05:00"
+   "ultimo_ok": "2026-12-27T19:45:20.612845-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
