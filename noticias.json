@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Los Bronces: Gobierno anuncia primeras pruebas de succión en Pérez Caldera y cita a CEO de Anglo American al Ministerio de Minería",
-   "fecha": "2026-12-25T21:09:51+00:00",
-   "visto": "2026-12-25T16:15:22.652021-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/empresas/mineria/gobierno-descarta-vinculo-entre-niveles-de-manganeso-y-emergencia-de-los",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Minem inicia masificación del gas natural en Ayacucho con proyecto que beneficiará inicialmente a más de 62 mil habitantes",
    "fecha": "2026-12-25T21:33:56+00:00",
    "visto": "2026-12-25T16:45:19.879891-05:00",
@@ -2918,6 +2901,11 @@
      "fuente": "Reporte Minero",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeUp1LXZCUmhiLThrenhpZkhOYXNhSnBySmRvWDlGY1hPVzVVRWQ4VGNmZ2RSdmdzYXRmMk14V0QzUVEtZHNqUk5pa3doNUg3RWlqTVFTcUJyYjNsZWo0NDBacDl3WDB6azV1a25sQmF4N1VGWFh3Um41TzJoSXhON3BBdjhPMEVERjdKRWttR1lnclgwcDlfNFNqZ01oeXhBSDlnbk5JckhYbGMzbl93VGtPVlprQQ?oc=5",
      "dominio": "reporteminero.cl"
+    },
+    {
+     "fuente": "Instituto de Ingenieros de Minas del Perú - IIMP",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRUozZkJhaHFxT2xaNXd5OVRkWU5uQl9tYTdQX1V5SFhmNXVHVjRMS0NCZ3pVNG9KSnJoajlTRlQ4TTN3NlVZakN6dU11XzNZSWZlNnBrSW92cHhsNTJNMV8xNHVkcW9wR01GTlJhSlVBVXM0SGh3NEwySmk4X1o4VEhxaFZIeFJmdkJRMWVjNHF2ZTE5cXJkQS04QnFyWWZsQmVyYk9SSUJ1OTdsQVJ2VDVYUXJxaXhNSUlDeFJ5dm05WTk5Qml0R0FEdE9UVjFudDdCLXgxWFBXYUw1S0Nn?oc=5",
+     "dominio": "iimp.org.pe"
     }
    ]
   },
@@ -3812,39 +3800,177 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Minem implementa medidas para garantizar el suministro eléctrico ante el aumento de temperaturas",
+   "fecha": "2026-12-28T21:00:48+00:00",
+   "visto": "2026-12-28T16:15:24.365191-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/noticias-energia/minem-medidas-suministro-electrico-temperaturas/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Codelco propone pruebas de bombeo y reinyección de salmuera en Salar de Maricunga",
+   "fecha": "2026-12-28T20:51:32+00:00",
+   "visto": "2026-12-28T16:15:24.365191-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/chile/codelco-propone-pruebas-de-bombeo-y-reinyeccion-de-salmuera-en-salar-de-maricunga/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Madre de Dios: FF.AA. y PNP golpean minería ilegal por S/ 27.8 millones",
+   "fecha": "2026-12-28T20:41:52+00:00",
+   "visto": "2026-12-28T16:15:24.365191-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/mineria/madre-de-dios-ff-aa-y-pnp-mineria-ilegal/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "China crea instituto de minería espacial para investigar la extracción de recursos en asteroides",
+   "fecha": "2026-12-28T20:19:12+00:00",
+   "visto": "2026-12-28T16:15:24.365191-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/otros-paises/china-crea-instituto-de-mineria-espacial-para-investigar-la-extraccion-de-recursos-en-asteroides/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Anglo American reconoce que siguen las filtraciones de ácido al estero San Francisco",
+   "fecha": "2026-12-28T21:13:18+00:00",
+   "visto": "2026-12-28T16:15:24.365191-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/actualidad/anglo-american-reconoce-que-siguen-las-filtraciones-de-acido-al-estero-san",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "CAP refinancia deuda con EDC y CAF aprueba hasta US$150 millones para el hierro de CMP",
+   "fecha": "2026-12-28T20:21:05+00:00",
+   "visto": "2026-12-28T16:15:24.365191-05:00",
+   "empresas": [
+    "CAP"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdG1VWWFWa3lWdmU1Yno2enFxUEwxbzZjM2pwTXFZcWc3OS03OFc5STZsWUIwVmlFWnNnOFZKWm9QNlB4azhqTzhEdnpqdzFtdVZRYXRpbGZ6c1JkSTRNTXRNSEx6X2psWWZYYUwyRjRvMTUxNV9NSE4wRjd3bzlYb2JDNW9jenQ4RzRxa3gwMXF0U0F2eUVJaTlObzNNbEVMVTNKUURyUXRYZWlqUVE?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Cobre, oro y plata a la baja: producción cae en octubre, sumado al de cuatro metales como el estaño y el molibdeno",
+   "fecha": "2026-12-28T15:57:12+00:00",
+   "visto": "2026-12-28T16:15:24.365191-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Energiminas",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jUFpMNlhkYU02N0VKZUxjaU0ybVQ3RFJSUXNNOGNINkUxSU4wYk9BdW8zbzBvbGpHNnBzRVB2enBQOWNoNzA0b3RVUnhJaldOdVF1V0wxOUR3MklISklGSHhDRDVOTU1UZkFxZ0hXYmNaOHJHWWc?oc=5",
+     "dominio": "energiminas.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Cuba: los minerales en juego tras el ataque de EE.UU.",
+   "fecha": "2026-12-28T20:26:36+00:00",
+   "visto": "2026-12-28T16:15:24.365191-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMVRjY1RwSWYwTndSNnVrZEUzVjBwdUg1amVGbW9Ka2ZvM3JBTWtKakVORXBad3hZVTRka2wxb0NGczNhX0FDTmZZVlJITFNCSXhUUm00VGF3SVBiMVlRZzRTbmxjcG43bWhxWHYyclVNNU5IUzZKOG9PLXBHZG0yNFJoUU1EbDkwa19CcjNYTjRyVWc?oc=5",
+     "dominio": "bnamericas.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-28T15:45:39.790438-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T15:45:39.790438-05:00"
+   "ultimo_ok": "2026-12-28T16:15:24.365191-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T15:45:39.790438-05:00",
+   "ultimo_ok": "2026-12-28T16:15:24.365191-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-28T15:15:19.527800-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-28T16:15:24.365191-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T15:45:39.790438-05:00"
+   "ultimo_ok": "2026-12-28T16:15:24.365191-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T15:45:39.790438-05:00"
+   "ultimo_ok": "2026-12-28T16:15:24.365191-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T15:45:39.790438-05:00"
+   "ultimo_ok": "2026-12-28T16:15:24.365191-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -3868,27 +3994,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T15:15:19.527800-05:00",
+   "ultimo_ok": "2026-12-28T16:15:24.365191-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T15:15:19.527800-05:00",
+   "ultimo_ok": "2026-12-28T16:15:24.365191-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T15:15:19.527800-05:00",
+   "ultimo_ok": "2026-12-28T16:15:24.365191-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T15:15:19.527800-05:00",
+   "ultimo_ok": "2026-12-28T16:15:24.365191-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T15:15:19.527800-05:00",
+   "ultimo_ok": "2026-12-28T16:15:24.365191-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
