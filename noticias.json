@@ -4025,59 +4025,127 @@
      "dominio": "bnamericas.com"
     }
    ]
+  },
+  {
+   "titulo": "AlphaEarth, la IA de Google que ayudó a delimitar nueve áreas de exploración de cobre en China",
+   "fecha": "2026-12-28T22:05:12+00:00",
+   "visto": "2026-12-28T17:45:18.657521-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZDJYTjY2c2dtb1Y0UklWMGdQUVE4cmp4MXJhUG5iUUpUUkRJQUNYdmhJY05La0Q0TUo2NmNkdWtHVVNOa0hQUnB1cmlvWEZkS05QT3ZFc1otOFNWbTE0RENwTkl0azduNXhkOUttblZ2aWxSUWpJb1ViTEx1TU5hZGN2azRna0JuQ0FJQXphZlVqWXdmSU9OalIwUWFDN290WUhQRFVVeDV5bnRvQjdORV9qZEI5WDg?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Google desarrolla una IA capaz de analizar el territorio y orientar futuras exploraciones mineras",
+   "fecha": "2026-12-28T22:02:07+00:00",
+   "visto": "2026-12-28T17:45:18.657521-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPakEyZGRTY29kSW0wbzVfLWJRbGFwRU40c2lDejVvLWZ3M21SYnZWTEJBQ0RiTDBtTS1KcFZpZE1seGJmTjhyRWc5Z0pQdWlINGZ1ZXlmd21sWndtZndfMi1lbzc2STdCWnN0Q0hNbkxaZXpKMzBXXzdBNGZzMVVtZjEyOW9VbDNwZTFtTjBjUk5QSTdzcURoYW1xVXF6bmsyQlQ1N3VLallUS3BzZkx2QnF6MnUzNEFmNnA4TQ?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Miles de agentes de IA buscan descubrimientos científicos en datos existentes y podrían aplicarse a la exploración minera",
+   "fecha": "2026-12-28T22:19:24+00:00",
+   "visto": "2026-12-28T17:45:18.657521-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORkoxbXBIS1M5eFo0OUJuZ2RQc3EyMnBRU1FmS0xvYm0xRVlva05rT2pobXE1YTFGcU1mV2dQT09mQ0lIVk1tLTRRZzh6aTQ4N21aRHBiLTVDX2pSQUd4TWxoTGRBWjIzdnBfTnRqY2JWTnZlTWI1aVhpQi1la0gwVFZoc2tzNU1nbVYyU1ZsUVppQ0pzbnVMdFFxYU1zdF80N3E0ZkN2Vi16X2lwc2VXSzRrOEpNRGRDQmJUV29DUWhZZ3hYQzJYdzNMZUJoYWlKcHZDYTZVWTZVQXdJ?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "CCM-Eleva proyecta 36.895 incorporaciones en la gran minería chilena al 2034, sobre todo por recambio",
+   "fecha": "2026-12-28T15:54:15+00:00",
+   "visto": "2026-12-28T17:45:18.657521-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaVh1X21HOFVVYWVBcDBvSWZIX1BWTkJ2WWh0OWVVbERIak12YUVOV1N2YWdQVS1MZ01NVXdEY1E1U2ZlcEhVeUpNT0pDUGRrc2k0VURoOEVVRWREQTJGa1pLZ25pdFF2NDR6U0hTaVZvd0o5bzhpSGs1WFJTRUoxeWJ5d2FEYUxYZGNlNDNUam9ZLUxoWGNPRVlDWG5yc3VuT3VKa19sendsTUxqOGI5cjg3aWN4ZzRvU2Y3NDlRQ2o?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-28T15:45:39.790438-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T17:15:19.124037-05:00"
+   "ultimo_ok": "2026-12-28T17:45:18.657521-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T17:15:19.124037-05:00",
+   "ultimo_ok": "2026-12-28T17:45:18.657521-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-28T17:15:19.124037-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T17:15:19.124037-05:00"
+   "ultimo_ok": "2026-12-28T17:45:18.657521-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T17:15:19.124037-05:00"
+   "ultimo_ok": "2026-12-28T17:45:18.657521-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T17:15:19.124037-05:00"
+   "ultimo_ok": "2026-12-28T17:45:18.657521-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T16:45:22.384773-05:00",
+   "ultimo_ok": "2026-12-28T17:45:18.657521-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T16:45:22.384773-05:00"
+   "ultimo_ok": "2026-12-28T17:45:18.657521-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T16:45:22.384773-05:00"
+   "ultimo_ok": "2026-12-28T17:45:18.657521-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T16:45:22.384773-05:00"
+   "ultimo_ok": "2026-12-28T17:45:18.657521-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
