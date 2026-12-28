@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Live Gold Prices | Gold News And Analysis | Mining News | KITCO",
-   "fecha": "2026-12-24T18:39:59+00:00",
-   "visto": "2026-12-24T20:45:17.384547-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE1MSHpVaXo3MDFUeWJjUmJ0NlB6NkktRGxIcDBqMW1vaVlSc3pUbmJ6OTl3cUgzTHUtemc?oc=5",
-     "dominio": "kitco.com"
-    }
-   ]
-  },
-  {
-   "titulo": "American Barrick Gold (ABGC.XX) Financials - The Wall Street Journal",
-   "fecha": "2026-12-24T05:41:46+00:00",
-   "visto": "2026-12-24T20:45:17.384547-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOVV4RUE0N1RIUFg0N1R3ZlhIQkpaZ2pBc0VpaHI4YXdLbFpnMDlGNzdhY1FuUnlsWVlzX1FZMUUyVFRRWlB0X3cwY1NjQmFXejBtejB4c1VYVC1YenBMWjE1VXFrdExKM1IxNGJMQ2VsSjNnVlV2UWpQdkRRWkJSd2UyV1NlTnc?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "NRED Intelligent Mining Inc. (NREDF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-24T04:31:49+00:00",
-   "visto": "2026-12-24T20:45:17.384547-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWG5RSkg1Z0JTVlJQMzdIbjBlT29tdFd0UnFfUGZ4OFIxelNvZGtEM3JJb3g2M2JvV0hjN1o3dmFOa0M5a3VHNWMwS3M3cXNXTWJnOEd3SUN0cEVGRjBMRllBSDhiMkpwc3RaN3BKVnhiYVRLM3BDY2NLRDRHUXdaXw?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Anglo American admite “vulnerabilidad” y despliega recursos para estabilizar la emergencia en Chile",
    "fecha": "2026-12-25T02:02:48+00:00",
    "visto": "2026-12-24T21:15:34.224397-05:00",
@@ -2644,59 +2593,93 @@
      "dominio": "df.cl"
     }
    ]
+  },
+  {
+   "titulo": "El ácido sulfúrico permite extraer cobre de ciertas rocas sin fundirlas",
+   "fecha": "2026-12-27T18:51:14+00:00",
+   "visto": "2026-12-27T20:45:22.951789-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeS1zMkNDdXlKNjdxN21OUmJQWmk3ZUI1TEdUY2dNN0s5T2RydG0yMEZrR0F3Mkk0cVQxVzhDd0w0Y2hubUlRcmRLZ2gyZVU1V1JwcHNmMndtdU95UVZnNUR0ZXVSOWpoSGJacHlyZnhWMm0xWExyd0kwengySGpUdlp3RHZ1WjRIZVpYRU4zRGpTaG5VYnVqUGlR?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Minera Centinela recupera agua de sus relaves en espesadores de hasta 60 metros de diámetro",
+   "fecha": "2026-12-27T18:11:59+00:00",
+   "visto": "2026-12-27T20:45:22.951789-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbFh1TTJVbGp6RHkxUndvMWtQMDI3T3l2elJhRURDUC1CRkpMdzZNQmdiY3AzWGItazEybjB4a2U4U3l5ZWlWSWZpSHlmZXJ3NEhlY2Vvclc5dnpiM2NlV3JnY19KT3BaeFFlb2JWcDdxbV9sWlJ1UVFGZ01OWFdzeUEtUFlhWU4ySDFpVTFybzBLdVE1OEdXcWc3d1ZBd3VpUHFjSFJqUjd2TF9UQzk1a3pDYXE?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 3,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-27T19:15:28.856293-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T20:15:24.234395-05:00"
+   "ultimo_ok": "2026-12-27T20:45:22.951789-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T20:15:24.234395-05:00",
+   "ultimo_ok": "2026-12-27T20:45:22.951789-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T20:15:24.234395-05:00",
+   "ultimo_ok": "2026-12-27T20:45:22.951789-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T20:15:24.234395-05:00"
+   "ultimo_ok": "2026-12-27T20:45:22.951789-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T20:15:24.234395-05:00"
+   "ultimo_ok": "2026-12-27T20:45:22.951789-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T20:15:24.234395-05:00"
+   "ultimo_ok": "2026-12-27T20:45:22.951789-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-27T19:45:20.612845-05:00",
+   "ultimo_ok": "2026-12-27T20:45:22.951789-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T19:45:20.612845-05:00"
+   "ultimo_ok": "2026-12-27T20:45:22.951789-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T19:45:20.612845-05:00"
+   "ultimo_ok": "2026-12-27T20:45:22.951789-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-27T19:45:20.612845-05:00"
+   "ultimo_ok": "2026-12-27T20:45:22.951789-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
