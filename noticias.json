@@ -3173,39 +3173,107 @@
      "dominio": "redimin.cl"
     }
    ]
+  },
+  {
+   "titulo": "Perú: Proponen integrar proyectos de cobre para optimizar infraestructura y generar beneficios territoriales",
+   "fecha": "2026-12-28T15:10:01+00:00",
+   "visto": "2026-12-28T10:15:21.303478-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Portal Minero",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVW03T2pXYjFsdjR1YS1jYWV6R0lDN2NjTzFmWEprUGxQbHQ0SG9JM0FmXzhnZ2FoTExTWC00OUhPUFFnTWZYTVhTU3NqSGZyd3hfQW44RVV2eUg4TV94OXYxRlRzRTNtNThfNEt4ZHgySmZyN2hGNnFORkU0YjJRQkRhNS1EUjk1S1lBV1hiOHVUX2R1d204UFVBeFZsbU1RMHdsX2FFTEpocmJ5ZGpCVXFiRzVtYnVJWDlCWmZLamZLN215VjBjMFh3WUFYZGxwNGc?oc=5",
+     "dominio": "portalminero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "ZiJin La Arena anticipa permisos para proyecto de sulfuros de US$ 1,600 millones",
+   "fecha": "2026-12-28T14:56:00+00:00",
+   "visto": "2026-12-28T10:15:21.303478-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Reporte Minero",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeUp1LXZCUmhiLThrenhpZkhOYXNhSnBySmRvWDlGY1hPVzVVRWQ4VGNmZ2RSdmdzYXRmMk14V0QzUVEtZHNqUk5pa3doNUg3RWlqTVFTcUJyYjNsZWo0NDBacDl3WDB6azV1a25sQmF4N1VGWFh3Um41TzJoSXhON3BBdjhPMEVERjdKRWttR1lnclgwcDlfNFNqZ01oeXhBSDlnbk5JckhYbGMzbl93VGtPVlprQQ?oc=5",
+     "dominio": "reporteminero.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Consejo Minero pide esclarecer responsabilidades y reparar los daños ambientales de Los Bronces",
+   "fecha": "2026-12-28T14:50:49+00:00",
+   "visto": "2026-12-28T10:15:21.303478-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVHlGLTdLczc4ZV9Yb0JBVXF6SHZIVGtXZGNfb2NiWHNZSG1KRk9xSVA2ZWdFUnZ1d3U3aUJ2NEYxYlZSZnc1SWY5THY0U3NpN0xZUGltUEdsWDFST0RUd0N1WEtlVVVSbjdoeW1WN2pZQzBTNThpdUFuamdCNkNBR2pFSHcyeDhYeUFESHFnYUZYMHduYUdKSTIwN2xWZ2ZIWFZNY0JldHJkZXdXQjVrRjFtcDdTdWJDMVE?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Codelco mantiene vigente su proyecto de US$458 millones para explorar Radomiro Tomic",
+   "fecha": "2026-12-28T14:59:54+00:00",
+   "visto": "2026-12-28T10:15:21.303478-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQak1jcFo0V3RELV9FdXRncXZuZG1vWFNrUlA0anFDb1dVQ3g4WWVZSGFDZW9RMlRoWDZPYlVWUnBzcmVpa256NjVxeGxTQ3Q2anZ3Vl83aGxFOGw4NXIyLUZRZ0t4NWp4Slo1MEZiODRBNGt3ekUweldBbFNmbnBoN3pvY250SEdQbUJzMHN0RXZyWlU3Y3JIeXkzaFFrQkUtOVhDZUZEb0d2RzA?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 5,
+   "fallas": 6,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-28T07:15:39.843407-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T09:45:22.819311-05:00"
+   "ultimo_ok": "2026-12-28T10:15:21.303478-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T09:45:22.819311-05:00",
+   "ultimo_ok": "2026-12-28T10:15:21.303478-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T09:45:22.819311-05:00",
+   "ultimo_ok": "2026-12-28T10:15:21.303478-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T09:45:22.819311-05:00"
+   "ultimo_ok": "2026-12-28T10:15:21.303478-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T09:45:22.819311-05:00"
+   "ultimo_ok": "2026-12-28T10:15:21.303478-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T09:45:22.819311-05:00"
+   "ultimo_ok": "2026-12-28T10:15:21.303478-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -3229,27 +3297,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T09:15:23.503391-05:00",
+   "ultimo_ok": "2026-12-28T10:15:21.303478-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T09:15:23.503391-05:00",
+   "ultimo_ok": "2026-12-28T10:15:21.303478-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T09:15:23.503391-05:00",
+   "ultimo_ok": "2026-12-28T10:15:21.303478-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T09:15:23.503391-05:00",
+   "ultimo_ok": "2026-12-28T10:15:21.303478-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T09:15:23.503391-05:00",
+   "ultimo_ok": "2026-12-28T10:15:21.303478-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
