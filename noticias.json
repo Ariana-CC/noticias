@@ -2059,6 +2059,11 @@
      "fuente": "Bloomberg Línea",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOGVyWngtZ1c1cXBZVXUtVnAxNXY3T0oyNkdKZjlETU12NlZmSzh3UGRNYmZJRE44ZXNLSDl2azJOZjlhTUpiYWpBNTRUZkJZTGdJZ1pXOGhkVkRtazBEaWFxVUJlLURuV2lOMzBMeWlWcFRFQlJHMFZBNlNxcW1yNkVHVUNNRDEwZ1Q5RGF2UUNpMUdBZnNiNjU0SzNhR2dNeFNZTzZHaXhvUGhjVUI2WF9OM3V1QXFsbGVpYjdfRDVRU1dZclFraHIwY05qbEtSN2fSAeYBQVVfeXFMUHJzRlJPcGFGMC1YT0tBalNmVENRdVZhWXEtYWpaT2JxbzdaWkhRRnllcU5PV3BxS2JwcHRGcVAxZDNQYUtEd0pGXzlsdkxneDc1SmdSeFRRQndZcXNJbDFSOV80d19sQ2RWWllaSVV4bmdZem9Rb1pvTFFkVDRlRGMzWG1WOTVsdVJJVkdFM2lyRTZNNTgzR0g2aU9qUDlQajRrX1EzSHlMRlBhdXNNd25TYUI2N0Z4bTVfNlBMRmdUU0FOQ3ZyLWJtcWFILTRZMGRwZnMtMFoxdjFsYTFjRXk2NWQ1aFE?oc=5",
      "dominio": "bloomberglinea.com"
+    },
+    {
+     "fuente": "Reporte Minero",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ3JCN3RsVXhYelFPcWdmV19XYkcxVlkteDJvME5JU2JhRVpQbjFJdGI1b2JRSldXWWhfdWQzTnV4TDFiWU45LUdxOXBRWHl6aVh5N2wwVGtTb3c4Zk9UMXFuNGhRZTJwc1dGeWtlRmlPZHgwQkF1OVRkVl9kb2JLdXNvZHc2R3JaeU9semJfM2VsZU5EcV9FN3YyTlhZdk1WamRpblZaMEVKaC1jUXc?oc=5",
+     "dominio": "reporteminero.cl"
     }
    ]
   },
@@ -2656,59 +2661,127 @@
      "dominio": "bnamericas.com"
     }
    ]
+  },
+  {
+   "titulo": "Chile: Kast responsabiliza a Anglo American por emergencia ambiental en mina Los Bronces",
+   "fecha": "2026-12-28T12:16:19+00:00",
+   "visto": "2026-12-28T07:45:17.102110-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/chile/chile-kast-responsabiliza-a-anglo-american-por-emergencia-ambiental-en-mina-los-bronces/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Estudio de iMercados identifica las razones tras el crecimiento de la minería cuprífera en África",
+   "fecha": "2026-12-28T12:34:16+00:00",
+   "visto": "2026-12-28T07:45:17.102110-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Minería Chilena",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaVYxdnJCLTNwVm9uc3pzbC13d24xWEVhcEd6SktYUlU4MXhXUGJlcURJU0tNU09FYzJrVHlaRFVYbG9aLUhCNHJwR2JqekpZdl9xNi1hUU9JcFMtbi14YmFpX3VFY0pobjVWYlJtQ2l3Vm5NR3RNNVQ5ek95NVFrRTZXTXJLZmFMVC1QaGpEWk0ybzF4aFQ1TnZPZjhINkhsc3F4MC01TnZYNmx0ejZrWGktSUljZnpS?oc=5",
+     "dominio": "mch.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
+   "fecha": "2026-12-27T08:00:00+00:00",
+   "visto": "2026-12-28T07:45:17.102110-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSEpfSWt5ZkJYc0tUUFR4TGFsYnpzcTV3azdUdzhmQjRUT2pmWWZhNy1kRENfaGNqeDlmZ2M3WFBRcHVJRWpDcTRDbTlRSXVUd0hseDNEcU02UzNZVVcyajNhOS1hckNZWThBdjZNdW9ZTmg3QW1FR1ZZaDBRZzBGUks1YnJtdzlzMWNwZzBYRllGdExTdHdzZ2hhSlFlZFNHTFZkRkFn?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold Futures Extend Losses to Three Sessions",
+   "fecha": "2026-12-28T10:26:52+00:00",
+   "visto": "2026-12-28T07:45:17.102110-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbndwZDZ0bXozYVpJVkg4OExHQzc5ZXFBMnducGd2cjNhZFdkSm1rU05iUExZWTIwbjh4QmZCN2hKcWVtV2pxT0xBZXh1N19zUG5ZbWFCOHM5dUsyeldKM3ZCMkhGcTZZTGRjcmFtSk5mUGJHanptU2ZtdkVfR0F2ME5faVdzeUdIeEltMGtCVlZLaVFkS2VHSDRiaXhPTFJJY25jOUZpYm5sSjZiaUk5R3h3?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-28T07:15:39.843407-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T07:15:39.843407-05:00"
+   "ultimo_ok": "2026-12-28T07:45:17.102110-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T07:15:39.843407-05:00",
+   "ultimo_ok": "2026-12-28T07:45:17.102110-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-28T07:00:24.979031-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-28T07:45:17.102110-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T07:15:39.843407-05:00"
+   "ultimo_ok": "2026-12-28T07:45:17.102110-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T07:15:39.843407-05:00"
+   "ultimo_ok": "2026-12-28T07:45:17.102110-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T07:15:39.843407-05:00"
+   "ultimo_ok": "2026-12-28T07:45:17.102110-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T06:45:19.768508-05:00",
+   "ultimo_ok": "2026-12-28T07:45:17.102110-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T06:45:19.768508-05:00"
+   "ultimo_ok": "2026-12-28T07:45:17.102110-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T06:45:19.768508-05:00"
+   "ultimo_ok": "2026-12-28T07:45:17.102110-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T06:45:19.768508-05:00"
+   "ultimo_ok": "2026-12-28T07:45:17.102110-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
