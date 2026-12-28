@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Gold Price History: Charts & Historical Data",
-   "fecha": "2026-12-25T11:45:14+00:00",
-   "visto": "2026-12-25T10:45:20.636057-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0NzVhSkFVMmhPa244OVBOazVTaktCQVFIX0pXcldhSXhaMVMzeFVfQWk1Q3RlYzJsZlotZEJ5R282cEVvTGhWWlhCR1VJQ2xEem9aa25mQQ?oc=5",
-     "dominio": "kitco.com"
-    }
-   ]
-  },
-  {
    "titulo": "Incertidumbre y miedo en cinturón agrícola de Santiago tras derrame minero en río Mapocho",
    "fecha": "2026-12-25T15:46:00+00:00",
    "visto": "2026-12-25T11:45:21.015194-05:00",
@@ -3241,59 +3224,231 @@
      "dominio": "redimin.cl"
     }
    ]
+  },
+  {
+   "titulo": "Africa forecast: States raise the price of mining access",
+   "fecha": "2026-12-28T15:35:56+00:00",
+   "visto": "2026-12-28T10:45:32.708219-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://www.mining.com/africa-forecast-states-raise-the-price-of-mining-access/",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Freeport Stock Is 36% Off Its High With a 15% Copper Tariff Hanging Over New Year’s",
+   "fecha": "2026-12-28T15:12:49+00:00",
+   "visto": "2026-12-28T10:45:32.708219-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://247wallst.com/investing/2026/12/28/freeport-stock-is-36-off-its-high-with-a-15-copper-tariff-hanging-over-new-years/?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Minería reunió a expertos en aguas, relaves y operaciones por la emergencia en Los Bronces",
+   "fecha": "2026-12-28T15:07:10+00:00",
+   "visto": "2026-12-28T10:45:32.708219-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdHJDOTIyY2lqel9wemNqUHBUOTA5RjN3LVE4MGktbnc4b244c1poV1p4MWpheGVXSHJMZXgySEI4V0N4TzBtb1ZCcVU2Q1lZZEIyX0tFaEQ4dFhRLUpFd1ZlLVZCdWF4M2toSVhrOWNpZExWaHR3SUgtTU9SYS1lWmdDMFhTdVBUOGR4Q3prWHI2dzdiWGpzTmROYTBtNjZFUklad3hNWUQ0OUphdWpicFFn?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Nuevo mapa minero de Chile permite conocer la ubicación de 839 relaves y su cercanía a los ríos",
+   "fecha": "2026-12-28T14:46:29+00:00",
+   "visto": "2026-12-28T10:45:32.708219-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUUFkb1lKcDBOd1cwc0VQVDhYc3pVQUhyUzJwQ2NFbksxNDVaeDJVZ3MxSnBFdG9oSHlRU09KUHZsSEk2SHlGSGNiZGJrNENzZHNBUGFUZUlpYUs5TW53Z05Kck15T0xOeV8zT2VtLWlqOUFHY3RwQ0lNUjJub2NXbkVvd3pobmpzNzNOTTNSWlpNcFBPQkRvZ19TVGpqV2ctczVXNlFmSklkWUN3Qllqc1poUkczcU9haEE?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Golborne advierte que las descargas de Los Bronces pueden erosionar la confianza en la minería chilena",
+   "fecha": "2026-12-28T15:10:01+00:00",
+   "visto": "2026-12-28T10:45:32.708219-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNC11U2lUTVBtM1A3SEl6Mjl3bkdkY2QxbG5DSEpXMVpia19wWW10RFhJVnpIT0xDREVOSjM0NTBPLVY1ZWdtVERWLThhdUZpcWxWT3hkWklLeHV5ZE9HeXREWGtfd1pEVHB0dkI1dkk0T0RBc0YtQjNFQWxkRzRYVnp5UTlIcF9DdmZFRy1RTjdBOUlMZmFvbnZ0a1M2alZxaTZyNDBIWE84UUNUeHZ2dV9NdjVnT3NpSTh3Z0Q1a0tLRWs?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Kast busca recortar US$6.000 millones de gasto y Dipres prevé menos traspasos de Codelco en 2027",
+   "fecha": "2026-12-28T14:55:48+00:00",
+   "visto": "2026-12-28T10:45:32.708219-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX0lUWHc1VlNEZjJVb2NtdHhORTlQLTRDdkdzRC0tQzlzOVd2VHNSOGZjQlpFQldpMmlObkwwLUZRdVgyWnJkVVllQlVwcDRSb3FtenVrcG1KbV9KODV3R1laRWJtNVNZcVhZQ1NUaVpDaDRPSmtTQnYzTlhwV1ZVMC1rc3lFZ2lpcTFNb2xRaTc3OWZueUtBS0NpTFV2OXZGSlBCZDU1RnBNbkxpOG5JSGFZc1NRSUkzRHF3?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Chile revisará las metas de reciclaje de neumáticos mineros ante un aumento de las exigencias en 2027",
+   "fecha": "2026-12-28T14:56:26+00:00",
+   "visto": "2026-12-28T10:45:32.708219-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNklBNU1pcExJX1E1NWNrUHJSSHhGSE1XbHpIbUlTT2hzMlBWOUlEMlV1b0RPMllKY0tnSWFaNEVrZnlPbzNDZU9NeG9LX21uQlNaYy14TGk5ZGltUHdNaFV4LU1XOUZBRXVJWk85cHkxR3hmcWs5V3UzdTNPNWxRU3YweGE2eVkzS2hwN3Q1bmdBQVRWSDQwTXJPemtPeFNUcmd3OVlaZ0ZaNF8tZWh3Qmw1RnpaT1E4ZE1fUFg1N2s5UQ?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Antofagasta lidera en inversión total y Atacama en gasto de 2027 para las obras que partirían ese año",
+   "fecha": "2026-12-28T14:56:13+00:00",
+   "visto": "2026-12-28T10:45:32.708219-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcDJNNWpnOUdqZVdqUmU3LXRuTmJYWWpOOGxURUhsTGozYUMxTGJMSEhqZkI2bjk4UDAxZ1U0b0JkSEVCdTV5VTdRRlRwQ0FVXzAtVm1TampXOGhqcnFPVUZRSGNlUlVxT3FGbkdmZm5ITGxmQ0ZYVWk0SUwzYTQxcVZyYUxXMzB4TFpBQW40eE1nSTF0SFRaMEF6ZHpuT0ZQVDZiRjByMFdlU0sxWmdDMEhmYlV6eWRQdzZDNDg3S29Gdw?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Indonesia to charge new levy on some miners",
+   "fecha": "2026-12-28T13:43:38+00:00",
+   "visto": "2026-12-28T10:45:32.708219-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmeVI4ZnBWdmNsRXFFd1FKUDF0UEUxY3NCU0lVNzZKdWw3X2plWWtXZ29qT21MZWNCVmtESExiS1AyWHh2QUtqaTN4c0dZdFdWOVZ5U1huUGVySWdYdjRyWFNRb3hLMUZFNi02VmtNbG11VUx0cHhTaWJmVQ?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Titan Mining Corp. (TII) Financials - The Wall Street Journal",
+   "fecha": "2026-12-28T10:38:00+00:00",
+   "visto": "2026-12-28T10:45:32.708219-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdjZLVEpvYzRXdm1ZSE5Ha3B1aUFYTmNESUlBdTJXQzNWVFpsVkxzbS1zeVVnMTJJTHp6OGVUV282MDJINmFSeUVNaFVrSDYyT3kzUGVuSU9NbWFzZWUxc2xRRnl0VTZiMUk3STl4Z0V0eUxVVTRmcEVEeWhpWXlndmNn?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 6,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-28T07:15:39.843407-05:00"
+   "ultimo_ok": "2026-12-28T10:45:32.708219-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T10:15:21.303478-05:00"
+   "ultimo_ok": "2026-12-28T10:45:32.708219-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T10:15:21.303478-05:00",
+   "ultimo_ok": "2026-12-28T10:45:32.708219-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-28T10:15:21.303478-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T10:15:21.303478-05:00"
+   "ultimo_ok": "2026-12-28T10:45:32.708219-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T10:15:21.303478-05:00"
+   "ultimo_ok": "2026-12-28T10:45:32.708219-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T10:15:21.303478-05:00"
+   "ultimo_ok": "2026-12-28T10:45:32.708219-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T09:45:22.819311-05:00",
+   "ultimo_ok": "2026-12-28T10:45:32.708219-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T09:45:22.819311-05:00"
+   "ultimo_ok": "2026-12-28T10:45:32.708219-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T09:45:22.819311-05:00"
+   "ultimo_ok": "2026-12-28T10:45:32.708219-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T09:45:22.819311-05:00"
+   "ultimo_ok": "2026-12-28T10:45:32.708219-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
