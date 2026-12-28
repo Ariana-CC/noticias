@@ -1,40 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Zimbabwe may delay lithium concentrate export ban, grant quotas",
-   "fecha": "2026-12-24T18:57:42+00:00",
-   "visto": "2026-12-25T12:45:22.307349-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdUxIQlFKQXM3SEFqZGp5cTdiTmdIYWlpdUxqQlhsSjh0a1RLTWs1ZGs1TjVlRE5ZTnNYeUl2YzdYSTRQX0kxQTcyY0ItWTZKMDZVSVBXdnBVRzJCc1NRTjI0d3J0V0l1MWs4bnZSbGNkOWhQRGlSM043TS04cUNnVE80cm1sa2FzRXRXZ01MSXVzMmdx?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Trainer at Rio Tinto",
-   "fecha": "2026-12-24T10:40:36+00:00",
-   "visto": "2026-12-25T12:45:22.307349-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pUS1vT09XNFgxUDFuNERpS2c2cHNCX3Etbmx1NjJITzdPZ0JVY3RaYWEyeWdKNllob3k1MTRkVnd2X3VfeC1pRkJRMG50UTVxOGlTQ3Bubi0?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
    "titulo": "Teck extendería etapa de construcción del proyecto Zafranal",
    "fecha": "2026-12-25T18:41:23+00:00",
    "visto": "2026-12-25T13:45:16.664820-05:00",
@@ -3579,39 +3545,56 @@
      "dominio": "kitco.com"
     }
    ]
+  },
+  {
+   "titulo": "México cuenta con ocho proyectos mineros que demandarían inversiones por US$ 2,650 millones",
+   "fecha": "2026-12-28T17:48:46+00:00",
+   "visto": "2026-12-28T13:15:25.419743-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/mexico/mexico-cuenta-con-ocho-proyectos-mineros-que-demandarian-inversiones-por-us-2650-millones/",
+     "dominio": "rumbominero.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 4,
+   "fallas": 5,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-28T10:45:32.708219-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T12:45:21.222747-05:00"
+   "ultimo_ok": "2026-12-28T13:15:25.419743-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T12:45:21.222747-05:00",
+   "ultimo_ok": "2026-12-28T13:15:25.419743-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T12:45:21.222747-05:00",
+   "ultimo_ok": "2026-12-28T13:15:25.419743-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T12:45:21.222747-05:00"
+   "ultimo_ok": "2026-12-28T13:15:25.419743-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T12:45:21.222747-05:00"
+   "ultimo_ok": "2026-12-28T13:15:25.419743-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T12:45:21.222747-05:00"
+   "ultimo_ok": "2026-12-28T13:15:25.419743-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -3635,26 +3618,26 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T12:15:20.253582-05:00",
+   "ultimo_ok": "2026-12-28T13:15:25.419743-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T12:15:20.253582-05:00",
+   "ultimo_ok": "2026-12-28T13:15:25.419743-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T12:15:20.253582-05:00",
+   "ultimo_ok": "2026-12-28T13:15:25.419743-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T12:15:20.253582-05:00",
+   "ultimo_ok": "2026-12-28T13:15:25.419743-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-28T12:15:20.253582-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
