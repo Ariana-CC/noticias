@@ -3972,39 +3972,92 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "Fernando Castillo advierte que la corrupción institucional debilita la lucha contra la minería ilegal",
+   "fecha": "2026-12-28T21:57:55+00:00",
+   "visto": "2026-12-28T17:15:19.124037-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/mineria/fernando-castillo-corrupcion-mineria-ilegal/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "MineWatch gana contrato para monitorear zonas sin internet en cuatro minas de Buenaventura",
+   "fecha": "2026-12-28T21:48:27+00:00",
+   "visto": "2026-12-28T17:15:19.124037-05:00",
+   "empresas": [
+    "BVN"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMTI1cUdMZTFobE5pYi1QTDdDc1hmVmp1NDZ5ZHExbWdIRHFaNlBkbjFmci1JX0lXcTB5Yk9yN1phZldkdmtLRkExUjNRakprbGtESmxHc2twaFc1dzh6V2NEc2VYZjBUVi0xRTdhQTg2R2VqZTQ4U0RlUGxFcVpUNWU5cmJPb2ZzcnU0WmtGV3gyNnVIWTJKX2NYcUx2LUljdHZqdWhlMGZQLTI2UlhralBMcw?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Ausenco: \"Certeza jurídica pesa más que invariabilidad tributaria en la minería de Perú\"",
+   "fecha": "2026-12-28T21:47:34+00:00",
+   "visto": "2026-12-28T17:15:19.124037-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUUU4ZDhQYVdGd3NnTjFQcTRnczFVbVhDUzJiVFlScmpHdTdPTkF0M2dMaEYwcHR4cWpFdWtWZkVsd2J3N1VTU3ZVZ2ZfNmhINjk2aVdQX01XN1IzUWRKNFlCbEx4X2ZFUU9uRW84WkxkZDlNc1paSUdaczVCdFF6cThwRzBRQ015bkNITzJ5VFBka2VNb3NIZGxibVRoUXYwT3Q1MVJ2bkVXZ2tPN01ZM0hob0NMSmRHVXlWVnBKYTdRWXFQS0E?oc=5",
+     "dominio": "bnamericas.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 3,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-28T15:45:39.790438-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T16:45:22.384773-05:00"
+   "ultimo_ok": "2026-12-28T17:15:19.124037-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T16:45:22.384773-05:00",
+   "ultimo_ok": "2026-12-28T17:15:19.124037-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T16:45:22.384773-05:00",
+   "ultimo_ok": "2026-12-28T17:15:19.124037-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T16:45:22.384773-05:00"
+   "ultimo_ok": "2026-12-28T17:15:19.124037-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T16:45:22.384773-05:00"
+   "ultimo_ok": "2026-12-28T17:15:19.124037-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T16:45:22.384773-05:00"
+   "ultimo_ok": "2026-12-28T17:15:19.124037-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -4028,27 +4081,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T16:15:24.365191-05:00",
+   "ultimo_ok": "2026-12-28T17:15:19.124037-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T16:15:24.365191-05:00",
+   "ultimo_ok": "2026-12-28T17:15:19.124037-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T16:15:24.365191-05:00",
+   "ultimo_ok": "2026-12-28T17:15:19.124037-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T16:15:24.365191-05:00",
+   "ultimo_ok": "2026-12-28T17:15:19.124037-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T16:15:24.365191-05:00",
+   "ultimo_ok": "2026-12-28T17:15:19.124037-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
