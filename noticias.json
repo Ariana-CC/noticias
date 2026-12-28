@@ -1,40 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Madre de Dios: Mafias del oro ven sus finanzas debilitadas tras contundente golpe a la minería ilegal",
-   "fecha": "2026-12-25T16:03:15+00:00",
-   "visto": "2026-12-25T12:15:22.453812-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "La República",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZ1FiZkZlQmxUZkQ0UElXTGs0dHhlZ0JvaGFfLVFqSEN3MlZ6TTllZGpmZmRmVTBtNE1tVHR3bWFMMEJWbk94aUlORFpLTmZSSlROazR0UjBteWZXTzJ1djB6SEx6S1NKQTFYOUxnZ2FlNW5CTXNFcXpGVHRsM0M2cElCZlg2UDA0WldwQ0hiZWdzSFFibkIzOXJNWDBWRkJ5ZGF2UG8xTWlKZFZmeGRTeEtLSVRzZl8tQTQzV3JMNEhmeHQxR3Bub29nY0xIZkxucFBsSTZiSW45Z0VvUy1tS2swM0puNGJMNkNVN3c4bUs0YVZObkFwbU1WVDloV0hB0gGGAkFVX3lxTE9NTU9CLV85TlduMzJiU3BwMDlQem03MXZITEZoY3ZWTUpwRFJjVUNsb0xJaUVHeFBDS1dmdTJNcWEyd1AwYnBfX0Q0NFBKU1NCZngyRGo5aUxRd044TTNxc0Y5VmF4RWtGTEo2VDRFZVlnWUJ2bVFBUnlPTTNFSUY3YUtjLTIyaUpqeTNLRHpqWVJUOVJoRVhTOHduZ3AwWDdLcFV2TnZaYWZQWjJNTnZuUGVwa3RxLWhyaGdHekUyT1JRLWFZMDRyeE9GWnhLdTlrZm5uZFFZU0ZwQVBVbGFjRDVzbTU5MnhrU1BEeEdnczltYXZWUUJLd2tUOXpiS1dPOV96ZHc?oc=5",
-     "dominio": "larepublica.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Hannan amplía la huella mineralizada de Previsto en Perú y acumula 1.078 muestras con presencia de oro, plata o cobre",
-   "fecha": "2026-12-25T17:13:02+00:00",
-   "visto": "2026-12-25T12:15:22.453812-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUWlRTFRVakJaM2p4Y01wN2RPVkY5c05PSDdsNUZXeV91Yk1BdzNvSzJuOVVjOEgtWFRZaUNnbjFCNl9kTWx1SlN1Vi01NDR5MDBYNTZkYkMweGJqU2M5YjM2cXI2bXFCSkw4aTNTOXp1R196aG91U2xoUXBEMFQzcDgxRGNnTDZlMDRTVDlhNDZqQTlwUFZmLS1fS2VWWDRHMkYydDBCVHNLeDAyYS1yY21jcjQwT3hZVmhqN2lqdDJqakItVzFRQTFLMXE3VG80ZDZ4WkF3?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Zimbabwe may delay lithium concentrate export ban, grant quotas",
    "fecha": "2026-12-24T18:57:42+00:00",
    "visto": "2026-12-25T12:45:22.307349-05:00",
@@ -3528,59 +3494,144 @@
      "dominio": "kitco.com"
     }
    ]
+  },
+  {
+   "titulo": "Contaminación del agua en Chile deja al descubierto los riesgos de la minería del cobre",
+   "fecha": "2026-12-28T17:00:43+00:00",
+   "visto": "2026-12-28T12:45:21.222747-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcHM2dWZ6dHpucnByQlpiOFltMHhtLXFadGp1QURtRGxORmpXakNfMG1RZnphNmZfQmVwTExIdVpmQnRkWmgzN2hsQUVXMk16TzFKYzNfWGRsQWNUN3czZVJiRDhLUXlwb2lrSFRSc1BobHpDNXZWLVBfM3QzZlhSRVE0N2xISWdteDZRVVNxckwxdm5Xd3JFTi05Z2dCWU92T1k1bnZqb01aTmNqMUpwc0JGTDBfaVJpN2NwSGdWeVZHWlk1T0ZvZnRB?oc=5",
+     "dominio": "bloomberg.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold price declines in line with equities after US strike on Cuba",
+   "fecha": "2026-12-28T17:18:13+00:00",
+   "visto": "2026-12-28T12:45:21.222747-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObnRLbXJKck12dUxhbGkwTUZmbkxZSzZXOGFmQ29sSngyUjJlQ2tmUXV6Z1ZiTUJXNUdCV3g0cUxPNU9CNEI5Slh3RjA2c2xPWmpiVXR3clpMOFVEY2N2Qk1HOUJMX3dEU3NqSVRZMG1jZG04OTBuSGNNY0NJcHdEZEc3bUgtSTJ6ZFNacjVGY3NOMGEyQU5WVQ?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold could hit new record highs in 2027 as the Fed runs out of room to tighten – GraniteShares’ Will Rhind",
+   "fecha": "2026-12-28T16:29:38+00:00",
+   "visto": "2026-12-28T12:45:21.222747-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTUkzcFpySlQtbEhLWjAyaWJrUnVNaXZ4OFVySnhPRkM1RHZoY2hudS1iUl8xQjRyVXAwWEdpa3l5MHRiZTVON0pYWk15VnFDQkdSdXhZcDhjX2lWV3B1NGVCTnVqSW43QUJBbmtodlJ3RFBwbTE3VmZMWVdMWko0a1A1ZTFZT0puNlczaF9LSFhEZzd5bVhTckRuVTZlZktvYkQtNEJkREctU1pk?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Precious Metals Prices Canada | Gold, Silver, Platinum, Palladium, Rhodium in CAD",
+   "fecha": "2026-12-28T16:33:29+00:00",
+   "visto": "2026-12-28T12:45:21.222747-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqalFQMEJZcTRGQUUtck45dzl5MEtzYmFhZURNVVU1NnFwcXZuNG9MQnhoenNBc28yV2RHU18wM3BuT3RpRnJPQ0FKbkNzMmlLbWxUUmduQjdPUFpGSkt3?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Silver Price Canada Today | Live Silver Price in CAD",
+   "fecha": "2026-12-28T15:00:00+00:00",
+   "visto": "2026-12-28T12:45:21.222747-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1MZDRUVzg4QjdZWjNaT29QYlRYZWFTNjdBZjBSRy1jZ3ZtSW1EVXBzMk0zOE55ZGtCam1JZ3RkbnJFaWY1OHVmRk9xVVgzVEJoZEZZOVFEMA?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-28T10:45:32.708219-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T12:15:20.253582-05:00"
+   "ultimo_ok": "2026-12-28T12:45:21.222747-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T12:15:20.253582-05:00",
+   "ultimo_ok": "2026-12-28T12:45:21.222747-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T12:15:20.253582-05:00",
+   "ultimo_ok": "2026-12-28T12:45:21.222747-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T12:15:20.253582-05:00"
+   "ultimo_ok": "2026-12-28T12:45:21.222747-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T12:15:20.253582-05:00"
+   "ultimo_ok": "2026-12-28T12:45:21.222747-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T12:15:20.253582-05:00"
+   "ultimo_ok": "2026-12-28T12:45:21.222747-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T11:45:19.767808-05:00",
+   "ultimo_ok": "2026-12-28T12:45:21.222747-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T11:45:19.767808-05:00"
+   "ultimo_ok": "2026-12-28T12:45:21.222747-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T11:45:19.767808-05:00"
+   "ultimo_ok": "2026-12-28T12:45:21.222747-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T11:45:19.767808-05:00"
+   "ultimo_ok": "2026-12-28T12:45:21.222747-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
