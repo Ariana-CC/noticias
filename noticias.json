@@ -3727,39 +3727,56 @@
      "dominio": "rumbominero.com"
     }
    ]
+  },
+  {
+   "titulo": "El dólar alcanza los S/3,50 ante el aumento de las tensiones geopolíticas y la caída del cobre",
+   "fecha": "2026-12-28T20:05:22+00:00",
+   "visto": "2026-12-28T15:15:19.527800-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "El Comercio",
+     "url": "https://elcomercio.pe/economia/peru/el-dolar-alcanza-los-s350-ante-el-aumento-de-las-tensiones-geopoliticas-y-la-caida-del-cobre-l-precio-del-dolar-l-ultimas-noticia/",
+     "dominio": "elcomercio.pe"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-28T14:45:33.431413-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T15:00:25.119574-05:00"
+   "ultimo_ok": "2026-12-28T15:15:19.527800-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T15:00:25.119574-05:00",
+   "ultimo_ok": "2026-12-28T15:15:19.527800-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T15:00:25.119574-05:00",
+   "ultimo_ok": "2026-12-28T15:15:19.527800-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T15:00:25.119574-05:00"
+   "ultimo_ok": "2026-12-28T15:15:19.527800-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T15:00:25.119574-05:00"
+   "ultimo_ok": "2026-12-28T15:15:19.527800-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T15:00:25.119574-05:00"
+   "ultimo_ok": "2026-12-28T15:15:19.527800-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -3783,27 +3800,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T15:00:25.119574-05:00",
+   "ultimo_ok": "2026-12-28T15:15:19.527800-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T15:00:25.119574-05:00",
+   "ultimo_ok": "2026-12-28T15:15:19.527800-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T15:00:25.119574-05:00",
+   "ultimo_ok": "2026-12-28T15:15:19.527800-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T15:00:25.119574-05:00",
+   "ultimo_ok": "2026-12-28T15:15:19.527800-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T15:00:25.119574-05:00",
+   "ultimo_ok": "2026-12-28T15:15:19.527800-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
