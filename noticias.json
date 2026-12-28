@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Mine Engineer in Training at Hudbay Minerals",
-   "fecha": "2026-12-24T08:23:44+00:00",
-   "visto": "2026-12-25T01:45:23.480187-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyMUduWm16VDlJV0poV1h6SGh6SDFHSXZDWTVibGp1UmpqcjdkMGZXejczTVZrSkREdl93QThjYnlTZUJCTG5qMElXcXpSeVg5NkVVX09hbGdHdW1fUjd4MlRGUG5qWFByUEY1bzZaZnU?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
    "titulo": "China copper smelters group does not set TC/RCs guidance for eighth quarter, sources say",
    "fecha": "2026-12-24T16:57:31+00:00",
    "visto": "2026-12-25T02:45:31.275892-05:00",
@@ -2712,59 +2695,76 @@
      "dominio": "infobae.com"
     }
    ]
+  },
+  {
+   "titulo": "IEEFA propone electrificar camiones mineros sin reemplazar toda la flota de una vez",
+   "fecha": "2026-12-27T18:15:46+00:00",
+   "visto": "2026-12-28T01:45:25.925508-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZmJLWkRjbDhXem9Dd05FdUNjWHNsVGJUcVN4UWhiY09WRG9nb0NTNDk2RlRSSW9FQnFQcXF0U2FKTFZCN3RQMmFtR0M0OGFQM29MQ3BUWE14NGZHNENkLWFET2tMZDVsdnU5b21Ta0hVMndnWU55Zy01blRXRUJPeUpSaHFLenYzSHYycnlNWlJoazFJdE41cW5rdy1idHNCTnpQeW9WS3NWZw?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 5,
+   "fallas": 6,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-27T22:45:38.760894-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T01:15:21.602773-05:00"
+   "ultimo_ok": "2026-12-28T01:45:25.925508-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T01:15:21.602773-05:00",
+   "ultimo_ok": "2026-12-28T01:45:25.925508-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T01:15:21.602773-05:00",
+   "ultimo_ok": "2026-12-28T01:45:25.925508-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T01:15:21.602773-05:00"
+   "ultimo_ok": "2026-12-28T01:45:25.925508-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T01:15:21.602773-05:00"
+   "ultimo_ok": "2026-12-28T01:45:25.925508-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T01:15:21.602773-05:00"
+   "ultimo_ok": "2026-12-28T01:45:25.925508-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T00:45:24.222830-05:00",
+   "ultimo_ok": "2026-12-28T01:45:25.925508-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T00:45:24.222830-05:00"
+   "ultimo_ok": "2026-12-28T01:45:25.925508-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T00:45:24.222830-05:00"
+   "ultimo_ok": "2026-12-28T01:45:25.925508-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T00:45:24.222830-05:00"
+   "ultimo_ok": "2026-12-28T01:45:25.925508-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
