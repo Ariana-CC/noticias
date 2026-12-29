@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Qué estudiar para trabajar en minería: las especialidades técnicas con mayor demanda hacia 2034",
-   "fecha": "2026-12-26T03:01:44+00:00",
-   "visto": "2026-12-25T22:45:16.839506-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ0hYWERlOWFlOHhya181LUhYd0lRNUZsNDlMektqMzBOMEZEZHdVNnhlbGFaNG5Fb201enRlajFuN3Z6bXJSa3ZwZlVQQXZjTDMzeHJJd1BtY00ydDFqeGI4R2dpdWR1MnJzc2FpUlRFYmIwLUxzc0trNjhNYW1Ba04zZDJIa3BrVlN4MlJUZkxWYmEtMjI5UUFJUC1TbjBtY2kxRGZfel9NTU8xLTRKLW1nZlh2eW10?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "¿Trabajas en minería o tienes un oficio sin título? ChileValora permite certificar tu experiencia laboral",
-   "fecha": "2026-12-26T02:51:01+00:00",
-   "visto": "2026-12-25T22:45:16.839506-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd0kyNDBMdGtTeGJoSGpWYlhDTl9jamdCMmlNRXpyZzJlSzY2M0Jjb3Y0Y3hTUHM0a2Q3bHZZMXpTQjVGZW1aX1RVWkdYZVh4ZzlCdENOSHFVbmNRY0I0bWctZklYM0k4TG5yNVhubTB5dW41Rkd0dGVtbWFUbS13Yk5sNDE3OUVaZzV0aHpLLWRzWWJqZXlZNFp1cExtcHFqQ19JVUEyRkJ6RmRMeVprbWtwdUxidXp5b214dzBvMFFmVmE5?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Specialist HME at Rio Tinto",
-   "fecha": "2026-12-25T14:00:22+00:00",
-   "visto": "2026-12-25T22:45:16.839506-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50Y1l5a0J1QVBGbXdVVWxZbHd2TXZrSlI0bXVoQWtPOEZ5WjAtdkxNUFFQYnZWRTJhN2dfWmdsWmd4eUdaMTlTZVdTdEhaNHlXeHYyRnVlQW1aM2hoRWVDSHJR?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
    "titulo": "The Alaska Dividend: ¿Qué debería hacer la Argentina con los dólares del petróleo y la minería?",
    "fecha": "2026-12-26T05:12:00+00:00",
    "visto": "2026-12-26T00:45:18.624622-05:00",
@@ -3978,59 +3927,178 @@
      "dominio": "infobae.com"
     }
    ]
+  },
+  {
+   "titulo": "US-based Virtus secures $475 million financing for Congo copper, cobalt mines",
+   "fecha": "2026-12-28T13:18:58+00:00",
+   "visto": "2026-12-28T22:45:21.585679-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORURYVnpES05iaW5hMVFjbThsZ2w4MkNJaVRkUTFNUU0xMjdSYmV3MmJMZ2Y1N3Ztbl9qSkFmX2ZURFR5bDRjRGg5NlJZWEFHOHh3NVAydXZ3aVlaRkFCMFpuMTFRTkVMRUVFYkJPRXNSX3FpT0pEYkQzTE1NcU5nSkhYR0RiaWE0WHdfTFl3QUlBZXZJWG42Q3Y3cFBJVk9pSzVObUtn?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Production Site Support Analyst - IT at Rio Tinto",
+   "fecha": "2026-12-28T19:23:49+00:00",
+   "visto": "2026-12-28T22:45:21.585679-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83Nm1Wd3FVR2cwaDdvWHN1UkJ3bmdnTFNkd3VZM1pOREh1aGZtRDBnQkVKNUpTOTBQdWp6ajNGcGwxa0JvTmFOb1g1Um1FOVE5MG1sUGV3SDZWUzZFeDd2eF9mMVNOVlh3R2tlOWZuNXl0OU12RlpsMm11WEI?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Manager, Exploration & Mining Artificial Intelligence at Ma'aden",
+   "fecha": "2026-12-28T17:31:38+00:00",
+   "visto": "2026-12-28T22:45:21.585679-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVURmOHl0Z2FCY08yMzM4M0MtTzMyWU1fbzI5WmVaSFVmZHAyLWpIdlVWeEdyQlpWYVJmakZ3bjFKVjVxemNYRFFGalB5Yy01b2J3M0ZEd3lZMGRpX0JNTXBsakx2MU1OZGVBRlJ6bGd3Um1EdURxelZNbnI1NmNFWlJjejdzVjY1ZnQzZlZXUFJHUQ?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Engineer, Geotechnical at Rio Tinto",
+   "fecha": "2026-12-28T22:23:49+00:00",
+   "visto": "2026-12-28T22:45:21.585679-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2RFFydW96b05oanNHbzNpVmpTZ3JsMzdpLXhzaUxiekF0aGRyNGk3VGp4R1pTVFF2NUoxR2tGOVJPaTI3NDZxb0xmU2Rpek5PUU10VVhBUGR5TXhvS2Ftd3BYaW5pT0RGV2Iw?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Underground Miners/Operators | Talent Pool at BHP Group",
+   "fecha": "2026-12-29T02:25:39+00:00",
+   "visto": "2026-12-28T22:45:21.585679-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ3FmMzhORTRYaVZHbjNmNmpZTWZ2aWxMOVFnV2xtNEktM05BUmpHdDdaV25rTnViazg0R2Y3NWI0SnZZRzFNY3hWcG1FWDlrX2t1SFprLVhFQVpWTnFDV1pjUUxxOXJmN21rM0dIVEVRNVQwakNCT1k0TVJRak5LZGUxdTJWT2xzYnc?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Harmony Gold Mining Co. Ltd. ADR (HMY) Financials - The Wall Street Journal",
+   "fecha": "2026-12-28T20:12:00+00:00",
+   "visto": "2026-12-28T22:45:21.585679-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aeXI5aXI2dXRwcld3MFFWT2s3bzhOaUJ1bUtMemNOTXphVE1halFjYnNZN1ZwSDhVZHRETWNFMzNmSU9YVE5jY1ptM0pvVWtMcVNFMjhQc0RfUGNXYkkxTnQ3bVRfWnFDODFUekdzSEl3S1dUR0taQm9HTks?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "First Majestic Silver Corp. (AG) Financials - The Wall Street Journal",
+   "fecha": "2026-12-28T20:36:00+00:00",
+   "visto": "2026-12-28T22:45:21.585679-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQzJoTmEwVFJEQ3daMFN6eUxLUDZmNF8zVFAxVTJ4T1MtVG1JZWhkV1BnWG5nYWIzdWNTdXUxMmprNDRKeFZpb1VYZHRZcDk4VlF5SFlqMWJyZnRtS05taVhNTm5oRThWcWstT080T1lvTWtwbjRNNUxCVHF4bEt3Ylotb0Q?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 8,
+   "fallas": 9,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-28T18:15:37.823275-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T22:15:21.430598-05:00"
+   "ultimo_ok": "2026-12-28T22:45:21.585679-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T22:15:21.430598-05:00",
+   "ultimo_ok": "2026-12-28T22:45:21.585679-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T22:15:21.430598-05:00",
+   "ultimo_ok": "2026-12-28T22:45:21.585679-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T22:15:21.430598-05:00"
+   "ultimo_ok": "2026-12-28T22:45:21.585679-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T22:15:21.430598-05:00"
+   "ultimo_ok": "2026-12-28T22:45:21.585679-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T22:15:21.430598-05:00"
+   "ultimo_ok": "2026-12-28T22:45:21.585679-05:00"
   },
   "Google News: empresas (inglés)": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-28T20:45:20.926731-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-28T22:45:21.585679-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T20:45:20.926731-05:00"
+   "ultimo_ok": "2026-12-28T22:45:21.585679-05:00"
   },
   "Wood Mackenzie y Mining.com": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T20:45:20.926731-05:00"
+   "ultimo_ok": "2026-12-28T22:45:21.585679-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T20:45:20.926731-05:00"
+   "ultimo_ok": "2026-12-28T22:45:21.585679-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
