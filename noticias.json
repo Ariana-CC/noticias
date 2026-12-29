@@ -1,25 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Southern busca producir 900,000 toneladas de cobre en Perú: ¿qué proyectos impulsarán el salto?",
-   "fecha": "2026-12-26T12:17:00+00:00",
-   "visto": "2026-12-26T07:45:20.542572-05:00",
-   "empresas": [
-    "SCCO"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Gestión",
-     "url": "https://gestion.pe/g-de-gestion/reportaje/southern-peru-cuatro-iniciativas-para-elevar-su-produccion-a-900000-toneladas-de-cobre-noticia/",
-     "dominio": "gestion.pe"
-    }
-   ]
-  },
-  {
    "titulo": "Relaves mineros de hace un siglo revelan nuevas concentraciones de cobre, oro, plata y galio en Perú",
    "fecha": "2026-12-26T15:05:13+00:00",
    "visto": "2026-12-26T10:15:22.898137-05:00",
@@ -4228,59 +4209,110 @@
      "dominio": "rumbominero.com"
     }
    ]
+  },
+  {
+   "titulo": "Ley MAPE: Minem articula con plantas de beneficio para fortalecer formalización y trazabilidad de minerales",
+   "fecha": "2026-12-29T12:21:54+00:00",
+   "visto": "2026-12-29T07:45:22.368738-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/actualidad/ley-mape-minem-articula-con-plantas-de-beneficio-para-fortalecer-formalizacion-y-trazabilidad-de-minerales/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "These 3 Mining Stocks Pay Dividends and One Is Selling Copper for Nearly 40% More Than a Year Ago",
+   "fecha": "2026-12-29T12:17:30+00:00",
+   "visto": "2026-12-29T07:45:22.368738-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://247wallst.com/investing/2026/12/29/these-3-mining-stocks-pay-dividends-and-one-is-selling-copper-for-nearly-40-more-than-a-year-ago/?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Indonesian mining shares drop after new 60% government levy ruling",
+   "fecha": "2026-12-29T12:39:08+00:00",
+   "visto": "2026-12-29T07:45:22.368738-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaFFBR3c5dzlBX3FvMHhnRkl1R1dVckw4QVY2UXVtN0c0MzRsTWxDeldYaUV0dXNtQzVpWkNvOXNnZWFnS1puNXM2dkdNV2s5X3hSWUp1N2VPWEFIVk5DYWVjQ3YwS0RRV2d2NzdycDAyTVd5eHlLTDlWZG1uODdPVElJZ0dySThVbzljaHdrR1dDX1F6QWdrRg?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 3,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-29T06:45:35.131342-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T07:15:18.935588-05:00"
+   "ultimo_ok": "2026-12-29T07:45:22.368738-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T07:15:18.935588-05:00",
+   "ultimo_ok": "2026-12-29T07:45:22.368738-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T07:15:18.935588-05:00",
+   "ultimo_ok": "2026-12-29T07:45:22.368738-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T07:15:18.935588-05:00"
+   "ultimo_ok": "2026-12-29T07:45:22.368738-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T07:15:18.935588-05:00"
+   "ultimo_ok": "2026-12-29T07:45:22.368738-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T07:15:18.935588-05:00"
+   "ultimo_ok": "2026-12-29T07:45:22.368738-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T06:45:35.131342-05:00",
+   "ultimo_ok": "2026-12-29T07:45:22.368738-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-29T06:45:35.131342-05:00"
+   "ultimo_ok": "2026-12-29T07:45:22.368738-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-29T06:45:35.131342-05:00"
+   "ultimo_ok": "2026-12-29T07:45:22.368738-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-29T06:45:35.131342-05:00"
+   "ultimo_ok": "2026-12-29T07:45:22.368738-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
