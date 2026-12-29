@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Ley MAPE: Minem aún prepara reglamento a cinco días del cierre definitivo del Reinfo",
-   "fecha": "2026-12-26T20:46:29+00:00",
-   "visto": "2026-12-26T17:15:18.764251-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "La República",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZWdOXzMwNHRNNG93YWFMRU9fTDFoNlFNOGJmb0s3NWRSTEZWOXYtRnVaQ044R1VsOUlPRXVJM01aR2ZTU2M4dWU4Q1l2U0c5TnFFakdFYWtFcnN4Q1R0a1hPc0doa1ZSZU1wb1NVQ1B3bHlrb21sNlNPSmdUaWRKUDdGb2pyR0lpbnpaTHdVMWpTRnhLck5NWkIwUlMtZUx0cHdsWmJuSlFITXhaMnZmVHpiMldrM3k1MVBuYVNRWG1IbHpSR1NlTnlsNXFJWTV1d0dya3JERdIB3AFBVV95cUxNellEbVZoQjZVMTFEd1F1Qm56c3hwRlFxSVM0MHBoV0ttU3lucExnVWpnbFBfVGdlT3FLMzdLYWFaemdNWDB6U2ZVMDRZRHNRR2FUMFhvb3JaSHZZVnJUcWFFMzRHWGVnVUNUNE1aTFoxcDlWVC0wWGVtZjY2SlFRWVNSTy1lc0lQYWQ3UURhX0swWEhKeFN2SG1tUW90eFFhNWl5SVFuakk5b1Z3U0tTZ3o2ZmFzMFE4TUs2Mng5MDJfTF9pc0hRUVpKeDFyZ1RvdXNoZFMxNUVWWTdZ?oc=5",
-     "dominio": "larepublica.pe"
-    }
-   ]
-  },
-  {
    "titulo": "SQM270716C00060000 interactive stock chart | SQM Jul 2027 60.000 call stock",
    "fecha": "2026-12-26T19:31:37+00:00",
    "visto": "2026-12-26T17:45:19.175479-05:00",
@@ -5068,39 +5051,56 @@
      "dominio": "kitco.com"
     }
    ]
+  },
+  {
+   "titulo": "Minería concentra 58% de las importaciones del RIGI en Argentina en noviembre: qué compra y de dónde",
+   "fecha": "2026-12-29T20:41:21+00:00",
+   "visto": "2026-12-29T17:15:20.731470-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTUdHR0piLXpKbEprWnNYWE5mWnh4Vm81aHNKd3h4b2k5aXdlOWZqZUl4NDNmZTJ2VVVfRnBRNm1DVjlFTm5HMVJleVF4SVNkRTVhdTBGYXVLRElZbmRPSXQwZXY2UjA4czFTVU8zOTFna191STZpalA1QTFwUTg4Vk9YOW5lYjJheXVDR0tKcTFwMGs0TU1ucmNiYVpaaHB1UXlBUTdFYXMyczhCZlJiWHVWMi1GUHpIcGxhSHRoYjVZalBvY2N1dE9OTDFGTGtYcDhKRzRR?oc=5",
+     "dominio": "bnamericas.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 9,
+   "fallas": 10,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-29T12:45:32.866533-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T16:45:21.282427-05:00"
+   "ultimo_ok": "2026-12-29T17:15:20.731470-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T16:45:21.282427-05:00",
+   "ultimo_ok": "2026-12-29T17:15:20.731470-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T16:45:21.282427-05:00",
+   "ultimo_ok": "2026-12-29T17:15:20.731470-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T16:45:21.282427-05:00"
+   "ultimo_ok": "2026-12-29T17:15:20.731470-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T16:45:21.282427-05:00"
+   "ultimo_ok": "2026-12-29T17:15:20.731470-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T16:45:21.282427-05:00"
+   "ultimo_ok": "2026-12-29T17:15:20.731470-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5124,27 +5124,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T16:15:21.523079-05:00",
+   "ultimo_ok": "2026-12-29T17:15:20.731470-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T16:15:21.523079-05:00",
+   "ultimo_ok": "2026-12-29T17:15:20.731470-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T16:15:21.523079-05:00",
+   "ultimo_ok": "2026-12-29T17:15:20.731470-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-29T15:15:22.206303-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-29T17:15:20.731470-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-29T15:15:22.206303-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-29T17:15:20.731470-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
