@@ -1,25 +1,6 @@
 {
  "items": [
   {
-   "titulo": "SQM270115C00120000 interactive stock chart | SQM Jan 2027 120.000 call stock",
-   "fecha": "2026-12-26T02:17:23+00:00",
-   "visto": "2026-12-26T04:45:32.927216-05:00",
-   "empresas": [
-    "SQM"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Yahoo Finance Australia",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQc2JHcGt6MWJEWDhSZ180bzgzdTZOS3pDdVZnV1lPejZZOUl0cnFiNE9JcjVFVXVvby1BazdqMUlYOGgwZmxRUnNfaHBia0V1eDVvUkhLNjdoSmE1TmdEdUhUSQ?oc=5",
-     "dominio": "au.finance.yahoo.com"
-    }
-   ]
-  },
-  {
    "titulo": "TLC Perú y Corea del Sur: zinc, industria naval y nuevas oportunidades",
    "fecha": "2026-12-26T10:51:00+00:00",
    "visto": "2026-12-26T06:15:20.635409-05:00",
@@ -4167,39 +4148,56 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "​Desgaste de equipos en minería: ¿cuánto pueden costar las paradas no programadas?",
+   "fecha": "2026-12-29T09:44:00+00:00",
+   "visto": "2026-12-29T05:15:19.493473-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/economia/empresas/desgaste-de-equipos-en-la-mineria-peruana-cuanto-cuestan-las-paradas-no-programadas-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-29T04:15:32.693616-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T04:45:22.681258-05:00"
+   "ultimo_ok": "2026-12-29T05:15:19.493473-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T04:45:22.681258-05:00",
+   "ultimo_ok": "2026-12-29T05:15:19.493473-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T04:45:22.681258-05:00",
+   "ultimo_ok": "2026-12-29T05:15:19.493473-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T04:45:22.681258-05:00"
+   "ultimo_ok": "2026-12-29T05:15:19.493473-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T04:45:22.681258-05:00"
+   "ultimo_ok": "2026-12-29T05:15:19.493473-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T04:45:22.681258-05:00"
+   "ultimo_ok": "2026-12-29T05:15:19.493473-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -4223,27 +4221,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T04:15:32.693616-05:00",
+   "ultimo_ok": "2026-12-29T05:15:19.493473-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T04:15:32.693616-05:00",
+   "ultimo_ok": "2026-12-29T05:15:19.493473-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T04:15:32.693616-05:00",
+   "ultimo_ok": "2026-12-29T05:15:19.493473-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T04:15:32.693616-05:00",
+   "ultimo_ok": "2026-12-29T05:15:19.493473-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 4,
-   "ultimo_ok": "2026-12-28T23:15:19.095997-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-29T05:15:19.493473-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
