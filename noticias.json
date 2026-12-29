@@ -4590,39 +4590,56 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Perú puede sumar hasta 1.8 millones de toneladas de cobre mediante proyectos estratégicos: exministro de Energía y Minas",
+   "fecha": "2026-12-29T16:33:26+00:00",
+   "visto": "2026-12-29T12:15:21.333733-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Energiminas",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xZnB4b2hWRE9KT0xrVjZCMXFlMWRYZ1A2ZU9TdmxCWU90ZFhLTU15amVVQTVpZ1dGellQbDRQN0VvWmhIbnBBcG1QVEI0S19XUms1UGZIVWJmTGFrMzdMOEpNQzhlQ29kek5lS2k4YmxZRXNKWnVxUTNB?oc=5",
+     "dominio": "energiminas.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-29T11:15:40.094734-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T11:45:21.993916-05:00"
+   "ultimo_ok": "2026-12-29T12:15:21.333733-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T11:45:21.993916-05:00",
+   "ultimo_ok": "2026-12-29T12:15:21.333733-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T11:45:21.993916-05:00",
+   "ultimo_ok": "2026-12-29T12:15:21.333733-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T11:45:21.993916-05:00"
+   "ultimo_ok": "2026-12-29T12:15:21.333733-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T11:45:21.993916-05:00"
+   "ultimo_ok": "2026-12-29T12:15:21.333733-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T11:45:21.993916-05:00"
+   "ultimo_ok": "2026-12-29T12:15:21.333733-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -4646,26 +4663,26 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T11:15:40.094734-05:00",
+   "ultimo_ok": "2026-12-29T12:15:21.333733-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T11:15:40.094734-05:00",
+   "ultimo_ok": "2026-12-29T12:15:21.333733-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-29T10:15:20.801747-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-29T12:15:21.333733-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-29T10:15:20.801747-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-29T12:15:21.333733-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_ok": "2026-12-29T10:15:20.801747-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
