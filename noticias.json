@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "titulo": "TLC Perú y Corea del Sur: zinc, industria naval y nuevas oportunidades",
-   "fecha": "2026-12-26T10:51:00+00:00",
-   "visto": "2026-12-26T06:15:20.635409-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Gestión",
-     "url": "https://gestion.pe/g-de-gestion/columnistas/tlc-peru-y-corea-del-sur-zinc-industria-naval-y-nuevas-oportunidades-noticia/",
-     "dominio": "gestion.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Divemotor va por Quellaveco y US$ 230 millones: el plan para su negocio de buses en 2027",
-   "fecha": "2026-12-26T10:40:00+00:00",
-   "visto": "2026-12-26T06:15:20.635409-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Gestión",
-     "url": "https://gestion.pe/economia/empresas/divemotor-y-su-apuesta-por-quellaveco-el-plan-para-su-negocio-de-buses-y-vans-en-2027-noticia/",
-     "dominio": "gestion.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Founders Metals amplía dos descubrimientos de oro en Surinam y extiende uno de ellos a 1,9 kilómetros",
-   "fecha": "2026-12-25T21:25:26+00:00",
-   "visto": "2026-12-26T06:15:20.635409-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOelV5Q09Db0d1SlhRUTlpZDBTbGJCbUpMTm5wY1FBNklhd25ycV9TNWs4OEhfQkxxeXJBRDZvMUtaM3A1QjZtc05LeTFWa0kybmJWbjZYamFfUU5JaHBrMXNKV0xIelhyS20yd3Z3eDlzTEUzb1BLd3VPYVNpMGhqaUhlWnByRWJyT1gxZnNlWlllTVpGTWVZQzhGLW80V2I5bVNNT1JlZVpXSTl0SWs0ck1La283ZHQwYVhoanJSOGViQQ?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Una finca en medio de la nada: La historia de los mineros ilegales colombianos que crearon un pueblo en el río Nanay",
    "fecha": "2026-12-26T11:36:56+00:00",
    "visto": "2026-12-26T06:45:16.061041-05:00",
@@ -4237,35 +4186,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-29T04:15:32.693616-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T05:45:21.102525-05:00"
+   "ultimo_ok": "2026-12-29T06:15:21.882102-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T05:45:21.102525-05:00",
+   "ultimo_ok": "2026-12-29T06:15:21.882102-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T05:45:21.102525-05:00",
+   "ultimo_ok": "2026-12-29T06:15:21.882102-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T05:45:21.102525-05:00"
+   "ultimo_ok": "2026-12-29T06:15:21.882102-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T05:45:21.102525-05:00"
+   "ultimo_ok": "2026-12-29T06:15:21.882102-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T05:45:21.102525-05:00"
+   "ultimo_ok": "2026-12-29T06:15:21.882102-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -4289,26 +4238,26 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T05:15:19.493473-05:00",
+   "ultimo_ok": "2026-12-29T06:15:21.882102-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T05:15:19.493473-05:00",
+   "ultimo_ok": "2026-12-29T06:15:21.882102-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T05:15:19.493473-05:00",
+   "ultimo_ok": "2026-12-29T06:15:21.882102-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-29T05:15:19.493473-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-29T05:15:19.493473-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
