@@ -1,28 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Precio del cobre se enfrenta a un déficit de inversión minera de US$332.000 millones",
-   "fecha": "2026-12-26T23:18:58+00:00",
-   "visto": "2026-12-26T18:45:19.828986-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "El Comercio",
-     "url": "https://elcomercio.pe/economia/precio-del-cobre-se-enfrenta-a-un-deficit-de-inversion-minera-de-us332000-millones-noticia/",
-     "dominio": "elcomercio.pe"
-    },
-    {
-     "fuente": "El Comercio Perú",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY2F3VXlZcHVJUlJhbWVGT1YxcTYtV1JIMlI1MWZpS3dycE1QV1FVbU13bVZWWmZ5SGs1UFZlT0trcUNHbFFXQ0ZXcUpQRmJqaGJ1SHU2aEtNa01xVFF0UTVrQWpPeEVtcGNVTWwzbVNyUjN4MmRSRjhEM2tSZ3gzQUVBWDFnbzh0SC0zbmh3WldvOVUteThPU2hubHhCbExoT0xmQmYwZEkzQ2R4VmJfR25OaGNaRXBtRW0yVC1xNNIB0wFBVV95cUxNM3lKMDhOUlJEOEMzN2pzVGtBNG1uNkVaYUZxLVFaQTZ0di1BR1FWdEg2c0NlWHZrS2FnQm45cTlEbXZzUk8wbEllUXpJWGQ1WVVXNmZvNGl0aE5NZUlCc25XVHNEQ1FVVVJFcHRlQ2dNdW9HeTlWVzZSYmJQTENZN2Y2MkVBR1lLTW9OR1c4T1JDZEhlVmM1cnl0cXpaSWU2b1p4SVZxcGkzM25Od0NRbHNBNS1JZWlXWmt5Z3dvaFI4VnpZYURNUDNCTEpkVGI2elFN?oc=5",
-     "dominio": "elcomercio.pe"
-    }
-   ]
-  },
-  {
    "titulo": "Emanuel Ibarra: “Anglo American ha estado lejos de actuar con el estándar técnico de la gran minería”",
    "fecha": "2026-12-26T23:26:06+00:00",
    "visto": "2026-12-26T19:15:31.382619-05:00",
@@ -5142,54 +5120,54 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 12,
+   "fallas": 13,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-29T12:45:32.866533-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T18:15:24.307782-05:00"
+   "ultimo_ok": "2026-12-29T18:45:21.178979-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T18:15:24.307782-05:00",
+   "ultimo_ok": "2026-12-29T18:45:21.178979-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T18:15:24.307782-05:00",
+   "ultimo_ok": "2026-12-29T18:45:21.178979-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T18:15:24.307782-05:00"
+   "ultimo_ok": "2026-12-29T18:45:21.178979-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T18:15:24.307782-05:00"
+   "ultimo_ok": "2026-12-29T18:45:21.178979-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T18:15:24.307782-05:00"
+   "ultimo_ok": "2026-12-29T18:45:21.178979-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T17:45:19.991162-05:00",
+   "ultimo_ok": "2026-12-29T18:45:21.178979-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-29T17:45:19.991162-05:00"
+   "ultimo_ok": "2026-12-29T18:45:21.178979-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-29T17:45:19.991162-05:00"
+   "ultimo_ok": "2026-12-29T18:45:21.178979-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 0,
-   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Akitco.com%20OR%20site%3Awsj.com%29%20%28co",
+   "fallas": 1,
+   "ultimo_error": "Google News limitó las consultas (429)",
    "ultimo_ok": "2026-12-29T17:45:19.991162-05:00"
   },
   "Google News: empresas Perú": {
