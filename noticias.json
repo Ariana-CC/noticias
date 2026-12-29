@@ -1,25 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Freeport McMoRan (FCX) Stock May Trade At A Discount On Copper Price Rebound",
-   "fecha": "2026-12-26T00:11:49+00:00",
-   "visto": "2026-12-25T19:45:19.639282-05:00",
-   "empresas": [
-    "FCX"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/freeport-mcmoran-fcx-stock-may-001149639.html?.tsrc=rss",
-     "dominio": "feeds.finance.yahoo.com"
-    }
-   ]
-  },
-  {
    "titulo": "Codelco, Collahuasi y Antofagasta Minerals aportan sus expertos para enfrentar la crisis de Los Bronces",
    "fecha": "2026-12-26T02:03:10+00:00",
    "visto": "2026-12-25T21:45:22.029007-05:00",
@@ -2404,6 +2385,11 @@
      "fuente": "Yahoo Finance",
      "url": "https://finance.yahoo.com/markets/commodities/articles/southern-coppers-investment-plan-drive-130600396.html?.tsrc=rss",
      "dominio": "feeds.finance.yahoo.com"
+    },
+    {
+     "fuente": "Nasdaq",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXp4YlBBRGtWLVZnUGxCVDEwWEE1OFhkYjBzNDk3SWUwQXYzV25lYXJ2ZDVPdEc0UFlEa1Y5Z0JhN2d1V3A1emhqTzFta0lOcnZIcGN0a0lCNUZzaEU3amxqbmJTY294MHZ3OU83WmR2TXNYa0o4cUtSZTNJUTF6UFRJMTlrT2x6RzdKYU5pY081cHJUM1lfZQ?oc=5",
+     "dominio": "nasdaq.com"
     }
    ]
   },
@@ -3992,59 +3978,76 @@
      "dominio": "redimin.cl"
     }
    ]
+  },
+  {
+   "titulo": "Euro Sun Mining Inc. (CPNFF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-28T16:04:00+00:00",
+   "visto": "2026-12-28T19:45:23.064685-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcS1QQ25Sb0RnLTJmOFNkdDg0UmxvYm8yY3NkUTJHT0ZiSUhVT0xrWXloN25wbnJHUml3RzZiZEdmQ2J0ekR3WVJIdmVHWGd1d2RDUG1pMVlfOFBHdVpuY2pqTmwtYUwwRXpia01jUkNmZDRlV0hKNnBpMTlZOXVKRg?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 3,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-28T18:15:37.823275-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T19:15:18.759169-05:00"
+   "ultimo_ok": "2026-12-28T19:45:23.064685-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T19:15:18.759169-05:00",
+   "ultimo_ok": "2026-12-28T19:45:23.064685-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T19:15:18.759169-05:00",
+   "ultimo_ok": "2026-12-28T19:45:23.064685-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T19:15:18.759169-05:00"
+   "ultimo_ok": "2026-12-28T19:45:23.064685-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T19:15:18.759169-05:00"
+   "ultimo_ok": "2026-12-28T19:45:23.064685-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T19:15:18.759169-05:00"
+   "ultimo_ok": "2026-12-28T19:45:23.064685-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T18:45:21.394792-05:00",
+   "ultimo_ok": "2026-12-28T19:45:23.064685-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T18:45:21.394792-05:00"
+   "ultimo_ok": "2026-12-28T19:45:23.064685-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T18:45:21.394792-05:00"
+   "ultimo_ok": "2026-12-28T19:45:23.064685-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T18:45:21.394792-05:00"
+   "ultimo_ok": "2026-12-28T19:45:23.064685-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
