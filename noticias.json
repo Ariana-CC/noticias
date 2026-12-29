@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "The Alaska Dividend: ¿Qué debería hacer la Argentina con los dólares del petróleo y la minería?",
-   "fecha": "2026-12-26T05:12:00+00:00",
-   "visto": "2026-12-26T00:45:18.624622-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVXpYOHJoTkF4OGIxajlGYUxjaTMtVnlCU3FCb21xZlBiellsalNqU1pmVU1PZVQyeG0tRk1rdnVSU1RlMEh1S2ZqdjVKRi10MGtnaHJhaWh4Unp5LXA3d2E2WWt3Wm1rT21rRTNBV2hkRGJzNzV5Z1hNbFJoUkh3dkh6d0J6Z05oNktVUGNwVkNMTDJuT0xXcGw2NHVwOWZoTjFhanJnQ1RZa3Z4NVJMR1d1T3RnZzJkVlVsOEVISHpWRFFFZzdwU09zZEMtaU96OHfSAewBQVVfeXFMTU96a0tOcHpwOUNVZzRrTUlWbHk2bGVBRl9zWnRzTUxUSU1fZW43T3VITDY5eVlyVjl1UjlUa01wS1pydkZxUnN6Uk5WVUc0NWc2dlFxcnB4UFo5R0RFNzF5N213dC1Ra0lfZFVyclAzNFRHWjFDTGZHc2hOa1JDSWdNTWhnWF9oNHhrRGdRT3pKeV9DTGtNSGxKUVVSSDJlTndNbEY3WlNsQ190RWN0SU5wV0ZndmVLVExXQ3l3OTZld2tjNTJYWnFWNjJpT2M4U1VuNS1JeFV4RzV2ZDVkbHUwdGZZckU2UnJwQlg?oc=5",
-     "dominio": "infobae.com"
-    }
-   ]
-  },
-  {
    "titulo": "SQM270115C00120000 interactive stock chart | SQM Jan 2027 120.000 call stock",
    "fecha": "2026-12-26T02:17:23+00:00",
    "visto": "2026-12-26T04:45:32.927216-05:00",
@@ -4065,59 +4048,93 @@
      "dominio": "feeds.finance.yahoo.com"
     }
    ]
+  },
+  {
+   "titulo": "Lithium Energi Exploration Inc. (LXENF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-28T16:57:00+00:00",
+   "visto": "2026-12-29T00:45:20.829465-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZGRGWERiaXVMZXRXQXVQQllRbXM0V2p5Vm9LZUhscmpsZ194VlY5SUhDN1d3Q1dKMG9jQ0NVZTh6dTc2cVRpUk9BdXhhcXpzQTZoVjBsZExMTTZQbXFXNVEzbHI4a0k2eW9nRmRjQzJjMFVXLXhWUUlyQnhqdUR5cEFvUlI?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold X2 Mining Inc. (AUXX) Financials - The Wall Street Journal",
+   "fecha": "2026-12-28T23:07:00+00:00",
+   "visto": "2026-12-29T00:45:20.829465-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83UEZWVnRDZDl0alhPTmktV2RobzY4c3ZrYWpQejNtaU9HbEVtaTRoaktxdmV2SG50WGNmYUZpME9FZl9TMEp3VWhZdndyV2RmZEw4RFMyMDZYVDgyLXRWMTVCb1h6aFJhZVNKMDZHSW01S2VqaEJkWmUzcnFmR2M?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 12,
+   "fallas": 13,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-28T18:15:37.823275-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T00:15:20.422501-05:00"
+   "ultimo_ok": "2026-12-29T00:45:20.829465-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T00:15:20.422501-05:00",
+   "ultimo_ok": "2026-12-29T00:45:20.829465-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T00:15:20.422501-05:00",
+   "ultimo_ok": "2026-12-29T00:45:20.829465-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T00:15:20.422501-05:00"
+   "ultimo_ok": "2026-12-29T00:45:20.829465-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T00:15:20.422501-05:00"
+   "ultimo_ok": "2026-12-29T00:45:20.829465-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T00:15:20.422501-05:00"
+   "ultimo_ok": "2026-12-29T00:45:20.829465-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T23:45:16.460370-05:00",
+   "ultimo_ok": "2026-12-29T00:45:20.829465-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T23:45:16.460370-05:00"
+   "ultimo_ok": "2026-12-29T00:45:20.829465-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T23:45:16.460370-05:00"
+   "ultimo_ok": "2026-12-29T00:45:20.829465-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-28T23:45:16.460370-05:00"
+   "ultimo_ok": "2026-12-29T00:45:20.829465-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
