@@ -3995,39 +3995,56 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Zijin busca acortar los plazos de La Arena Sulfuros con ingeniería y permisos en paralelo",
+   "fecha": "2026-12-29T00:15:43+00:00",
+   "visto": "2026-12-28T20:15:19.435415-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUDdfZ2o4eURabW5MYmhwZkN2VUs4Q1BxWHVIWEVlc0dteDVGanBLU3VxeGVJWE8zWTRaVmZId1BBNDB0S3hGQUxGTEhMMGNnVEZsY1JNTy01WGRRQmpEd09Qc2xBUEdpWFQ3RWM2aGlISGpoX1B3b0JCVVpneW15SVhxcVJoMDE2SVMzRE5uSU9BdmM5NkE4TlVKRW1hWndlOE9SRGxuYWxGTXp3WjRLcUlR?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-28T18:15:37.823275-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T19:45:23.064685-05:00"
+   "ultimo_ok": "2026-12-28T20:15:19.435415-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T19:45:23.064685-05:00",
+   "ultimo_ok": "2026-12-28T20:15:19.435415-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T19:45:23.064685-05:00",
+   "ultimo_ok": "2026-12-28T20:15:19.435415-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T19:45:23.064685-05:00"
+   "ultimo_ok": "2026-12-28T20:15:19.435415-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T19:45:23.064685-05:00"
+   "ultimo_ok": "2026-12-28T20:15:19.435415-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T19:45:23.064685-05:00"
+   "ultimo_ok": "2026-12-28T20:15:19.435415-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -4051,26 +4068,26 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T19:15:18.759169-05:00",
+   "ultimo_ok": "2026-12-28T20:15:19.435415-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T19:15:18.759169-05:00",
+   "ultimo_ok": "2026-12-28T20:15:19.435415-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T19:15:18.759169-05:00",
+   "ultimo_ok": "2026-12-28T20:15:19.435415-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-28T19:15:18.759169-05:00",
+   "ultimo_ok": "2026-12-28T20:15:19.435415-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-28T19:15:18.759169-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
