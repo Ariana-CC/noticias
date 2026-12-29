@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Los Bronces produce casi el 4% del cobre chileno y su paralización amenaza la recuperación de 2027",
-   "fecha": "2026-12-26T20:11:04+00:00",
-   "visto": "2026-12-26T15:45:20.012583-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcWl6dGxxNi0weWpzX1BYbzdRbXhmcHJEWXgyd0dDMkZ1SUliRFk5MUtXNkpfdlVkUHBqQ3haS2ZOX1FNUWlJQzhKTV9WN1BQTnBJRUZDTUVvZW1xTG5LOEI5d05CNHBnMGhtcUItMTE2WEY5TnpJbXNldTJoWUtlQzFRY0ZhZ0xJMmZkNS01eXFINno0SndhWEhLN0k3Uzh0SDYtSUdqMHlzUGlNd1U3UFZGbmI3eUU3NWtKUA?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Why Morgan Stanley and Wells Fargo Disagree on Freeport-McMoRan (FCX)",
    "fecha": "2026-12-26T21:30:13+00:00",
    "visto": "2026-12-26T16:45:18.996553-05:00",
@@ -4917,39 +4900,141 @@
      "dominio": "kitco.com"
     }
    ]
+  },
+  {
+   "titulo": "Minería ecuatoriana: potencial geológico, inversiones y desafíos para el 2030",
+   "fecha": "2026-12-29T20:55:43+00:00",
+   "visto": "2026-12-29T16:15:21.523079-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/rumbo-minero-tv/mineria-ecuatoriana-geologico-inversiones-y-desafios-para-el-2030/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Minera china Zijin busca acelerar proyecto de cobre de hasta US$1.600 millones en Perú",
+   "fecha": "2026-12-29T20:41:21+00:00",
+   "visto": "2026-12-29T16:15:21.523079-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVW1UYzRFZGFwWXBTV2hvOU9iNWNHZGNxeFdKQUVfVzAwSThTLVphX2thMUZqNDl0ZXlwSEdnMXFVcDMzR2p4NkkzOWNxdkVQLUtKSV9WN1J3eUVMNlllMDRseDkwSzBWc283NERpQV9PbEtacVJYVzc3elA1aTEyRFY1R0RLTGc4THA1eU45WnR4bzM1UVBtOUxOT2dpbUExWHdtY21UbTg2cjRJT1lVUVNuUUxPd2JGTWNNMUw2R093d28?oc=5",
+     "dominio": "bnamericas.com"
+    }
+   ]
+  },
+  {
+   "titulo": "ZiJin La Arena adelanta permisos para su proyecto de sulfuros de hasta US$ 1,600 mlls. en Perú",
+   "fecha": "2026-12-29T14:01:23+00:00",
+   "visto": "2026-12-29T16:15:21.523079-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdFdKWk5IOGZwaTJkUVlGeXJxZWcyTGxfN2dVSGVkdG9RejlobmhZdmM1V0lnVXlGdnY3Q0ZIVFJRNTc5Z25jQXNXRWoxakdXdFFZaGtoMXJKMkQzOU9JLXFvY3VMX2c5VzBCd0RNS1RnNXphb2pzaTVubXpSX256bGt5MzJPUkRCc2FBc25YYWl1TE1QNnp3RUJ4ZmJnREZsTlZXUkJLb3lrejNhSkxjOERnc0dvN2F0X0pwa2hfODhJX2NDMUVtYUVIa3hHdw?oc=5",
+     "dominio": "gestion.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Estímulo fiscal de China tendrá impacto limitado en demanda de cobre en 2027",
+   "fecha": "2026-12-29T21:04:00+00:00",
+   "visto": "2026-12-29T16:15:21.523079-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Reporte Minero",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWXlQbEFqUGIxVWdhTEdnaWM3UjBiSUNRb0tSRUE3dGJ1dmd0eDg1S2tzY0JrNW9nV2JVYTc2OVBYSWdydjVDOVh5TWFFRkpZa0FLRGhoNHkxMFB6OWFZTWlZUmlGd1BVTGhoWVVUblpiNThCVFJFdkg1anNQcnpKYUpGUTBPWEUyT3hDU216UlJSWnBhdE5VemY1X3pmdVVDaGlUZA?oc=5",
+     "dominio": "reporteminero.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "ACG Metals pacta la venta de concentrado de zinc de Gediktepe mientras prepara la producción comercial",
+   "fecha": "2026-12-29T20:29:12+00:00",
+   "visto": "2026-12-29T16:15:21.523079-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTmZsZThxTlp0MFBwNlRGN0hycHFGd29JUXZGTWhjeTZwZ2FBUnpRbUU1eHMyOFZfQTZlaHk4M0tKRjBQTnNQMzFtMVp6Qm5oTm1NUkJEam5wVDBmUFUzZlZaRWw1elJqX3NxUDZLb0hiVjZGYUU1akZrVlRDZjF1TXhGU0FzdzRybEhfN1dUQ3J5dWxHNDVXelo2N3hrUjNmWC1ZcEc0MXVHV0hOU05oNkhZRzBGc25SSFphT3JtQUh0S2c?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Dos sondajes en Quiulacocha muestran más cobre, plata y oro por tonelada cerca de la base de los relaves",
+   "fecha": "2026-12-29T20:58:56+00:00",
+   "visto": "2026-12-29T16:15:21.523079-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRVc0NWZPaGxyd2t2aUc1TzBoajMzN0RETGNzQkk2UlBja1k1djJNRndLelUtM2hKeG5uVkN2WXBxRC1zS1BHWXFGQVhMb252ZGp6WFRCWWxYUll6d1VHVVc0Zi12a0lpeEFxM3liV3JvZEYwcU1nYWhHbE5fNl9vRDFwVlk5MG9qV0tUWXoyZjdYXzc3bTZEdFpzR3RJazIyQmg2X3AwaHl1cWZuTjFKUVJRN21jbnVVLWc4eThnSnRPWXVL?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 7,
+   "fallas": 8,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-29T12:45:32.866533-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T15:45:19.881794-05:00"
+   "ultimo_ok": "2026-12-29T16:15:21.523079-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T15:45:19.881794-05:00",
+   "ultimo_ok": "2026-12-29T16:15:21.523079-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T15:45:19.881794-05:00",
+   "ultimo_ok": "2026-12-29T16:15:21.523079-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T15:45:19.881794-05:00"
+   "ultimo_ok": "2026-12-29T16:15:21.523079-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T15:45:19.881794-05:00"
+   "ultimo_ok": "2026-12-29T16:15:21.523079-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T15:45:19.881794-05:00"
+   "ultimo_ok": "2026-12-29T16:15:21.523079-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -4973,26 +5058,26 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T15:15:22.206303-05:00",
+   "ultimo_ok": "2026-12-29T16:15:21.523079-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T15:15:22.206303-05:00",
+   "ultimo_ok": "2026-12-29T16:15:21.523079-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T15:15:22.206303-05:00",
+   "ultimo_ok": "2026-12-29T16:15:21.523079-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-29T15:15:22.206303-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-29T15:15:22.206303-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
