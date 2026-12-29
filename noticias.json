@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "El litio abre una nueva vía para fabricar amoníaco con electricidad y reducir las emisiones",
-   "fecha": "2026-12-26T15:27:03+00:00",
-   "visto": "2026-12-26T12:45:20.790861-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNkVVVUpZNm14OTFjRlVwQkltcUwzX3V6cWozajFTSkptWURYLUQ5c1lVV1NJeHJxS1M0eGVaY1E3Ri05R3pXSlM1azFVQTBUNlVudjIwS1ZRV21tSU85NEo1TWVuTmZON19hSWRnVDlOaEZIcG1UemI3bUJjdm5ZWWtrYnFoMmtVQzdOYlY3cG1RVlhVM2M0NmFmWnVlX3luZ1JoVklKN1FHVm1TTnVRQ0VRLTg?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Senior Engineer : Mine Production at Gold Fields",
    "fecha": "2026-12-26T19:07:24+00:00",
    "visto": "2026-12-26T14:45:16.731155-05:00",
@@ -4607,59 +4590,129 @@
      "dominio": "energiminas.com"
     }
    ]
+  },
+  {
+   "titulo": "SQM 6-K & SEC Filings",
+   "fecha": "2026-12-28T08:00:00+00:00",
+   "visto": "2026-12-29T12:45:32.866533-05:00",
+   "empresas": [
+    "SQM"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jbjBnVDZlV2VIMU5aeUt0OFFRcno2Zk5xdER2b1ZWWE80VldScUVReDNjdWNLc2NnUkxoVi1VTEdJdktEazF5WUpQZW4tcUNYdDVRSlNrT0FVbm0xMDJYY0VkcENUYVVndldwODdWRTlZS1ZmOGd3?oc=5",
+     "dominio": "finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold price steady as traders eye Fed minutes; firm dollar, yields cap gains",
+   "fecha": "2026-12-29T15:34:49+00:00",
+   "visto": "2026-12-29T12:45:32.866533-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbTEwU0h5T0tEc2RvM0R6SGdRcE1JYTF6LW8yTm5iejM5ZFNpUWJISmtHZlI0VGZjWDVIR2JlWE91cVBWcy1PTFdVRmJNRUFMSDNIdmhINkRQTFpsVzVUWFdKbklwOHFpdEQwUHc0X2J2T191MURJOFJEbkVJeU9janRVT296amFhSFZ6YUpRUWNQeWg1SFk0Tmh5dGF0VmVwUnBF?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "2027 copper market outlook",
+   "fecha": "2026-12-29T15:14:57+00:00",
+   "visto": "2026-12-29T12:45:32.866533-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TYmhTaHltSFZtLUZHTlM4dEVKU1FUMFpjQU5ETHV3ZjRzV2NuZVpiaWxJY3EzaEZNSUJ5UlpzMWYwVDZiTVdkQ25URThMRVZFMWg5SUZQaHFFc3ozclF0N2VQdG9yRDlNczVJbVNUR2R2bjBoWmJHVWYyVFM?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Star Copper Corp. (STCUF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-28T20:56:00+00:00",
+   "visto": "2026-12-29T12:45:32.866533-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ2RKSmRQem5nS0N3c1l6dFdhV01KZ3pRY2RMaVVfck02WkRBd3MxeWNrdkY3N1VGMm9Da2VPSzh3VHd1QTc1bGU1RkJEaExWRUwtZy1tUHhpMjdfZ1hDYnp5b1BvNkQ5MDRJb2ZLNFhsYzdDOVlFbk1fQndMYzJZRw?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-29T11:15:40.094734-05:00"
+   "ultimo_ok": "2026-12-29T12:45:32.866533-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T12:15:21.333733-05:00"
+   "ultimo_ok": "2026-12-29T12:45:32.866533-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T12:15:21.333733-05:00",
+   "ultimo_ok": "2026-12-29T12:45:32.866533-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-29T12:15:21.333733-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T12:15:21.333733-05:00"
+   "ultimo_ok": "2026-12-29T12:45:32.866533-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T12:15:21.333733-05:00"
+   "ultimo_ok": "2026-12-29T12:45:32.866533-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T12:15:21.333733-05:00"
+   "ultimo_ok": "2026-12-29T12:45:32.866533-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T11:45:21.993916-05:00",
+   "ultimo_ok": "2026-12-29T12:45:32.866533-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-29T11:45:21.993916-05:00"
+   "ultimo_ok": "2026-12-29T12:45:32.866533-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-29T11:45:21.993916-05:00"
+   "ultimo_ok": "2026-12-29T12:45:32.866533-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Akitco.com%20OR%20site%3Awsj.com%29%20%28co",
-   "ultimo_ok": "2026-12-29T11:45:21.993916-05:00"
+   "ultimo_ok": "2026-12-29T12:45:32.866533-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
