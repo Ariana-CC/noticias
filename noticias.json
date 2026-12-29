@@ -1,28 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Una finca en medio de la nada: La historia de los mineros ilegales colombianos que crearon un pueblo en el río Nanay",
-   "fecha": "2026-12-26T11:36:56+00:00",
-   "visto": "2026-12-26T06:45:16.061041-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "El Comercio",
-     "url": "https://elcomercio.pe/politica/actualidad/una-finca-en-medio-de-la-nada-la-historia-de-los-mineros-ilegales-colombianos-que-crearon-un-pueblo-en-el-rio-nanay-noticia/",
-     "dominio": "elcomercio.pe"
-    },
-    {
-     "fuente": "El Comercio Perú",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNDZaREtsRjF0RzFZa25IZzB1c1JfdkJFS0VVNlcyQ0JWVzNTcnJycGtxN1I2T0RSTVVFdEE0bEN3bGdIYkJiTzJQYm1wc3QtLVhwZEVCQ2NfNzMzeUoxbFBSTjNad2I0RE1LZzRwdmRZMk52ZjZTVExkWWgwVi1HNGZ2eXhpNUJfNW8teWlDWWI0R3U1NzNxWjJWWmx4Q1h2TlRfTEV3dkRWbFMtdlBJcHJ6Z2ozdWIzTFBYcGU3YWdxOVJ3TzdvMU5aS2xPeklUTU5vSWVJX3ktMlNXcnhyTGtaR0xCZnpzb2xXeGROSTRxY01lTzFoc0VB?oc=5",
-     "dominio": "elcomercio.pe"
-    }
-   ]
-  },
-  {
    "titulo": "Southern busca producir 900,000 toneladas de cobre en Perú: ¿qué proyectos impulsarán el salto?",
    "fecha": "2026-12-26T12:17:00+00:00",
    "visto": "2026-12-26T07:45:20.542572-05:00",
@@ -4182,59 +4160,110 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "TLC Perú y Corea del Sur: zinc, industria naval y nuevas oportunidades",
+   "fecha": "2026-12-29T04:15:00+00:00",
+   "visto": "2026-12-29T06:45:35.131342-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/g-de-gestion/columnistas/tlc-peru-y-corea-del-sur-zinc-industria-naval-y-nuevas-oportunidades-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Divemotor alista taller para Quellaveco y va por US$ 230 millones en buses y vans",
+   "fecha": "2026-12-29T00:30:00+00:00",
+   "visto": "2026-12-29T06:45:35.131342-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/economia/empresas/divemotor-y-su-apuesta-por-quellaveco-el-plan-para-su-negocio-de-buses-y-vans-en-2027-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Cómo trabajar en Codelco 2027: portal de postulación, divisiones, requisitos y consejos para entrar",
+   "fecha": "2026-12-29T05:31:30+00:00",
+   "visto": "2026-12-29T06:45:35.131342-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdGdNbXl2aFdrT1FoY3psTUtqajdHR3RUVDRjV3ZBWkRpZE1CQUZhYlBDSm04TnRNcWtxN08tenk0RS1ackNIek1vaUU3ZG1kV2FEbVkyN3h2ZWRfaklLOGJYbktEUFZJcVVtOXZkVDUxa0xLUDFtMEV5b25CdXZpeA?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 4,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-29T04:15:32.693616-05:00"
+   "ultimo_ok": "2026-12-29T06:45:35.131342-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T06:15:21.882102-05:00"
+   "ultimo_ok": "2026-12-29T06:45:35.131342-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T06:15:21.882102-05:00",
+   "ultimo_ok": "2026-12-29T06:45:35.131342-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-29T06:15:21.882102-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T06:15:21.882102-05:00"
+   "ultimo_ok": "2026-12-29T06:45:35.131342-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T06:15:21.882102-05:00"
+   "ultimo_ok": "2026-12-29T06:45:35.131342-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T06:15:21.882102-05:00"
+   "ultimo_ok": "2026-12-29T06:45:35.131342-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T05:45:21.102525-05:00",
+   "ultimo_ok": "2026-12-29T06:45:35.131342-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-29T05:45:21.102525-05:00"
+   "ultimo_ok": "2026-12-29T06:45:35.131342-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-29T05:45:21.102525-05:00"
+   "ultimo_ok": "2026-12-29T06:45:35.131342-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-29T05:45:21.102525-05:00"
+   "ultimo_ok": "2026-12-29T06:45:35.131342-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
