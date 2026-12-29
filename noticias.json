@@ -4384,39 +4384,90 @@
      "dominio": "df.cl"
     }
    ]
+  },
+  {
+   "titulo": "Derrames tóxicos exponen los riesgos de la minería en Chile",
+   "fecha": "2026-12-29T14:41:52+00:00",
+   "visto": "2026-12-29T10:15:20.801747-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/mundo/internacional/derrames-toxicos-exponen-los-riesgos-de-la-mineria-en-chile-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Áncash: Antamina impulsa la formación de docentes de San Marcos mediante el proyecto Yachakuy",
+   "fecha": "2026-12-29T15:11:10+00:00",
+   "visto": "2026-12-29T10:15:20.801747-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/rse/ancash-antamina-docentes-san-marcos-proyecto-yachakuy/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Peru smelter pollution plaintiffs secure $150 million payout after two-decade legal battle",
+   "fecha": "2026-12-29T14:57:10+00:00",
+   "visto": "2026-12-29T10:15:20.801747-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://www.mining.com/peru-smelter-pollution-plaintiffs-secure-150-million-payout-after-two-decade-legal-battle/",
+     "dominio": "mining.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-29T09:45:28.986287-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T09:45:28.986287-05:00"
+   "ultimo_ok": "2026-12-29T10:15:20.801747-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T09:45:28.986287-05:00",
+   "ultimo_ok": "2026-12-29T10:15:20.801747-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-29T09:15:20.523576-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-29T10:15:20.801747-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T09:45:28.986287-05:00"
+   "ultimo_ok": "2026-12-29T10:15:20.801747-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T09:45:28.986287-05:00"
+   "ultimo_ok": "2026-12-29T10:15:20.801747-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T09:45:28.986287-05:00"
+   "ultimo_ok": "2026-12-29T10:15:20.801747-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 1,
@@ -4440,27 +4491,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T09:15:20.523576-05:00",
+   "ultimo_ok": "2026-12-29T10:15:20.801747-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T09:15:20.523576-05:00",
+   "ultimo_ok": "2026-12-29T10:15:20.801747-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T09:15:20.523576-05:00",
+   "ultimo_ok": "2026-12-29T10:15:20.801747-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T09:15:20.523576-05:00",
+   "ultimo_ok": "2026-12-29T10:15:20.801747-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T09:15:20.523576-05:00",
+   "ultimo_ok": "2026-12-29T10:15:20.801747-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
