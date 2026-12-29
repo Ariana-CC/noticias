@@ -2335,6 +2335,11 @@
      "fuente": "Instituto de Ingenieros de Minas del Perú - IIMP",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRUozZkJhaHFxT2xaNXd5OVRkWU5uQl9tYTdQX1V5SFhmNXVHVjRMS0NCZ3pVNG9KSnJoajlTRlQ4TTN3NlVZakN6dU11XzNZSWZlNnBrSW92cHhsNTJNMV8xNHVkcW9wR01GTlJhSlVBVXM0SGh3NEwySmk4X1o4VEhxaFZIeFJmdkJRMWVjNHF2ZTE5cXJkQS04QnFyWWZsQmVyYk9SSUJ1OTdsQVJ2VDVYUXJxaXhNSUlDeFJ5dm05WTk5Qml0R0FEdE9UVjFudDdCLXgxWFBXYUw1S0Nn?oc=5",
      "dominio": "iimp.org.pe"
+    },
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/economia/empresas/zijin-la-arena-alista-proyecto-de-cobre-y-oro-de-us-1500-a-1600-millones-en-la-libertad-noticia/",
+     "dominio": "gestion.pe"
     }
    ]
   },
@@ -4345,39 +4350,56 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Madre de Dios: operativo asesta golpe de más de S/ 14.2 millones a la minería ilegal",
+   "fecha": "2026-12-29T14:10:19+00:00",
+   "visto": "2026-12-29T09:15:20.523576-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/actualidad/madre-de-dios-operativo-golpe-s-14-2-millones-a-la-mineria-ilegal/",
+     "dominio": "rumbominero.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 5,
+   "fallas": 6,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-29T06:45:35.131342-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T08:45:20.193420-05:00"
+   "ultimo_ok": "2026-12-29T09:15:20.523576-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T08:45:20.193420-05:00",
+   "ultimo_ok": "2026-12-29T09:15:20.523576-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T08:45:20.193420-05:00",
+   "ultimo_ok": "2026-12-29T09:15:20.523576-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T08:45:20.193420-05:00"
+   "ultimo_ok": "2026-12-29T09:15:20.523576-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T08:45:20.193420-05:00"
+   "ultimo_ok": "2026-12-29T09:15:20.523576-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T08:45:20.193420-05:00"
+   "ultimo_ok": "2026-12-29T09:15:20.523576-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -4401,27 +4423,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T08:15:18.838055-05:00",
+   "ultimo_ok": "2026-12-29T09:15:20.523576-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T08:15:18.838055-05:00",
+   "ultimo_ok": "2026-12-29T09:15:20.523576-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T08:15:18.838055-05:00",
+   "ultimo_ok": "2026-12-29T09:15:20.523576-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T08:15:18.838055-05:00",
+   "ultimo_ok": "2026-12-29T09:15:20.523576-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T08:15:18.838055-05:00",
+   "ultimo_ok": "2026-12-29T09:15:20.523576-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
