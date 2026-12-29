@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Relaves mineros de hace un siglo revelan nuevas concentraciones de cobre, oro, plata y galio en Perú",
-   "fecha": "2026-12-26T15:05:13+00:00",
-   "visto": "2026-12-26T10:15:22.898137-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbjVtM0p4QWVRQ1V5U1o1b1J6ZV9TUFgzLXAzM0RJR3ZsbWdfc0pqVmxEdWZGVnlmSGpwTklOX2R3YTNiSG15d095dXdob0hOd0xNMlFWbEJKWlhXOG93R3EyQjAxNmNwTk1DMk9vTlNaRVlodUhyM1hhTjZTdEJCQU5oaVc2SlRhWHlha0pwQzZXNlY1bzhQTVlBLTFHSEoxSzc2RDdKUllnTlh4S21qTmVLTlhrcGpZQ0lfSWhB?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Colombia proyecta una mina de US$2.240 millones que podría multiplicar su producción de cobre",
    "fecha": "2026-12-26T15:17:53+00:00",
    "visto": "2026-12-26T10:45:21.711850-05:00",
@@ -4435,59 +4418,129 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "PT Freeport Indonesia Completes Redemption of 4.763% Senior Notes Due 2027",
+   "fecha": "2026-12-29T15:09:00+00:00",
+   "visto": "2026-12-29T10:45:18.695370-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/pt-freeport-indonesia-completes-redemption-150900482.html?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Liberar el potencial de Chile a través de su cartera de mediana minería",
+   "fecha": "2026-12-29T15:21:17+00:00",
+   "visto": "2026-12-29T10:45:18.695370-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Portal Minero",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUUpjSVNvbldZUGxFcU5pU2cyZm5zcEpMay1mV3NvV1o4N000X0xmcnhMVDBRQUJLaUFiVFZibDYwSXZvMzNweFJpWUZuTlFDM2Y2RWhLX0ZpQmNDSzFBWWtVcG52OWRGVUZEMjBnRzhzMy15VGpIek1Mb3FuOHRBYy1VTUQ5cEV3bEhyamE0MkNGZEtaS2dubS1qLU54TF9HZGc?oc=5",
+     "dominio": "portalminero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "ACG Metals to sell zinc from new Turkey mine to Mercuria",
+   "fecha": "2026-12-29T13:41:58+00:00",
+   "visto": "2026-12-29T10:45:18.695370-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZFhfbUZxMm5DMmRJeWZrM1NEQ1dIRHFrOENvbzQ5SHJXSVhGREpkZ1VrZTlQcnlKcGNENkR1Q0tiRm94UHowREhaNVI1QTloRWlfdmFvZE9BWHNocEZ5MWwtVGMxbFlySlhLZ28xbm5DOGZnQ3Jtcnk0YmtPSXNIaFlyRHEtdEFOdk1Tbg?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold Futures Fall As U.S. Dollar Gains, Yields Tick Up",
+   "fecha": "2026-12-29T11:35:30+00:00",
+   "visto": "2026-12-29T10:45:18.695370-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWEU1V3pQcExHMDdXZ0tVYmYyXzA1R2xvejFDc0R0RmRwN0tWYkdRUHItSDJHMXdRNFUxMEhuOUo4WHNTLU5GQ0lMX19YQlFjOER6b3k4b2tKOWRaTnVsVlF6ZVE0amFiZHg3WVZFaEI0SUgzbTd1MkJYRTkxcEFhaHhMRlp0TVhpaW9sTzdvaVJUT2NpalNnT2paRi1sT01Qc0E?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-29T09:45:28.986287-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T10:15:20.801747-05:00"
+   "ultimo_ok": "2026-12-29T10:45:18.695370-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T10:15:20.801747-05:00",
+   "ultimo_ok": "2026-12-29T10:45:18.695370-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T10:15:20.801747-05:00",
+   "ultimo_ok": "2026-12-29T10:45:18.695370-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T10:15:20.801747-05:00"
+   "ultimo_ok": "2026-12-29T10:45:18.695370-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T10:15:20.801747-05:00"
+   "ultimo_ok": "2026-12-29T10:45:18.695370-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T10:15:20.801747-05:00"
+   "ultimo_ok": "2026-12-29T10:45:18.695370-05:00"
   },
   "Google News: empresas (inglés)": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-29T08:45:20.193420-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-29T10:45:18.695370-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-29T08:45:20.193420-05:00"
+   "ultimo_ok": "2026-12-29T10:45:18.695370-05:00"
   },
   "Wood Mackenzie y Mining.com": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-29T08:45:20.193420-05:00"
+   "ultimo_ok": "2026-12-29T10:45:18.695370-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Akitco.com%20OR%20site%3Awsj.com%29%20%28co",
-   "ultimo_ok": "2026-12-29T08:45:20.193420-05:00"
+   "ultimo_ok": "2026-12-29T10:45:18.695370-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
