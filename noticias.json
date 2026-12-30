@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "UNAM impulsa minería sostenible en México: investigadores recuperan 400 hectáreas de suelos contaminados",
-   "fecha": "2026-12-27T18:52:00+00:00",
-   "visto": "2026-12-27T14:15:17.869616-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQajhVNk5RclhMbW1obnE5ZWdGcnFFTUZoX3l1TUlEVFFhX0J1dlVrSmlTUnhtVWdKUlNfOGw0TjZPNkhfNlNtOEFraXlpdTZOTm03RXdmY0tKRzNBMkhHejJvRURaZGdqdW5GZEJLamt1bHJWdlEySDN1Tm1xQ1p3YkhfNWFySlMyc0VOdEJLRk9JNVNIbXIxWGNwZ0ZEdFFlU3QzbjRLWF9abW10b2Mwekc1M3pFT2d2dGk5ZFFlVUtTVk1JdGFyZHNMLUhac3RLOVJfb2RsbFlrQ2R5TEt30gH6AUFVX3lxTFAwY29WUEl5TjdoR2dPVmExd3BBWjRMSWc1ZEJ5UW9JY19BVkhZNFRFSjFjVmEyeTRpSjlTMHA0WExTYnJSUnBza1pkN0ZvSGlWUzBQZWFIN285QUNseE9vYlc2bzQta01rdWYwTjFWSWpxQUE0TldjSmw0NzRnWE95RHZnQk9UV1c0QU9iSF9WOHFZRnVTZFhWTmpzamt6MUM2bmFER1ZjUE94SGplMVBtcWFpQVZ4TXZMYS1aWGF1Vm05OW9oRS1TRGN6N3FmZ09UTVFRVWhwWVprU0xCQXNrOS1JQ21QRS1JZ2hLaTBmTHFHUjNhU25NS0E?oc=5",
-     "dominio": "infobae.com"
-    }
-   ]
-  },
-  {
    "titulo": "Tribunal ambiental de Chile ordena extender paralización de mina de cobre de Anglo American hasta 15 de enero",
    "fecha": "2026-12-26T22:25:40+00:00",
    "visto": "2026-12-27T14:45:17.310477-05:00",
@@ -5849,39 +5832,73 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "IIMP propone agenda minera de largo plazo para impulsar inversiones por US$ 64.075 millones",
+   "fecha": "2026-12-30T19:02:28+00:00",
+   "visto": "2026-12-30T14:15:24.023841-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/iimp-propone-agenda-minera-de-largo-plazo-para-impulsar-inversiones-por-us-64-075-millones/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Anglo American adelanta US$100 millones antes de medir daños en Chile",
+   "fecha": "2026-12-30T18:43:27+00:00",
+   "visto": "2026-12-30T14:15:24.023841-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRTZ2cVpjcGViZUREeGRuUm5BQWRhWlBKa29WaF92cnd6Q1VfLWFDd05ueURVY0JUbktYbzduTVlvMW9sSlVMSlUwODVZaXZISE4wR3VPbnVVMm5MVGVqRjFIQnBCRkRlanZEVjJjMVl4QjRSdkdxQUdsR2dGNFdDWXlfUGVyZExZOEhwaXhYSFRSYU12ZGZaV04zWk1wS3VOWTBkdXdhYURDMFk?oc=5",
+     "dominio": "bnamericas.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 7,
+   "fallas": 8,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T10:15:35.627239-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T13:45:21.828659-05:00"
+   "ultimo_ok": "2026-12-30T14:15:24.023841-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T13:45:21.828659-05:00",
+   "ultimo_ok": "2026-12-30T14:15:24.023841-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T13:45:21.828659-05:00",
+   "ultimo_ok": "2026-12-30T14:15:24.023841-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T13:45:21.828659-05:00"
+   "ultimo_ok": "2026-12-30T14:15:24.023841-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T13:45:21.828659-05:00"
+   "ultimo_ok": "2026-12-30T14:15:24.023841-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T13:45:21.828659-05:00"
+   "ultimo_ok": "2026-12-30T14:15:24.023841-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5905,27 +5922,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T13:15:22.254615-05:00",
+   "ultimo_ok": "2026-12-30T14:15:24.023841-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T13:15:22.254615-05:00",
+   "ultimo_ok": "2026-12-30T14:15:24.023841-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T13:15:22.254615-05:00",
+   "ultimo_ok": "2026-12-30T14:15:24.023841-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T13:15:22.254615-05:00",
+   "ultimo_ok": "2026-12-30T14:15:24.023841-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T13:15:22.254615-05:00",
+   "ultimo_ok": "2026-12-30T14:15:24.023841-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
