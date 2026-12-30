@@ -4742,59 +4742,76 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Lundin Mining Corp. ADR (LNDMY) Financials - The Wall Street Journal",
+   "fecha": "2026-12-29T17:38:00+00:00",
+   "visto": "2026-12-30T03:45:20.525711-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa3U4MlVDZ2dDUDNkM2xRWVl1SzNualFIMWJXZ3dXRm45bFE2cGlSZDhLdkhENkpWMWtabnc5c21aQzk0U2hEeDFhdkIzSENrUWxoQXJwTkZZSlItMXNIYzNMTy1wTkxwSEVPUU1GMkdQTUVZanNBLTFyOHkxWVVRVQ?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 30,
+   "fallas": 31,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-29T12:45:32.866533-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T03:15:21.835092-05:00"
+   "ultimo_ok": "2026-12-30T03:45:20.525711-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T03:15:21.835092-05:00",
+   "ultimo_ok": "2026-12-30T03:45:20.525711-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T03:15:21.835092-05:00",
+   "ultimo_ok": "2026-12-30T03:45:20.525711-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T03:15:21.835092-05:00"
+   "ultimo_ok": "2026-12-30T03:45:20.525711-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T03:15:21.835092-05:00"
+   "ultimo_ok": "2026-12-30T03:45:20.525711-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T03:15:21.835092-05:00"
+   "ultimo_ok": "2026-12-30T03:45:20.525711-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T02:45:21.502379-05:00",
+   "ultimo_ok": "2026-12-30T03:45:20.525711-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-30T02:45:21.502379-05:00"
+   "ultimo_ok": "2026-12-30T03:45:20.525711-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-30T02:45:21.502379-05:00"
+   "ultimo_ok": "2026-12-30T03:45:20.525711-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-30T02:45:21.502379-05:00"
+   "ultimo_ok": "2026-12-30T03:45:20.525711-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
