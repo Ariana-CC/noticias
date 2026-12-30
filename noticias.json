@@ -5688,39 +5688,124 @@
      "dominio": "redimin.cl"
     }
    ]
+  },
+  {
+   "titulo": "India inicia perforaciones para explorar litio en Argentina y garantizar el suministro de minerales críticos",
+   "fecha": "2026-12-30T17:06:04+00:00",
+   "visto": "2026-12-30T12:15:20.745708-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/otros-paises/india-inicia-perforaciones-para-explorar-litio-en-argentina-y-garantizar-el-suministro-de-minerales-criticos/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Chile: BHP obtiene aprobación ambiental para proyecto de US$ 5.150 millones en Escondida",
+   "fecha": "2026-12-30T17:05:11+00:00",
+   "visto": "2026-12-30T12:15:20.745708-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/chile/chile-bhp-obtiene-aprobacion-ambiental-para-proyecto-de-us-5-150-millones-en-escondida/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Fiscalía ejecuta operativo contra la minería ilegal en la Reserva Nacional Tambopata",
+   "fecha": "2026-12-30T16:51:20+00:00",
+   "visto": "2026-12-30T12:15:20.745708-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/mineria/fiscalia-operativo-mineria-ilegal-reserva-nacional-tambopata/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Minem prevé tener el proyecto preliminar del reglamento de la Ley MAPE en enero",
+   "fecha": "2026-12-30T15:38:14+00:00",
+   "visto": "2026-12-30T12:15:20.745708-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Instituto de Ingenieros de Minas del Perú - IIMP",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTGFTTEg2T3dFMmZSWGNEbzZvMzZSTi1NUHQyRFJqVkd4SDdrNk41REd4UGFnaUgybW9Ma3ViOEU3em5KSlJNVVFJWVNxQl8zem1PbWhqd0daN01vWi0waUhIU0NuZXljdWN3U3MyRjRma3Y0S3Fkc2hzLV9OckZNcENDdGxNdFgxcUREbEFHenhiN1BPWkNXWkVENTU3R2Q5SFZBVUZMOHNHYmw3MTlfSFg5Um5mSmM?oc=5",
+     "dominio": "iimp.org.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Con mina chilena paralizada, Anglo American destina US$100mn a afectados por descargas",
+   "fecha": "2026-12-30T16:34:55+00:00",
+   "visto": "2026-12-30T12:15:20.745708-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTU4tM1FIZnF1SXZXQWpXaGU2cDh3TWo5UEV0VkFCMmVXUmdPUko5a2hBbGhPMDdhdXFDOHlmcm4xUVVTaVJhTkMzRXVtWTVWa2Utcm8wTGt0Wi1yVHlwREs5Uy1icWRRWlp3bnVyVTBCTFE5WWQ4d0FFMnJCRk5kNkhyaVRjbG1hUFdQY2Nla2sySXN4RTBqUW85WG9lVTJyaFMyUmp4c0ZXRTZzX1oycDJsT2UzSEpNSDI2ekY0RTc?oc=5",
+     "dominio": "bnamericas.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T10:15:35.627239-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T11:45:20.895546-05:00"
+   "ultimo_ok": "2026-12-30T12:15:20.745708-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T11:45:20.895546-05:00",
+   "ultimo_ok": "2026-12-30T12:15:20.745708-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T11:45:20.895546-05:00",
+   "ultimo_ok": "2026-12-30T12:15:20.745708-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T11:45:20.895546-05:00"
+   "ultimo_ok": "2026-12-30T12:15:20.745708-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T11:45:20.895546-05:00"
+   "ultimo_ok": "2026-12-30T12:15:20.745708-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T11:45:20.895546-05:00"
+   "ultimo_ok": "2026-12-30T12:15:20.745708-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5744,27 +5829,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T11:15:20.150696-05:00",
+   "ultimo_ok": "2026-12-30T12:15:20.745708-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T11:15:20.150696-05:00",
+   "ultimo_ok": "2026-12-30T12:15:20.745708-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T11:15:20.150696-05:00",
+   "ultimo_ok": "2026-12-30T12:15:20.745708-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T11:15:20.150696-05:00",
+   "ultimo_ok": "2026-12-30T12:15:20.745708-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T11:15:20.150696-05:00",
+   "ultimo_ok": "2026-12-30T12:15:20.745708-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
