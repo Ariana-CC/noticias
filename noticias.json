@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "América Latina llega a 2027 con una cartera minera de US$337.000 millones",
-   "fecha": "2026-12-27T02:03:57+00:00",
-   "visto": "2026-12-26T21:15:21.025919-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM3lBR2xSaGp6NG1fdl9ZUVdnUy1QLU1iYnU3akxSQ1dTN185Sm1GdGhPa3kyMWV5RndPSWp6NTI1LU40VXZLLWJlc2JKTlRJMFkwaXhPRGkwaWVNdW1Md05qUHlYS1N5YTRuUGx3STg4SmJVU0lRT1pSV0lDQWFtdnp5WklYXzBObUtwRFVXSlhnb0taT2VLUGt6UTA?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Faenas de cobre activas en Chile requerirían cerca de 7,5 millones de toneladas de ácido sulfúrico en 2027",
    "fecha": "2026-12-27T02:25:47+00:00",
    "visto": "2026-12-26T21:45:20.164694-05:00",
@@ -4963,59 +4946,127 @@
      "dominio": "redimin.cl"
     }
    ]
+  },
+  {
+   "titulo": "Principal Site Support | WAIO | Port | FIFO or Residential at BHP Group",
+   "fecha": "2026-12-30T00:33:53+00:00",
+   "visto": "2026-12-29T21:45:19.512211-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaG1aS3pRMDJsMHk0NzZJZDEtdGktVEZGcFJCc01PbUpoeEFhaXgzZ19rREd6am1Lb3VNNUxwUGR4dkQ5T3doNVhsMWhRU1Y0MllrNGVNV2VtVWJMU3VKRXR6SDJOSXBJSi1mVDJUT3I2OTd3VjlLeUUxODBZQU9YZGhicGNjMW41eFlEbm1CUWlCYW0xU3Q5aWNqUGJHVDlFWUxiOQ?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Advisor, Human Resources at Glencore",
+   "fecha": "2026-12-30T02:31:54+00:00",
+   "visto": "2026-12-29T21:45:19.512211-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vYk1EX2hkRVllRTVVYXNZdnR2QjBaZEJPbWNZNkJndkRnZ1JlQ1FjSkdQdlpySE1xX0hCdEZCbmU2a0VCOHFhWWw0VDhvTDNvRktZUVBqOFRHV0Z4a0wyMVNPb1BRQTZUaDBUYUtn?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "First Mining Gold Corp. (FFMGF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-29T14:52:00+00:00",
+   "visto": "2026-12-29T21:45:19.512211-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HSkt4RUZrTWowMlF2WXhQZThmRi0yR0JGeUFYZkp6dEZxaV8tck1NUkxjV0hCek5WUUtjZlRVbnBMTlNoNUlibno5NWI3bTZyaWp0cy1Ha1FvZVE4M0xXY2dVSTkycEdva0Uyc0dYZHRmLTNRZjNyX3RCQQ?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Lithium Argentina AG (LAR) Financials - The Wall Street Journal",
+   "fecha": "2026-12-29T18:18:00+00:00",
+   "visto": "2026-12-29T21:45:19.512211-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnSU9jbEVWV0hlSnB5QWRLNTRzTWpVR2JORmRTLUVLTjZRZXZLWGxQSUVHcGhOT1Q2MTc4ZFBud1c1RklzSkI0d2VFVHlhUnVnRjEzNGVwWGtBUkdpakwxRWNlUDYzRlUycGt2elF1aVg0UGxXelE?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 18,
+   "fallas": 19,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-29T12:45:32.866533-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T21:15:19.003688-05:00"
+   "ultimo_ok": "2026-12-29T21:45:19.512211-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T21:15:19.003688-05:00",
+   "ultimo_ok": "2026-12-29T21:45:19.512211-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T21:15:19.003688-05:00",
+   "ultimo_ok": "2026-12-29T21:45:19.512211-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T21:15:19.003688-05:00"
+   "ultimo_ok": "2026-12-29T21:45:19.512211-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T21:15:19.003688-05:00"
+   "ultimo_ok": "2026-12-29T21:45:19.512211-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T21:15:19.003688-05:00"
+   "ultimo_ok": "2026-12-29T21:45:19.512211-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T20:45:22.425410-05:00",
+   "ultimo_ok": "2026-12-29T21:45:19.512211-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-29T20:45:22.425410-05:00"
+   "ultimo_ok": "2026-12-29T21:45:19.512211-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-29T20:45:22.425410-05:00"
+   "ultimo_ok": "2026-12-29T21:45:19.512211-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-29T19:45:19.325073-05:00"
+   "ultimo_ok": "2026-12-29T21:45:19.512211-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
