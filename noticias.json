@@ -5072,6 +5072,11 @@
      "fuente": "Gestión",
      "url": "https://gestion.pe/mundo/internacional/anglo-american-destina-us-100-millones-a-afectados-por-los-bronces-noticia/",
      "dominio": "gestion.pe"
+    },
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTU4tM1FIZnF1SXZXQWpXaGU2cDh3TWo5UEV0VkFCMmVXUmdPUko5a2hBbGhPMDdhdXFDOHlmcm4xUVVTaVJhTkMzRXVtWTVWa2Utcm8wTGt0Wi1yVHlwREs5Uy1icWRRWlp3bnVyVTBCTFE5WWQ4d0FFMnJCRk5kNkhyaVRjbG1hUFdQY2Nla2sySXN4RTBqUW85WG9lVTJyaFMyUmp4c0ZXRTZzX1oycDJsT2UzSEpNSDI2ekY0RTc?oc=5",
+     "dominio": "bnamericas.com"
     }
    ]
   },
@@ -6164,59 +6169,110 @@
      "dominio": "rumbominero.com"
     }
    ]
+  },
+  {
+   "titulo": "Por qué Mitsui apostó por el cobre de Collahuasi y decidió salir de Los Pelambres en 2018",
+   "fecha": "2026-12-30T16:21:21+00:00",
+   "visto": "2026-12-30T17:45:18.239464-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTElaTzI0R2V6aVZYSi1xWjBTemx3YWNiTGl5dTBWR3N4Rk1QYWZ4VEdGZ21hN0VFOFFCLV8yUHJSNl9kclZuQk11THQ3cTdHejlhek5YNjUzWnZ3SDlsSi1BMGg5QlBUMjgxbnhFUWtmelBsTmtFWWdqdFI2VmFReDU2S1NCcXZJMEdEZUZSbnpOS09WU25aR0NyYlJDVE9zb3cxNm9FaGRJbGZaNFI5eXVB?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Anglo American Sur tenía una provisión mayor para mover relaves que para desarmar activos",
+   "fecha": "2026-12-30T16:09:39+00:00",
+   "visto": "2026-12-30T17:45:18.239464-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjlWUHVoUGpNbDBBUVpGekprS05VVmVaeVNMbVUzTGhmWjFYTkd2RVJkSkFBbHZ1YThNcG5VWTAxdkJuVDNxdlFOS0tBanZlcFp3dXdtN0ZZSWFZR2t2V2pscFB5NEZVck9LZEdITjdVMjJ1cUJsY0NnSGNaMFhZb2docU42UTdkVWVxVllLNEJYYXRWM1ByZ3dwN1VsU0hpd3NrSVkwclVwWkNvd21GQi1n?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Mining News, Mining Stocks, Junior Mining",
+   "fecha": "2026-12-30T11:37:46+00:00",
+   "visto": "2026-12-30T17:45:18.239464-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5STHBaMjloY2JzLWJYYVpreDFmdnB3cWVTZlRieVJWZEtLV2lGbU5ycHNiNWstUk5hMHJLVjNxX1BKMzZncFdPUm1SdllBbEo5bFpTag?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T17:15:35.342726-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T17:15:35.342726-05:00"
+   "ultimo_ok": "2026-12-30T17:45:18.239464-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T17:15:35.342726-05:00",
+   "ultimo_ok": "2026-12-30T17:45:18.239464-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-30T16:45:18.215066-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-30T17:45:18.239464-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T17:15:35.342726-05:00"
+   "ultimo_ok": "2026-12-30T17:45:18.239464-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T17:15:35.342726-05:00"
+   "ultimo_ok": "2026-12-30T17:45:18.239464-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T17:15:35.342726-05:00"
+   "ultimo_ok": "2026-12-30T17:45:18.239464-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T16:45:18.215066-05:00",
+   "ultimo_ok": "2026-12-30T17:45:18.239464-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-30T16:45:18.215066-05:00"
+   "ultimo_ok": "2026-12-30T17:45:18.239464-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-30T16:45:18.215066-05:00"
+   "ultimo_ok": "2026-12-30T17:45:18.239464-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-30T16:45:18.215066-05:00"
+   "ultimo_ok": "2026-12-30T17:45:18.239464-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
