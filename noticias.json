@@ -1,74 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Tribunal ambiental de Chile ordena extender paralización de mina de cobre de Anglo American hasta 15 de enero",
-   "fecha": "2026-12-26T22:25:40+00:00",
-   "visto": "2026-12-27T14:45:17.310477-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbWU0bl9qZ0hSWV9kRU9qTHVCZVBYQzRHYnBRdU15R1gzVllBa2ZOM2w3d0hBXy1HZkFvaUZva2tBbG5PLVpRQkNEZkJNVWplS1hvN0hxUk9hbVdwLUl3cE5HMl9RRkhMNjB5QUVfemY4Vnhfd0VvX05OUkhjbldvRC1qSmp2c2pKM3NvbHQxS1BwcjE5WV9rUQ?oc=5",
-     "dominio": "es.finance.yahoo.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Cómo Los Bronces obtiene concentrados y láminas de cobre a partir de la roca",
-   "fecha": "2026-12-27T18:49:57+00:00",
-   "visto": "2026-12-27T14:45:17.310477-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaFJCSG1xNHM3NGlWLUtwcFhma1RyekRzTE9kd0FKYm9ocTRtTk8tdTVRUWN2eVJaRXlid1ozbmlrT05iVlZNZHRiVlRXamFhdjhQZWdGYnZoT0F6enM3UjFMdUVvNV9PVzlCdnhMaEc4bUFSXzFKY0x3MHllTTBwWW1NcTJ4c0pLTHZHZlh3cFI4WUQwTGZ5REEwU19wX3Bw?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "El cobre puede cortocircuitar la celda de electrorrefinación al crecer sobre el cátodo",
-   "fecha": "2026-12-27T18:47:24+00:00",
-   "visto": "2026-12-27T14:45:17.310477-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQWpvSUNNMDBLUGVpcGllSlhZLU8tWWpCaHg0WjdJRWhURWQyX05lX1pHbUZzWFRqQUVZdzBHMTdwdWVHQTQwelF3VlNrWE90NzhDYnNwSW5zRS1IT01abzhFR0pDY1RqLWFPdGJXeUlNMXJKMXhHS1A1ZFZEZHNfdVZWdXZjSHdkUVRhcm5HZE9sX1NyUGNQTUwxOUdBYnYxQlk2dEkwT21jUjZpcFE?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Chile to review Anglo-Codelco copper deal after mine spills",
-   "fecha": "2026-12-27T18:54:49+00:00",
-   "visto": "2026-12-27T14:45:17.310477-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTzQtbEZPZ0ktSkJNRkNEUWFnb2lDYnBhQ2FTcHBTN0hEVDlEUEhublctano5MG1zODFlcVQtU2gxSVZ3Q2hiZWg3eTd4QVdrZU01U3BpUjlqOXV5T2Q2cl9DemxYQUVBd3ppOVhsNXpBYmdKU09lY21fZl9rS3dScHNiSVJ1bTJyRUNScVBVcFU?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
    "titulo": "Chilean court orders extension of shutdown at Anglo American’s copper mine",
    "fecha": "2026-12-27T19:55:24+00:00",
    "visto": "2026-12-27T15:45:21.293137-05:00",
@@ -5866,59 +5798,163 @@
      "dominio": "bnamericas.com"
     }
    ]
+  },
+  {
+   "titulo": "Buenaventura (BVN) Stock May Still Be Cheap As Earnings Stay Strong",
+   "fecha": "2026-12-30T19:06:13+00:00",
+   "visto": "2026-12-30T14:45:22.749059-05:00",
+   "empresas": [
+    "BVN"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/buenaventura-bvn-stock-may-still-190613055.html?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Minería prevé completar en febrero las medidas de emergencia en Los Bronces, sin fecha de reapertura",
+   "fecha": "2026-12-30T12:51:55+00:00",
+   "visto": "2026-12-30T14:45:22.749059-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV0JIMXhBbUlZN0FrUUVDMDB0YnBHaTF6QTVXZ2NsRG1NT0xzTmdzeTlNenhRcUJLeTFwN1JLMS1KaVpqLTZFcFJINEl3U1YtM1Jlb0JLbG1TRFpuRWEzQ3I4cWFvMU82cjlSVFFrMU9zWTBCRkNZRFUyVE0xaUl1MlA1T1FhdTZKOFZLYzJ5REZhSW1KUTBDMXZ0MlhlRFZVMVJxY3VIYWxDX1dMeHFRRVhQajJsaGV3NnlMSWh3RQ?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Tras exigencias del Gobierno, Anglo American dispone fondo de US$ 100 millones para afectados por emergencia de Los Bronces",
+   "fecha": "2026-12-30T19:02:44+00:00",
+   "visto": "2026-12-30T14:45:22.749059-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTDE5LTEyd3I2NW9CNHZJZGpDS3VhZ2lvekppRFpXSzA2SzU0M3Jkb2FvTjhsYnFROFdxemVaU0l4dGtSOUdJQzcxU1ZZTVgzVkI1NURfamYzallXNW5wNndoNEw2bTNYaFZhSWlGbVUzSldpenhiOG5tc2xQWnlYcnJmNlBMS1V0enM1YUFJejRBckRDM0lLX1lKV0J2WEJqVHFucTRqVUU0Y0ZIOTdjTXdqS3F0RjdVa21fV3l5ZWRnMGJ4a3hMc3hEdlBOSDE0Z2g5aTlVRmxTcm9l?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold Futures Lose Ground As U.S. Dollar Gains",
+   "fecha": "2026-12-30T16:58:00+00:00",
+   "visto": "2026-12-30T14:45:22.749059-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQWQ3T2hYZ2pCUmxOeWdJYkdSUVl1OWtGLW5jcTFrYmg3MHNidjg3aXNnR3l1UzEtUVMza0QwcHBHMFY0TklqUXFDeVhXS0U4VjBCWno1eDNiWGlvWHhGVTcwOTYzTFlJb0Ixb2tUWU03bi1pV1ZCY3lveXZUbUc3UVJBRjQ1MjR6M09zbmpZNC1kMlQ0ZTN1Z3JFd1pISHZGeVFsd1EyRnNXVlc3dWpVNEx3?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold price will reach $4,500/oz, copper will hit $14,500/t as structural demand for bullion and electricity increases in 2027 – Deutsche Bank",
+   "fecha": "2026-12-30T19:22:19+00:00",
+   "visto": "2026-12-30T14:45:22.749059-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZEtyeVZiMUFPdmE2Y0tveHhZNzdETDkxXzRya3pJejhTWDJibUtTX3ExVXI5S1lydUUwZnFIdDVtLTdGMk1ydU1TWEpWUTdKWFBGYjlVUG5MSmV0N0dtSkxUaXVtY0JyaWZ2ZFFwaWpPNDRHVlN3TjZwNXNHdDBDcVZvQWVvNWNydFNQSnM1Sjh6Y095Wmx6Nlo5aFoyOHZMM1JjQ1FCYlprYmFpUkJqdWJHc2s4dw?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Frontier Lithium Inc. (LITOF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-30T15:46:00+00:00",
+   "visto": "2026-12-30T14:45:22.749059-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEcmtFYUt1dWJXR1VKNWQwUVFlOHU0MG5vOWtYUW4xUnEwMV82YVdudVJfS3R6QnVOTm8xVW5vZlZydndySGRBUXdyaDBtbXRrNE1DeVU4UjVFbVQtaFMxOGh3VWMwWXFnUUFIUEg0M1NtbnRLRTVaMg?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 8,
+   "fallas": 9,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T10:15:35.627239-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T14:15:24.023841-05:00"
+   "ultimo_ok": "2026-12-30T14:45:22.749059-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T14:15:24.023841-05:00",
+   "ultimo_ok": "2026-12-30T14:45:22.749059-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T14:15:24.023841-05:00",
+   "ultimo_ok": "2026-12-30T14:45:22.749059-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T14:15:24.023841-05:00"
+   "ultimo_ok": "2026-12-30T14:45:22.749059-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T14:15:24.023841-05:00"
+   "ultimo_ok": "2026-12-30T14:45:22.749059-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T14:15:24.023841-05:00"
+   "ultimo_ok": "2026-12-30T14:45:22.749059-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T13:45:21.828659-05:00",
+   "ultimo_ok": "2026-12-30T14:45:22.749059-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-30T13:45:21.828659-05:00"
+   "ultimo_ok": "2026-12-30T14:45:22.749059-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-30T13:45:21.828659-05:00"
+   "ultimo_ok": "2026-12-30T14:45:22.749059-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-30T12:45:19.618389-05:00"
+   "ultimo_ok": "2026-12-30T14:45:22.749059-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
