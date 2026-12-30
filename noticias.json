@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "titulo": "La mayor minera china de hierro en Perú logra ampliar la habilitación de su puerto en Marcona por silencio administrativo",
-   "fecha": "2026-12-27T16:12:00+00:00",
-   "visto": "2026-12-27T12:15:21.926144-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMm5QRDF4bHpQUGRlUExYZjF6dXdHY3ptSzhIWHR3Y0F6YlpzekxQYzRJeE9LSkxWS2tHY3VmQ3gxVmd6eVk2ZG5oMVFtb0NtU0VhTGZBT09RRTdvZFpDRjZYcmtIWnRVMkIzbG9Na0xXalFhNVdtMTdhYk1OcTRXMTJyTURFby0tc1NoRV9wa05IN1RjX0F2dGZBNGxReldqaldDS3lHNThQR2RqOU56QlI3aWlnNFJFWmlkbGtKczQ4TmllOF93bkEwcGVBSTZLanNreEZodEY1R3JtZGItR01YLUhMbmFTTkNtV1dlMW1FWUVL0gGPAkFVX3lxTE5sRXRPNnRpYy10UGR2V1RTYlNzM2V6bFd5dkVJQkM0c2lLNmlMTVpHdlN5UG1VeTNjTEpoTEstUTdLNUZubUVlaEhmanZQb2Q3MV94aHVXMUVYaVI4dDJKSEx2a0dCc1c4bFdQcGptd3pBWnNadWdRcWtJRFlQWWpYc21hMG9KS1pLbEdBOUR2bGJ2XzEzNEFRbVJ6elJYSWhxT2lrQ3F6Z2NzdE5hbElGSWVwb1pWWjJGRUdReWtOSU4xQTNHQjNGVTBTNlF2TmZtN2NDTTZpUEhqcHNYeUFjcmliVGl1aktic1NzOFIzdDczd3dQTXdEOFFfYkJLcnQ4ZTExbU5vbjFWbFBneHM?oc=5",
-     "dominio": "infobae.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Perú: empleo en minería acumula ocho meses de expansión tras crecer 7.3% en octubre",
-   "fecha": "2026-12-27T16:24:00+00:00",
-   "visto": "2026-12-27T12:15:21.926144-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Agencia Andina",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTVJJWS15RDdLRkVXZFhLNGthN25xTkdwalR5RXFOX29xTklfSDFFUHlsUmZYdy1wN0haUHBfMDFWbFllekgydVQ1TWNkNFdFYWtxdFRlcUU1NV85RDhuc0htaUlkOWlfcTVMeDYtcXdRdUlYcWJpTjlRa29rRElJY20ybklzNmsyS3VlS3B6SEE4dUk1dGhuVjNlN2NEVDYtNHlMX2diWVZaT1o5bTF2U0ZZWkVIVUViaXc?oc=5",
-     "dominio": "andina.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Perú termina el 2026 con la Amazonía bajo presión: minería ilegal, amenazas a indígenas y retrocesos en protección ambiental",
-   "fecha": "2026-12-27T16:57:15+00:00",
-   "visto": "2026-12-27T12:15:21.926144-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "La República",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORFNXb1BjNUpTZV9YWkdNUmUzYVp6VTRuWTQxZDczNXBRbjlYcWFUSnBVQnVZNVc2VmMxUFBjWG1UTUc4ZUhaemdMU25RcnJNYW01M1JnTkd0cFVpbjc1YTB3cDcyaEZtaEFFeVhoRFpoMDdQallZNnVtbEpseGI3ajdVTXZlUXZpSlprVThibWNhc2ctQXRkWWx3MXlzbW9uVTVWQUNpRXNIa1JCRUFPOEJtZ05KU1kwVkU2RUgydWRvcUpFdng3RWNkcmllQzRfTzkxQTktNFFlM3BZN0hleGltNUZjaWs2M25yRy1FU0Y4V3VzVVRMb0dXMUEyY3BzcklN0gGIAkFVX3lxTE9CRVY4Y0RoQVlUWWRkSXZqLVVPU0V3WE81ZTgxb3ZGaEIyamhDT0YtNi1CckJib1RBNXcyeUFkelpYcE1nWFhjWnF2WjVQV2JRSXAxS3hKX1hYSEd0bC1BSkR0dVdUaS1nRGJxd2ZXZVAwVlpJeTJzak53dnJpQ3VVcE5XV094YUI0TXMwN2FwODdOb2hNb3gtam8zbExoVUhIU1J2eEY5aXcwLWRodDZFc1c3S2VkenRDRUNVeGo3NGpmU2NWaV80aUdsSjcwTFNUSnljdmRWX0x1ZkZ0WS1CZUtVQ28wNXJDOG9qSUwzTHctX1dVekpPLXZjWEJsMEFLTzVYMm5XMA?oc=5",
-     "dominio": "larepublica.pe"
-    }
-   ]
-  },
-  {
    "titulo": "La SMA ordenó parar Los Bronces por 10 días y Minería planteó revisar el acuerdo con Codelco",
    "fecha": "2026-12-27T16:44:39+00:00",
    "visto": "2026-12-27T12:45:20.251843-05:00",
@@ -5773,59 +5722,110 @@
      "dominio": "bnamericas.com"
     }
    ]
+  },
+  {
+   "titulo": "Producción de cobre en Chile suma tres alzas mensuales consecutivas, pero acumula caída de 8% a noviembre",
+   "fecha": "2026-12-30T17:32:41+00:00",
+   "visto": "2026-12-30T12:45:19.618389-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/mineria/produccion-de-cobre-en-chile-suma-tres-alzas-mensuales-consecutivas-pero",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Los Bronces: cuando se extraía mineral con 25% de cobre en la cordillera de Santiago",
+   "fecha": "2026-12-30T16:44:47+00:00",
+   "visto": "2026-12-30T12:45:19.618389-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc3pKU1lKbUxjNFI4MjNCd2FfSWo3RlBaYk5teTYxODhiTjBqVGlPcWVhVEhLWHduUlA1bEtuMm14SmhVRHNzVnlWdFAzQ1pqTVRjay1IZUFuaF9nR2hoSG9pWGxKaVZqZXctbEgtMjR6YzNDa1M1VTVOeXVMdWRmQkE0cTA3OThFTXJQVmpmdDFoR25MWlhnLW93OVMtd2lDNVhYekpBVXM?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Nazario Elguín y Los Bronces, la fortuna del cobre que levantó un palacio en Santiago",
+   "fecha": "2026-12-30T16:48:18+00:00",
+   "visto": "2026-12-30T12:45:19.618389-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbG1LaElsaUJ5ZVVFNE5SaVozdS14b3ZKV1licEUyUUFISTdpeTd1X0dtdGFjelZUMm9QZ0pmNkdpeHRub3RiQWc4NTFWQi04V3NrbWdFU2tYbERqU1l2QUpDdlZSd1NWU0VMTWJteW5hdXBVZWx2Qm1iem1fOGl6VTVWaXplVml6c1VTMllwM3pVYjZ4NThzTmYyNlhrODdQZ1dvdHFoZTdsa28?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 4,
+   "fallas": 5,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T10:15:35.627239-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T12:15:20.745708-05:00"
+   "ultimo_ok": "2026-12-30T12:45:19.618389-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T12:15:20.745708-05:00",
+   "ultimo_ok": "2026-12-30T12:45:19.618389-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T12:15:20.745708-05:00",
+   "ultimo_ok": "2026-12-30T12:45:19.618389-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T12:15:20.745708-05:00"
+   "ultimo_ok": "2026-12-30T12:45:19.618389-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T12:15:20.745708-05:00"
+   "ultimo_ok": "2026-12-30T12:45:19.618389-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T12:15:20.745708-05:00"
+   "ultimo_ok": "2026-12-30T12:45:19.618389-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T11:45:20.895546-05:00",
+   "ultimo_ok": "2026-12-30T12:45:19.618389-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-30T11:45:20.895546-05:00"
+   "ultimo_ok": "2026-12-30T12:45:19.618389-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-30T11:45:20.895546-05:00"
+   "ultimo_ok": "2026-12-30T12:45:19.618389-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-30T11:45:20.895546-05:00"
+   "ultimo_ok": "2026-12-30T12:45:19.618389-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
