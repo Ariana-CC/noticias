@@ -5116,59 +5116,195 @@
      "dominio": "df.cl"
     }
    ]
+  },
+  {
+   "titulo": "Fistrap Cusco lidera jornadas de capacitación para mineros artesanales",
+   "fecha": "2026-12-30T14:32:59+00:00",
+   "visto": "2026-12-30T09:45:21.263820-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/mineria/cusco-jornadas-capacitacion-mineros-artesanales/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Cajamarca: Dictan nueve meses de prisión preventiva para dos investigados por minería ilegal",
+   "fecha": "2026-12-30T14:22:33+00:00",
+   "visto": "2026-12-30T09:45:21.263820-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/mineria/cajamarca-prision-preventiva-mineria-ilegal/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Toledo rebate al superintendente del Medio Ambiente por falta de recursos para fiscalizar y Mas raya la cancha a Anglo American: “El que contamina, paga”",
+   "fecha": "2026-12-30T14:41:45+00:00",
+   "visto": "2026-12-30T09:45:21.263820-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/economia-y-politica/politica/toledo-rebate-al-superintendente-de-medio-ambiente-por-falta-de-recursos",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Aprueban la mayor Declaración de Impacto Ambiental de la historia de Chile: BHP invertirá US$ 5.150 millones en Escondida",
+   "fecha": "2026-12-30T14:33:47+00:00",
+   "visto": "2026-12-30T09:45:21.263820-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/mineria/aprueban-la-mayor-declaracion-de-impacto-ambiental-de-la-historia-de-chile",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "From dusty govt lists to $40 billion in deals: Most popular rare earth and critical minerals stories of 2026",
+   "fecha": "2026-12-30T14:28:12+00:00",
+   "visto": "2026-12-30T09:45:21.263820-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://www.mining.com/rare-earth-critical-minerals-most-popular-stories-2026/",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Buenaventura Mining Co Inc (MBU.MU) Seasonal returns chart",
+   "fecha": "2026-12-29T07:32:05+00:00",
+   "visto": "2026-12-30T09:45:21.263820-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance UK",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BTmpwOGNxM3AySkoyTDVCMXNDNEFLeXJ3TXQ2VDVWMk52a3NLZXkzYkt0X0ZUaTJrcnA4VUJzVGNxa1o2SG5fRm1IVXJmOWFJdkE5Z2RIMzRLa2MzOEo2emE3ZE4?oc=5",
+     "dominio": "uk.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Producción de cobre chileno suma tercera alza consecutiva en noviembre",
+   "fecha": "2026-12-30T14:28:00+00:00",
+   "visto": "2026-12-30T09:45:21.263820-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Reporte Minero",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeWVmSnpwZDZxMXdVMnBqeW8wWFJLbFlMRWlzTmMxLTl0TTVWUEJKamN0emlua3ZaVGVKWENjOGdpcFNEMkhzbnFmVXdjcUdsUEhCdlliQUVRSVo3LWJXaTctUkhJLXZ2aWFwdHhuVGNSUGJPZzlOYXhxbGx6d1MwbXcwMDNLN3pnYWxNU3UxaV90NVp5QXFZUHQteG01WFktdTFTQjVYWWRQQlA0RGJCTms0QUJ3S1U?oc=5",
+     "dominio": "reporteminero.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Los 10 videos más vistos de Reporte Minero en YouTube: cobre, tecnología y transición energética lideran las preferencias",
+   "fecha": "2026-12-30T14:12:00+00:00",
+   "visto": "2026-12-30T09:45:21.263820-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Reporte Minero",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVi1NeW8wQ0V4dk5jUVJiVDM4Qk80b0xRRTgzTFZTSlhDRURvQmRCRWY1azFjTmNxaHYta0UzcmNIa2dERlhjQ3ZzVXd5eGxIU3VPcEdpeGJlWktCMU9oc0U3RVp6YzVfSjN0UGZIYzBOMlNKUHBzTURfLXU2NU1GY0ZoSFYwN3pPTllQSVdNTHJ1NWRELVVaUWlNYktWWHBqNDZkckxn?oc=5",
+     "dominio": "reporteminero.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T07:45:35.181407-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T09:15:25.726766-05:00"
+   "ultimo_ok": "2026-12-30T09:45:21.263820-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T09:15:25.726766-05:00",
+   "ultimo_ok": "2026-12-30T09:45:21.263820-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T09:15:25.726766-05:00",
+   "ultimo_ok": "2026-12-30T09:45:21.263820-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T09:15:25.726766-05:00"
+   "ultimo_ok": "2026-12-30T09:45:21.263820-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T09:15:25.726766-05:00"
+   "ultimo_ok": "2026-12-30T09:45:21.263820-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T09:15:25.726766-05:00"
+   "ultimo_ok": "2026-12-30T09:45:21.263820-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T08:45:17.412527-05:00",
+   "ultimo_ok": "2026-12-30T09:45:21.263820-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-30T08:45:17.412527-05:00"
+   "ultimo_ok": "2026-12-30T09:45:21.263820-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-30T08:45:17.412527-05:00"
+   "ultimo_ok": "2026-12-30T09:45:21.263820-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-30T08:45:17.412527-05:00"
+   "ultimo_ok": "2026-12-30T09:45:21.263820-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
