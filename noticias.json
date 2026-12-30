@@ -5031,59 +5031,127 @@
      "dominio": "redimin.cl"
     }
    ]
+  },
+  {
+   "titulo": "50 jóvenes de Chañaral se certifican en programa de formación técnica impulsado por Capstone Copper Mantoverde",
+   "fecha": "2026-12-29T18:23:21+00:00",
+   "visto": "2026-12-30T08:45:17.412527-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT2RhVnRwOXJRdEZDa2ZfTndCbU0zQV9kS2tDU0Zlbmpsd0VySkY3WGVvbXl0SDB2X1NlVlgtZDQwV1VDZ1JwYjRUSWYwdVV2SHZKTmxlVFJvWTlEVWtyc25GWHFNeXlvTTlaUWNuaEMxdG1LRXJsay1HWjVEMFkzeVNhRUx3YURreHZhYk1Db1VmeVhwam5vd1RkakI1OHAzcTJtTFFCbnB2UDZmYkhmZlotQ0tBMXBhV0FnQ2h1LTZSOXZROGJsNHlSaEFBZw?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Emirates Global Aluminium’s Al Taweelah smelter returns to full output",
+   "fecha": "2026-12-30T12:58:22+00:00",
+   "visto": "2026-12-30T08:45:17.412527-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdWRDazhfUWFXbDY0TWJ1SzE3cTlrbUhpSjlrVHI1ckJlQldKblN1ZUxBMUczWFZvWGZhLWFjMllkX0VEcGs5OXc4OFRzdUN3MU5lSHRUNzdsRnlneUFyQ0I3M2czeTNCSE1uU2tnZV9VWUJWVXZ2Y0RUdzdwT0d0TFkyMjRLaEs0SVM3SmY0clJmcDQ0OFI4a09wVTB3Zw?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "World Copper Ltd. (WCUFF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-29T14:55:00+00:00",
+   "visto": "2026-12-30T08:45:17.412527-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM3k3X1FqaTZvekJlVDctbVJPMlBvMGFxbFQxZVpPS0ZsVFVEQUpNZ2hIUnBLZHdCUGF2NTlvU05zTHdSb1MxeEx0cGlvZktUUnFsVlJOSHZ5SU9ScmxUdGhDMDlRc1d0bWZ6dVlzeUF1MnpreUpPQW5fTnVhMERoQVJMTmw?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Western Copper & Gold Corp. (WRN) Financials - The Wall Street Journal",
+   "fecha": "2026-12-30T00:29:00+00:00",
+   "visto": "2026-12-30T08:45:17.412527-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JUktKUTZwbVI3ckFEUmQ5ck1QV0ZIRTRMbDRSVGdUZVk5M0VvUjBySnl0YkRaQkhkc3RDRl9STjV3RS1oRk5VRzB1YVhad1BjUXpZb3UxdHZTTHFsVDBiYmdVQTg2ZEtwUDhLSTN6YUtMdGZyUTdiTjhLcDY?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T07:45:35.181407-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T08:15:24.110719-05:00"
+   "ultimo_ok": "2026-12-30T08:45:17.412527-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T08:15:24.110719-05:00",
+   "ultimo_ok": "2026-12-30T08:45:17.412527-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T08:15:24.110719-05:00",
+   "ultimo_ok": "2026-12-30T08:45:17.412527-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T08:15:24.110719-05:00"
+   "ultimo_ok": "2026-12-30T08:45:17.412527-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T08:15:24.110719-05:00"
+   "ultimo_ok": "2026-12-30T08:45:17.412527-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T08:15:24.110719-05:00"
+   "ultimo_ok": "2026-12-30T08:45:17.412527-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T07:45:35.181407-05:00",
+   "ultimo_ok": "2026-12-30T08:45:17.412527-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-30T07:45:35.181407-05:00"
+   "ultimo_ok": "2026-12-30T08:45:17.412527-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-30T07:45:35.181407-05:00"
+   "ultimo_ok": "2026-12-30T08:45:17.412527-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-30T07:45:35.181407-05:00"
+   "ultimo_ok": "2026-12-30T08:45:17.412527-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
