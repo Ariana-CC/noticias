@@ -1,108 +1,6 @@
 {
  "items": [
   {
-   "titulo": "La SMA ordenó parar Los Bronces por 10 días y Minería planteó revisar el acuerdo con Codelco",
-   "fecha": "2026-12-27T16:44:39+00:00",
-   "visto": "2026-12-27T12:45:20.251843-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONEpXODJSNEdGOEV5STZBSWRlcFRnNUxUaThLSUNjU1ppN29oODdRYWpaZHVoZDgtS0ZudEw4OHlFRmVVeVlOTU5OTG1aVVZkc3kxd05zQWY5bXlNeXpDSzdPTWczWGYwLVR3MWdSZF9Ya1BJV2JQZFdqUWYtZzFSeEsxRUhCSVNhc1hSVUFYTXMzUVFBNEpsN2tpQjlfX0lKeHRybkQ5b3lXc2VZQ0RpR1ZvelplUQ?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Daniel Mas anticipa revisión del acuerdo entre Codelco y Anglo American tras crisis de Los Bronces",
-   "fecha": "2026-12-27T17:16:59+00:00",
-   "visto": "2026-12-27T12:45:20.251843-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRG9iejBCaTRkYkVjSnZ3c3JYSjZ4NlFoc21JajZWYzFpQ3ZyRnRBNVVpTjhUYzNuMVlSQTZsekRkNF9QU0w0T29VUjYzWVpaNFhiQl9Ld0FvZEpBNjItTkxHOF9Ycm50MVljRWI0b2xWSE5KSHNmX29SMmxmNjlGQ3hCaHpIU25FaVJxbC1wQ3R3dmtCX1pzek5RWVlxdVFMTGhORk1BRlZERmZGRXJwMjRfY1Q0VzRHOFVwdXBn?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Banco Central prevé que el PIB de Chile caiga 0,5% en 2026 pese al crecimiento del PIB no minero",
-   "fecha": "2026-12-27T16:45:25+00:00",
-   "visto": "2026-12-27T12:45:20.251843-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdF9CZ281N3p6c29BOExwSXk0VnREMV9fWXNNLWs2Ny1rZ3VPb2N3Q1BYc3ozOXo3aUUzc3VhTVgzckhmSHNZazRld25VNFVLTFRlUnJMcXRRQ2R4RDZDYnEzT3F0RDBWcUN0bzN5ZU9TY25TTE55bFV2Qk45bl9CeGJFa01Wa3F5WTliVEhIMTN0cGNpSG5Yc3QzZk1WUENqMDQ2SF9wUHh5S1Vkbjc4WTVhVWxOdkV1Rmc?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Huayou negocia por Andrada Mining con una posible prima del 70%, pero aún no presenta una oferta firme",
-   "fecha": "2026-12-27T16:50:26+00:00",
-   "visto": "2026-12-27T12:45:20.251843-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbkZwZ3JIN2RSODdBV2c3ZTNRdWx1Wm1hSFpIVnI2cG5KOWtFMGhNbU5tdXVIZzZQcktWS2NBTFltRWZGRWk4Zzl2VlZ5Zjg2UERfVHVMbXBidEc4R2hFSGxQbjlfR1FfLVZUc0hSOExKb3dPajRVLU1KdFVCRTRqMUVGaUhiNGdRWmhEbVZIVnVidlhwME0wMW1TZURieV9pNlRGOWRBRzNIVXdUOEJBWVFGMWtyX3F2ODhwX21iazk?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Anglo American Extends Chile Copper Mine Halt as Work on Spills Continues",
-   "fecha": "2026-12-27T15:17:10+00:00",
-   "visto": "2026-12-27T12:45:20.251843-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc2pRUVI0TkhGUGtESUpRUHlzZGxXT2RNaWFJalM0UjIxNTZsdmZXd2g0TTZ5TVJ2bXd1STI3cGJkX2JCRFduTWRrNDRscEVNZ2NSTjFNTEQtMUV1Ym5wUC1oQWh5Z0FWTDl0Z2JRSUZfUFUwMmZqdXZUdGdUb1ZLNm5UcDdlR2dZVUZsV2ZJMG95WEdRNFdLV3FvOVRsVW1pV0FHWjZGYlFfRGZRbVYtVVNkMG8tN1lV?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Mineras pagarán hasta S/0,3966 por metro cúbico de agua en zonas con escasez desde 2027",
-   "fecha": "2026-12-27T17:08:00+00:00",
-   "visto": "2026-12-27T13:15:20.811732-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ0U1X1pubkhud1UzWXJMYXozUmdtVXIxU1l0REtJNWNYZXRZZzJOUjhvUTlTajA4elc5MVM0ejRnOGNjUGdFbUV2a0R3WkJONkNydjhMVGhlNDUzbTNZRVBCLUlqU1V4NDE2c182VXhEeVFHeWJ2VXA5YmJLNFFpaHprVHBBazNWcE9zc0RMNTJDM0FVSk5iSlFqTG13ZVA5Y1RrYV9vWFl2SXNrWVd0bDk1c2R1STRFRkQydFh2MTBJTzlC?oc=5",
-     "dominio": "infobae.com"
-    }
-   ]
-  },
-  {
    "titulo": "Chile revisará acuerdo entre Anglo y Codelco tras los derrames contaminantes en mina",
    "fecha": "2026-12-27T17:54:55+00:00",
    "visto": "2026-12-27T13:45:21.112526-05:00",
@@ -5773,39 +5671,143 @@
      "dominio": "redimin.cl"
     }
    ]
+  },
+  {
+   "titulo": "Casa Abierta 16 de la Unidad Minera Toromocho culmina tras dos semanas de diálogo en Morococha",
+   "fecha": "2026-12-30T18:14:39+00:00",
+   "visto": "2026-12-30T13:15:22.254615-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/rse/casa-abierta-16-de-la-unidad-minera-toromocho-culmina-tras-dos-semanas-de-dialogo-en-morococha/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Turquía: ACG Metals firma acuerdo con Mercuria para comercializar 78,000 toneladas de concentrado de zinc",
+   "fecha": "2026-12-30T18:05:19+00:00",
+   "visto": "2026-12-30T13:15:22.254615-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/otros-paises/turquia-acg-metals-firma-acuerdo-con-mercuria-para-comercializar-78000-toneladas-de-concentrado-de-zinc/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Colombia: Gobierno otorga plazo de 15 días a Fuerzas Militares para desmantelar maquinaria de minería ilegal",
+   "fecha": "2026-12-30T17:56:21+00:00",
+   "visto": "2026-12-30T13:15:22.254615-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/internacionales/colombia-gobierno-otorga-plazo-de-15-dias-a-fuerzas-militares-para-desmantelar-maquinaria-de-mineria-ilegal/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Buenaventura proyecta invertir US$ 46,9 millones en mina de oro La Zanja y contempla explotación hasta 2031",
+   "fecha": "2026-12-30T17:53:25+00:00",
+   "visto": "2026-12-30T13:15:22.254615-05:00",
+   "empresas": [
+    "BVN"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/mineria/buenaventura-proyecta-invertir-us-469-millones-en-mina-de-oro-la-zanja-y-contempla-explotacion-hasta-2031/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Pacto Global revoca reconocimiento a Anglo American y somete a revisión su participación en la red",
+   "fecha": "2026-12-30T17:48:00+00:00",
+   "visto": "2026-12-30T13:15:22.254615-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/internacionales/pacto-global-revoca-reconocimiento-a-anglo-american-y-somete-a-revision-su-participacion-en-la-red/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Perú plantea agenda minera de largo plazo para duplicar producción de cobre",
+   "fecha": "2026-12-30T17:22:00+00:00",
+   "visto": "2026-12-30T13:15:22.254615-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Reporte Minero",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWVcwSW9DM2Fka01yT3FxSDVUNmExaXE2aFU4eVZPdGNkc1pCSHVpSzFEX2JxOHdzZUpXZlJ6TGl4a1V1WmVRVjNFVWZ5azZVS1Z5Z3hPRVR2TWVmX3lMdlJYWVFpRlRmbTFmcTJya09OaTBOY3R6Y1FoZFJHeEd2bTRxMm5OU3BJQ3cwVHBNdG9XR1BfbWx4NFJBVkdRVG1VNXJaTUJwYmsyUm43akI0?oc=5",
+     "dominio": "reporteminero.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 5,
+   "fallas": 6,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T10:15:35.627239-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T12:45:19.618389-05:00"
+   "ultimo_ok": "2026-12-30T13:15:22.254615-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T12:45:19.618389-05:00",
+   "ultimo_ok": "2026-12-30T13:15:22.254615-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T12:45:19.618389-05:00",
+   "ultimo_ok": "2026-12-30T13:15:22.254615-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T12:45:19.618389-05:00"
+   "ultimo_ok": "2026-12-30T13:15:22.254615-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T12:45:19.618389-05:00"
+   "ultimo_ok": "2026-12-30T13:15:22.254615-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T12:45:19.618389-05:00"
+   "ultimo_ok": "2026-12-30T13:15:22.254615-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5829,27 +5831,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T12:15:20.745708-05:00",
+   "ultimo_ok": "2026-12-30T13:15:22.254615-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T12:15:20.745708-05:00",
+   "ultimo_ok": "2026-12-30T13:15:22.254615-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T12:15:20.745708-05:00",
+   "ultimo_ok": "2026-12-30T13:15:22.254615-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T12:15:20.745708-05:00",
+   "ultimo_ok": "2026-12-30T13:15:22.254615-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T12:15:20.745708-05:00",
+   "ultimo_ok": "2026-12-30T13:15:22.254615-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
