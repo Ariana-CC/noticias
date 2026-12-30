@@ -5427,39 +5427,128 @@
      "dominio": "redimin.cl"
     }
    ]
+  },
+  {
+   "titulo": "Buenaventura y su plan por US$ 46.9 millones para La Zanja: los cambios en mina de oro",
+   "fecha": "2026-12-30T15:35:53+00:00",
+   "visto": "2026-12-30T11:15:20.150696-05:00",
+   "empresas": [
+    "BVN"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/economia/empresas/buenaventura-contempla-cambios-en-su-mina-de-oro-la-zanja-con-inversion-estimada-de-us-469-millones-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Mitsubishi y SQM: el proyecto de yodo que estudiaron en el norte de Chile",
+   "fecha": "2026-12-30T16:10:57+00:00",
+   "visto": "2026-12-30T11:15:20.150696-05:00",
+   "empresas": [
+    "SQM"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT1hXVUhkbVdaa0I4OFk2Q2NzVHlnSkNQd1VMR1J5QzR6bHplV3ROa1pLLXJ3Mk9ER3A2TGh4cVREVUQzMXppazhQaDdjUU1JQUx0QVVWaHhKaENUakRFSkszNnRDZHMxUTdaU0Z3WGp1TzAzVXUzc3RGQ0NNLTNjamdzQ2ZJTDJYZzRCajQ5TGVPeDJLUWxKSC1mQQ?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Plantean una agenda minera de largo plazo que trascienda los ciclos políticos y acelere las inversiones",
+   "fecha": "2026-12-30T16:03:15+00:00",
+   "visto": "2026-12-30T11:15:20.150696-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Instituto de Ingenieros de Minas del Perú - IIMP",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcUd2bE1VS1VEUHNMSUhqZTczTUdBRHVtMGtsOGtEeDliNjRoUVgxR0FtYm1NZy1NV3hTazJnWDhjcEdmTzNZZ2RSeldaMTRwYTMxWTBxemRxV09Mdk9zaDIwVnVpcjdrbzRMNHVOemxCZHg5X2kydzdYU2x4alozTlNtMVNzZ3R3Z1hKZGVNQVRXalhmRTQwb2VHS1VWUEk0a19HRDdERUtOUXVyWFZBZUtEOFpTdWdhTjhOQlRqRFF0azZScml6dHY1djd6NERTVnpDRzNWRQ?oc=5",
+     "dominio": "iimp.org.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Cómo China adquirió Las Bambas a Glencore en 2014 y ganó terreno en el cobre de Perú",
+   "fecha": "2026-12-30T16:02:20+00:00",
+   "visto": "2026-12-30T11:15:20.150696-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTXNOdldzYzZJWWsxOTVtb0c5YUxuMGoxTnNwM050TFVERC16dGlkSVlkY3R2T0czQ21yNWNJS1VkUzBtR0RJS0VpRFBCOUl0SmxnVHI2eUtRS2tGSjBPellpWWN4S2xxZ2pLQWpVdVRERExaSUNycnVncEVlMmhvTGRHUl9WNEs3V1dRS0dBcW5YenBxa0paMjcweEdUSnBLQ0s5WkRpS0hKczQ?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Wolfgang Grozo: “En 12 meses va a ser muy difícil que 31,000 mineros puedan formalizarse”",
+   "fecha": "2026-12-30T13:04:04+00:00",
+   "visto": "2026-12-30T11:15:20.150696-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQkRMT1FQUkFaOEhaMUdYSUFwak45WUd6c1o3Y1d4N1lEREpaNEFITE8tanJrNGlzX3hqelQ0UjNweERMV2tNNm42alllbmowTjdKY3cxcVJLUXR1ekdTOXJXWFctVnVOeXVIamExcFFDMW5zY1dtRV9aYUVrcG05Z21nNDBtSWRiZ281eXlONFRNb1hJMG9WZXhIbUdkQUwyODctTzUzVkpmdlBnVE1Bd2RxbFM3b2VVZEhsbXpvMWhvc2FGTzJfd1ZIT2xtUlFjTnc?oc=5",
+     "dominio": "rumbominero.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T10:15:35.627239-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T10:45:22.175218-05:00"
+   "ultimo_ok": "2026-12-30T11:15:20.150696-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T10:45:22.175218-05:00",
+   "ultimo_ok": "2026-12-30T11:15:20.150696-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T10:45:22.175218-05:00",
+   "ultimo_ok": "2026-12-30T11:15:20.150696-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T10:45:22.175218-05:00"
+   "ultimo_ok": "2026-12-30T11:15:20.150696-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T10:45:22.175218-05:00"
+   "ultimo_ok": "2026-12-30T11:15:20.150696-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T10:45:22.175218-05:00"
+   "ultimo_ok": "2026-12-30T11:15:20.150696-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5483,27 +5572,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T10:15:35.627239-05:00",
+   "ultimo_ok": "2026-12-30T11:15:20.150696-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T10:15:35.627239-05:00",
+   "ultimo_ok": "2026-12-30T11:15:20.150696-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T10:15:35.627239-05:00",
+   "ultimo_ok": "2026-12-30T11:15:20.150696-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T10:15:35.627239-05:00",
+   "ultimo_ok": "2026-12-30T11:15:20.150696-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T10:15:35.627239-05:00",
+   "ultimo_ok": "2026-12-30T11:15:20.150696-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
