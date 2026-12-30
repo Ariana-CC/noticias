@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Chilean court orders extension of shutdown at Anglo American’s copper mine",
-   "fecha": "2026-12-27T19:55:24+00:00",
-   "visto": "2026-12-27T15:45:21.293137-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVDZvWE5mc1cwMEdxaExzZTFNbW0zeURwNjVIMXJmd1pna3BBdENrQjc4VWt6dFJlcFc0NDY5MW1EdHRXd0RXM1lfUTNCUkhlN05DdERRc3BIVWtnUkwtX0VZUHdXZkdXOWl6Y01NN3V0bGtRa2d2LWxEdkZpQWJMQV92M2pjRi1rVGV0V3FFaFpTaFMxaUlXYVF1anZRcEFKb2Fr?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
    "titulo": "La flotación concentra el cobre, pero deja la mayor parte de la roca molida como relave",
    "fecha": "2026-12-27T23:03:14+00:00",
    "visto": "2026-12-27T18:45:21.814800-05:00",
@@ -5994,39 +5977,107 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Comisión de Energía y Minas aprobó proyecto de ley para la pequeña minería y minería artesanal",
+   "fecha": "2026-12-30T20:17:33+00:00",
+   "visto": "2026-12-30T16:15:21.686940-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRnprN1lNYTBmbG4zcXZZTHYxbVZ1d2tmMkFkTnBmcDU2ZGdKaU1HcUVqS3NoZEtWRGw3ZzJQT0sweU1vWTVTSHhpRUFLR2dqVW44T0luSUJCdEZBakJZNmVwV3cwdXR0T0Vadlh4RjNxWm1OX3dPcmtlTTVfc04xV2JnY1AtNHJZNWJhYno0UXdMWWxhamg4Y0NtZ2VwcjVaVElpbEtjZzljcW5BY1hFWEU3TFFDTzlrUEU3b0hNbEN2MG9OUDJCNEJEV044T09IeGtjMEF1S1FQZ2JROXc?oc=5",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Producción de cobre de Antamina superó en 1% lo previsto durante 2025",
+   "fecha": "2026-12-30T20:06:22+00:00",
+   "visto": "2026-12-30T16:15:21.686940-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "La República",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOG1Zanp1dU5Tc2RlZFZNOHV2ZzVqdTBaVmlGWi1nVlJ4bjlzd1NxdHVTREpWOHo5ZXdYdVNtcVUxUmk3MDBhQlNiYmRfQ2gxMkEtX3V1NmJveGRjT0daQk83ektsbXFnU2JxVXpGX3p5YVcwcHNDUHBpVm5ld3I5VkQxcVUyRWNzaVdJV1pXSDNQdFNRcklrVEp0OTBndnNVSGlkajV3SS12eTNCcFVpS3c1dGIyUy1Ed1kxSXVmYUo0by1HZHJUVjlKLXI?oc=5",
+     "dominio": "especial.larepublica.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Argentina formará técnicos en inteligencia artificial y operaciones mineras en comunidades de San Juan",
+   "fecha": "2026-12-30T21:08:08+00:00",
+   "visto": "2026-12-30T16:15:21.686940-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb2YzQmdMR0RJOXlKdTdIZnNsZFBDUzBkRlZRSTZ2QVpxRjE1M2Q0UXc4SEdyVURhUDNOeDJVSm13bU52aEhFRXpSaFJ1MHZMSDhCMHdGd3Q2QjB6SElaZHdKYUk4LTFSTmRtbGE5QXZZMHdPcUJWQzBicjRVd1cyRkRkMDY0eE9ubjFtMEpHVnFtSFk3Ul9vYkZaSVVsLUlxOFBQaFhrenFGOHF6U3gtS0tTNkpxU1lSc0NFUDFmVFhWdlU?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "BHP logra aval en Chile para concentradora de US$5.150 millones",
+   "fecha": "2026-12-30T20:17:38+00:00",
+   "visto": "2026-12-30T16:15:21.686940-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU004cVpYcllzV3R2eC0wTFNGMGtnMVFnaVpwWS03UWFKNi1ZemEzUUZJVGZlWjBQR2hOQzNQZUVReHRPU2ZtZFVkRDE2Q0tSNmg2NFQ4SjJOVWpvSjg0djNUODFEMHlLZk9ldF9ZZ0xVNDZKN0VRYTZVRVdjdzRVY0FpM1NaUkozckIyU3BhX3ZXdjNwMkZBanphd2VITTN2OXc?oc=5",
+     "dominio": "bnamericas.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 12,
+   "fallas": 13,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T10:15:35.627239-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T15:45:20.360594-05:00"
+   "ultimo_ok": "2026-12-30T16:15:21.686940-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T15:45:20.360594-05:00",
+   "ultimo_ok": "2026-12-30T16:15:21.686940-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T15:45:20.360594-05:00",
+   "ultimo_ok": "2026-12-30T16:15:21.686940-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T15:45:20.360594-05:00"
+   "ultimo_ok": "2026-12-30T16:15:21.686940-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T15:45:20.360594-05:00"
+   "ultimo_ok": "2026-12-30T16:15:21.686940-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T15:45:20.360594-05:00"
+   "ultimo_ok": "2026-12-30T16:15:21.686940-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -6050,27 +6101,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T15:15:17.273063-05:00",
+   "ultimo_ok": "2026-12-30T16:15:21.686940-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T15:15:17.273063-05:00",
+   "ultimo_ok": "2026-12-30T16:15:21.686940-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T15:15:17.273063-05:00",
+   "ultimo_ok": "2026-12-30T16:15:21.686940-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T15:15:17.273063-05:00",
+   "ultimo_ok": "2026-12-30T16:15:21.686940-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T15:15:17.273063-05:00",
+   "ultimo_ok": "2026-12-30T16:15:21.686940-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
