@@ -6130,39 +6130,73 @@
      "dominio": "kitco.com"
     }
    ]
+  },
+  {
+   "titulo": "MEF habilita recursos para que 1,3 millones cobren 200 soles de Bono Preventivo FEN 2026-2027",
+   "fecha": "2026-12-30T21:18:55+00:00",
+   "visto": "2026-12-30T17:15:35.342726-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "El Comercio",
+     "url": "https://elcomercio.pe/economia/mef-habilita-recursos-a-entidades-financieras-para-que-13-millones-cobren-el-bono-preventivo-frente-al-fenomeno-el-nino-ultimas-noticia/",
+     "dominio": "elcomercio.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Canadá busca asegurar minerales críticos para su industria militar y pone el foco en el norte del país",
+   "fecha": "2026-12-30T22:00:38+00:00",
+   "visto": "2026-12-30T17:15:35.342726-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVnhfdmdaamxyVU5EM2loaHdxUmY5bW51ejltT05xZFZlZmVvRGt4emprTEpfZEZ0bThBdEtzQk5UR29WOVRub1o1Wk1qTUVZamJJZ2Zqa19Vam9IRTRpU2VKRl9CU205dENiTnBybjZJNUhFM0NDOTcwTU5BRVZmV2ZHTFREVEUzRjBMaF8yWi1XLXBWX1NYSWJiZGFwSWRaWGFFRG1yNmRCeVd0ejlOallLYW01eU5TLXA0T2ZDb3ZQdXB5TGZjRjh4Yk4tLWZ0UG9PZA?oc=5",
+     "dominio": "rumbominero.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 14,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-30T10:15:35.627239-05:00"
+   "ultimo_ok": "2026-12-30T17:15:35.342726-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T16:45:18.215066-05:00"
+   "ultimo_ok": "2026-12-30T17:15:35.342726-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T16:45:18.215066-05:00",
+   "ultimo_ok": "2026-12-30T17:15:35.342726-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-30T16:45:18.215066-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T16:45:18.215066-05:00"
+   "ultimo_ok": "2026-12-30T17:15:35.342726-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T16:45:18.215066-05:00"
+   "ultimo_ok": "2026-12-30T17:15:35.342726-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T16:45:18.215066-05:00"
+   "ultimo_ok": "2026-12-30T17:15:35.342726-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -6186,27 +6220,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T16:15:21.686940-05:00",
+   "ultimo_ok": "2026-12-30T17:15:35.342726-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T16:15:21.686940-05:00",
+   "ultimo_ok": "2026-12-30T17:15:35.342726-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T16:15:21.686940-05:00",
+   "ultimo_ok": "2026-12-30T17:15:35.342726-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T16:15:21.686940-05:00",
+   "ultimo_ok": "2026-12-30T17:15:35.342726-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T16:15:21.686940-05:00",
+   "ultimo_ok": "2026-12-30T17:15:35.342726-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
