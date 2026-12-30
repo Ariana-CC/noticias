@@ -5082,57 +5082,74 @@
      "dominio": "kitco.com"
     }
    ]
+  },
+  {
+   "titulo": "Kinross responde a demanda por presunta exposición a metales en La Coipa y niega un nexo laboral",
+   "fecha": "2026-12-29T18:17:40+00:00",
+   "visto": "2026-12-29T20:45:22.425410-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY1h3eHEtMVBraFJvVkVNaFdFRnF4Nkh5cWZyX1ZnM0VEZ2tjOHZHUkNkaHNnSk5aNl9Xa2dQWVl3eGYzS3JwT1hvLS1aMFVZbktncUVONW56a2RQS1lVWHZWM2JsNXFKZzMxcDVQZElFS0xiWHVKeTdqVzZvUlZrT2ZjdDdnLWpqWEFwTHlxSHI4WTNsOFVaZVhpUzFjVk0wUW1TeU84dGVVWm91LUdwZWFvb2hacnY5Ymo4?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 16,
+   "fallas": 17,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-29T12:45:32.866533-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T20:15:23.064201-05:00"
+   "ultimo_ok": "2026-12-29T20:45:22.425410-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T20:15:23.064201-05:00",
+   "ultimo_ok": "2026-12-29T20:45:22.425410-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T20:15:23.064201-05:00",
+   "ultimo_ok": "2026-12-29T20:45:22.425410-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T20:15:23.064201-05:00"
+   "ultimo_ok": "2026-12-29T20:45:22.425410-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T20:15:23.064201-05:00"
+   "ultimo_ok": "2026-12-29T20:45:22.425410-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T20:15:23.064201-05:00"
+   "ultimo_ok": "2026-12-29T20:45:22.425410-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-29T19:45:19.325073-05:00",
+   "ultimo_ok": "2026-12-29T20:45:22.425410-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-29T19:45:19.325073-05:00"
+   "ultimo_ok": "2026-12-29T20:45:22.425410-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-29T19:45:19.325073-05:00"
+   "ultimo_ok": "2026-12-29T20:45:22.425410-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "Google News limitó las consultas (429)",
    "ultimo_ok": "2026-12-29T19:45:19.325073-05:00"
   },
