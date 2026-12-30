@@ -1,96 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Chile revisará acuerdo entre Anglo y Codelco tras los derrames contaminantes en mina",
-   "fecha": "2026-12-27T17:54:55+00:00",
-   "visto": "2026-12-27T13:45:21.112526-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Bloomberg Línea",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOGVyWngtZ1c1cXBZVXUtVnAxNXY3T0oyNkdKZjlETU12NlZmSzh3UGRNYmZJRE44ZXNLSDl2azJOZjlhTUpiYWpBNTRUZkJZTGdJZ1pXOGhkVkRtazBEaWFxVUJlLURuV2lOMzBMeWlWcFRFQlJHMFZBNlNxcW1yNkVHVUNNRDEwZ1Q5RGF2UUNpMUdBZnNiNjU0SzNhR2dNeFNZTzZHaXhvUGhjVUI2WF9OM3V1QXFsbGVpYjdfRDVRU1dZclFraHIwY05qbEtSN2fSAeYBQVVfeXFMUHJzRlJPcGFGMC1YT0tBalNmVENRdVZhWXEtYWpaT2JxbzdaWkhRRnllcU5PV3BxS2JwcHRGcVAxZDNQYUtEd0pGXzlsdkxneDc1SmdSeFRRQndZcXNJbDFSOV80d19sQ2RWWllaSVV4bmdZem9Rb1pvTFFkVDRlRGMzWG1WOTVsdVJJVkdFM2lyRTZNNTgzR0g2aU9qUDlQajRrX1EzSHlMRlBhdXNNd25TYUI2N0Z4bTVfNlBMRmdUU0FOQ3ZyLWJtcWFILTRZMGRwZnMtMFoxdjFsYTFjRXk2NWQ1aFE?oc=5",
-     "dominio": "bloomberglinea.com"
-    },
-    {
-     "fuente": "Reporte Minero",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ3JCN3RsVXhYelFPcWdmV19XYkcxVlkteDJvME5JU2JhRVpQbjFJdGI1b2JRSldXWWhfdWQzTnV4TDFiWU45LUdxOXBRWHl6aVh5N2wwVGtTb3c4Zk9UMXFuNGhRZTJwc1dGeWtlRmlPZHgwQkF1OVRkVl9kb2JLdXNvZHc2R3JaeU9semJfM2VsZU5EcV9FN3YyTlhZdk1WamRpblZaMEVKaC1jUXc?oc=5",
-     "dominio": "reporteminero.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Codelco revisó en El Teniente los controles para el barro que puede irrumpir en las galerías",
-   "fecha": "2026-12-27T18:00:18+00:00",
-   "visto": "2026-12-27T13:45:21.112526-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ2gybUxUOXdfaTZ0Z3pVajM0d2F0RDM4LWhyeG1scHZFWmlLRE9qdUk2ZFBrVE5ocUdXYTZTYnctanV4dktoeEdlc3NZa3VBbUltRTd6eVJ4LTlXMk9yZV9YOEpVSFJNQnNEYUZhUXJkcWVnNi1UNUlva1BTaXB6UjJUbTdRZC1lNGJVOGtrTUVfRkJUM0pOaUF0ZVZvdHg1YWdBWmV1V1VDRHZuY0hVRXVfdHR4QQ?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "El mineral puede obstruir los mismos piques por los que baja en El Teniente",
-   "fecha": "2026-12-27T18:29:50+00:00",
-   "visto": "2026-12-27T13:45:21.112526-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZHNpb0Z5VnZWY3RDcFFzYXJXdlFRcDRXRlU2cnhNU1k2VkRXUDE4enVDbkpSOW5fbGNCTE9VdWl6V3AwVlV2M3ZJSVYxalNMdF8zOHR5WVZ4eEdmOHg3VlZmTDBud3d2TkRoMXF5N2swLVlHcTJ1VEFJeUJPSHF0Nm1VaFAyYmt1eG9xaWtGMXRFc2YzT2tEc1RZTk1Kbzg?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Potrerillos recupera cobre de sus propias escorias y lo devuelve a la fundición",
-   "fecha": "2026-12-27T18:37:49+00:00",
-   "visto": "2026-12-27T13:45:21.112526-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX2R4R1hOdlB2YzNtNk5xSnB1dWhlUWNqZEk1b0hSTXpSV3M5eERMTG9pWV96ekhFQTJJYnZ3LWxLTGx6RnI3MlQwaFBSU0dfQ1B4VC00OHBVZXItWDh1VWZCRlhsXzlpemE5VG9FMU9XZmNRQVJzeWFQOUE2NjlhTFR4dkdQV2xwc0JjaGlSTXVIUUsxT2RKWnpWRDhfZEc0N0dXTw?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Las cámaras miden la espuma de flotación, pero no miden directamente la recuperación de cobre",
-   "fecha": "2026-12-27T18:35:53+00:00",
-   "visto": "2026-12-27T13:45:21.112526-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYWlvTXAzOW5CdjFEZGJWZERxSnI3WDdiQkF3cEQtdml5V0k1cGwxSmlVbXpIN3F6YlZLR3YtZ3czcWlka0RlV2d5SC11RW81MXNwazBZdTI5UmJEbExQbTBmeXZDalo5bHpTX1QwWEZ1eTBTM2V2SVpjRE56em85YmxZOXFNSmdqVWdLOFZZdWpYaHdibHZ3cnBxaXpXVmRIV2dmdFBCODhBNWNwRWlKb3B5QUVRQQ?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
    "titulo": "UNAM impulsa minería sostenible en México: investigadores recuperan 400 hectáreas de suelos contaminados",
    "fecha": "2026-12-27T18:52:00+00:00",
    "visto": "2026-12-27T14:15:17.869616-05:00",
@@ -5601,6 +5511,11 @@
      "fuente": "Instituto de Ingenieros de Minas del Perú - IIMP",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTGFTTEg2T3dFMmZSWGNEbzZvMzZSTi1NUHQyRFJqVkd4SDdrNk41REd4UGFnaUgybW9Ma3ViOEU3em5KSlJNVVFJWVNxQl8zem1PbWhqd0daN01vWi0waUhIU0NuZXljdWN3U3MyRjRma3Y0S3Fkc2hzLV9OckZNcENDdGxNdFgxcUREbEFHenhiN1BPWkNXWkVENTU3R2Q5SFZBVUZMOHNHYmw3MTlfSFg5Um5mSmM?oc=5",
      "dominio": "iimp.org.pe"
+    },
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/mineria/minem-preve-contar-con-el-proyecto-preliminar-del-reglamento-de-la-ley-mape-en-enero/",
+     "dominio": "rumbominero.com"
     }
    ]
   },
@@ -5775,57 +5690,216 @@
      "dominio": "reporteminero.cl"
     }
    ]
+  },
+  {
+   "titulo": "SNMPE descarta un racionamiento generalizado de electricidad en el país",
+   "fecha": "2026-12-30T17:12:39+00:00",
+   "visto": "2026-12-30T13:45:21.828659-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "El Comercio",
+     "url": "https://elcomercio.pe/economia/peru/snmpe-descarta-un-racionamiento-generalizado-de-electricidad-en-el-pais-l-fenomeno-el-nino-l-fen-l-ultimas-noticia/",
+     "dominio": "elcomercio.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Southern entrega equipos de seguridad a asociaciones de pescadores de Ilo mediante fondo concursable",
+   "fecha": "2026-12-30T18:27:29+00:00",
+   "visto": "2026-12-30T13:45:21.828659-05:00",
+   "empresas": [
+    "SCCO"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/rse/southern-entrega-equipos-de-seguridad-a-asociaciones-de-pescadores-de-ilo-mediante-fondo-concursable/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Chile produce 2,2% más cobre que en octubre, pero acumula una caída interanual de 8% a noviembre",
+   "fecha": "2026-12-30T17:43:23+00:00",
+   "visto": "2026-12-30T13:45:21.828659-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc0J0ZTJEYzBSMkNjN3ExU0JQelFMYUFOZllVZm5KQ3ZYallxUk05djlrZ0V2bFMzdUYzQlBDWlhpZ0tkMU1uOXlaQk9zcm91ZUJUanQzNENuSDQ5QnZ2U3ZvR05OczBIYmVfZGc2eE1KQ0hOZGhiaW9kb1VGUDhaV3VxX3RSejNIVXdrZ21zY21MTUdCTEpzUXMxNDlYeG1VZVkyNkFudHFaRkNqVE8wZ2ItR2xDLWc?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "El SEIA muestra Aprobado y En Calificación para la concentradora de Escondida",
+   "fecha": "2026-12-30T17:44:31+00:00",
+   "visto": "2026-12-30T13:45:21.828659-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQnF0S3hlUjBuX3pqMGxGam9KQ0VKYXowZ2ZHUk1GbWRucjBwX2hkOUxaMlY2Ty1kbFpNMXk1bVZPOEQ2RDZOWlh6NjVLVmpibWNsMDdGenQzSjltUlhaWGN6WWFhbXE5YWs1Q2VIWWVDZ1F0aGxIa015SXFRTTVYTkViOThEUXhvQmZUNDl0X1FRX3o3Y3RsRGNZbU9fN0IybXc?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Principal Engineer I - Process Engineering at Freeport-McMoRan",
+   "fecha": "2026-12-30T03:15:58+00:00",
+   "visto": "2026-12-30T13:45:21.828659-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb0h4RHJoeVAxMkNKaThmTUQ5UlBBXzJOUm1MUkF5MHJLRVZBWjUwaHNxN1c5X095dkotOEdVY2k4WEJFZUU2NVpmY3M1U0d6cjBqLUFzenkwOUVnQ01UY2dzUlJ6NlhiRzU2SXBkanlabDFGc195VklMVHVOdlZZNGFyTno?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Electrician Helper at Freeport-McMoRan",
+   "fecha": "2026-12-29T23:32:02+00:00",
+   "visto": "2026-12-30T13:45:21.828659-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrTnkxZGZTQlJoaktyM1JXbDZjeTdrcGRPLWpWTHlhRnROdjJsdDF4aXBmWEhILWpuWTFSOXhlS0c1LVRGdlJRX0w3YXpPX3pBWEtXUk1lSVNhZHE4OXJvNElWY3pkUVk?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Environmental Professional at Albemarle Corporation",
+   "fecha": "2026-12-30T03:21:02+00:00",
+   "visto": "2026-12-30T13:45:21.828659-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lN0EzckVhQldMT2F0ZFBIblUxdkxRQ1hMRUY3OFFwVF9SejhuY21xSnhGZHNWSmxFU1F2OS1XSXpfdUIwcUFBRkM1T0VhVUcwR2JJajRUdW5YNzR2d21ib09xNnQ1YW5KOUZYcjZrVmNNQQ?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold price nears one-month low as dollar firms ahead of Fed minutes",
+   "fecha": "2026-12-30T15:59:35+00:00",
+   "visto": "2026-12-30T13:45:21.828659-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZDZocEFUNTdrSU42NW42cEdsYzFwYkhTMDVudWlpZ3FBUmtpM1hhQk1uNkdnbnNGZEtMc1NtZVJXanJlTkkza2JNa3JIYTBOeXM3WThzX08za3c5YzZ3Tk5yUXZLSEM0T1RHOWg3M3RkQjRoSkI0U21UQVJTNFVUTW1lMi1nNjRLSE50VlJUdjdXQWdDSkJrejdSVQ?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Codelco’s latest output drop puts reduced copper target in doubt",
+   "fecha": "2026-12-30T16:34:57+00:00",
+   "visto": "2026-12-30T13:45:21.828659-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQTJyQ2s3b1ROdzlrM09RUEZkemZEWmVVTVhwQ2hMTjNHaG0ybXJfMEI4M2E0Y2IzOWFmTDRBVW1HY25sSDVOUEh4YmpIZlZjMGFSTzVrczdjMzdHRzQyU2NzTGZCSDJzbXE4dFd6cHEzTGpqc3JuUDlzbW43SkpkaTBxdEQzVTJoMHRwYy02T2lvWEdzeGc?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 6,
+   "fallas": 7,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T10:15:35.627239-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T13:15:22.254615-05:00"
+   "ultimo_ok": "2026-12-30T13:45:21.828659-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T13:15:22.254615-05:00",
+   "ultimo_ok": "2026-12-30T13:45:21.828659-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T13:15:22.254615-05:00",
+   "ultimo_ok": "2026-12-30T13:45:21.828659-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T13:15:22.254615-05:00"
+   "ultimo_ok": "2026-12-30T13:45:21.828659-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T13:15:22.254615-05:00"
+   "ultimo_ok": "2026-12-30T13:45:21.828659-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T13:15:22.254615-05:00"
+   "ultimo_ok": "2026-12-30T13:45:21.828659-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T12:45:19.618389-05:00",
+   "ultimo_ok": "2026-12-30T13:45:21.828659-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-30T12:45:19.618389-05:00"
+   "ultimo_ok": "2026-12-30T13:45:21.828659-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-30T12:45:19.618389-05:00"
+   "ultimo_ok": "2026-12-30T13:45:21.828659-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "Google News limitó las consultas (429)",
    "ultimo_ok": "2026-12-30T12:45:19.618389-05:00"
   },
