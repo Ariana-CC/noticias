@@ -6045,59 +6045,144 @@
      "dominio": "bnamericas.com"
     }
    ]
+  },
+  {
+   "titulo": "Autoridades de Antofagasta y Tarapacá coordinan medidas con empresas mineras para prevenir desborde de relaves por invierno altiplánico",
+   "fecha": "2026-12-30T21:29:24+00:00",
+   "visto": "2026-12-30T16:45:18.215066-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/regiones/autoridades-de-antofagasta-y-tarapaca-coordinan-medidas-con-empresas",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Producción de cobre de Codelco cae 21% y exige acelerar el ritmo en diciembre para cumplir su meta",
+   "fecha": "2026-12-30T20:52:03+00:00",
+   "visto": "2026-12-30T16:45:18.215066-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Bloomberg Línea",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbVRwc0tscUpidXNIZDdZVTQzLUhsZEFDQzFOWThCYnFQUTI2X3J4QmF6Njctd1dnUERhMVhscVFEUUZ5bUJoVEJqb1hqQWRpakhpNW5vWVdDeUlJVVFjZFFkRG5OMnR5c3FqSE5yQlA5R1A4SWsyNlpKNmFkVXZaYjRtV19Pbnp4UkxOeWJPY0tDbndNSTB6Vi1zaG5BWGZtdjN3OHZWLTIwWlpVbXFxTmc4WWdlYlRLekFTWG9sdGNFdGsxTmliYWVxSERCdzJQYzZqaEVneGx5Y1lqSjh0d2s2QdIB9wFBVV95cUxQZzZBa1N1djdDR2ZleHJSV0lSRDkxTzBxRGNMRE1wNHMyQ1NwZmhfbXItUk1NNWdHZFdwUzlqY1BtbHJpdEJSQTdFMEhxV2dFZVFnNEJKNmZma3JIYjVzN2NxUm9iSkEwRlZWbG94UElpaDlpRHJWaUdFSnE4cXNrcGw4OFdpZ283LXFhaERLVHdGVHFscmw2OC13bTdseWFKa1E4bDNZUHpZcW13bU1SSFh5MHlhUFpsNXQ4MVZFdnZrMnZLdTREWFMyUXVTNThSN0VuOXhwOXdhQWpRNjhybnI5UnNuUHlEdXFhMDdoQVVKOVAzaWdR?oc=5",
+     "dominio": "bloomberglinea.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Arabia Saudita intensifica la búsqueda de cobre y zinc con 4.756 metros de perforaciones en Safra",
+   "fecha": "2026-12-30T19:53:10+00:00",
+   "visto": "2026-12-30T16:45:18.215066-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNam5ubjdRejQwbHVEenV4dFg5QVhZYkdXb0NVNzByN212RHc4anF3Y2JRZ3M0RGZKQnZDYmRaTFhaZDF2Nmppdnc4RU5vNFRRSUJOUUhValhhaWFpdjlERC1hUEFYNmRYaWRIZGV1NEVRbjhqdHdBSXpxdnlFTTVjUk5LR210aDcyRU5BblZEUDBFWDY2OU5ka0pLZ0hKRzRXTzUtdEpRSGlLWk83RmFjT3l3S2hnWVNtZnl4RQ?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Anglo American Sur pide hasta el 31 de enero para desviar aguas del deshielo en Los Bronces",
+   "fecha": "2026-12-30T15:12:29+00:00",
+   "visto": "2026-12-30T16:45:18.215066-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ3hlYkV1TWNfV2tyalZoYnNvSDduQmlsbnFjUy1KZEE5dkdVNzhNR0pEdTRzV0VGMUtPMkU2V3lWR2xqbkQyVFpyQVd6U2kyRktCMXJMdzhjZGVLVlVGQ1hhVXVzWUVna3JtM0swZDhPRVBCN3RnN3ByTFljWElDUHVrSGtITU5Pc3diX2hJSHRxMnVEODRmY1dXWVltdTJjc1R2cWlrdU5mamJnM0dack1rNjg?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold Spot Prices | Silver Prices | Platinum & Palladium",
+   "fecha": "2026-12-30T15:32:46+00:00",
+   "visto": "2026-12-30T16:45:18.215066-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UZW9OY3B0aUpxd0RPZEJjSHhJXzZzd1lZSTZyOHgtMU96OU1fVlpCcENYQ0R4Ylp3OTc5YzdtMzZsdVVJOWNHOEYzVEdZbkdrTHp5VGRR?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 13,
+   "fallas": 14,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T10:15:35.627239-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T16:15:21.686940-05:00"
+   "ultimo_ok": "2026-12-30T16:45:18.215066-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T16:15:21.686940-05:00",
+   "ultimo_ok": "2026-12-30T16:45:18.215066-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T16:15:21.686940-05:00",
+   "ultimo_ok": "2026-12-30T16:45:18.215066-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T16:15:21.686940-05:00"
+   "ultimo_ok": "2026-12-30T16:45:18.215066-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T16:15:21.686940-05:00"
+   "ultimo_ok": "2026-12-30T16:45:18.215066-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T16:15:21.686940-05:00"
+   "ultimo_ok": "2026-12-30T16:45:18.215066-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T15:45:20.360594-05:00",
+   "ultimo_ok": "2026-12-30T16:45:18.215066-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-30T15:45:20.360594-05:00"
+   "ultimo_ok": "2026-12-30T16:45:18.215066-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-30T15:45:20.360594-05:00"
+   "ultimo_ok": "2026-12-30T16:45:18.215066-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-30T15:45:20.360594-05:00"
+   "ultimo_ok": "2026-12-30T16:45:18.215066-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
