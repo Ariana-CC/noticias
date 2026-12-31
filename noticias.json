@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "El dólar alcanza los S/3,50 ante el aumento de las tensiones geopolíticas y la caída del cobre",
-   "fecha": "2026-12-28T20:05:22+00:00",
-   "visto": "2026-12-28T15:15:19.527800-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "El Comercio",
-     "url": "https://elcomercio.pe/economia/peru/el-dolar-alcanza-los-s350-ante-el-aumento-de-las-tensiones-geopoliticas-y-la-caida-del-cobre-l-precio-del-dolar-l-ultimas-noticia/",
-     "dominio": "elcomercio.pe"
-    }
-   ]
-  },
-  {
    "titulo": "El USGS estima que Chile lideró el cobre de mina en 2025, pero perdió cuota mundial",
    "fecha": "2026-12-28T20:34:31+00:00",
    "visto": "2026-12-28T15:45:39.790438-05:00",
@@ -5823,6 +5806,11 @@
      "fuente": "Investing.com Nigeria",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQd1lkSkg2MzI5c3JPUW1MWGJHX29ETHJJakg5MmU5N2thQnFYV3Y0MjUzMEI3ZGE5bHFTMzVNTk5qcElaWGhTX2lrdFp1MlBxdFprRUVoS2ZCWHdtVS1uZnRnc2xvV3RJeENxRXB6T1l4aG1rSkFuLTlEdTJ5NWJHWlh3d3RvQmctY1NycGZPUmNYOFZ6VFNuUlFwLW9ycUhkS01VQ2dvUGhXbUhyUGZEVU5HdlVpWmk4UjJpZ0xialFmQ3ZDM3NIOW9JY3owQQ?oc=5",
      "dominio": "ng.investing.com"
+    },
+    {
+     "fuente": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUGZIczNpQ0JNcEF1MUFLOUpuOUMyWjFRVUNmOFFkMnVVTHVjdzA1XzE3SmszeU1IWERGTW5sdDJaRXFGWldlTHM1aEZJeE1GZU5HRXZBM1JwNXNmNXBWRzlNZHVkTG1tOTBSYVVfcFA0VDhYWW82X1pNeUgxelhjRVNEX0VmNWtPdXlMaWlzQUlLSjFTX1paZkdRVHFlR0NGZG5kX045OWQxV3JQRlM3TFVkVTZSNkJOczB0SHkzNG1yNF9nOG5oNHd3VnlnNk0?oc=5",
+     "dominio": "investing.com"
     }
    ]
   },
@@ -5893,59 +5881,214 @@
      "dominio": "gestion.pe"
     }
    ]
+  },
+  {
+   "titulo": "SNMPE pide reforzar acciones de prevención para evitar problemas en el suministro de combustibles",
+   "fecha": "2026-12-31T20:37:13+00:00",
+   "visto": "2026-12-31T15:45:22.965760-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/economia/snmpe-pide-reforzar-acciones-de-prevencion-para-evitar-problemas-en-el-suministro-de-combustibles-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Gobierno eleva a 30 las medidas exigidas a Anglo American y advierte que el ritmo de vaciado del tranque Pérez Caldera es insuficiente",
+   "fecha": "2026-12-31T20:41:19+00:00",
+   "visto": "2026-12-31T15:45:22.965760-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/actualidad/gobierno-eleva-a-30-las-medidas-exigidas-a-anglo-american-y-advierte-que-el",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Freeport-McMoRan stock backed by Goldman Sachs on copper tariff gains",
+   "fecha": "2026-12-31T20:37:35+00:00",
+   "visto": "2026-12-31T15:45:22.965760-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Investing.com Australia",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX012ZVZ5R0luYzB1NTc3YkRIWGVtVS1pODM3aXhZYndhSVoyaFpsX0J2bVJ1eXNWM181eVZ1VUptbU1zUGY3RnV0ZjNVVlBVeGw1VXRVZDdFT1hTZEEwNzBGR3B4WUlHTnB3UGlQYWFNbjlETkx5X040SXdxcENJYnlYM2F5U2xXVXNRRV94YklTV0hWUWlEa2dReXhyUjdWcnZSaFFJcmdIUnlxT2ZRXy1NMnBMLUl4NnZxSG5UdEd6Vk1BWFdjaA?oc=5",
+     "dominio": "au.investing.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold price will rise to $4,500/oz in 2027, silver will reach $56/oz as inflation cools and the Fed pauses – J.P. Morgan",
+   "fecha": "2026-12-31T17:10:57+00:00",
+   "visto": "2026-12-31T15:45:22.965760-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQjE3bXJ5R1hudE5sRll3cGMxNjBMOXRKZnJjWXM4anIwVzV4QWhua1oyRGZfVkQ1eGszcTVjUW1kcGFEZUloRU8teTRudWRkaHJMaFZEc2ZOejh3NVE0ai1YN1pnenJ3QldvZGVIOHIxX0JsS1c0ZDVXWWg1S1FyYnhTNXlFT0tGa2M2cjdKSDFyUnFpcGZ1cFF0WFJaSnpGUlFXZmpxWUhlZ1lJUTRWb3JIUmU2NEtpdVhSTHFB?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold could return to record highs in 2027 once the Fed blinks – AuAg Funds’ Eric Strand",
+   "fecha": "2026-12-31T20:02:44+00:00",
+   "visto": "2026-12-31T15:45:22.965760-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQjlEV3hSNGYzQW5uSzlJMnpzaEw1Njd6YzA5c1hKZ0FGcEtjaFZteGh6S1MzaFJGa0ZrNWwxblJNU1cxbkxGS1R5MGJSSFp0VDNIdXNhejByRVR2WnhGb0R4NXRjSkxrbVFobE1PNFFUZWRlRzZMcUIxcE4yeDNMb2Nfbll5RG5lYWROWlVFWTZwQTRvSnU3blRPS0VOLURSTXNxQnc3dkczck1LTnRuN3lTZnljQWhwaHZpVA?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Copper Giant Resources Corp. (CGNRF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-30T21:00:00+00:00",
+   "visto": "2026-12-31T15:45:22.965760-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdF95VUVFZUk4RVBKSG4ycS1yX0JUSS1LOWZoNm42VGc5ZzJQaVN6OFpBSGpJN2xoYVpNTS1nYk0zN3MtbmFMSVFCVDlhSUlIdzBOLWpROUxOa2ZoS3B5ckdXa1licW8wMTdQSEl1QU9CS3Y4RDZSNlZmV0JVOENDckpQXzY?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "NexMetals Mining Corp. (NEXM) Financials - The Wall Street Journal",
+   "fecha": "2026-12-31T12:26:00+00:00",
+   "visto": "2026-12-31T15:45:22.965760-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMW1VTi0zZ0pMcW9FWUFyTGI0aWFtTzBTNm91UE9sb3JObjR5eXFlZ2cydC1sc09USW1mZjlVMzZ6WTFtVk1US2N3WmlCQWcwWFZkdnBkR1k3YUF0bzZwbGFHbUIzVmJlR1lFcEpXYmZmUWlxdzh0TjNCWW04dmFyQ01lQkdwSFk?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "U.S. copper tariffs ignite fresh inflation fears, creating another headwind for gold in 2027",
+   "fecha": "2026-12-31T18:17:22+00:00",
+   "visto": "2026-12-31T15:45:22.965760-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORV9UM0xvOXdJZUFmdjBZbTB3ZnJEcl8wcmRpV2xWNVpkT1dRdUxBb0s1bC1hNi1CMFpSS000NWlTcW1TbWg3N1RwRjAwU2FMV3pxZURkN0htc0N4NXVodVhCQ0s2RGhiRnY4ZnNuLTNsU0JxUzZpblloVDNPRXpzZzBCemFNRi1jLVo0anlfTWVZMGt3YklsRzVMWmI1TjhDaFpLb3F0Vk0ybHpvb2djZEJyNnlhcmxfOWc?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Precious Metals Prices Canada | Gold, Silver, Platinum, Palladium, Rhodium in CAD",
+   "fecha": "2026-12-31T16:51:20+00:00",
+   "visto": "2026-12-31T15:45:22.965760-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqalFQMEJZcTRGQUUtck45dzl5MEtzYmFhZURNVVU1NnFwcXZuNG9MQnhoenNBc28yV2RHU18wM3BuT3RpRnJPQ0FKbkNzMmlLbWxUUmduQjdPUFpGSkt3?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 4,
+   "fallas": 5,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-31T13:45:35.647068-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T15:15:16.193988-05:00"
+   "ultimo_ok": "2026-12-31T15:45:22.965760-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T15:15:16.193988-05:00",
+   "ultimo_ok": "2026-12-31T15:45:22.965760-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T15:15:16.193988-05:00",
+   "ultimo_ok": "2026-12-31T15:45:22.965760-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T15:15:16.193988-05:00"
+   "ultimo_ok": "2026-12-31T15:45:22.965760-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T15:15:16.193988-05:00"
+   "ultimo_ok": "2026-12-31T15:45:22.965760-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T15:15:16.193988-05:00"
+   "ultimo_ok": "2026-12-31T15:45:22.965760-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T14:45:19.675667-05:00",
+   "ultimo_ok": "2026-12-31T15:45:22.965760-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-31T14:45:19.675667-05:00"
+   "ultimo_ok": "2026-12-31T15:45:22.965760-05:00"
   },
   "Wood Mackenzie y Mining.com": {
-   "fallas": 3,
+   "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-31T11:45:16.055911-05:00"
+   "ultimo_ok": "2026-12-31T15:45:22.965760-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 3,
+   "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-31T11:45:16.055911-05:00"
+   "ultimo_ok": "2026-12-31T15:45:22.965760-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
