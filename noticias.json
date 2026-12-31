@@ -1,74 +1,6 @@
 {
  "items": [
   {
-   "titulo": "El USGS estima que Chile lideró el cobre de mina en 2025, pero perdió cuota mundial",
-   "fecha": "2026-12-28T20:34:31+00:00",
-   "visto": "2026-12-28T15:45:39.790438-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQy1CUE1SU1paNG51X0Y1dHVUVjAzdW1zRkV1Z1N5NDJXS05BU21OZndUaTE0OUZLWkc2RG1ESkIxSFVkMEwxRS1PSC1CYXE3aWl2TXBJeGZ5ZHdhV25Uc3h2OFBFNDhQZ3JsX3Q1a3VDNUZEYXFVTEJ0WjlJMzB3TExqT1djNWRvc2xPLVhYTk0xaFhzeEFXd1phQUkwQVpSOVJtWm9vN28?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Chile lidera en cobre de mina, pero la brecha con la RD del Congo cayó a menos de la mitad entre 2016 y 2025",
-   "fecha": "2026-12-28T20:30:43+00:00",
-   "visto": "2026-12-28T15:45:39.790438-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU1dtakNXcW5yYm9wT1FGajVsTW12R1A5NEdKR3M1eEo3Z2RNMnJYWDdIN05wb2E3SWl3TWt0dkZXRnpNVFlqVHVUeWVtWWdxREI5SER2NGlpa0JFUGRsc1pLUkZGeVllSUF3QzBNZWZyWTF5THpIT0c2SnFUV0VfZmJtY3R0RkRxV2JpN0hkRWNheFY0R3V5d29yS2drYVpZVUdWX0N1ODMxNWR0T0FLalRmSzZKaDVoRm5MQVRDZVlVR21tclAtQzBB?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "André Sougarret y expertos de la gran minería refuerzan la respuesta a la crisis de Los Bronces",
-   "fecha": "2026-12-28T20:24:21+00:00",
-   "visto": "2026-12-28T15:45:39.790438-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0xSb1BPZjNrOVNZdmxIZF9SRnFNWEk5cktLQ1o4OHRiR1hiNHBMckpub3JJWGcyOWx5SlVfR1c3aXM3LXBtRmVpSXE2RDIyQ3JyRE5uX0pQNEoxbC1LX2hMSkk3SkVtZzRtZEd5eFlyV1Blc1NvdnFhTEt0WEx4WDZpZ2hxTE51blllc1N2Q0RsWjV2OGRlV2Z6azVSVi1Bb2wtckg4cnRjVTVtUWE2MnFjNWZ5czkwa1E?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Silver Viper Minerals Corp. (VIPRF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-28T17:42:00+00:00",
-   "visto": "2026-12-28T15:45:39.790438-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWVDFzTUVHVWlmSC10Mm15bHQyZkNkMHNwRVZtbGtlS2txWGJ2aElrNzdvNDZtVFNieEJFUVNHdDFmc1h5WEFlbU5BNTh2SV9qQ3EwTlczRjI1R2NzNThxY1Q2NXM2dEo3c1ZXTkJsdHZ6aEtyRFA3cjJYSQ?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Minem implementa medidas para garantizar el suministro eléctrico ante el aumento de temperaturas",
    "fecha": "2026-12-28T21:00:48+00:00",
    "visto": "2026-12-28T16:15:24.365191-05:00",
@@ -6040,35 +5972,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 5,
+   "fallas": 6,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-31T13:45:35.647068-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T15:45:22.965760-05:00"
+   "ultimo_ok": "2026-12-31T16:15:16.256180-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T15:45:22.965760-05:00",
+   "ultimo_ok": "2026-12-31T16:15:16.256180-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T15:45:22.965760-05:00",
+   "ultimo_ok": "2026-12-31T16:15:16.256180-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T15:45:22.965760-05:00"
+   "ultimo_ok": "2026-12-31T16:15:16.256180-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T15:45:22.965760-05:00"
+   "ultimo_ok": "2026-12-31T16:15:16.256180-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T15:45:22.965760-05:00"
+   "ultimo_ok": "2026-12-31T16:15:16.256180-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -6092,27 +6024,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T15:15:16.193988-05:00",
+   "ultimo_ok": "2026-12-31T16:15:16.256180-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T15:15:16.193988-05:00",
+   "ultimo_ok": "2026-12-31T16:15:16.256180-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T15:15:16.193988-05:00",
+   "ultimo_ok": "2026-12-31T16:15:16.256180-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T15:15:16.193988-05:00",
+   "ultimo_ok": "2026-12-31T16:15:16.256180-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T15:15:16.193988-05:00",
+   "ultimo_ok": "2026-12-31T16:15:16.256180-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
