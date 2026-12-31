@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Colombia: destruyen 10 dragas de minería ilegal que producían aproximadamente 35 kilos de oro al mes",
-   "fecha": "2026-12-28T12:48:40+00:00",
-   "visto": "2026-12-28T08:15:27.143964-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/colombia/colombia-destruyen-10-dragas-de-mineria-ilegal-que-producian-aproximadamente-35-kilos-de-oro-al-mes/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Grupo Angelini proyecta invertir US$30 millones en la búsqueda de nuevos yacimientos de cobre en Perú",
-   "fecha": "2026-12-28T13:10:17+00:00",
-   "visto": "2026-12-28T08:15:27.143964-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQXNud1F1enlvUGlYd3Mwb01UbE5zTms2SHEweXJhM3RoRWVid1ExcDUzQlFjTkhlcVptUkU4ZTY0OWROcDYyOFJEZU9xSlk2RlhNZS1oYXI3WEZvZU02ODFaN21CNEZjUWVpMk11S0tEZHc4ZWJMRUp2Nnd2WFQ5ZldaVEMyU3JOMnkyWE41dGtvb3RpdHowaFFXWXZOa0ZzTGNabEhhd09qNFgzOFU1V0hOSHdhTDBpOXhVRmNaLUo2UQ?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "EE. UU. impuso sanciones de bloqueo a cuatro firmas estatales cubanas de minería y metales",
-   "fecha": "2026-12-28T13:01:49+00:00",
-   "visto": "2026-12-28T08:15:27.143964-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSVd5aTdyQnRhRGdfQXlrLXFSVUZsUGE0Ui1ER2NtaTBKMTR0ZmNFOG5DeFNBaC1WbnlwZlJGR0lZWmdSZFJ5Rnp3U3dtWU9XaGEzUnJGNVNfVWducVJhVnU5SkFGVWJOMlZPSFUwWTAwd3JkM3BFMDk5ZFZERFVNSDZYZXN1bkhlQVBzTmRvX3FHbDZST01PSVdvNTh0Q1FjOEdsdFJRUU5wdTk2NDBGZw?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Anglo American dice no retomará operaciones en mina chilena Los Bronces hasta completar reparaciones",
    "fecha": "2026-12-28T12:42:12+00:00",
    "visto": "2026-12-28T08:45:18.158623-05:00",
@@ -4892,6 +4841,11 @@
      "fuente": "Rumbo Minero",
      "url": "https://www.rumbominero.com/chile/chile-bhp-obtiene-aprobacion-ambiental-para-proyecto-de-us-5-150-millones-en-escondida/",
      "dominio": "rumbominero.com"
+    },
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFViTE5YWHpMbGVRMWx3Y1laYmtoMkFOS19lQW5kTUFwdFByYnJ4dnBoWldMWXU0S3ZybGZqcGZnM1dXa05RQmFnMWw1SFhlbU1HWFAtamhyMHE1MWRwOGFyeWZnOU9RN3ZkbS03SzM5SDdKYV9vb3dZZEo5Q2d4X3pGcWVOLUludWFsTXlBMVRhc21MV3BrMk11dkFzeEthUUw2R3NwLXFSaFQ0UWdv?oc=5",
+     "dominio": "redimin.cl"
     }
    ]
   },
@@ -6144,6 +6098,11 @@
      "fuente": "Investing.com UK",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV3ZoY0U2WkNfQ2NKaVNOUmdDN2c4cmJjcDU2eWFQekZGZkZFSGhaelJHbDgzeGR6dGZuVEJCd3dRWlBLTUlEOFN6Qm1FbW1PN25nR2xVamRXX0k5RXUxR2U1eDFXY2JBMTBLUThNVHA3WHFiVk9PUUhyX2ZtbVlPZXNTUG9VTFZ0MXY0R2ZLbG5keGFyTzZfZ3d3V3N1b0ROa2xMV1pn?oc=5",
      "dominio": "uk.investing.com"
+    },
+    {
+     "fuente": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaG0wY29XcTVOWmdLWVNjc3pLWlp6Mm9nc3JkdWRXYmdHLVZzdE9OMVRSWllIdFJGMVp6bHFnSGJ2bUNGWGtGbUlMZkd0YjBVek5RX1otMnVQQ1VkclVXQnRPX2FYWTBGdi1LaDdsWFNGS09JR1RVX1VOdEZEdDVIUUhnSWJvWjNMMTNFLVRWeHU4ZWVsVjhGbFM5VHlHUl9HcDlPd1M5Yw?oc=5",
+     "dominio": "investing.com"
     }
    ]
   },
@@ -6352,59 +6311,180 @@
      "dominio": "feeds.finance.yahoo.com"
     }
    ]
+  },
+  {
+   "titulo": "Cajamarca: identifican entre cinco y diez mineros ilegales por cada operador con Reinfo",
+   "fecha": "2026-12-31T13:15:00+00:00",
+   "visto": "2026-12-31T08:45:16.049029-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Rumbo Minero",
+     "url": "https://www.rumbominero.com/peru/noticias/mineria/cajamarca-identifican-entre-cinco-y-diez-mineros-ilegales-por-cada-operador-con-reinfo/",
+     "dominio": "rumbominero.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Trump restituye contratos clave a proyecto minero del grupo Luksic en EEUU y empresa valora decisión",
+   "fecha": "2026-12-31T13:31:43+00:00",
+   "visto": "2026-12-31T08:45:16.049029-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/mineria/trump-restituye-contratos-clave-a-proyecto-minero-del-grupo-luksic-en-eeuu",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "What's The One Risk Freeport-McMoRan Investors Should Know?",
+   "fecha": "2026-12-31T13:25:12+00:00",
+   "visto": "2026-12-31T08:45:16.049029-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://www.trefis.com/stock/fcx/articles/640692/what-s-the-one-risk-freeport-mcmoran-investors-should-know/2026-12-31?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "A Calmer Year Can Still Hurt Barrick Holders",
+   "fecha": "2026-12-31T13:10:09+00:00",
+   "visto": "2026-12-31T08:45:16.049029-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://www.trefis.com/stock/b/articles/640745/a-calmer-year-can-still-hurt-barrick-holders/2026-12-31?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Minería del norte refuerza la seguridad de sus tranques de relaves ante las lluvias altiplánicas",
+   "fecha": "2026-12-31T12:57:07+00:00",
+   "visto": "2026-12-31T08:45:16.049029-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUzg1cEdiV1BmM0dEc3FibXlUR3hfcVRmSTA3U2V0Z1J5T1N3SXQtRzQwcm9aYmJpNnNUakRjZktzME54anJoQmhfT04wUWdEQ2tkZFRjVzczdkJNLVZTSXJvd2owaFd1b2NMenBPZ3ZpdTh2QjdwTVkzZEl1a3A5WGUxTXJiSE40bjJublo5U2JZSjRORDdRd01mbHpvTUtQU19aZUUxTEt4TVJaMlpyS011N1ZndEdIbGVv?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Minera Aguas Blancas enfrenta cargos por piscinas que ponen en riesgo a las golondrinas de mar",
+   "fecha": "2026-12-31T12:54:34+00:00",
+   "visto": "2026-12-31T08:45:16.049029-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOczJnUjdReUhaTW0wUW1ud3ltWU1wUWRJWld3YXRiWHlIeGMyckxOMlR0eGdsdG5teENWTThwYzJacmV2NjhlR25wMTN6blVTenZyWFdxWVd5dmppUnk2dEMwaEk4TXgxNkRyNExZNzNsNnJHVWFucHZHa0VVb2dlb0FyaWt0OTdUcXJWN1lCM1I0TnpITjViZ3l0S0FSSEdWOTNNNUxvTzhPc3lLakQ2azJqX1RYRzBL?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Mining Engineer (Short Term Planning) - Ernest Henry Operations at Evolution Mining",
+   "fecha": "2026-12-31T00:05:23+00:00",
+   "visto": "2026-12-31T08:45:16.049029-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcTZnVi04NzAyUDF2Y2FCRHFLNjl3U2pkUGo4YTFCRnVQOHphRlBHWE5xWVhhMnVXM21wRHRzdDZIdkI5cEh1X3F0WDNyQzR0ZDhzVGt1OEY5bUszM2QxMTFUamFMbl9mVWFINHdJQWZJWHdPbmdXVnJITXZZMERVMEloN2MxN1haMEdVYndGaklhQU9oelZhXzRrdnJLQQ?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 19,
+   "fallas": 20,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T22:45:39.534733-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T08:15:17.282018-05:00"
+   "ultimo_ok": "2026-12-31T08:45:16.049029-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T08:15:17.282018-05:00",
+   "ultimo_ok": "2026-12-31T08:45:16.049029-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T08:15:17.282018-05:00",
+   "ultimo_ok": "2026-12-31T08:45:16.049029-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T08:15:17.282018-05:00"
+   "ultimo_ok": "2026-12-31T08:45:16.049029-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T08:15:17.282018-05:00"
+   "ultimo_ok": "2026-12-31T08:45:16.049029-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T08:15:17.282018-05:00"
+   "ultimo_ok": "2026-12-31T08:45:16.049029-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T07:45:18.642314-05:00",
+   "ultimo_ok": "2026-12-31T08:45:16.049029-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-31T07:45:18.642314-05:00"
+   "ultimo_ok": "2026-12-31T08:45:16.049029-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-31T07:45:18.642314-05:00"
+   "ultimo_ok": "2026-12-31T08:45:16.049029-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-31T07:45:18.642314-05:00"
+   "ultimo_ok": "2026-12-31T08:45:16.049029-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
