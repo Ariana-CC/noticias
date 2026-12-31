@@ -1,84 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Perú: Proponen integrar proyectos de cobre para optimizar infraestructura y generar beneficios territoriales",
-   "fecha": "2026-12-28T15:10:01+00:00",
-   "visto": "2026-12-28T10:15:21.303478-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Portal Minero",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVW03T2pXYjFsdjR1YS1jYWV6R0lDN2NjTzFmWEprUGxQbHQ0SG9JM0FmXzhnZ2FoTExTWC00OUhPUFFnTWZYTVhTU3NqSGZyd3hfQW44RVV2eUg4TV94OXYxRlRzRTNtNThfNEt4ZHgySmZyN2hGNnFORkU0YjJRQkRhNS1EUjk1S1lBV1hiOHVUX2R1d204UFVBeFZsbU1RMHdsX2FFTEpocmJ5ZGpCVXFiRzVtYnVJWDlCWmZLamZLN215VjBjMFh3WUFYZGxwNGc?oc=5",
-     "dominio": "portalminero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "ZiJin La Arena anticipa permisos para proyecto de sulfuros de US$ 1,600 millones",
-   "fecha": "2026-12-28T14:56:00+00:00",
-   "visto": "2026-12-28T10:15:21.303478-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Reporte Minero",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeUp1LXZCUmhiLThrenhpZkhOYXNhSnBySmRvWDlGY1hPVzVVRWQ4VGNmZ2RSdmdzYXRmMk14V0QzUVEtZHNqUk5pa3doNUg3RWlqTVFTcUJyYjNsZWo0NDBacDl3WDB6azV1a25sQmF4N1VGWFh3Um41TzJoSXhON3BBdjhPMEVERjdKRWttR1lnclgwcDlfNFNqZ01oeXhBSDlnbk5JckhYbGMzbl93VGtPVlprQQ?oc=5",
-     "dominio": "reporteminero.cl"
-    },
-    {
-     "fuente": "Instituto de Ingenieros de Minas del Perú - IIMP",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRUozZkJhaHFxT2xaNXd5OVRkWU5uQl9tYTdQX1V5SFhmNXVHVjRMS0NCZ3pVNG9KSnJoajlTRlQ4TTN3NlVZakN6dU11XzNZSWZlNnBrSW92cHhsNTJNMV8xNHVkcW9wR01GTlJhSlVBVXM0SGh3NEwySmk4X1o4VEhxaFZIeFJmdkJRMWVjNHF2ZTE5cXJkQS04QnFyWWZsQmVyYk9SSUJ1OTdsQVJ2VDVYUXJxaXhNSUlDeFJ5dm05WTk5Qml0R0FEdE9UVjFudDdCLXgxWFBXYUw1S0Nn?oc=5",
-     "dominio": "iimp.org.pe"
-    },
-    {
-     "fuente": "Gestión",
-     "url": "https://gestion.pe/economia/empresas/zijin-la-arena-alista-proyecto-de-cobre-y-oro-de-us-1500-a-1600-millones-en-la-libertad-noticia/",
-     "dominio": "gestion.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Consejo Minero pide esclarecer responsabilidades y reparar los daños ambientales de Los Bronces",
-   "fecha": "2026-12-28T14:50:49+00:00",
-   "visto": "2026-12-28T10:15:21.303478-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVHlGLTdLczc4ZV9Yb0JBVXF6SHZIVGtXZGNfb2NiWHNZSG1KRk9xSVA2ZWdFUnZ1d3U3aUJ2NEYxYlZSZnc1SWY5THY0U3NpN0xZUGltUEdsWDFST0RUd0N1WEtlVVVSbjdoeW1WN2pZQzBTNThpdUFuamdCNkNBR2pFSHcyeDhYeUFESHFnYUZYMHduYUdKSTIwN2xWZ2ZIWFZNY0JldHJkZXdXQjVrRjFtcDdTdWJDMVE?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Codelco mantiene vigente su proyecto de US$458 millones para explorar Radomiro Tomic",
-   "fecha": "2026-12-28T14:59:54+00:00",
-   "visto": "2026-12-28T10:15:21.303478-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQak1jcFo0V3RELV9FdXRncXZuZG1vWFNrUlA0anFDb1dVQ3g4WWVZSGFDZW9RMlRoWDZPYlVWUnBzcmVpa256NjVxeGxTQ3Q2anZ3Vl83aGxFOGw4NXIyLUZRZ0t4NWp4Slo1MEZiODRBNGt3ekUweldBbFNmbnBoN3pvY250SEdQbUJzMHN0RXZyWlU3Y3JIeXkzaFFrQkUtOVhDZUZEb0d2RzA?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Africa forecast: States raise the price of mining access",
    "fecha": "2026-12-28T15:35:56+00:00",
    "visto": "2026-12-28T10:45:32.708219-05:00",
@@ -6223,59 +6145,129 @@
      "dominio": "semanaeconomica.com"
     }
    ]
+  },
+  {
+   "titulo": "Copper miners rally as Trump tariff surprise sends prices soaring",
+   "fecha": "2026-12-31T15:29:00+00:00",
+   "visto": "2026-12-31T10:45:20.051718-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://www.proactiveinvestors.com/companies/news/1104177/copper-miners-rally-as-trump-tariff-surprise-sends-prices-soaring-1104177.html?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Freeport-McMoRan, Micron, MSTR, Norwegian, United, and More Stocks That Explain Today’s Market",
+   "fecha": "2026-12-31T15:13:00+00:00",
+   "visto": "2026-12-31T10:45:20.051718-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Barron's",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52ZXg2bWNKWTZEV1JvMzl5T0FvVkZLLTlmMjA2YnBZTlcwaHlPU3dpRUNzd0NxYmhncktuU1JhdjVWZGd3OHI4VF9CUWo1M1F1R1BzOVYzTHhkX0d0OGd6c1JzdDY?oc=5",
+     "dominio": "barrons.com"
+    }
+   ]
+  },
+  {
+   "titulo": "AmCham y el Consejo Minero alertan sobre los efectos en Chile de los aranceles de Trump al cobre refinado",
+   "fecha": "2026-12-31T15:27:53+00:00",
+   "visto": "2026-12-31T10:45:20.051718-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLTVZdTlxQnBLbzhtS1paakRNX1VkbjhIY2diV1JqZ3QyZkdXZ1dGT0NVSFJBcGJkdUk5SFAzTkJfR3BxRTR0MWJ4S3pudjJiVDc2c2lZdlhEaWFLMUJiMERGeU5ucHlPYkhfMjRtb3FpVjFMUzhnbVlPeXY4UERkNkx2aHRNYmJRWFptN1lnMFZUbU51MmpTMW5MeXhtTVNFWnMzT2dGdi1RbXU3bjA4eVpDTE9qcV91WmV1Zm9sclI3R2FySF9fX25kNA?oc=5",
+     "dominio": "latercera.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Precious metals rally as U.S. jobless claims rise, copper surges on new import tariffs – Kitco AM Report",
+   "fecha": "2026-12-31T13:55:34+00:00",
+   "visto": "2026-12-31T10:45:20.051718-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYjRreW56YnlFeFhjRDR6d0FZQVIyMU1oREZCVGdvS215Unl5TTJ5VnFLUnpHR3diSXpwT2JmdDhYMVctVXJqYllxZmFySlV0Mjk4V3NJVEVlMExESFBodUdTaEd5dDhTYmdDZ2FaeDZRazNlUXlJa1pYcXJuX3dYbERoNGNhMTBSV1B4LWh5NnlzOHJTbGFUU0Z5THc0dXg3TDVSLXh6ZWxSRjVTVjJ2Sk1sS3lMZw?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 23,
+   "fallas": 24,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T22:45:39.534733-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T10:15:18.799909-05:00"
+   "ultimo_ok": "2026-12-31T10:45:20.051718-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T10:15:18.799909-05:00",
+   "ultimo_ok": "2026-12-31T10:45:20.051718-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T10:15:18.799909-05:00",
+   "ultimo_ok": "2026-12-31T10:45:20.051718-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T10:15:18.799909-05:00"
+   "ultimo_ok": "2026-12-31T10:45:20.051718-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T10:15:18.799909-05:00"
+   "ultimo_ok": "2026-12-31T10:45:20.051718-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T10:15:18.799909-05:00"
+   "ultimo_ok": "2026-12-31T10:45:20.051718-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T09:45:19.726492-05:00",
+   "ultimo_ok": "2026-12-31T10:45:20.051718-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-31T09:45:19.726492-05:00"
+   "ultimo_ok": "2026-12-31T10:45:20.051718-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-31T09:45:19.726492-05:00"
+   "ultimo_ok": "2026-12-31T10:45:20.051718-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-31T09:45:19.726492-05:00"
+   "ultimo_ok": "2026-12-31T10:45:20.051718-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
