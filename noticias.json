@@ -1,74 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Chile: precios de productores mineros caen 7,7% en noviembre por descenso del cobre",
-   "fecha": "2026-12-28T13:59:24+00:00",
-   "visto": "2026-12-28T09:15:23.503391-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/chile/chile-precios-de-productores-mineros-caen-77-en-noviembre-por-descenso-del-cobre/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Inversión privada en Perú: ¿llegó el turno de la parte no minera de “brillar” en el 2027? | ECONOMIA",
-   "fecha": "2026-12-28T13:42:04+00:00",
-   "visto": "2026-12-28T09:15:23.503391-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Gestión",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUTVsaDNLQk9aMEE3Q2pKeDJiZ0tPQTVIUGZTZ01jWUdtZmRMN2xpSDBKa3ZDZl9ya25QclIxVXRzX1c5NVp1TDZuOHZXd2I0TzQzLXpHWU1WQU42ZDdWeDF1ODNkNDF6NHJNOUlwWlBBYTZFUGZWR1ctZkxKd1RYNElHQ3VSTjJJWG9fbThqamgtb21YYnMxdUVYcUhmc1ZwY1pJTEZfdGFkTDFkWmhOSkNsV0s1eW14OUFra1F3?oc=5",
-     "dominio": "gestion.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Honey Badger intercepta plata, oro y zinc a 285 metros de profundidad en Sunrise Lake",
-   "fecha": "2026-12-28T13:37:02+00:00",
-   "visto": "2026-12-28T09:15:23.503391-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTVdicGQyTWEtcF9yVFZKaVgtanBrRDBLNjJlb2R0RjBtVGhrajcyc1FwcldKbHdDNG41R3FZQkxUQVJqVU9PY3l5YnNSMS03WUYzSEppQXZFZmJHdEVsenVJQzRoWUctaFFEbXhNWWpvODR2dllkdTk5SGxMSWhXVHZNcDE4YnFjanVKR3JEVFVINC1PZ0ZSczM3VjRueU1pRkZKcEtuc0N5Qmc?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Leviathan Metals detecta indicios de cobre en la mayoría de sus 29 sondajes bajo el Kalahari",
-   "fecha": "2026-12-28T13:19:15+00:00",
-   "visto": "2026-12-28T09:15:23.503391-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdmZINW1RZkRGMGh2MXZQVHpqZG5MY2VRR0l3b3d2SVIxZ1hSX05KVHFpNHRHZTBIRWhOV3FlU0Z3THZoTkxma3MwbjR3OUFiUnEySFVNWDNCY1BrSk4tR3JSX0xaUmhLU1hrTUdwT05LcmhIZXVyMEVFd0lyUzEydHA5YTlYODBxVF8wb1M4Ukk0cXZnS2IybnFOR3JzYnhFYXkzVVV3dXhMTkxVY3dJTzBHc3RZZw?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Minería ilegal y presión sobre la Amazonía peruana marcaron la agenda ambiental de 2026",
    "fecha": "2026-12-28T14:26:00+00:00",
    "visto": "2026-12-28T09:45:22.819311-05:00",
@@ -5897,6 +5829,11 @@
      "fuente": "Investing.com South Africa",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSjluNG1uOG5iRGhlX1lQNFFITl9UazZBT0RxOEFGbnprQ0dJUFdqQ0VUTmJmOTFHT3J5NUlCUHpCVzRlaDNYbC1hb2czY3lCeXdZbmtCOW1ocXMxUmdSTmQ2YzRDbmNJTjdwR3JWTDVTME5STlkwRU1OVURYendOQXBHNVVsaERxOGZOaklPOVYyLVNlRzd5bDEyUEx5eEIyX2Y4VXlR?oc=5",
      "dominio": "za.investing.com"
+    },
+    {
+     "fuente": "Investing.com India",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWh4OTQ0aWNLeXFfWjJTbzAtTGZsRXdRZkctSGZJMFhwNS12TU9sR1pPQndBWWdaMEtGMWpnRnFSZXZNY09QS212SW1jNGdlQVdGa0xiemJxeG1Bb1l1ZkJ4cGx5UUs3UWNJMlFLQXdJT1JYSUU0WlpzMFRaWTlrQUROX1N0ZEVIbVNEOUc0QnlsdWlGTW5oNGhDYml4Z3d3WEdEUWJn?oc=5",
+     "dominio": "in.investing.com"
     }
    ]
   },
@@ -5921,6 +5858,11 @@
      "fuente": "Investing.com",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaG0wY29XcTVOWmdLWVNjc3pLWlp6Mm9nc3JkdWRXYmdHLVZzdE9OMVRSWllIdFJGMVp6bHFnSGJ2bUNGWGtGbUlMZkd0YjBVek5RX1otMnVQQ1VkclVXQnRPX2FYWTBGdi1LaDdsWFNGS09JR1RVX1VOdEZEdDVIUUhnSWJvWjNMMTNFLVRWeHU4ZWVsVjhGbFM5VHlHUl9HcDlPd1M5Yw?oc=5",
      "dominio": "investing.com"
+    },
+    {
+     "fuente": "Investing.com India",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObGVHRDYxdUJwM2RQNVRIMjJJRFVkRU5hTTJfdDZ6WlpHUXc0VVhEV25FeFB5eHpiVEc4RWd6d0Zqc3BEM21VX2IwUTl1MWJ2Qk05b014TDNzaWtFd3gteXhTTC0xNTktUi1Dc1pFcUdhV0l4bVBEVDZFd25LbUJOS1oteTkwNHR4SENMaHg4Z2haTDZtVEMxNThRVUVTUG8wdlV4eU53?oc=5",
+     "dominio": "in.investing.com"
     }
    ]
   },
@@ -6337,59 +6279,129 @@
      "dominio": "bnamericas.com"
     }
    ]
+  },
+  {
+   "titulo": "Freeport-McMoRan Inc. (FCX) Latest Press Releases & Corporate News",
+   "fecha": "2026-12-30T12:10:53+00:00",
+   "visto": "2026-12-31T09:45:19.726492-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RNjg1aFhqNi1kc3BFYUpaczRUMUNCd1A3S3dmSW42T2d5aG1nVnpfOUQyR0VZSndPVlcweG1ncXBubXpRc3cxN1BLZWszeThpZi10QlFnVW40VnJCS0kwcg?oc=5",
+     "dominio": "finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Producción minera de Chile cae un 3% en noviembre",
+   "fecha": "2026-12-31T13:59:00+00:00",
+   "visto": "2026-12-31T09:45:19.726492-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Reporte Minero",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcUdYLUdwNFZWT3I2QUFiTnZCdVM1b0syOTUxR2RyWUhEc2NHd0NuTEtDcTJoMUNwS1BjQ2NPZ2ZGTWpnOWcwc2RDVWd0Rm0yMHpUekRRb3plamlKX25QVTg1VzY4UUZmZUpTenYyTE91SndMZTVDR0l3NTc0aWc4ckVKNHFSVlFBRmZhejdiSUtOd082NTRtWVJubDRCYUF3NGVsMw?oc=5",
+     "dominio": "reporteminero.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "El litio ya aporta uno de cada cuatro dólares de las exportaciones mineras de la Argentina",
+   "fecha": "2026-12-31T10:45:00+00:00",
+   "visto": "2026-12-31T09:45:19.726492-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOXBURkgtbjFKUS1iZE9jWDBSYldYT1NmNTlRZkwyWjRoV1dCdWRwbkd4Ylk3Y3V3ZFZSOHF3aWZxem56cmtPUVF0Q3lfZ1NXSkRhQVlMSDVtd3VrZ3NQRG9JQl93bzUtYXdLTXhMelI5WUQ3TGdYZk1Uck80V21Ba19mYkFrUzZvZkotaXJwaXZkWmVINE95QndlZFdPNjVyV0M2OXNNTzlHdzJHenVOZ2RVWUJsUml2cDJjeVZmamw4UEl0aVpRdklyNFhfUdIB6AFBVV95cUxONjhCTC12dUtTWXdCdFAtbXR6d2o4Yk03Y3pkRWVIeFJiRElBT1RseEw3VGVuSDR3WDkwcUp3NzE5ZU5Ld1hWLUdEV3VremdPY21zU21VbHUtTnhyNHUxMU1NNTI2SXh5TTB2R3VSTlJ4cjlSbjQxZlFDTnMtd1hoWGFGc1BxUjF3a1lQRUVRSFVVZFFCVWJHVWhmRHF2ZEcwOTBWN19TX2F4YWRXd0RreUJ6U2U5eUdkQmZzOFlMLWhkcFhhTC03NmdnUWw4WWhqUzlHRUpUQ3JyS3hDZ0gtSjlLLWxBWktx?oc=5",
+     "dominio": "infobae.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Fed rate hike fears drag gold price towards worst annual loss since 2013",
+   "fecha": "2026-12-31T14:03:45+00:00",
+   "visto": "2026-12-31T09:45:19.726492-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONl9xRHR4SkJ6VGU2T3dkaUFKdmk3SHpoZU1PVzdELUZJU3Z5WkNYSE1VUmx0M01NQlhkem5CN3RUbjNhWEJTc2NHSHN6TkJpeDAxOU51dmNRT09rQzkwTHluYnNHMUxkcXV6R25taDc3YmlLbks0cXcyU0gxUXQyQXVqVWRwaVkxRXVvS3cwRGYybmh2eG1oWkNING5ITTM3LWc?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 21,
+   "fallas": 22,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T22:45:39.534733-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T09:15:20.339602-05:00"
+   "ultimo_ok": "2026-12-31T09:45:19.726492-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T09:15:20.339602-05:00",
+   "ultimo_ok": "2026-12-31T09:45:19.726492-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T09:15:20.339602-05:00",
+   "ultimo_ok": "2026-12-31T09:45:19.726492-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T09:15:20.339602-05:00"
+   "ultimo_ok": "2026-12-31T09:45:19.726492-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T09:15:20.339602-05:00"
+   "ultimo_ok": "2026-12-31T09:45:19.726492-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T09:15:20.339602-05:00"
+   "ultimo_ok": "2026-12-31T09:45:19.726492-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T08:45:16.049029-05:00",
+   "ultimo_ok": "2026-12-31T09:45:19.726492-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-31T08:45:16.049029-05:00"
+   "ultimo_ok": "2026-12-31T09:45:19.726492-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-31T08:45:16.049029-05:00"
+   "ultimo_ok": "2026-12-31T09:45:19.726492-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-31T08:45:16.049029-05:00"
+   "ultimo_ok": "2026-12-31T09:45:19.726492-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
