@@ -1,74 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Chile: Kast responsabiliza a Anglo American por emergencia ambiental en mina Los Bronces",
-   "fecha": "2026-12-28T12:16:19+00:00",
-   "visto": "2026-12-28T07:45:17.102110-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/chile/chile-kast-responsabiliza-a-anglo-american-por-emergencia-ambiental-en-mina-los-bronces/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Estudio de iMercados identifica las razones tras el crecimiento de la minería cuprífera en África",
-   "fecha": "2026-12-28T12:34:16+00:00",
-   "visto": "2026-12-28T07:45:17.102110-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Minería Chilena",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaVYxdnJCLTNwVm9uc3pzbC13d24xWEVhcEd6SktYUlU4MXhXUGJlcURJU0tNU09FYzJrVHlaRFVYbG9aLUhCNHJwR2JqekpZdl9xNi1hUU9JcFMtbi14YmFpX3VFY0pobjVWYlJtQ2l3Vm5NR3RNNVQ5ek95NVFrRTZXTXJLZmFMVC1QaGpEWk0ybzF4aFQ1TnZPZjhINkhsc3F4MC01TnZYNmx0ejZrWGktSUljZnpS?oc=5",
-     "dominio": "mch.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
-   "fecha": "2026-12-27T08:00:00+00:00",
-   "visto": "2026-12-28T07:45:17.102110-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSEpfSWt5ZkJYc0tUUFR4TGFsYnpzcTV3azdUdzhmQjRUT2pmWWZhNy1kRENfaGNqeDlmZ2M3WFBRcHVJRWpDcTRDbTlRSXVUd0hseDNEcU02UzNZVVcyajNhOS1hckNZWThBdjZNdW9ZTmg3QW1FR1ZZaDBRZzBGUks1YnJtdzlzMWNwZzBYRllGdExTdHdzZ2hhSlFlZFNHTFZkRkFn?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Gold Futures Extend Losses to Three Sessions",
-   "fecha": "2026-12-28T10:26:52+00:00",
-   "visto": "2026-12-28T07:45:17.102110-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbndwZDZ0bXozYVpJVkg4OExHQzc5ZXFBMnducGd2cjNhZFdkSm1rU05iUExZWTIwbjh4QmZCN2hKcWVtV2pxT0xBZXh1N19zUG5ZbWFCOHM5dUsyeldKM3ZCMkhGcTZZTGRjcmFtSk5mUGJHanptU2ZtdkVfR0F2ME5faVdzeUdIeEltMGtCVlZLaVFkS2VHSDRiaXhPTFJJY25jOUZpYm5sSjZiaUk5R3h3?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Colombia: destruyen 10 dragas de minería ilegal que producían aproximadamente 35 kilos de oro al mes",
    "fecha": "2026-12-28T12:48:40+00:00",
    "visto": "2026-12-28T08:15:27.143964-05:00",
@@ -6188,6 +6120,11 @@
      "fuente": "Investing.com UK",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUDZLN21rTDJiWXhIdUFwMVJwc3V0Tmw3SkJqT3RMVE5LcVR1TE5pak9ESml4THN4TkZBRU5iT1ZZN3RybE0yWXo1RHM4NVppV2FfSGdLekhXbHh6MWhtYmNMS3YwZkJDaUpNejZQMVRxcG5BY3FzOEhqYU5mUWxCNmlMaGktZnROM05JaDYyS3VHMUV3RGJjdUZWQ0p5LUlTcElxcmFR?oc=5",
      "dominio": "uk.investing.com"
+    },
+    {
+     "fuente": "Investing.com South Africa",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSjluNG1uOG5iRGhlX1lQNFFITl9UazZBT0RxOEFGbnprQ0dJUFdqQ0VUTmJmOTFHT3J5NUlCUHpCVzRlaDNYbC1hb2czY3lCeXdZbmtCOW1ocXMxUmdSTmQ2YzRDbmNJTjdwR3JWTDVTME5STlkwRU1OVURYendOQXBHNVVsaERxOGZOaklPOVYyLVNlRzd5bDEyUEx5eEIyX2Y4VXlR?oc=5",
+     "dominio": "za.investing.com"
     }
    ]
   },
@@ -6311,59 +6248,112 @@
      "dominio": "bnamericas.com"
     }
    ]
+  },
+  {
+   "titulo": "Copper Is Next. Here’s What Tariffs Did to Steel and Aluminum Stocks",
+   "fecha": "2026-12-31T12:02:03+00:00",
+   "visto": "2026-12-31T07:45:18.642314-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://247wallst.com/investing/2026/12/31/copper-is-next-heres-what-tariffs-did-to-steel-and-aluminum-stocks/?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Palo Alto, Freeport-McMoRan, Strategy, Exxon, and More Stocks That Explain Today’s Market",
+   "fecha": "2026-12-31T12:20:00+00:00",
+   "visto": "2026-12-31T07:45:18.642314-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Barron's",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBITW03OHlXdGxFMXRWNVVwcUxCOFNXV3RTdXI1UGQ0TXQzd2tlTjQ4ZDNISzdJOE9RRk93a2REdFdyTFREenNsa3FFM0VoSVlQTTlpTTYxZW9idWszSFZFSTI4VXVpMms5Yk1kTm9qclVWa1k?oc=5",
+     "dominio": "barrons.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Omai Gold Mines Corp. ADR (OMGCY) Financials - The Wall Street Journal",
+   "fecha": "2026-12-31T02:43:36+00:00",
+   "visto": "2026-12-31T07:45:18.642314-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYWhFeWJoNkhIOGlZQ1NFSndDc0RwcUxiV2xPd3pDa01zdElBakFJVFExRE82MUtWV3A1SHVIcGZjZHE4b1pIVjczc25PVlI1M0ZYdkpyeHlEU2N3amdLdFRBRzdvY08ybUdzbzRPVVRrZUVWU2NqVVpyNldWZ2lTdQ?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 17,
+   "fallas": 18,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T22:45:39.534733-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T07:15:24.457085-05:00"
+   "ultimo_ok": "2026-12-31T07:45:18.642314-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T07:15:24.457085-05:00",
+   "ultimo_ok": "2026-12-31T07:45:18.642314-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T07:15:24.457085-05:00",
+   "ultimo_ok": "2026-12-31T07:45:18.642314-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T07:15:24.457085-05:00"
+   "ultimo_ok": "2026-12-31T07:45:18.642314-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T07:15:24.457085-05:00"
+   "ultimo_ok": "2026-12-31T07:45:18.642314-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T07:15:24.457085-05:00"
+   "ultimo_ok": "2026-12-31T07:45:18.642314-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T06:45:21.555571-05:00",
+   "ultimo_ok": "2026-12-31T07:45:18.642314-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-31T06:45:21.555571-05:00"
+   "ultimo_ok": "2026-12-31T07:45:18.642314-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-31T06:45:21.555571-05:00"
+   "ultimo_ok": "2026-12-31T07:45:18.642314-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-31T06:45:21.555571-05:00"
+   "ultimo_ok": "2026-12-31T07:45:18.642314-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
