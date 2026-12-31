@@ -3294,6 +3294,11 @@
      "fuente": "El Comercio Perú",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbVJfaHhzV3RiTlhqeE1BTzhzSG1TQ21SZEFWS3pLcjdRUFdBdHRKVTVpVEZYdkxhaU9JWVlUdW1oUWZoc1pYZkRIMUhCWlpubmJYS2hhRjlrTFZyVmJtR25KeFRGWWZmYk9WRVM1bDhiTUZRZU5pXzgybUIwWll6SnRJX0F3X2trNWp5ZlJoQlhocG5TM2Fxc18wZnN4bHZrSnFRNGIzMHEwbHBFbUZfT3FxTU9Kb21hQWhmLUlTU1pqd9IB1gFBVV95cUxNX3lpUjY5WmhudUt4Z2lxVU4xLVRJbEQ4Rk15VnJqVDFRT2NUeEh2dmVOUHBFWXI2YUUzYkFia3VpSnYwZDlmYUpPWC1pXy1IdUdyeXh2a1Fybl93WTBETEhEVHJ4Mk9JeFdKRUJwLVZhM1FxOWkyOWNHUXV0YmlSU3lWRk51ZXQzZ0VhVFdqU0ptNWQ2dFR6cnphUzg3WXFGNkdUcHY2Wl9ZNGcxQ1FvaFJnUlhRN2hXT01URkNZVTJKTEpFTlVsUVctVHFHOTFQbUdkc1JR?oc=5",
      "dominio": "elcomercio.pe"
+    },
+    {
+     "fuente": "El Comercio",
+     "url": "https://elcomercio.pe/economia/peru/buenaventura-proyecta-invertir-us469-millones-en-mina-de-oro-la-zanja-l-ultimas-noticia/",
+     "dominio": "elcomercio.pe"
     }
    ]
   },
@@ -5937,39 +5942,73 @@
      "dominio": "rumbominero.com"
     }
    ]
+  },
+  {
+   "titulo": "Donald Trump anuncia un arancel del 15% a las importaciones de cobre",
+   "fecha": "2026-12-31T18:31:48+00:00",
+   "visto": "2026-12-31T14:15:18.147116-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "El Comercio",
+     "url": "https://elcomercio.pe/economia/donald-trump-anuncia-un-arancel-del-15-a-las-importaciones-de-cobre-l-ultimas-noticia/",
+     "dominio": "elcomercio.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Shinno asegura que mineros ilegales ya no tendrán \"protección\" desde enero con nueva Ley MAPE",
+   "fecha": "2026-12-31T18:11:05+00:00",
+   "visto": "2026-12-31T14:15:18.147116-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "La República",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ2Jrbllna1hmNjUxZ0RSR2dYaE5Xd1daWXM5NFFNalIxZlF5X1M1QjVSRXdJalNxeW1YYkpxaE5OSDhHSUtkU1oxemFFc0laSks3Rmthb25BeVJJQy1HTzhpWldCbFpGLTBXdmw4ZUVKNmlTRU5zX1gtRTNKSTlNVi1zVFNnQXBfbnhoWWxCczg0NWRwaVhOZUNhMml3Smx2R2M5ZFpKNW1SeTgtaUo0bGptTmNyejUwa2xjWlIydXY1NmVvRjgyb3E0eWhwbHJUR096RTdPSmFXVTFHal9NQdIB5gFBVV95cUxPTXZYYXpRSkhKR3ZuaFVqbzFrM3hPZWc1bEVvalgxbmJDWWlMMWdUVmhSQXFwNmhkQkdFOXpUb0FSbmo5ZS1yU1VIMUhxNHcwTlgxTTM5cEtCd1pILXZ1Qkk0OUVvQzc1clZwbWN1cXM0OFVqbWVlWVo4bWNqV3VqQ1lvOC1WVU9kaUNMa2xhRWZwNmVVWkNCQUxCblFqX1pwNFZfcG9HYzh4bTJZX2Eyc09VajVVWE9rcjBvVzMyVVNaR1JmMm5IT1FRZEltbVp5QmZRVXc4NWE2c1F4d1F2bW1IMTRndw?oc=5",
+     "dominio": "larepublica.pe"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-31T13:45:35.647068-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T13:45:35.647068-05:00"
+   "ultimo_ok": "2026-12-31T14:15:18.147116-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T13:45:35.647068-05:00",
+   "ultimo_ok": "2026-12-31T14:15:18.147116-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-31T13:15:17.542378-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-31T14:15:18.147116-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T13:45:35.647068-05:00"
+   "ultimo_ok": "2026-12-31T14:15:18.147116-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T13:45:35.647068-05:00"
+   "ultimo_ok": "2026-12-31T14:15:18.147116-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T13:45:35.647068-05:00"
+   "ultimo_ok": "2026-12-31T14:15:18.147116-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5993,27 +6032,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T13:15:17.542378-05:00",
+   "ultimo_ok": "2026-12-31T14:15:18.147116-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T13:15:17.542378-05:00",
+   "ultimo_ok": "2026-12-31T14:15:18.147116-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T13:15:17.542378-05:00",
+   "ultimo_ok": "2026-12-31T14:15:18.147116-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T13:15:17.542378-05:00",
+   "ultimo_ok": "2026-12-31T14:15:18.147116-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T13:15:17.542378-05:00",
+   "ultimo_ok": "2026-12-31T14:15:18.147116-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
