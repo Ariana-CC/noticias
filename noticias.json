@@ -1,40 +1,6 @@
 {
  "items": [
   {
-   "titulo": "El ácido sulfúrico permite extraer cobre de ciertas rocas sin fundirlas",
-   "fecha": "2026-12-27T18:51:14+00:00",
-   "visto": "2026-12-27T20:45:22.951789-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeS1zMkNDdXlKNjdxN21OUmJQWmk3ZUI1TEdUY2dNN0s5T2RydG0yMEZrR0F3Mkk0cVQxVzhDd0w0Y2hubUlRcmRLZ2gyZVU1V1JwcHNmMndtdU95UVZnNUR0ZXVSOWpoSGJacHlyZnhWMm0xWExyd0kwengySGpUdlp3RHZ1WjRIZVpYRU4zRGpTaG5VYnVqUGlR?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Minera Centinela recupera agua de sus relaves en espesadores de hasta 60 metros de diámetro",
-   "fecha": "2026-12-27T18:11:59+00:00",
-   "visto": "2026-12-27T20:45:22.951789-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbFh1TTJVbGp6RHkxUndvMWtQMDI3T3l2elJhRURDUC1CRkpMdzZNQmdiY3AzWGItazEybjB4a2U4U3l5ZWlWSWZpSHlmZXJ3NEhlY2Vvclc5dnpiM2NlV3JnY19KT3BaeFFlb2JWcDdxbV9sWlJ1UVFGZ01OWFdzeUEtUFlhWU4ySDFpVTFybzBLdVE1OEdXcWc3d1ZBd3VpUHFjSFJqUjd2TF9UQzk1a3pDYXE?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
    "titulo": "IM Mining reporta un contrato de dos años para el UG-iTruck en El Teniente",
    "fecha": "2026-12-27T17:51:15+00:00",
    "visto": "2026-12-27T21:45:21.349268-05:00",
@@ -6178,35 +6144,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 7,
+   "fallas": 8,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T17:15:35.342726-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T20:45:15.259522-05:00"
+   "ultimo_ok": "2026-12-30T21:15:20.069758-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T20:45:15.259522-05:00",
+   "ultimo_ok": "2026-12-30T21:15:20.069758-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T20:45:15.259522-05:00",
+   "ultimo_ok": "2026-12-30T21:15:20.069758-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T20:45:15.259522-05:00"
+   "ultimo_ok": "2026-12-30T21:15:20.069758-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T20:45:15.259522-05:00"
+   "ultimo_ok": "2026-12-30T21:15:20.069758-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T20:45:15.259522-05:00"
+   "ultimo_ok": "2026-12-30T21:15:20.069758-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -6230,27 +6196,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T20:15:21.163553-05:00",
+   "ultimo_ok": "2026-12-30T21:15:20.069758-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T20:15:21.163553-05:00",
+   "ultimo_ok": "2026-12-30T21:15:20.069758-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T20:15:21.163553-05:00",
+   "ultimo_ok": "2026-12-30T21:15:20.069758-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T20:15:21.163553-05:00",
+   "ultimo_ok": "2026-12-30T21:15:20.069758-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T20:15:21.163553-05:00",
+   "ultimo_ok": "2026-12-30T21:15:20.069758-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
