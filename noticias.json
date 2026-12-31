@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Anglo American Extends Los Bronces Operations Halt Indefinitely",
-   "fecha": "2026-12-28T10:27:00+00:00",
-   "visto": "2026-12-28T06:45:19.768508-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObUtvQzN4NmNKRWhRbTF3NjNENHEyQjdQbVVPN3YydWZLMkF6RFlMTXBQcjlfdE12MUJMSDZ0ZURLSzFPakVIYXRMR3JndjU3VS1xV012TTB5cXk1LUhnVzlmTlhTSWpIRHhaMVBqcjNmRFNPODFUbjFjNFJrVGRNdktrbHpjSkpNdWw4SDA0bDcydnA5dDhYcENTYUREcDJEZVhz?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Aura Minerals amplía su apuesta por el cobre y asegura derechos mineros en la región de Carajás, en Brasil",
    "fecha": "2026-12-28T11:37:30+00:00",
    "visto": "2026-12-28T07:00:24.979031-05:00",
@@ -6217,6 +6200,11 @@
      "fuente": "Investing.com",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2g2ZnpaWUFXLWRQb3lRcU96Z0wyNDFGR1VkYUFZVFd4QVc5bllpRjZ2cWFvLVo3cmx6R2tPTGNiYjR5cUxGTEI1bFdPbTM3MzBTT212TndycmdpWnFPUW1Cdnh5SzhQdU1FYlpHX1Z2NFVpZ2xCS2c2dE5QUE1qTDVrQ0tWOVdieVQ3ek1rYWtpYUFaZHJ1WkFaZExna1hQczl1WjhjOA?oc=5",
      "dominio": "investing.com"
+    },
+    {
+     "fuente": "Investing.com UK",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUDZLN21rTDJiWXhIdUFwMVJwc3V0Tmw3SkJqT3RMVE5LcVR1TE5pak9ESml4THN4TkZBRU5iT1ZZN3RybE0yWXo1RHM4NVppV2FfSGdLekhXbHh6MWhtYmNMS3YwZkJDaUpNejZQMVRxcG5BY3FzOEhqYU5mUWxCNmlMaGktZnROM05JaDYyS3VHMUV3RGJjdUZWQ0p5LUlTcElxcmFR?oc=5",
+     "dominio": "uk.investing.com"
     }
    ]
   },
@@ -6327,55 +6315,55 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 14,
+   "fallas": 15,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T22:45:39.534733-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T06:15:23.134632-05:00"
+   "ultimo_ok": "2026-12-31T06:45:21.555571-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T06:15:23.134632-05:00",
+   "ultimo_ok": "2026-12-31T06:45:21.555571-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T06:15:23.134632-05:00",
+   "ultimo_ok": "2026-12-31T06:45:21.555571-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T06:15:23.134632-05:00"
+   "ultimo_ok": "2026-12-31T06:45:21.555571-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T06:15:23.134632-05:00"
+   "ultimo_ok": "2026-12-31T06:45:21.555571-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T06:15:23.134632-05:00"
+   "ultimo_ok": "2026-12-31T06:45:21.555571-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T05:45:21.469587-05:00",
+   "ultimo_ok": "2026-12-31T06:45:21.555571-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-31T05:45:21.469587-05:00"
+   "ultimo_ok": "2026-12-31T06:45:21.555571-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-31T05:45:21.469587-05:00"
+   "ultimo_ok": "2026-12-31T06:45:21.555571-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-31T05:45:21.469587-05:00"
+   "ultimo_ok": "2026-12-31T06:45:21.555571-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
