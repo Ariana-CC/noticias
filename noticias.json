@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Carolina Orozco: “Tener los minerales no significa que la minería se vaya a desarrollar”",
-   "fecha": "2026-12-28T19:02:12+00:00",
-   "visto": "2026-12-28T14:15:22.764331-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/carolina-orozco-tener-los-minerales-no-significa-que-la-mineria-se-vaya-a-desarrollar/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Perú convoca investigadores para desarrollar soluciones ante demanda de minerales críticos",
-   "fecha": "2026-12-28T18:29:00+00:00",
-   "visto": "2026-12-28T14:15:22.764331-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Reporte Minero",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOGdjbVN6ZzZXcUFudzVXQ3hTTS1WYzBjYVlncldQa3R6ZFVFMUxoMmg5ekNsakRhU29DT1BLdUNjWVdXMGdVS0ZmOEZid29qaEFpYm1OVktmbTlBeFRVMkZBeFNjNkQwQmZ1aGpXYmhvRGZzWEkyZVFMWE54dm5NRjB0TzNzUDlGN29ZOU1IUzJWYUswX3BkajRoaDlPMDlKYXRhWURHLV92MzlxMENiRnBlbWVEbWs?oc=5",
-     "dominio": "reporteminero.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Antofagasta Minerals busca explorar cobre en proyecto Volcanes de US$250 millones en Chile",
-   "fecha": "2026-12-28T18:44:47+00:00",
-   "visto": "2026-12-28T14:15:22.764331-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQclVxd0tmdHY1UVlqWFpJZkcweGVSbUE0REVuMlBlc0dXR0JiNF9LMmZ6ZkxUbzNRQjlReE80cEZZUFFkcVppOWYyRDF1ZkVzaVRhRVBXbjIyOVlMc1RoNndHVTNuei1PekxIMTQ3ZW5Xd0QxeWtXc01QS2RmWGVHNkJwclBkQlktbU9vVm9QUXhTV29UQ3FlU1VBTjBYV190cGg2SFJWV2NycnRzNERvbl9WRWFiRWc1dDh3MkQ1bU1aNmRod3dj?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
    "titulo": "Presidente Kast se reúne con comité de expertos mineros que asesora al gobierno en la emergencia de Los Bronces",
    "fecha": "2026-12-28T19:16:52+00:00",
    "visto": "2026-12-28T14:45:33.431413-05:00",
@@ -5976,57 +5925,93 @@
      "dominio": "larepublica.pe"
     }
    ]
+  },
+  {
+   "titulo": "Anthropic and Freeport McMoRan among market cap stock movers on Thursday",
+   "fecha": "2026-12-31T19:13:22+00:00",
+   "visto": "2026-12-31T14:45:19.675667-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Investing.com Nigeria",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQd1lkSkg2MzI5c3JPUW1MWGJHX29ETHJJakg5MmU5N2thQnFYV3Y0MjUzMEI3ZGE5bHFTMzVNTk5qcElaWGhTX2lrdFp1MlBxdFprRUVoS2ZCWHdtVS1uZnRnc2xvV3RJeENxRXB6T1l4aG1rSkFuLTlEdTJ5NWJHWlh3d3RvQmctY1NycGZPUmNYOFZ6VFNuUlFwLW9ycUhkS01VQ2dvUGhXbUhyUGZEVU5HdlVpWmk4UjJpZ0xialFmQ3ZDM3NIOW9JY3owQQ?oc=5",
+     "dominio": "ng.investing.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Norfolk Metals cancela la adquisición del proyecto de cobre Ciclón en Chile",
+   "fecha": "2026-12-31T13:06:00+00:00",
+   "visto": "2026-12-31T14:45:19.675667-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Reporte Minero",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdHJkSkxOdUhMSS11WFY4RkxnN0w5eWRtc0ZtdTlYXzVaWWxsUUdxblFPaWZXOFd6RFdxYXlFQV9zQUZkM241ejl0QThJVnIzdDZ5ZEcxMVUzemRRUWI2NDJWM0dCNlgtMWw0V1A0M2hIUEFQai1zdlo0NGV4dnRZZnRjNVMybGNnbmc2RzR5dVFSTDVWcEpUNjNScWlBSUM2dkU0Z1Yxb1B4OWRIWkFucDJwMWFMb2s?oc=5",
+     "dominio": "reporteminero.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-31T13:45:35.647068-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T14:15:18.147116-05:00"
+   "ultimo_ok": "2026-12-31T14:45:19.675667-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T14:15:18.147116-05:00",
+   "ultimo_ok": "2026-12-31T14:45:19.675667-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T14:15:18.147116-05:00",
+   "ultimo_ok": "2026-12-31T14:45:19.675667-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T14:15:18.147116-05:00"
+   "ultimo_ok": "2026-12-31T14:45:19.675667-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T14:15:18.147116-05:00"
+   "ultimo_ok": "2026-12-31T14:45:19.675667-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T14:15:18.147116-05:00"
+   "ultimo_ok": "2026-12-31T14:45:19.675667-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T13:45:35.647068-05:00",
+   "ultimo_ok": "2026-12-31T14:45:19.675667-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-31T13:45:35.647068-05:00"
+   "ultimo_ok": "2026-12-31T14:45:19.675667-05:00"
   },
   "Wood Mackenzie y Mining.com": {
-   "fallas": 2,
+   "fallas": 3,
    "ultimo_error": "Google News limitó las consultas (429)",
    "ultimo_ok": "2026-12-31T11:45:16.055911-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 2,
+   "fallas": 3,
    "ultimo_error": "Google News limitó las consultas (429)",
    "ultimo_ok": "2026-12-31T11:45:16.055911-05:00"
   },
