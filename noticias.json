@@ -6294,39 +6294,56 @@
      "dominio": "infobae.com"
     }
    ]
+  },
+  {
+   "titulo": "BPO Chile apuesta por la IA para aliviar cuellos de botella en compras y licitaciones mineras",
+   "fecha": "2026-12-31T12:04:48+00:00",
+   "visto": "2026-12-31T07:15:24.457085-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeVlSYWc5eVFOZEx5cjVsZkpYUFFvSmduSDlzSWluOWt5NzNjV0pxX0dtd0tROGRpc1Mwb1lZNzBSM1p3dVoxeklGbmdtcEFkV2toNjlZUUpMVmZ5MDJHREh1UzZWaUx0SUpKVmtVT19SbDl4TXpzLVNUSmhYVVE1R09BY2J1VWFoN044SVFYa0NqZFV6aTlzYWtqaTlkUGN5MV9vdUdwaHY1NGJDeWFPelRfU0c1ajBoVUU1eXZUV09xeVlydV9ybFdZZnE5S2pD?oc=5",
+     "dominio": "bnamericas.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 16,
+   "fallas": 17,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T22:45:39.534733-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T07:00:26.439681-05:00"
+   "ultimo_ok": "2026-12-31T07:15:24.457085-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T07:00:26.439681-05:00",
+   "ultimo_ok": "2026-12-31T07:15:24.457085-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T07:00:26.439681-05:00",
+   "ultimo_ok": "2026-12-31T07:15:24.457085-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T07:00:26.439681-05:00"
+   "ultimo_ok": "2026-12-31T07:15:24.457085-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T07:00:26.439681-05:00"
+   "ultimo_ok": "2026-12-31T07:15:24.457085-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T07:00:26.439681-05:00"
+   "ultimo_ok": "2026-12-31T07:15:24.457085-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -6350,27 +6367,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T07:00:26.439681-05:00",
+   "ultimo_ok": "2026-12-31T07:15:24.457085-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T07:00:26.439681-05:00",
+   "ultimo_ok": "2026-12-31T07:15:24.457085-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T07:00:26.439681-05:00",
+   "ultimo_ok": "2026-12-31T07:15:24.457085-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T07:00:26.439681-05:00",
+   "ultimo_ok": "2026-12-31T07:15:24.457085-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T07:00:26.439681-05:00",
+   "ultimo_ok": "2026-12-31T07:15:24.457085-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
