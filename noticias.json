@@ -3743,6 +3743,11 @@
      "fuente": "BNamericas",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTU4tM1FIZnF1SXZXQWpXaGU2cDh3TWo5UEV0VkFCMmVXUmdPUko5a2hBbGhPMDdhdXFDOHlmcm4xUVVTaVJhTkMzRXVtWTVWa2Utcm8wTGt0Wi1yVHlwREs5Uy1icWRRWlp3bnVyVTBCTFE5WWQ4d0FFMnJCRk5kNkhyaVRjbG1hUFdQY2Nla2sySXN4RTBqUW85WG9lVTJyaFMyUmp4c0ZXRTZzX1oycDJsT2UzSEpNSDI2ekY0RTc?oc=5",
      "dominio": "bnamericas.com"
+    },
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYjFOWEQ0elpOUEZ6TGtEdks1UElUeWo4T0p6NkV2TnNydHlWVG9DNHJNLW9BX25CU1AwNmpBaTJNek9JWW5ra3otNXpOekM2YkJVZ1d3ZzBZWUVRaHlfbjJSMHpOYW5YMEcxVVd4Q3FqU3NrM0IxeVZicVNldHVTZWstaUlzUm9MWWItU1pkck44bktKRmp6d090X1R6ZDBzUG9McEZwSzZtUEhF?oc=5",
+     "dominio": "redimin.cl"
     }
    ]
   },
@@ -5185,6 +5190,11 @@
      "fuente": "WSJ",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5",
      "dominio": "wsj.com"
+    },
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/commodities/article/copper-prices-jump-after-trump-imposes-new-tariff-163444170.html?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
     }
    ]
   },
@@ -5390,6 +5400,11 @@
     {
      "fuente": "El Comercio Perú",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVE9OazIwUjRuakl3UFROeU5vRmxxWVVJRHdza3hhTkZjR3cwUnpMdHlsUmZCWnZ1dGU2RlVVU0EzNjBFWnAtQkRTOGU5dktIZGtjVDFlbHQ5LTQyVmlPcGJ4Q3dFZzUxU2Ffb1BWME1TbHliQmVUN1ZNc09kUjF5cHlsX2NWNzFkSklvUlI1cDNwZUZuQkZyMmxfSkJDSXN5Ql8zT2g4RFBicTVBX0lId2pOR3dYd9IBygFBVV95cUxPQjVya1p5dFV2ckt6bkJjZkMwVzRCR01DS181SWRaWVA2TkhkZFJTQ0dmU0w3aHRSVlR3Z3N0Q1ZsRk9TRHJpN2hkU21NYmc5cFgwRDluWnBfN01Hb1BHVDNNM1djQmtJTlZnaElQbzhDWUlUQ3VWRmNzX01GR0EwQS1KbllYemR0UjhIdjBSUDNtbTVJM0Y5QzdhR18tRzdyN3pTZzRaTFNWcGQ3N00wdzZrQldjQjl1UzBNVXRPQXFHRmxwUFJrd0x3?oc=5",
+     "dominio": "elcomercio.pe"
+    },
+    {
+     "fuente": "El Comercio",
+     "url": "https://elcomercio.pe/economia/opinion/mineria-balance-y-perspectivas-por-victor-gobitz-opinion-perumin-38-noticia/",
      "dominio": "elcomercio.pe"
     }
    ]
@@ -6015,59 +6030,180 @@
      "dominio": "infobae.com"
     }
    ]
+  },
+  {
+   "titulo": "Parlamentarios citan a ministros de RREE y Minería al Congreso, mientras crece malestar político por arancel al cobre",
+   "fecha": "2026-12-31T16:42:56+00:00",
+   "visto": "2026-12-31T11:45:16.055911-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/economia-y-politica/comercio-exterior/parlamentarios-citan-a-ministros-de-rree-y-mineria-al-congreso-mientras",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Trekor Metals Soars 14%, Freeport Up 9% as Trump’s 15% Copper Tariff Lifts Miners",
+   "fecha": "2026-12-31T16:19:36+00:00",
+   "visto": "2026-12-31T11:45:16.055911-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://www.tikr.com/blog/trekor-metals-soars-14-freeport-up-9-as-trumps-15-copper-tariff-lifts-miners?ref=yahoofinance&tlnk=yf-261231-j8g2jwvm&.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Autoridades regionales visitan instalaciones de Codelco y conocen planes preventivos ante las lluvias estivales",
+   "fecha": "2026-12-31T16:01:05+00:00",
+   "visto": "2026-12-31T11:45:16.055911-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeDZJS1FUZGVMSWloNGQwY1FGcXQ0Zzd4eHAtaUxnclNmYWVodFVhUFRTRldXR3JwUlBJODQ0b1FHRW9xMzRJYzBNSHdJTHBVbS0wWEo5UEZoMUoxZGFUNlE1eDFObWZ4Yjh4aHhIRlAtQ1A4Nmdjd3FSYjg4aUotV1dhWHB5RlJPTjNQYVNPV1FIYXBVSy1pNHlBXzVQemRyczBDYnN4QTJNRUQtWTFicUVOU01pcGlaOXpGS2ZYT0VXVXZDZ3RZeVR1d1pNY1U?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Supervisor Mining at Evolution Mining",
+   "fecha": "2026-12-31T12:52:39+00:00",
+   "visto": "2026-12-31T11:45:16.055911-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NOTVNM1gySE8wY1lFZ1UzUFBRNnhWOXdPYV8zOE1qSkxiU1I5U1EzVEp5bTRvYlNOM0QyQ3drT0pjUGw4NEc3elQ5dTRWY1V0cHFuaUdHc3RuT3dwcHVyUzJhSWtUQQ?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold Futures Rise As Middle East Risk Lifts Oil",
+   "fecha": "2026-12-31T14:55:00+00:00",
+   "visto": "2026-12-31T11:45:16.055911-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUmFrY2dTU3VjMXBfbkZpdVNwM0toS0M0NW9TVk9URjJZd1BIYk85V3RlZ3pyb0RaREtNd3ZqMDZGcDVJZU4xSjZiSTh4Z1VoNU9vWDhCZVRubi1lZzZUWjUwV3U5b2dxNkZYVUtxdG5fTEd3YnFmcnFRRE5jTERMN3hKWTktNUlZa2tvYlBqYldXUzFUdDNMV1M0RmZraFlkLWh5VEJRdF8wSzZwb0JhUg?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Wesdome Gold Mines Ltd. (WDOFF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-31T14:35:00+00:00",
+   "visto": "2026-12-31T11:45:16.055911-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQUjVjeGZyVGt0RTVfaGZtOXlQUlJWV0FGcjA4ajZ1OUJCc1F4emd1WlY3QzVha2JmMG9tMkViMzlpOUJ1OGZNalhyUjZzYU12RURsSjd1b1JDVDU2NFJ1ajJ3T3JFS0IwRnNVODBzeUlWUWJpMjBVeA?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Silver Price History: Charts & Historical Data",
+   "fecha": "2026-12-31T10:43:39+00:00",
+   "visto": "2026-12-31T11:45:16.055911-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nYk53Vk9fSXV2bjhKZkcyQUx6ZUtDU1BSeWVWOTlXeTRITm94aHlYLTB3Wm5TeFdBaFRPSW5tTHBFLWF5NEhhd1VJajBFWWtHcXB2STdPSUd5QQ?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 25,
+   "fallas": 26,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T22:45:39.534733-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T11:15:21.328228-05:00"
+   "ultimo_ok": "2026-12-31T11:45:16.055911-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T11:15:21.328228-05:00",
+   "ultimo_ok": "2026-12-31T11:45:16.055911-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T11:15:21.328228-05:00",
+   "ultimo_ok": "2026-12-31T11:45:16.055911-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T11:15:21.328228-05:00"
+   "ultimo_ok": "2026-12-31T11:45:16.055911-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T11:15:21.328228-05:00"
+   "ultimo_ok": "2026-12-31T11:45:16.055911-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T11:15:21.328228-05:00"
+   "ultimo_ok": "2026-12-31T11:45:16.055911-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T10:45:20.051718-05:00",
+   "ultimo_ok": "2026-12-31T11:45:16.055911-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-31T10:45:20.051718-05:00"
+   "ultimo_ok": "2026-12-31T11:45:16.055911-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-31T10:45:20.051718-05:00"
+   "ultimo_ok": "2026-12-31T11:45:16.055911-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-31T10:45:20.051718-05:00"
+   "ultimo_ok": "2026-12-31T11:45:16.055911-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
