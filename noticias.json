@@ -6159,39 +6159,75 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Global copper stocks soar as U.S. tariff decision lifts metal prices",
+   "fecha": "2026-12-31T06:02:50+00:00",
+   "visto": "2026-12-31T04:15:21.122632-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/chinese-copper-stocks-surge-u-060250308.html?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Por qué las acciones de Southern Copper se disparan hoy?",
+   "fecha": "2026-12-31T09:07:00+00:00",
+   "visto": "2026-12-31T04:15:21.122632-05:00",
+   "empresas": [
+    "SCCO"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Investing.com España",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcE1wTUtaeXlWb0p3WVpKdDlyYnZkcnRKYzJPRUtvbk1EN3VWeE1tanNpeEUxMTBvUXNKRGxDUkIxTU1UajRNb1RIQWdJT0pxcUhudjVBUWJqdk1zQ0xtNW9lVkI1NnVOSmViR1h4RTBPTEtKTEk5X3RTNlRxNVAza2MwN1p1X0IyZklWemExWFM4bzRVUmREVG1ValJUSDY1OFJLa2UtWmt6aDd0QkRvR2tWQVVEWDA?oc=5",
+     "dominio": "es.investing.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 10,
+   "fallas": 11,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T22:45:39.534733-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T03:45:18.864044-05:00"
+   "ultimo_ok": "2026-12-31T04:15:21.122632-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T03:45:18.864044-05:00",
+   "ultimo_ok": "2026-12-31T04:15:21.122632-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T03:45:18.864044-05:00",
+   "ultimo_ok": "2026-12-31T04:15:21.122632-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T03:45:18.864044-05:00"
+   "ultimo_ok": "2026-12-31T04:15:21.122632-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T03:45:18.864044-05:00"
+   "ultimo_ok": "2026-12-31T04:15:21.122632-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T03:45:18.864044-05:00"
+   "ultimo_ok": "2026-12-31T04:15:21.122632-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -6215,27 +6251,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T03:15:19.892301-05:00",
+   "ultimo_ok": "2026-12-31T04:15:21.122632-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T03:15:19.892301-05:00",
+   "ultimo_ok": "2026-12-31T04:15:21.122632-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T03:15:19.892301-05:00",
+   "ultimo_ok": "2026-12-31T04:15:21.122632-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T03:15:19.892301-05:00",
+   "ultimo_ok": "2026-12-31T04:15:21.122632-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T03:15:19.892301-05:00",
+   "ultimo_ok": "2026-12-31T04:15:21.122632-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
