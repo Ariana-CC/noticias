@@ -6140,59 +6140,110 @@
      "dominio": "gestion.pe"
     }
    ]
+  },
+  {
+   "titulo": "Underground Ventilation & Instrumentation Engineer, Mine Ventilation - Carrapateena - FIFO 8/6 flex at BHP Group",
+   "fecha": "2026-12-30T02:40:57+00:00",
+   "visto": "2026-12-30T21:45:20.535858-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUk9reFpQaUtRb0VJSHZrbW43T0d1dHB2UFZxaVhwSnlEZl9jLWRNQ3lHeE9RX2kwTy10bGh4REFiUEI3TFZoZWlSa3l4SDZhRXpIX3gwT2xWT2tYRDBCMzFMSUZhUHduaUdNOHJzeGN4WGpCWW9WWW0yanplWS1xRmRlQ0l3MXhsVU1VQ0UxWlR5Nk02MS1UYU5LUG5YSno2M3FTZ0F3OVBtWkdWbW9FWjVsVnlhYzNTVmJBVkprZ0NPeWFDWEZhV3Fn?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Belo Sun Mining Corp. (BSXGF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-30T14:30:00+00:00",
+   "visto": "2026-12-30T21:45:20.535858-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9tM2hXOWR5U2RMeEJoV0NwckFMX01aanpSVEtHSDRRNFoyU2pFTVBHcTRLQ3FsQS1YYzhoVjZJS0s0cnBUaXhyMDZ3MF9tX1VKMGFjWXZQd1ZpRkNWNHZfWk1ROU9GZ21zOHRxeEctcjhPbXJzcm9QTw?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold price falls again as the Fed signals more rate hikes",
+   "fecha": "2026-12-31T02:16:35+00:00",
+   "visto": "2026-12-30T21:45:20.535858-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ1FBYnlZcU1iSUtyUE1ka0hMcTdmTVpzbDNIb1F0VG15TGpsTHM2eW14OXliUUpEaGN1MGlSNXVhMDBjZC01anZSUVUybXNDUkU1emZ5MWMxcHNrTWVSYTFyYmRxcVItMzBBZGl4MFhoSzczcFFCVHE5Sy1LVHJEbE5oc0dCaGpTVHVaTV8zNXE5b1BLNUE?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 8,
+   "fallas": 9,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T17:15:35.342726-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T21:15:20.069758-05:00"
+   "ultimo_ok": "2026-12-30T21:45:20.535858-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T21:15:20.069758-05:00",
+   "ultimo_ok": "2026-12-30T21:45:20.535858-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T21:15:20.069758-05:00",
+   "ultimo_ok": "2026-12-30T21:45:20.535858-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T21:15:20.069758-05:00"
+   "ultimo_ok": "2026-12-30T21:45:20.535858-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T21:15:20.069758-05:00"
+   "ultimo_ok": "2026-12-30T21:45:20.535858-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T21:15:20.069758-05:00"
+   "ultimo_ok": "2026-12-30T21:45:20.535858-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T20:45:15.259522-05:00",
+   "ultimo_ok": "2026-12-30T21:45:20.535858-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-30T20:45:15.259522-05:00"
+   "ultimo_ok": "2026-12-30T21:45:20.535858-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-30T20:45:15.259522-05:00"
+   "ultimo_ok": "2026-12-30T21:45:20.535858-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-30T20:45:15.259522-05:00"
+   "ultimo_ok": "2026-12-30T21:45:20.535858-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
