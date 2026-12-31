@@ -1,40 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Specialist, Automation at Glencore",
-   "fecha": "2026-12-27T03:16:17+00:00",
-   "visto": "2026-12-27T22:45:38.760894-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05WVFFYXZoMmt3Z1NBMURkNEhmUm4wUGNqMk51R3RhNmNkYk5CZHprNDZBckJZNlZ1VjNTZ2t2MFpSNTdTU09icEsyQllERkpUNnREdnpKSDF3Wkt0ZzJINWVOSHhkeGVRRnZB?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Manager PACE Consulting at Rio Tinto",
-   "fecha": "2026-12-28T03:16:19+00:00",
-   "visto": "2026-12-27T22:45:38.760894-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PempjWEdtRHprajNzZTVnazJWbnFDSG9weXktbG5uMmJjajFUVU5SWDdXUE80a2p1VEEwd2tSb1IyZ2Z6NjR0TjBfR2lJSmlJN0lycFB4RlJjX2pJSzRmWVViQjdaZDBvSWNOakRB?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
    "titulo": "Las consecuencias empresariales del peor momento de Anglo American en Chile",
    "fecha": "2026-12-27T10:00:00+00:00",
    "visto": "2026-12-27T23:45:17.751057-05:00",
@@ -6072,59 +6038,76 @@
      "dominio": "kitco.com"
     }
    ]
+  },
+  {
+   "titulo": "Reverse Osmosis Plant Technician at Rio Tinto",
+   "fecha": "2026-12-30T22:39:17+00:00",
+   "visto": "2026-12-30T22:45:39.534733-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SVlMwMmhmMHlWUXFmUkVhX1FIanljQ215dkZ3NTFoeVRnSXBiTENVSEFsb3J2TUVFNWN5U2Fhc00weFZ4b1pBQmZWa2VwWWkzMGM1YXVJc0hOd0pjck5oZm04M1RadlRxX1pnbURNMDhwNDRiWVZ4Y29R?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 10,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-30T17:15:35.342726-05:00"
+   "ultimo_ok": "2026-12-30T22:45:39.534733-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T22:15:19.518423-05:00"
+   "ultimo_ok": "2026-12-30T22:45:39.534733-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T22:15:19.518423-05:00",
+   "ultimo_ok": "2026-12-30T22:45:39.534733-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-30T22:15:19.518423-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T22:15:19.518423-05:00"
+   "ultimo_ok": "2026-12-30T22:45:39.534733-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T22:15:19.518423-05:00"
+   "ultimo_ok": "2026-12-30T22:45:39.534733-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T22:15:19.518423-05:00"
+   "ultimo_ok": "2026-12-30T22:45:39.534733-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T21:45:20.535858-05:00",
+   "ultimo_ok": "2026-12-30T22:45:39.534733-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-30T21:45:20.535858-05:00"
+   "ultimo_ok": "2026-12-30T22:45:39.534733-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-30T21:45:20.535858-05:00"
+   "ultimo_ok": "2026-12-30T22:45:39.534733-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-30T21:45:20.535858-05:00"
+   "ultimo_ok": "2026-12-30T22:45:39.534733-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
