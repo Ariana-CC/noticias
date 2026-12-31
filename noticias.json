@@ -6074,59 +6074,110 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal",
+   "fecha": "2026-12-31T06:18:25+00:00",
+   "visto": "2026-12-31T01:45:20.762274-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Aluminum price carves out fresh lows after Middle East smelter returns",
+   "fecha": "2026-12-30T21:46:16+00:00",
+   "visto": "2026-12-31T01:45:20.762274-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV3VCelU3LUF1LUFKREdWaDhOY3pDRVFMclY3WVc0N3hsWnpfeDVWYUZ2OGVmbjV2bHFRbE1RTnJBRFFkT1Rlc215N2h3cDVhcEQwTW1VekpkbmFlaVhMZFhoajMwSDg3dEVEUC03YkxzZDJJTGFSTzI5N0g2Z2duUjhpdWJOT2lmczl0UmZKUlhzWG5OM3hjSlFBdWM4Yms?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Lithium & Boron Technology Inc. (LBTI) Financials - The Wall Street Journal",
+   "fecha": "2026-12-30T17:59:00+00:00",
+   "visto": "2026-12-31T01:45:20.762274-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NazFHemlNMUxTUXREVHl0Sm56akg5czBVbVR5b2xxempxcXgtZ0xNNFZFQWZNaHhQT2JTLTZwNF9BcV9PeW9mVC1FOWpxVktoTTU3cExzYUQwWFFjVGdqZjdjT0xlR25fU1NpS3h6NkJ4U2ZXNUMyVEhNZGN4Sjg?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 5,
+   "fallas": 6,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T22:45:39.534733-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T01:15:21.708386-05:00"
+   "ultimo_ok": "2026-12-31T01:45:20.762274-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T01:15:21.708386-05:00",
+   "ultimo_ok": "2026-12-31T01:45:20.762274-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T01:15:21.708386-05:00",
+   "ultimo_ok": "2026-12-31T01:45:20.762274-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T01:15:21.708386-05:00"
+   "ultimo_ok": "2026-12-31T01:45:20.762274-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T01:15:21.708386-05:00"
+   "ultimo_ok": "2026-12-31T01:45:20.762274-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T01:15:21.708386-05:00"
+   "ultimo_ok": "2026-12-31T01:45:20.762274-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T00:45:16.527228-05:00",
+   "ultimo_ok": "2026-12-31T01:45:20.762274-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-31T00:45:16.527228-05:00"
+   "ultimo_ok": "2026-12-31T01:45:20.762274-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2026-12-31T00:45:16.527228-05:00"
+   "ultimo_ok": "2026-12-31T01:45:20.762274-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-31T00:45:16.527228-05:00"
+   "ultimo_ok": "2026-12-31T01:45:20.762274-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
