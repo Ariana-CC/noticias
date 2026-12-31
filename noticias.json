@@ -1,144 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Minem implementa medidas para garantizar el suministro eléctrico ante el aumento de temperaturas",
-   "fecha": "2026-12-28T21:00:48+00:00",
-   "visto": "2026-12-28T16:15:24.365191-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/noticias-energia/minem-medidas-suministro-electrico-temperaturas/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Codelco propone pruebas de bombeo y reinyección de salmuera en Salar de Maricunga",
-   "fecha": "2026-12-28T20:51:32+00:00",
-   "visto": "2026-12-28T16:15:24.365191-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/chile/codelco-propone-pruebas-de-bombeo-y-reinyeccion-de-salmuera-en-salar-de-maricunga/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Madre de Dios: FF.AA. y PNP golpean minería ilegal por S/ 27.8 millones",
-   "fecha": "2026-12-28T20:41:52+00:00",
-   "visto": "2026-12-28T16:15:24.365191-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/madre-de-dios-ff-aa-y-pnp-mineria-ilegal/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "China crea instituto de minería espacial para investigar la extracción de recursos en asteroides",
-   "fecha": "2026-12-28T20:19:12+00:00",
-   "visto": "2026-12-28T16:15:24.365191-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/otros-paises/china-crea-instituto-de-mineria-espacial-para-investigar-la-extraccion-de-recursos-en-asteroides/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Anglo American reconoce que siguen las filtraciones de ácido al estero San Francisco",
-   "fecha": "2026-12-28T21:13:18+00:00",
-   "visto": "2026-12-28T16:15:24.365191-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/empresas/actualidad/anglo-american-reconoce-que-siguen-las-filtraciones-de-acido-al-estero-san",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "CAP refinancia deuda con EDC y CAF aprueba hasta US$150 millones para el hierro de CMP",
-   "fecha": "2026-12-28T20:21:05+00:00",
-   "visto": "2026-12-28T16:15:24.365191-05:00",
-   "empresas": [
-    "CAP"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdG1VWWFWa3lWdmU1Yno2enFxUEwxbzZjM2pwTXFZcWc3OS03OFc5STZsWUIwVmlFWnNnOFZKWm9QNlB4azhqTzhEdnpqdzFtdVZRYXRpbGZ6c1JkSTRNTXRNSEx6X2psWWZYYUwyRjRvMTUxNV9NSE4wRjd3bzlYb2JDNW9jenQ4RzRxa3gwMXF0U0F2eUVJaTlObzNNbEVMVTNKUURyUXRYZWlqUVE?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Cobre, oro y plata a la baja: producción cae en octubre, sumado al de cuatro metales como el estaño y el molibdeno",
-   "fecha": "2026-12-28T15:57:12+00:00",
-   "visto": "2026-12-28T16:15:24.365191-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Energiminas",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jUFpMNlhkYU02N0VKZUxjaU0ybVQ3RFJSUXNNOGNINkUxSU4wYk9BdW8zbzBvbGpHNnBzRVB2enBQOWNoNzA0b3RVUnhJaldOdVF1V0wxOUR3MklISklGSHhDRDVOTU1UZkFxZ0hXYmNaOHJHWWc?oc=5",
-     "dominio": "energiminas.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Cuba: los minerales en juego tras el ataque de EE.UU.",
-   "fecha": "2026-12-28T20:26:36+00:00",
-   "visto": "2026-12-28T16:15:24.365191-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMVRjY1RwSWYwTndSNnVrZEUzVjBwdUg1amVGbW9Ka2ZvM3JBTWtKakVORXBad3hZVTRka2wxb0NGczNhX0FDTmZZVlJITFNCSXhUUm00VGF3SVBiMVlRZzRTbmxjcG43bWhxWHYyclVNNU5IUzZKOG9PLXBHZG0yNFJoUU1EbDkwa19CcjNYTjRyVWc?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
    "titulo": "Cerro de Pasco Resources identifica mayores leyes de cobre, oro y plata en relaves de Quiulacocha",
    "fecha": "2026-12-28T21:36:35+00:00",
    "visto": "2026-12-28T16:45:22.384773-05:00",
@@ -5864,6 +5726,11 @@
      "fuente": "Investing.com Australia",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX012ZVZ5R0luYzB1NTc3YkRIWGVtVS1pODM3aXhZYndhSVoyaFpsX0J2bVJ1eXNWM181eVZ1VUptbU1zUGY3RnV0ZjNVVlBVeGw1VXRVZDdFT1hTZEEwNzBGR3B4WUlHTnB3UGlQYWFNbjlETkx5X040SXdxcENJYnlYM2F5U2xXVXNRRV94YklTV0hWUWlEa2dReXhyUjdWcnZSaFFJcmdIUnlxT2ZRXy1NMnBMLUl4NnZxSG5UdEd6Vk1BWFdjaA?oc=5",
      "dominio": "au.investing.com"
+    },
+    {
+     "fuente": "Investing.com India",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZHBCWkgwcEtkUmZaMGxuWnRQOFdOSFJ6MFZYYzNBM1hXNWp4WmczSVAycEJJNnJGcUJENkdiODQzZ0xwYzRjNHRqRWJwS0ZWaFhvcjR4Tk5seVFXZHA4THRpclZYcTU5aTlScnNUQjFnU2hfUnpfejVONjdqRmVnSldDNExMNlpWaXp2TFBnOEZCZFVoazlBMW1XTGlXWWh5dTk3NzRraXFScEZKZkFVVEpxVzZOdF9fVkkzMkN3Z1VSNGNSR09mVg?oc=5",
+     "dominio": "in.investing.com"
     }
    ]
   },
@@ -5968,59 +5835,112 @@
      "dominio": "kitco.com"
     }
    ]
+  },
+  {
+   "titulo": "Copper Tariffs Just Changed The Case For Freeport McMoRan Stock",
+   "fecha": "2026-12-31T21:08:37+00:00",
+   "visto": "2026-12-31T16:45:18.971391-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/copper-tariffs-just-changed-case-210837974.html?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Summer 2027 - Mine Engineer Intern at Hudbay Minerals",
+   "fecha": "2026-12-31T20:56:14+00:00",
+   "visto": "2026-12-31T16:45:18.971391-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Pd0VpdWM1eUpTZ090SFNjaDlPaEhhbzBUdXZ5OGVKNkxneXF0c0NPOTZacjhfcU9HNi1qLUZHVEJfcVp2VHVSa1JtbVV6ZlFQVE40MEI5SkdkcnVvbnRyeHNsamg1T2ROX0c4c3FHa1VGUVJXMTlVYWpn?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "American Barrick Gold (ABGC.XX) Options",
+   "fecha": "2026-12-31T15:59:47+00:00",
+   "visto": "2026-12-31T16:45:18.971391-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zVmJrd0E0TXhuT05aQVRXUEVWZ0JHLWpYTDdwU2U3OFkwcGJ1ay0wREU2MXduRUhaSG1VeTBHamU0TXRWeWNqY1dUcmI2dVN0Tk9EUVFpQXd6eEtPSEdiM1YwQ28?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 6,
+   "fallas": 7,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-31T13:45:35.647068-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T16:15:16.256180-05:00"
+   "ultimo_ok": "2026-12-31T16:45:18.971391-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T16:15:16.256180-05:00",
+   "ultimo_ok": "2026-12-31T16:45:18.971391-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T16:15:16.256180-05:00",
+   "ultimo_ok": "2026-12-31T16:45:18.971391-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T16:15:16.256180-05:00"
+   "ultimo_ok": "2026-12-31T16:45:18.971391-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T16:15:16.256180-05:00"
+   "ultimo_ok": "2026-12-31T16:45:18.971391-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T16:15:16.256180-05:00"
+   "ultimo_ok": "2026-12-31T16:45:18.971391-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T15:45:22.965760-05:00",
+   "ultimo_ok": "2026-12-31T16:45:18.971391-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-31T15:45:22.965760-05:00"
+   "ultimo_ok": "2026-12-31T16:45:18.971391-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-31T15:45:22.965760-05:00"
+   "ultimo_ok": "2026-12-31T16:45:18.971391-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-31T15:45:22.965760-05:00"
+   "ultimo_ok": "2026-12-31T16:45:18.971391-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
