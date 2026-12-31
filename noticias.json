@@ -1,193 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Anglo American dice no retomará operaciones en mina chilena Los Bronces hasta completar reparaciones",
-   "fecha": "2026-12-28T12:42:12+00:00",
-   "visto": "2026-12-28T08:45:18.158623-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTXlnaUhVVUwwOHdGMWMxZVphTGJ2dW9sNG9xaFQ3VXpxNE1XRmNqWVRFT1pTSnRKcjlmV0IxbGYyNFZvNjJndnFKR3cyb1dtMVRqNVk0cUIyN3RxckpzdHRoSlMyTEVsYlpmdFR4QVVEejZSN3dqeWIwNFdHX0VjVmltVml5eVh2WUtZTHl2SW1iWGcwU0tFWjZDSGlGb1k?oc=5",
-     "dominio": "es.finance.yahoo.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Antofagasta prevé sumar unas cuatro toneladas de oro al año con su nueva planta de cobre en Centinela",
-   "fecha": "2026-12-28T13:17:55+00:00",
-   "visto": "2026-12-28T08:45:18.158623-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWERWRm5jM3ktZ1ZjM0tmYWhmZkM4T2cyTkdJNkVWeFlweDY4c3EzcFN6WE9oMnExbVVHdV9IU1pHNzMzTVpsQVVVRVFCWS05ZmZQVkZENU1kMEdQQnN2ZVduUXlGWVlMa0tDSF9zYU1wcm5neE9VWGNMT0g0bnRzVk4wV0ZMN05xb3pxczBsNm5jM24xXzRxaXR3cFdWbnc0ckFwS21EOW9fWEJkM1MtSUlDZ18ydVVXWEhEdVdNUjloUQ?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Los precios al productor minero bajan 7,7% en noviembre y acumulan un alza de 20,8% en 2026",
-   "fecha": "2026-12-28T13:30:36+00:00",
-   "visto": "2026-12-28T08:45:18.158623-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQkxTSW1WSDFLdFJfN3VqTHoybl90S2pDYm0xdUVsdkg0VVRiWnp3RUJ1R05RNm5mMDVNdW5SY2sxSlh0aTdzWEhFTndGUml6c0E3dFh0b1FmbkZMMWQ0OEdVb1BubV9uNWxxd253S0RjOGpQRG9POEl0UW9MVFpUMkNSTlRoWV9WNlVTUU9KMWZxNjZ5RGxBNnNsMzFxZ0gzelZmRTB5M01vaXJHU0xHcnFn?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Las crecidas pueden frenar una concentradora minera en Chile sin que el agua llegue a la planta",
-   "fecha": "2026-12-28T13:37:37+00:00",
-   "visto": "2026-12-28T08:45:18.158623-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWkhCSnpWcVlTR2hjZjNXTUN1WWJ2RU1BNTB4U0xlbFJUYmlDYjNValpOMXpnQ1FHaEFXVUxxUjJZeXJQNk9GRXJnaTk0cW44MkhJcGlJSWc0a2IxdmdJTmtvNFM3VzJBZzFPQndqZmMtSVBQWFFwYnFfbkVPXzN5bjVtY2E3S3pYTTZYRk9qbG4zRVVRa21BQjkwdlFBazVoTC1VQ0Q0R2o0Wkk4aEhBNnltcGJhUm1MN3c?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Codelco propone bombear y reinyectar salmuera para medir cómo responde el Salar de Maricunga",
-   "fecha": "2026-12-28T13:41:02+00:00",
-   "visto": "2026-12-28T08:45:18.158623-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeTBLbThUcWxvdkxpMEpoS1BuNlctV2ttWU1XeFl1RGJaVTBTN3BWWWZ5VDVKZ0l2Vk55eHE0dmQwVldJZHBsT0phVW94OU8wLWFhSzFxZzNfWW52RlBXVC1ObHJvZ0xIVEZCaTdmcXlXdTZTT0lxRGNnN2hZRFBxSDRhdTF6c25xNHF6QU85UG5NaGh0dkIwVXotZnY1WmVsQjBhcUR4Y1JILWNubDRmdnRkaHg2dw?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Minera Centinela prevé recuperar agua del nuevo depósito incluso después de espesar los relaves",
-   "fecha": "2026-12-28T13:06:06+00:00",
-   "visto": "2026-12-28T08:45:18.158623-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMFI2S2J3QXJnVm01cnJXQ0g0OU9fNkhGVElBaFVLMG5UTTM0aTNOYk5ZUS11WHpsX08wNlhMNWdzUlBEV3hTbkIzcDBVbDMwZnpoekN5TFBnWXV5UWp4aC1PbWMzb3FoZGk4dnhhaEJLcC16a0k3MGZ0R1RUU0h0bVZqVDVPam5yT0VGWm1MaW14N1lWUDBDN2F1d1pHbmx1Q1UtdlppZDUtMFJ2ajZPUFRwYnl2aTNhbUE?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Minera Centinela prevé mover hasta 1,5 millones de toneladas diarias de mineral y estéril",
-   "fecha": "2026-12-28T13:12:07+00:00",
-   "visto": "2026-12-28T08:45:18.158623-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcmVDU3BjSkNHb1B5ckI1bkVJSHFhSkVQaElWcFFtb3hKZ3V0bXh5XzcyN1FSV2pXbUhvdkJ3TzNSRlAxdVV3YXhndmdWX3E5ZWNSa2Rpeno2bGhOYm5ma1ZlcEg5RUNYZFVMQzhvT1I0NUN6dnNRQkxaLWlyUWxCYjJZam1GM1o4bGJwNWs5R1FtcVF0NEhrNHhocDhkNUVJM2FGN1dKdjNFNGN5U05OYk9B?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Impulsa Atacama revisará procesos antes de recomendar tecnología a 20 proveedores mineros",
-   "fecha": "2026-12-28T13:31:10+00:00",
-   "visto": "2026-12-28T08:45:18.158623-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQWFSOFltRUJlUDZydVdMTGZydmFmeEg0aVlCcE9IQl9MZWdJbmlnM0ZaT0NTUHUtTTBMb2owM2VnMmRLVm1uZi1WWjZfdnBheUVvQkpBWUxQbXVyOV90bHg4TjJ6cGx0ckxFNm8wcExmNWJHYi05SHM0YTU2ckdMQnMzbmN2QU5jZXFvcUxMQnNIdGhfQ0F0dXlsZ1JGVkNVVFowNUQ0MFU3NDZGeGUyX29n?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Minera Centinela entregó a Operaciones la ampliación de su muelle de concentrados",
-   "fecha": "2026-12-28T13:19:41+00:00",
-   "visto": "2026-12-28T08:45:18.158623-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX1pfTks3ejNzbENUNkdyS1E4YnVxNDBudmtzRU40RjJmY3R4M29qVFI5Um9rZ3AyZmJQU1NPeDVJa08yaGVSOUhqREFmYi02Y3E0REZLSDYtcTNSbkNqYTJGMUFDNGlfeXBKSzNYSGRmNkx5aHRKdmNMdVJYZmRwemNJYllBYkhXZHFqaHBNU0M2VUpmQVlLWUtPLWxfY1NaRmlGTDZpcw?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Minera Centinela pactó con Colbún un suministro de hasta 912 GWh al año por 15 años",
-   "fecha": "2026-12-28T13:10:00+00:00",
-   "visto": "2026-12-28T08:45:18.158623-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa0ROZHJXZThOUkc2bHNzQThPRGdwbDFyTmJFRXc2TGRnbDBTSG9EWVJ6QUZUME9xS1BUMGpDYkRRZ1l3S3pCY1ZBUmljSGJPOWhLVGpsR1dWQkR1Ny1WLUNEaHRmQkd4VzBwRXctRWY2eENJMHAweTdmWVR6a0ljMEw1RVhXaVVIbFhyMTFfcUluRVg5Y19TczFkcEh3anpQU3VvWDJ1d1FVUQ?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Domestic Metals identifica cobre, zinc y plata en un proyecto minero ligado a Rio Tinto en EE.UU.",
-   "fecha": "2026-12-28T13:40:09+00:00",
-   "visto": "2026-12-28T08:45:18.158623-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQlVkSW9jWXJQbkpkUW5DTEx4elBpMFFwYVY5WjUtTDRnRExFc0dWOHBLU0R5bDZobWh3N1hUendfSGRBYlRQTDhCMGNaeTJKV3hyMEJJUGhncFJsUVJ1VnBlMnE2dnl1QkJMRzh6b3dYcTU2Qm56YkhLRkZoYUNaUWRybDZqYjFIRzZBZm5abnlFQXVyWnBkc3IxazVYQzdmMWJ1akN5SWx1eGg0dko4bjRsdUVPY1M0SXc?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Chile: precios de productores mineros caen 7,7% en noviembre por descenso del cobre",
    "fecha": "2026-12-28T13:59:24+00:00",
    "visto": "2026-12-28T09:15:23.503391-05:00",
@@ -2721,6 +2534,11 @@
      "fuente": "Rumbo Minero",
      "url": "https://www.rumbominero.com/peru/noticias/mineria/waldo-mendoza-proyectos-mineros-y-agricolas-pueden-impulsar-el-crecimiento-economico-del-peru-al-5-en-los-proximos-anos/",
      "dominio": "rumbominero.com"
+    },
+    {
+     "fuente": "Portal Minero",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNXzA4ejRRaVlDTFdtMjE3ZWhvWUFCaWY1RU1YeEhJVFZHLUxxSEVqWnFnXzRfaVNFczF4OXFwcTFUd29qamRUZFp4a2VMMDdoMTh5ZzZ2RDJaajV2MHk2cnlDbTRKVG16VWRJaXpiZlFQMWxBSDJELWl1YldFRE9rektieE5ldWRqRkF5TV9XNG9zZ0dhS3VKVFd3d2thT0dwZE5yWHhQb0k5SzZ6TEQzSzNCclg1YkEt?oc=5",
+     "dominio": "portalminero.com"
     }
    ]
   },
@@ -6432,39 +6250,126 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "Las reacciones del sector minero local a aranceles de Trump: \"mala noticia\", pero su impacto concreto \"está por verse\"",
+   "fecha": "2026-12-31T14:15:15+00:00",
+   "visto": "2026-12-31T09:15:20.339602-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/mineria/las-reacciones-del-sector-minero-local-a-aranceles-de-trump-mala",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "New year’s resolutions for miners navigating geopolitical risk in 2027",
+   "fecha": "2026-12-31T12:57:00+00:00",
+   "visto": "2026-12-31T09:15:20.339602-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://www.mining.com/new-years-resolutions-for-miners-navigating-geopolitical-risk-in-2027/",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Investors Heavily Search Freeport-McMoRan Inc. (FCX): Here is What You Need to Know",
+   "fecha": "2026-12-31T13:00:05+00:00",
+   "visto": "2026-12-31T09:15:20.339602-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-freeport-mcmoran-130005775.html?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Tarifa de Trump sobre cobre refinado hace qu...",
+   "fecha": "2026-12-31T13:53:16+00:00",
+   "visto": "2026-12-31T09:15:20.339602-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUzJvUlRMMjFBODVCMlpObklLNGZlUEhyekVKOTg3UlAwNlBBWGVjZG1ZZ3MzSFdnTnBhbkl1SUhKdTNSZHNIWWFnNm9ZLVlZSWgzUzZfYTBuMzBKemlKRU8xLXBiRUpqeE5MYi1nQzM0TzliZzBzTk1RaDEtQkZDYTIzckRmX2lXODN2cG1zVmhuaXYxR0hwejRINmoyRjZWNkV2eXU5OGxjWnRU?oc=5",
+     "dominio": "bnamericas.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Argentina sumará US$20.300 millones en cobre, casi el doble que Chile",
+   "fecha": "2026-12-31T13:57:38+00:00",
+   "visto": "2026-12-31T09:15:20.339602-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "BNamericas",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMW9CNzJSUkpuenNGaWZzVmRrY1VTZURSVUU1UW04ZklhdlkwejhSQzJKNmNiRzJTcThVSFZKZmJnV3p3aXdLeUY2eVVpZWI2ek5JYjZkZG1rd2c3aEhoNEZ0NHYyMDJZdk1EZUlFcnIyeGV6Z2xYcVZOR3drcWVUdVVoNmMwdGFvaVg3T2xIN0czOXpua29mQ2RSdHRCTGxxUUw0U19lWHM?oc=5",
+     "dominio": "bnamericas.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 20,
+   "fallas": 21,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T22:45:39.534733-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T08:45:16.049029-05:00"
+   "ultimo_ok": "2026-12-31T09:15:20.339602-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T08:45:16.049029-05:00",
+   "ultimo_ok": "2026-12-31T09:15:20.339602-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T08:45:16.049029-05:00",
+   "ultimo_ok": "2026-12-31T09:15:20.339602-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T08:45:16.049029-05:00"
+   "ultimo_ok": "2026-12-31T09:15:20.339602-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T08:45:16.049029-05:00"
+   "ultimo_ok": "2026-12-31T09:15:20.339602-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T08:45:16.049029-05:00"
+   "ultimo_ok": "2026-12-31T09:15:20.339602-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -6488,27 +6393,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T08:15:17.282018-05:00",
+   "ultimo_ok": "2026-12-31T09:15:20.339602-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T08:15:17.282018-05:00",
+   "ultimo_ok": "2026-12-31T09:15:20.339602-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T08:15:17.282018-05:00",
+   "ultimo_ok": "2026-12-31T09:15:20.339602-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T08:15:17.282018-05:00",
+   "ultimo_ok": "2026-12-31T09:15:20.339602-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T08:15:17.282018-05:00",
+   "ultimo_ok": "2026-12-31T09:15:20.339602-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
