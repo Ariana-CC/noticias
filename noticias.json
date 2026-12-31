@@ -1,127 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Fernando Castillo advierte que la corrupción institucional debilita la lucha contra la minería ilegal",
-   "fecha": "2026-12-28T21:57:55+00:00",
-   "visto": "2026-12-28T17:15:19.124037-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/fernando-castillo-corrupcion-mineria-ilegal/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "MineWatch gana contrato para monitorear zonas sin internet en cuatro minas de Buenaventura",
-   "fecha": "2026-12-28T21:48:27+00:00",
-   "visto": "2026-12-28T17:15:19.124037-05:00",
-   "empresas": [
-    "BVN"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMTI1cUdMZTFobE5pYi1QTDdDc1hmVmp1NDZ5ZHExbWdIRHFaNlBkbjFmci1JX0lXcTB5Yk9yN1phZldkdmtLRkExUjNRakprbGtESmxHc2twaFc1dzh6V2NEc2VYZjBUVi0xRTdhQTg2R2VqZTQ4U0RlUGxFcVpUNWU5cmJPb2ZzcnU0WmtGV3gyNnVIWTJKX2NYcUx2LUljdHZqdWhlMGZQLTI2UlhralBMcw?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Ausenco: \"Certeza jurídica pesa más que invariabilidad tributaria en la minería de Perú\"",
-   "fecha": "2026-12-28T21:47:34+00:00",
-   "visto": "2026-12-28T17:15:19.124037-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUUU4ZDhQYVdGd3NnTjFQcTRnczFVbVhDUzJiVFlScmpHdTdPTkF0M2dMaEYwcHR4cWpFdWtWZkVsd2J3N1VTU3ZVZ2ZfNmhINjk2aVdQX01XN1IzUWRKNFlCbEx4X2ZFUU9uRW84WkxkZDlNc1paSUdaczVCdFF6cThwRzBRQ015bkNITzJ5VFBka2VNb3NIZGxibVRoUXYwT3Q1MVJ2bkVXZ2tPN01ZM0hob0NMSmRHVXlWVnBKYTdRWXFQS0E?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
-   "titulo": "AlphaEarth, la IA de Google que ayudó a delimitar nueve áreas de exploración de cobre en China",
-   "fecha": "2026-12-28T22:05:12+00:00",
-   "visto": "2026-12-28T17:45:18.657521-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZDJYTjY2c2dtb1Y0UklWMGdQUVE4cmp4MXJhUG5iUUpUUkRJQUNYdmhJY05La0Q0TUo2NmNkdWtHVVNOa0hQUnB1cmlvWEZkS05QT3ZFc1otOFNWbTE0RENwTkl0azduNXhkOUttblZ2aWxSUWpJb1ViTEx1TU5hZGN2azRna0JuQ0FJQXphZlVqWXdmSU9OalIwUWFDN290WUhQRFVVeDV5bnRvQjdORV9qZEI5WDg?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Google desarrolla una IA capaz de analizar el territorio y orientar futuras exploraciones mineras",
-   "fecha": "2026-12-28T22:02:07+00:00",
-   "visto": "2026-12-28T17:45:18.657521-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPakEyZGRTY29kSW0wbzVfLWJRbGFwRU40c2lDejVvLWZ3M21SYnZWTEJBQ0RiTDBtTS1KcFZpZE1seGJmTjhyRWc5Z0pQdWlINGZ1ZXlmd21sWndtZndfMi1lbzc2STdCWnN0Q0hNbkxaZXpKMzBXXzdBNGZzMVVtZjEyOW9VbDNwZTFtTjBjUk5QSTdzcURoYW1xVXF6bmsyQlQ1N3VLallUS3BzZkx2QnF6MnUzNEFmNnA4TQ?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Miles de agentes de IA buscan descubrimientos científicos en datos existentes y podrían aplicarse a la exploración minera",
-   "fecha": "2026-12-28T22:19:24+00:00",
-   "visto": "2026-12-28T17:45:18.657521-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORkoxbXBIS1M5eFo0OUJuZ2RQc3EyMnBRU1FmS0xvYm0xRVlva05rT2pobXE1YTFGcU1mV2dQT09mQ0lIVk1tLTRRZzh6aTQ4N21aRHBiLTVDX2pSQUd4TWxoTGRBWjIzdnBfTnRqY2JWTnZlTWI1aVhpQi1la0gwVFZoc2tzNU1nbVYyU1ZsUVppQ0pzbnVMdFFxYU1zdF80N3E0ZkN2Vi16X2lwc2VXSzRrOEpNRGRDQmJUV29DUWhZZ3hYQzJYdzNMZUJoYWlKcHZDYTZVWTZVQXdJ?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "CCM-Eleva proyecta 36.895 incorporaciones en la gran minería chilena al 2034, sobre todo por recambio",
-   "fecha": "2026-12-28T15:54:15+00:00",
-   "visto": "2026-12-28T17:45:18.657521-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaVh1X21HOFVVYWVBcDBvSWZIX1BWTkJ2WWh0OWVVbERIak12YUVOV1N2YWdQVS1MZ01NVXdEY1E1U2ZlcEhVeUpNT0pDUGRrc2k0VURoOEVVRWREQTJGa1pLZ25pdFF2NDR6U0hTaVZvd0o5bzhpSGs1WFJTRUoxeWJ5d2FEYUxYZGNlNDNUam9ZLUxoWGNPRVlDWG5yc3VuT3VKa19sendsTUxqOGI5cjg3aWN4ZzRvU2Y3NDlRQ2o?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
    "titulo": "The big squeeze, train robberies and acid tests: Copper’s most popular stories of 2026",
    "fecha": "2026-12-28T22:44:33+00:00",
    "visto": "2026-12-28T18:15:37.823275-05:00",
@@ -5612,6 +5491,11 @@
      "fuente": "Investing.com India",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZHBCWkgwcEtkUmZaMGxuWnRQOFdOSFJ6MFZYYzNBM1hXNWp4WmczSVAycEJJNnJGcUJENkdiODQzZ0xwYzRjNHRqRWJwS0ZWaFhvcjR4Tk5seVFXZHA4THRpclZYcTU5aTlScnNUQjFnU2hfUnpfejVONjdqRmVnSldDNExMNlpWaXp2TFBnOEZCZFVoazlBMW1XTGlXWWh5dTk3NzRraXFScEZKZkFVVEpxVzZOdF9fVkkzMkN3Z1VSNGNSR09mVg?oc=5",
      "dominio": "in.investing.com"
+    },
+    {
+     "fuente": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNGprQ1JKd1lUVFhndlpFV0llT25pSkJ3N1pDeWVCY1FMeWZUN0toeHJ3ZW41dXUxczgwcGs5STlwLXBVSVBleTRCOV9yTkRTU3V5aWVBRGcxWTZqbTk0bWdTZnloYTVxV2dCajVQX0V0MC1BUzBjUnctYXRlN20wZThSUWNQRFdQdkx0elAzQmNQckxxeC10ZHRnYV9pMzRSNmRlRUx6N0syTzR1M2hTdkQ5VVBDRTVvWWpMV3JRa2p6bEMtaWNz?oc=5",
+     "dominio": "investing.com"
     }
    ]
   },
@@ -5803,59 +5687,110 @@
      "dominio": "iimp.org.pe"
     }
    ]
+  },
+  {
+   "titulo": "Sonami suspende la participación de Anglo American en el gremio en medio de emergencia ambiental en Los Bronces",
+   "fecha": "2026-12-31T22:33:19+00:00",
+   "visto": "2026-12-31T17:45:18.906364-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/empresas/mineria/sonami-suspende-la-participacion-de-anglo-american-en-el-gremio-en-medio-de",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets – Kitco PM Report",
+   "fecha": "2026-12-31T22:31:37+00:00",
+   "visto": "2026-12-31T17:45:18.906364-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMURCbVFRNGlYanYya01aWkdTZm9ZcTFPLWNWSE9XQzlEN0ZqMTVfbXVOZnI0ajFxalV6ei1hei1TZ2FFeFpUMDVneWUtNVpRb1h6YldDOU10SEp6Q1V0a2cyVEFIZTFGelhGdHpRT2huanZVNHRCSlBULXhnWXVWcE5OeFZmLU12U3d5NngwRTRGWFNRZGo3bDVZLU1oMlZLQVc3YmtKeVAzT082Qmc?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Over 50% of retail investors see silver prices above $60/oz in 2027, experts predict silver in top spot once rally resumes",
+   "fecha": "2026-12-31T22:02:15+00:00",
+   "visto": "2026-12-31T17:45:18.906364-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWXFic1UzM2JpUjFDdEJoRi1ILVUwMFdHbFo1aUVSVjdwR2dlQUFEdnV2WnVwNkFTdWRTYWQyWUpZemZZaXlNdEFvQTZ4Z0dhNzhHLURCZ012WDg4ckNyMUZCaWtqT0lfaDF1RTNaSW45djZuYTNqOEljVTZ2MzVHRVhFX1hDLXBmYlBNb2hKU3NhQjFaWWQ5eWV0ZzRXbk85SmxoSTRkQjJvV1RFUGY1azhIZ1N3eTRxNFBSUA?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 8,
+   "fallas": 9,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-31T13:45:35.647068-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T17:15:16.882522-05:00"
+   "ultimo_ok": "2026-12-31T17:45:18.906364-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T17:15:16.882522-05:00",
+   "ultimo_ok": "2026-12-31T17:45:18.906364-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T17:15:16.882522-05:00",
+   "ultimo_ok": "2026-12-31T17:45:18.906364-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T17:15:16.882522-05:00"
+   "ultimo_ok": "2026-12-31T17:45:18.906364-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T17:15:16.882522-05:00"
+   "ultimo_ok": "2026-12-31T17:45:18.906364-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T17:15:16.882522-05:00"
+   "ultimo_ok": "2026-12-31T17:45:18.906364-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T16:45:18.971391-05:00",
+   "ultimo_ok": "2026-12-31T17:45:18.906364-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-31T16:45:18.971391-05:00"
+   "ultimo_ok": "2026-12-31T17:45:18.906364-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-31T16:45:18.971391-05:00"
+   "ultimo_ok": "2026-12-31T17:45:18.906364-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-31T16:45:18.971391-05:00"
+   "ultimo_ok": "2026-12-31T17:45:18.906364-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
