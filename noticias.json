@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "titulo": "La flotación concentra el cobre, pero deja la mayor parte de la roca molida como relave",
-   "fecha": "2026-12-27T23:03:14+00:00",
-   "visto": "2026-12-27T18:45:21.814800-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ0hyeGhkSkRKZ0xQcjQ0cGpmcUJWZWR0bHJ3S1U4ZFZ2YzZqYkJyX19YdnNPTjZCdi1la3FVLWZpY0UzZlVhbTl6WVlWUmd1MzEtbTNxd3UtRFhSM19zbmlCWm0xZ2N5SzkxVVlqaURQMDlKRjNhUnBzMzJEWW9mbndlZ0JYVXY3c2ZOaXk4VFNfMUlDWFMyNHgtcWN4eXM1bmFyTDBWcmFmNDlfUkE?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Los Bronces descargó al estero San Francisco una solución que seguía ácida tras disolver cobre",
-   "fecha": "2026-12-27T18:52:32+00:00",
-   "visto": "2026-12-27T18:45:21.814800-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObVk1ZnF5NHJYTU03RDc4cVppLWtXSG5wMjZKUTBjUmJRMUYzM0NJNlBlTC12VS1KeWhuX0FGSzBoaTNIYlY3QmNDbENsTDl2RnJpblBpMndRQlA0al9ENjhWS0dXZG5KSFFqdzlsQmlpRVVHUjZMLXRWUjBKc2RZeHlIUGU1dEtDM1hCNlFzSVFtQ1lwYkpIclNpRkNJSjBVdE9VQlRPOGRPc3JLZ0R5WEQyY1R0OFUw?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Los Bronces convierte cobre disuelto en placas de metal con ayuda de la electricidad",
-   "fecha": "2026-12-27T23:03:47+00:00",
-   "visto": "2026-12-27T18:45:21.814800-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTUxS3FtSE9TZ2lqM01oVEhXSm1EUVRkVjdmNVd1X3NSUmExNFVzNXhkR3RYUVN3bGQwZlVNS0xjcjhmN1R6bUlPUnIzU2ZyTU4zU2EyQ2NiNXY1NVJYWHNiTGhuYkJPS0g1Z1ZyV19zNDFCalZfTnlRVTZ6RXhmVzMyN3BBbDYxZm9LSEZYdldpamVxU0FzLVpGYUJDcVA5S3V4dHE4UFlMcEk?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
    "titulo": "El método de cámaras y pilares deja mineral bajo tierra para sostener el techo de la mina",
    "fecha": "2026-12-27T17:57:37+00:00",
    "visto": "2026-12-27T19:45:20.612845-05:00",
@@ -6242,39 +6191,56 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Investigadores en minería",
+   "fecha": "2026-12-30T21:54:02+00:00",
+   "visto": "2026-12-30T19:15:18.472407-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario El Mercurio |",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTFlwbVIyMUVWVl84WlhGUTF2VmNSR2JCNVZiWTdYNTROOE9JMzNpTnNlWFZNUG45RE1wTlNNRzRWTEJCeVRHLTlKcEpWdTNEM0JraUV5VWxLSS1MWl9IbHllMnZ1dlBjRkxRdTZ3YmdqSl92eENHVDFJeVdVUk1mMHBtcWV3UmdP?oc=5",
+     "dominio": "elmercurio.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T17:15:35.342726-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T18:45:20.109077-05:00"
+   "ultimo_ok": "2026-12-30T19:15:18.472407-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T18:45:20.109077-05:00",
+   "ultimo_ok": "2026-12-30T19:15:18.472407-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T18:45:20.109077-05:00",
+   "ultimo_ok": "2026-12-30T19:15:18.472407-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T18:45:20.109077-05:00"
+   "ultimo_ok": "2026-12-30T19:15:18.472407-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T18:45:20.109077-05:00"
+   "ultimo_ok": "2026-12-30T19:15:18.472407-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T18:45:20.109077-05:00"
+   "ultimo_ok": "2026-12-30T19:15:18.472407-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -6298,27 +6264,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T18:15:21.952867-05:00",
+   "ultimo_ok": "2026-12-30T19:15:18.472407-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T18:15:21.952867-05:00",
+   "ultimo_ok": "2026-12-30T19:15:18.472407-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T18:15:21.952867-05:00",
+   "ultimo_ok": "2026-12-30T19:15:18.472407-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T18:15:21.952867-05:00",
+   "ultimo_ok": "2026-12-30T19:15:18.472407-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T18:15:21.952867-05:00",
+   "ultimo_ok": "2026-12-30T19:15:18.472407-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
