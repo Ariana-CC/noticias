@@ -1,217 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Minería ilegal y presión sobre la Amazonía peruana marcaron la agenda ambiental de 2026",
-   "fecha": "2026-12-28T14:26:00+00:00",
-   "visto": "2026-12-28T09:45:22.819311-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/mineria-ilegal-y-presion-sobre-la-amazonia-peruana-marcaron-la-agenda-ambiental-de-2026/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Will Southern Copper's Investment Plan Drive Production Growth?",
-   "fecha": "2026-12-28T13:06:00+00:00",
-   "visto": "2026-12-28T09:45:22.819311-05:00",
-   "empresas": [
-    "SCCO"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/commodities/articles/southern-coppers-investment-plan-drive-130600396.html?.tsrc=rss",
-     "dominio": "feeds.finance.yahoo.com"
-    },
-    {
-     "fuente": "Nasdaq",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXp4YlBBRGtWLVZnUGxCVDEwWEE1OFhkYjBzNDk3SWUwQXYzV25lYXJ2ZDVPdEc0UFlEa1Y5Z0JhN2d1V3A1emhqTzFta0lOcnZIcGN0a0lCNUZzaEU3amxqbmJTY294MHZ3OU83WmR2TXNYa0o4cUtSZTNJUTF6UFRJMTlrT2x6RzdKYU5pY081cHJUM1lfZQ?oc=5",
-     "dominio": "nasdaq.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Cinco minas que producen el 20% del cobre chileno enfrentan riesgos por los deshielos cordilleranos",
-   "fecha": "2026-12-28T14:13:58+00:00",
-   "visto": "2026-12-28T09:45:22.819311-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUWgxMkRqeGg0TVhZUHB4RE9DSzM1VWNHYVJBbk9vZWxLYkFaSWx1aGV2LU1VeUhZc2VDZEt6LTdJMFlDOE95SnNUU0pyYlI3YW9iemQwU0tQSWpxZ1dkZ3NCUUVfcW41QmV2OW9ZN1NqczY2QTlCUm42ZXBuNmhxZkN5MHdJNjN1Wl93OUZ6YXJTbTRyejVuNFkyejdhLUc0MEJETHplTk93N3dtbXJ0NThNZ0pRejc5M0Zna01B?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Lundin Mining refuerza el papel de Chile en su estrategia para convertirse en un gigante del cobre",
-   "fecha": "2026-12-28T14:33:28+00:00",
-   "visto": "2026-12-28T09:45:22.819311-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSkFWUnE3OWtXT00zUXFuTTJmaHpxMEZZZjU2UTVTdUhyMnFkb0VGRkE3Y3RXbzM5X0xDeGZkeVlFQm5LTUprOEN5SFZYQmdSakJzOHVBOExWX0wwZEw4V29xNldvcExKbG9DLTN5OHUtLUhuVDBIc1ZsMGRudXJrd2FoMlJ4MG9ETU9LeXBCTHJqTmRaVkFwaGt3ZFBFUHRlbnBHVkZ3cVlNNHFHWm9OamdJQ0FCcXRGMGNLaWhR?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Caída del cobre provoca una contracción económica del 12% en Antofagasta y del 10% en Atacama",
-   "fecha": "2026-12-28T14:27:31+00:00",
-   "visto": "2026-12-28T09:45:22.819311-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON3B5SVI1ZlhrdkRmbmZmVmhKcUpMTGdDZ1JCY2xmaFp1bERzQi1zYkxOMW5CY1Nia2lUQlN6aFJDd0xMUnZqNGVEMDdiZFE4X1I1UnNLVmtOLWFYZWZ6anBIWlVnMFE1V1VfUl9jMnlpSEIzcHVrTjA0Sm04X3FqVVFHa21HeE1meXhRNkJ0MEE0RGZIc25QMGc0eUthNkpZOW9aYzBJc1VCQksyU3lfU2hPbGg?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Cobre cierra en US$5,419 por libra ante restricciones de oferta en Chile y menor disponibilidad en China",
-   "fecha": "2026-12-28T14:30:49+00:00",
-   "visto": "2026-12-28T09:45:22.819311-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbXlvdXUydFUwVnY1M2dEUWE5QURGT2MyVmZ2a01aUzgzczZxbWtFb0FWTDZjbl9ZbW1pQ1pZV09yZDRZN2lGZGhlNVBSQ2J1NmVMXy03REM5NWlGeVFfU1FqTmc0MEZOYmY5aldZbG4yeUdfYXc5RHZvWVlicnh1R3NWMktScDdaelZ5Nll3ZlFUWVk2NjAwakd0SlBmMjQzRVpQM3FVQmliQmtCcWhDOWMwUUF1Smk3MGNkbzMzWHB1Z0lsRlE?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "El tren de Codelco que saca mineral de El Teniente por un túnel de nueve kilómetros",
-   "fecha": "2026-12-28T14:02:47+00:00",
-   "visto": "2026-12-28T09:45:22.819311-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNmNhSkp4VXI2UmNQNmRLR3M2VklWR1hPeXFGQ3prLUJqci1xU3RiR05aN2tRdDhXN2dSOURNbTBPbldqS3J4YXpXem9oZkk2bmFBOEk2cU10NEpXSzJNX1dNaGVVUTI2TElvRWUtQk1rb0hEOTc1a29IbVphSmoxZ2hmRlF6ZTFkMmVtZi1FNDd2TzNWbGtXQTVMR3pxN2ZPb01JVm9pNHlzQQ?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Collahuasi lleva concentrado de cobre por tuberías de la cordillera al Pacífico",
-   "fecha": "2026-12-28T13:48:32+00:00",
-   "visto": "2026-12-28T09:45:22.819311-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOamtDNDF1OFpWeVpkUVZucFZKUkc2WGRVbkR1QmdmRHRWTlphd0E4a1g4d29xVVhSYTNnR3NJbGJ2RmFpR2lfUGtKS3R4MkppMDlURFZwWXhwalo1a25PaktLWmVLOEFYbERZdENBQU1aWVdNdkV5NXdENEtma1h3MXJuWktvWml6Mmt3S0c2cm95SFVpZnM4b2FlVEtiS19UUWZRbQ?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Mantoverde y Mantos Blancos renuevan certificación internacional The Copper Mark por segundo período consecutivo",
-   "fecha": "2026-12-28T13:47:56+00:00",
-   "visto": "2026-12-28T09:45:22.819311-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTEJ3YkdkYTZIWTV1dTlORFF5RGRaRllQbXozZVJYY1NubDdHMjJWeDRpUW9UQ0hxT3llUWRXdjE0cWt5QzgxYzRXanBRUUtIazBEMDVianR4VmVtNnRHdkFFRFd0QThkdVAyWTZNdWV5TnR0dmw0VXVwQnRZZnA2UTEzTDA4WmxsTzJYUVVKNFdzMXU4b3g2aXlNeVd4bUVucmlSeFFrRkhJOWNvQ1dIejlsNklfNmppSV9DeDd1blppWFo0Z2dWZVp5VHJVazRN?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Albemarle usa el sol para elevar unas 30 veces la concentración de litio en la salmuera",
-   "fecha": "2026-12-28T13:50:48+00:00",
-   "visto": "2026-12-28T09:45:22.819311-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ2Y4ZTJQSU90ZWhyYVBLR2hhamo0MmJMbVpBcnZ0M3E4a0tlS1kxZUxmbHFPOEJUZm1uQ0tWU0p2SUFzakExUl90M2pVcmg4UzBYY1Y4eUxTQTd1eEhoOWRrUW5UM0ZqblEwYWI2VWhDLUx3MFlSdlg1YW5ta3FiNlRWVVlBc2V2UE5HVkZPX0ZDMnRTZHBTQ1Q1T2lCXzJVcFFpWEFsNzE4Z0FXMzhN?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "100.000 toneladas de cátodos de cobre cubrirían unos 1,43 km² en una sola capa",
-   "fecha": "2026-12-28T14:11:38+00:00",
-   "visto": "2026-12-28T09:45:22.819311-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLXlDRW1FSUJDemZjZ3dtOXkzWTMtUmxvNkVLTlZYZnVWT1MxdG1yeGlFNnBxNTJUa2xUNmJ2RFdfejBXOG1QMk9GZ0N2aHUtWUhSWGdIN2l0UXJjZnZMcks1R0pGSkgwMTI4LTFjeThuT0k0dTdPU1ExeUpCX0M1T09CRVAwemZUeWhuTVl6emlxamJXQXctZ19UZ3BuLUw2d1E?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Sernageomin y Poder Judicial formalizan acuerdo para simplificar los trámites de concesiones mineras",
-   "fecha": "2026-12-28T14:00:05+00:00",
-   "visto": "2026-12-28T09:45:22.819311-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQWJXZDd6aXl5NGtQcldlRXkzQWVndEt1Umx5bDdnS2k4dUU1S2lQMDN5ZVlkM0UtMDZmdnljMDBrNXM1bEFkNXhPM0ZPWEIyQXR1cXJZWWYxWWtKMzNSOFNXX2ZTY2YwUEYtRkpRWlRuOWx4WTk2MlFYSjAxbkYtcFY5b0pRVy1mY3pvY0dDbWFkU1BhMFg5bTU5ZVRYOG1VOXZWUHhlcVZMbUZhcDhOTHk3WGNxUG9Odng2OWRrZG4?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Perú: Proponen integrar proyectos de cobre para optimizar infraestructura y generar beneficios territoriales",
    "fecha": "2026-12-28T15:10:01+00:00",
    "visto": "2026-12-28T10:15:21.303478-05:00",
@@ -6349,39 +6138,124 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "Arancel de Trump del 15% al cobre refinado sacude los mercados de metales",
+   "fecha": "2026-12-31T14:21:31+00:00",
+   "visto": "2026-12-31T10:15:18.799909-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/mundo/internacional/arancel-de-trump-del-15-al-cobre-refinado-sacude-los-mercados-de-metales-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "AmCham se lanza contra el arancel al cobre en EEUU: “Encarece el comercio y pueden afectar la inversión, el empleo y el crecimiento en ambos países\"",
+   "fecha": "2026-12-31T15:12:37+00:00",
+   "visto": "2026-12-31T10:15:18.799909-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/economia-y-politica/comercio-exterior/amcham-se-lanza-contra-el-arancel-al-cobre-aplicado-por-trump-encarece-el",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Copper Stocks Rally as Trump Imposes Tariffs on Refined Copper Imports",
+   "fecha": "2026-12-31T14:40:45+00:00",
+   "visto": "2026-12-31T10:15:18.799909-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/copper-stocks-rally-trump-imposes-144045395.html?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "First Quantum pide sumar Taca Taca al RIGI argentino con un plan de US$5.600 millones",
+   "fecha": "2026-12-31T14:55:38+00:00",
+   "visto": "2026-12-31T10:15:18.799909-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMjktMjVIcEM2bDJHaWNZNXlpcWtZVzFTVDdDMDMzazlralhrNzdKczYyYWZtOW1XUTV5X080Z0xZZU9pVWl6TUlCZGNMbTJXS0RMMjZSYlotOXQwUmVJaXlPTHlBTlg5S1hoQV90MW5qSTBiMzBXSWhVVDFKaktFN1NrVGlnZkZtRFRobVhpMWZ0bmRsemYtWmlkQVYwLXNMV0cySjhtNWR6ZjZ6?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Donald Trump impone arancel de 15% al cobre refinado y elevará la tasa a 30% en 2028",
+   "fecha": "2026-12-31T14:53:28+00:00",
+   "visto": "2026-12-31T10:15:18.799909-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Semana Económica",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdlpMRHdkRDlQQzdYV3RNR3M3bDZJSGNlcUd3UFliN3FncFhFWUJQRkJDWDF6eC0zLS1scVRZX0JjcVVtRGpQTU1XYldKQ1NjQ3dzdjdvalhFV3djY0lySkNrTTl1QUNTY0NmWVZ5T2FCem15RjZPQ0NxVnFTTE5wbnV0aEFqTDJ4RUdOWlhMaXpuS1JvOUNsQk1nUnUwRUdtVHVrRGdYUDloVEEtamRKcGZGVHdqVjhIbmZBTVFxU0lhanFWZkZ0bmNMZUNfbGlNcmhqRnZlNnZjYzVLMUw2THRpNUMwZw?oc=5",
+     "dominio": "semanaeconomica.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 22,
+   "fallas": 23,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T22:45:39.534733-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T09:45:19.726492-05:00"
+   "ultimo_ok": "2026-12-31T10:15:18.799909-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T09:45:19.726492-05:00",
+   "ultimo_ok": "2026-12-31T10:15:18.799909-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T09:45:19.726492-05:00",
+   "ultimo_ok": "2026-12-31T10:15:18.799909-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T09:45:19.726492-05:00"
+   "ultimo_ok": "2026-12-31T10:15:18.799909-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T09:45:19.726492-05:00"
+   "ultimo_ok": "2026-12-31T10:15:18.799909-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T09:45:19.726492-05:00"
+   "ultimo_ok": "2026-12-31T10:15:18.799909-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -6405,27 +6279,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T09:15:20.339602-05:00",
+   "ultimo_ok": "2026-12-31T10:15:18.799909-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T09:15:20.339602-05:00",
+   "ultimo_ok": "2026-12-31T10:15:18.799909-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T09:15:20.339602-05:00",
+   "ultimo_ok": "2026-12-31T10:15:18.799909-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T09:15:20.339602-05:00",
+   "ultimo_ok": "2026-12-31T10:15:18.799909-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T09:15:20.339602-05:00",
+   "ultimo_ok": "2026-12-31T10:15:18.799909-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
