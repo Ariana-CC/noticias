@@ -1,125 +1,6 @@
 {
  "items": [
   {
-   "titulo": "IM Mining reporta un contrato de dos años para el UG-iTruck en El Teniente",
-   "fecha": "2026-12-27T17:51:15+00:00",
-   "visto": "2026-12-27T21:45:21.349268-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGxYa3hUMUdTZlZVQlIxdlM0MW1jcnRPLUktTGQ2dXlNNVZCZ092aXV1RnpCUG9maGRHcjNiemdQMHMxVng5bFcydW5yUjRxWVl5cTg0ak1WU1RsMm02d3FrX0pYdnc5Q21Jb1FJd0ctSnFiX3BwYlpJNEVXY1A4UW1KbndCbHlDMzZQVGthUzlKRGhlNzZhSzZ1NDVFZw?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "NMMC inicia obras de una planta para tratar el mineral de oro de baja ley de Muruntau",
-   "fecha": "2026-12-27T18:10:05+00:00",
-   "visto": "2026-12-27T21:45:21.349268-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMnloclM2NVFCVXRpQlJxSjJ6dE1kVkVyNFhLU0JPNmZ2bmRZZDJhU0lXZExvTzJQUUZ6czJ4VFVSanVsUExUTkNZYW5ZbHFjSGpuQ3RieFZJSi1JV0J6RVN1X2ROU1Qza1l1THAyal9wVnB6NzRsMkhDUXloVHNFUURtZGxiaVQ4d2U3SVV3M2IxR0NabC1QcGV3cjU4dXA0ZHg5R3BoTng5OHVy?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Prominent Hill volvió a moler un concentrado ya fino para separar minerales con flúor",
-   "fecha": "2026-12-27T18:35:37+00:00",
-   "visto": "2026-12-27T21:45:21.349268-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUJhLXUzMGhIZUFqeG9ERVMtbmRGV3RPVVFGZ1UxaFZQLVVjdUF2NzNlZHpqSm5tc25wOUFLMV9TRU1LclRxR19XZDA5MkF5NTg1b0lxTVVsWEV4R29ERUdQcEdxSk5wWW5HNzZDLUF6R0FGa0J3VWZnQzZmN20xcmFyYlRYOWRBbHlMZjE1ZnhqMWltc3FBdF9wNnBqSXc5UUhiLTUwYm9wcmVY?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Harmony Gold genera electricidad con el agua de su mina antes de usarla bajo tierra",
-   "fecha": "2026-12-27T18:22:26+00:00",
-   "visto": "2026-12-27T21:45:21.349268-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMkl0anctTlJCM1k3R1V2SUxlbUJ2UGp0RXhXUzZsNzBkNTJRMkdtcTZYV2hBNFFRbi1jbmlCaUNRWWI3YlpNQlV3WU8xV29QRDVTY21ES2lLbVlRSkhqaVRycWw1NTFPbXAydElodFNXQ2ZKc0RqUXgtWlhncjdqNzZyUkFnN0V0QjEzejFpUEo1TnZ3UGk4WlB0NGxGR1VqVmxoeUNGbFFBdw?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Engineer Metallurgy | Spence at BHP Group",
-   "fecha": "2026-12-28T02:21:09+00:00",
-   "visto": "2026-12-27T21:45:21.349268-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByaDNHS3lURnRSOEVYWFZWVWFIcDBBcTgwWlVvQ0VGWDJjRzVycmlEVUIzSF9WdDBXMGFSWVd6V1FySFMxcVBNQUpzS3lpdFNrS1p1Q3VqWF9uQWFTa0dQOVZLWFZzNmNSNzJWaWJXNjVhMnpWNk5n?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Specialist - Property & Workplace at BHP Group",
-   "fecha": "2026-12-27T02:36:09+00:00",
-   "visto": "2026-12-27T21:45:21.349268-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnc3I4ZEZ1THpINXF4WmVjOHVSNFA4QU9WN3JaWThLX2J5c0hqN1lVeEZha2o4WG5FajE2ZUFrMHNFbE1jOUFkUUMzMko5RjY3UGsxeEMzOUU0VEI2ajVfN2ZXNmYzVVlxeXhIV0FEZnFzbFJsb3c?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Specialist Site Engineering | Procurement at BHP Group",
-   "fecha": "2026-12-28T00:36:09+00:00",
-   "visto": "2026-12-27T21:45:21.349268-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc3BDUjRoempEeEhabnktaUZxaDBXSXNHQzM1OGptVTlPckVPU0RFSjBYY2h2YmRWY1BOZ0RVQVJMaFM1WjZrdENfM3p0ZEZ0WjM0NkFPVFdZSG9uX0czZVExdzdveFk4R3VMbHRuTVBrb09ydDhHeUVaQnI2amRLM2t0bVh0cEFI?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
    "titulo": "Specialist, Automation at Glencore",
    "fecha": "2026-12-27T03:16:17+00:00",
    "visto": "2026-12-27T22:45:38.760894-05:00",
@@ -6195,35 +6076,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 9,
+   "fallas": 10,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T17:15:35.342726-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T21:45:20.535858-05:00"
+   "ultimo_ok": "2026-12-30T22:15:19.518423-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T21:45:20.535858-05:00",
+   "ultimo_ok": "2026-12-30T22:15:19.518423-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T21:45:20.535858-05:00",
+   "ultimo_ok": "2026-12-30T22:15:19.518423-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T21:45:20.535858-05:00"
+   "ultimo_ok": "2026-12-30T22:15:19.518423-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T21:45:20.535858-05:00"
+   "ultimo_ok": "2026-12-30T22:15:19.518423-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T21:45:20.535858-05:00"
+   "ultimo_ok": "2026-12-30T22:15:19.518423-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -6247,27 +6128,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T21:15:20.069758-05:00",
+   "ultimo_ok": "2026-12-30T22:15:19.518423-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T21:15:20.069758-05:00",
+   "ultimo_ok": "2026-12-30T22:15:19.518423-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T21:15:20.069758-05:00",
+   "ultimo_ok": "2026-12-30T22:15:19.518423-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T21:15:20.069758-05:00",
+   "ultimo_ok": "2026-12-30T22:15:19.518423-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-30T21:15:20.069758-05:00",
+   "ultimo_ok": "2026-12-30T22:15:19.518423-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
