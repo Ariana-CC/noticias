@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "IEEFA propone electrificar camiones mineros sin reemplazar toda la flota de una vez",
-   "fecha": "2026-12-27T18:15:46+00:00",
-   "visto": "2026-12-28T01:45:25.925508-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZmJLWkRjbDhXem9Dd05FdUNjWHNsVGJUcVN4UWhiY09WRG9nb0NTNDk2RlRSSW9FQnFQcXF0U2FKTFZCN3RQMmFtR0M0OGFQM29MQ3BUWE14NGZHNENkLWFET2tMZDVsdnU5b21Ta0hVMndnWU55Zy01blRXRUJPeUpSaHFLenYzSHYycnlNWlJoazFJdE41cW5rdy1idHNCTnpQeW9WS3NWZw?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Ley MAPE: Miguel Torres espera primeros resultados de formalización minera en tres meses",
    "fecha": "2026-12-28T11:12:25+00:00",
    "visto": "2026-12-28T06:15:19.931396-05:00",
@@ -6125,39 +6108,56 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Antonio Walker, presidente de La CPC y la crisis medioambiental que generó Anglo American: “El daño más importante no es económico, es que perdimos las confianzas”",
+   "fecha": "2026-12-31T00:09:56+00:00",
+   "visto": "2026-12-31T02:15:19.079112-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/economia-y-politica/pais/antonio-walker-presidente-de-la-cpc-y-la-crisis-medioambiental-que-genero",
+     "dominio": "df.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 6,
+   "fallas": 7,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-30T22:45:39.534733-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T01:45:20.762274-05:00"
+   "ultimo_ok": "2026-12-31T02:15:19.079112-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T01:45:20.762274-05:00",
+   "ultimo_ok": "2026-12-31T02:15:19.079112-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T01:45:20.762274-05:00",
+   "ultimo_ok": "2026-12-31T02:15:19.079112-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T01:45:20.762274-05:00"
+   "ultimo_ok": "2026-12-31T02:15:19.079112-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T01:45:20.762274-05:00"
+   "ultimo_ok": "2026-12-31T02:15:19.079112-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T01:45:20.762274-05:00"
+   "ultimo_ok": "2026-12-31T02:15:19.079112-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -6181,26 +6181,26 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T01:15:21.708386-05:00",
+   "ultimo_ok": "2026-12-31T02:15:19.079112-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T01:15:21.708386-05:00",
+   "ultimo_ok": "2026-12-31T02:15:19.079112-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T01:15:21.708386-05:00",
+   "ultimo_ok": "2026-12-31T02:15:19.079112-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-31T00:15:22.412925-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-31T02:15:19.079112-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_ok": "2026-12-31T00:15:22.412925-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
