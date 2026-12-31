@@ -1,91 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Contaminación del agua en Chile deja al descubierto los riesgos de la minería del cobre",
-   "fecha": "2026-12-28T17:00:43+00:00",
-   "visto": "2026-12-28T12:45:21.222747-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcHM2dWZ6dHpucnByQlpiOFltMHhtLXFadGp1QURtRGxORmpXakNfMG1RZnphNmZfQmVwTExIdVpmQnRkWmgzN2hsQUVXMk16TzFKYzNfWGRsQWNUN3czZVJiRDhLUXlwb2lrSFRSc1BobHpDNXZWLVBfM3QzZlhSRVE0N2xISWdteDZRVVNxckwxdm5Xd3JFTi05Z2dCWU92T1k1bnZqb01aTmNqMUpwc0JGTDBfaVJpN2NwSGdWeVZHWlk1T0ZvZnRB?oc=5",
-     "dominio": "bloomberg.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Gold price declines in line with equities after US strike on Cuba",
-   "fecha": "2026-12-28T17:18:13+00:00",
-   "visto": "2026-12-28T12:45:21.222747-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObnRLbXJKck12dUxhbGkwTUZmbkxZSzZXOGFmQ29sSngyUjJlQ2tmUXV6Z1ZiTUJXNUdCV3g0cUxPNU9CNEI5Slh3RjA2c2xPWmpiVXR3clpMOFVEY2N2Qk1HOUJMX3dEU3NqSVRZMG1jZG04OTBuSGNNY0NJcHdEZEc3bUgtSTJ6ZFNacjVGY3NOMGEyQU5WVQ?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Gold could hit new record highs in 2027 as the Fed runs out of room to tighten – GraniteShares’ Will Rhind",
-   "fecha": "2026-12-28T16:29:38+00:00",
-   "visto": "2026-12-28T12:45:21.222747-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTUkzcFpySlQtbEhLWjAyaWJrUnVNaXZ4OFVySnhPRkM1RHZoY2hudS1iUl8xQjRyVXAwWEdpa3l5MHRiZTVON0pYWk15VnFDQkdSdXhZcDhjX2lWV3B1NGVCTnVqSW43QUJBbmtodlJ3RFBwbTE3VmZMWVdMWko0a1A1ZTFZT0puNlczaF9LSFhEZzd5bVhTckRuVTZlZktvYkQtNEJkREctU1pk?oc=5",
-     "dominio": "kitco.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Precious Metals Prices Canada | Gold, Silver, Platinum, Palladium, Rhodium in CAD",
-   "fecha": "2026-12-28T16:33:29+00:00",
-   "visto": "2026-12-28T12:45:21.222747-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqalFQMEJZcTRGQUUtck45dzl5MEtzYmFhZURNVVU1NnFwcXZuNG9MQnhoenNBc28yV2RHU18wM3BuT3RpRnJPQ0FKbkNzMmlLbWxUUmduQjdPUFpGSkt3?oc=5",
-     "dominio": "kitco.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Silver Price Canada Today | Live Silver Price in CAD",
-   "fecha": "2026-12-28T15:00:00+00:00",
-   "visto": "2026-12-28T12:45:21.222747-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1MZDRUVzg4QjdZWjNaT29QYlRYZWFTNjdBZjBSRy1jZ3ZtSW1EVXBzMk0zOE55ZGtCam1JZ3RkbnJFaWY1OHVmRk9xVVgzVEJoZEZZOVFEMA?oc=5",
-     "dominio": "kitco.com"
-    }
-   ]
-  },
-  {
    "titulo": "México cuenta con ocho proyectos mineros que demandarían inversiones por US$ 2,650 millones",
    "fecha": "2026-12-28T17:48:46+00:00",
    "visto": "2026-12-28T13:15:25.419743-05:00",
@@ -5981,57 +5896,161 @@
      "dominio": "df.cl"
     }
    ]
+  },
+  {
+   "titulo": "Chile defiende “reglas claras” en comercio tras el arancel al cobre anunciado por EE.UU.",
+   "fecha": "2026-12-31T17:34:26+00:00",
+   "visto": "2026-12-31T12:45:34.570983-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/mundo/internacional/chile-defiende-reglas-claras-en-comercio-tras-el-arancel-al-cobre-anunciado-por-eeuu-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Minem anuncia próximos cambios a Ley de Hidrocarburos para atraer inversiones",
+   "fecha": "2026-12-31T17:14:08+00:00",
+   "visto": "2026-12-31T12:45:34.570983-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/economia/minem-anuncia-proximos-cambios-a-ley-de-hidrocarburos-para-atraer-inversiones-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Anglo American se arma para enfrentar la crisis y salvar su operación y reputación en Chile",
+   "fecha": "2026-12-31T17:40:31+00:00",
+   "visto": "2026-12-31T12:45:34.570983-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/senal-df/el-deal/anglo-american-se-arma-para-enfrentar-la-crisis-y-salvar-su-operacion-y",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
+   "fecha": "2026-12-31T17:39:25+00:00",
+   "visto": "2026-12-31T12:45:34.570983-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Why Southern Copper Investors Could Turn To ETFs Now",
+   "fecha": "2026-12-31T17:10:31+00:00",
+   "visto": "2026-12-31T12:45:34.570983-05:00",
+   "empresas": [
+    "SCCO"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-southern-copper-investors-could-171031286.html?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech",
+   "fecha": "2026-12-31T17:14:51+00:00",
+   "visto": "2026-12-31T12:45:34.570983-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/trump-hits-copper-15-tariff-171451902.html?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 27,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-30T22:45:39.534733-05:00"
+   "ultimo_ok": "2026-12-31T12:45:34.570983-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T12:15:17.616481-05:00"
+   "ultimo_ok": "2026-12-31T12:45:34.570983-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T12:15:17.616481-05:00",
+   "ultimo_ok": "2026-12-31T12:45:34.570983-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-31T12:15:17.616481-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T12:15:17.616481-05:00"
+   "ultimo_ok": "2026-12-31T12:45:34.570983-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T12:15:17.616481-05:00"
+   "ultimo_ok": "2026-12-31T12:45:34.570983-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T12:15:17.616481-05:00"
+   "ultimo_ok": "2026-12-31T12:45:34.570983-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T11:45:16.055911-05:00",
+   "ultimo_ok": "2026-12-31T12:45:34.570983-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-31T11:45:16.055911-05:00"
+   "ultimo_ok": "2026-12-31T12:45:34.570983-05:00"
   },
   "Wood Mackenzie y Mining.com": {
-   "fallas": 0,
-   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
+   "fallas": 1,
+   "ultimo_error": "Google News limitó las consultas (429)",
    "ultimo_ok": "2026-12-31T11:45:16.055911-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "Google News limitó las consultas (429)",
    "ultimo_ok": "2026-12-31T11:45:16.055911-05:00"
   },
