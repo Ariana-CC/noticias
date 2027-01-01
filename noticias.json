@@ -1,110 +1,6 @@
 {
  "items": [
   {
-   "titulo": "SQM270716P00050000 Interactive Stock Chart | SQM Jul 2027 50.000 put Stock",
-   "fecha": "2026-12-29T05:41:29+00:00",
-   "visto": "2026-12-29T13:45:19.445348-05:00",
-   "empresas": [
-    "SQM"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GM3YxMzQwY2l6ZC1mWG5JQVNqYjJrTXlJUkJraTZGNjNyX2tXdEFraTJkcUwxblFJUGVsZXM0N1Y3dnBJRXQ4M1RNRHA2S245QkZNczRud0ktODFveXh3?oc=5",
-     "dominio": "finance.yahoo.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Decreto de litio de Laguna Verde vuelve a Contraloría y sigue sin ratificación, según CleanTech",
-   "fecha": "2026-12-29T18:18:44+00:00",
-   "visto": "2026-12-29T13:45:19.445348-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQzlKOUhKcGZZX1RqMldGdXZQbEJpR00yNnkyS2lhOVo1bTRyRm1pQ29VbElON3R3MzdOal9ZcWFuMlo2NThIS0dNV2M0ZVBmSUpObUE4SVQ0Znh0SXZJaGN1YjFTWUZ1bFRtc1N3aXg1X29kQ3lLeU5nYXJPdjgxaU9hZDNGamlRQWF0SXZFbmhEOVYtUU1ncVJNazMwd3FnbDFnb0FvUjFhMmR1Z3VEUExaMlRBMWJQ?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Moléculas que captan hierro también retienen cobre y manganeso en pruebas de laboratorio",
-   "fecha": "2026-12-29T18:21:49+00:00",
-   "visto": "2026-12-29T13:45:19.445348-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR2t2MTlfdjFickVRYTZFX2RPMVZ3SjVRUWVPeERjQ0p5ZVN5YnMyTDdJbjRaNTlPVk8zT1dsREsxa0syQ0lEZ3BkN2g5UkhzV01vS0dRSndOeTBVYXlNZGFtRF9kcjZrdXNwOWNseVNYMlZORVVRb2lGOVZNeTZqbkhITm94aHd1NUEyd01jM0tWSHdXbm1YTFJlOG44b2wzNTNFUWo1SzVHU2JGTEoySA?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Citi prevé que el litio mundial pase de un déficit en 2026 a un superávit en 2027 y 2028",
-   "fecha": "2026-12-29T18:16:22+00:00",
-   "visto": "2026-12-29T13:45:19.445348-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSngwaExtczUxa3NVeGtlYjBON2NicWhRQVBlU3NZYXFJVEd5NEI0eXp5cjJ3ZWFpdkVjaTliNHJvRExZbklUMThvYVBfZ1ZweFNWei14VElocE9LdlpjMHBnc01pR3VWZC1LYVJUZ1Z3NktpbGxlVE56T2NHWjRQZWdQWVc1YTdtNDNyLVI4eTJmV2hmR2lvMjYxaFhobXhGaDJGNVFTZ0pkX3JKSmVxeg?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Anglo American Sur casi quintuplicó su utilidad a septiembre de 2026, antes de la emergencia del Mapocho",
-   "fecha": "2026-12-29T18:13:29+00:00",
-   "visto": "2026-12-29T13:45:19.445348-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb29HNm9OdmloVXRTTGF6ajBKNUliZHNJRmU0dmxxQ09ha1NiZjJrQUhoY2dZQmgwa1dLWXRYcXRTOG1LSW9hRHBPNTc4SFh6enBBSU5wTVZyanJJamRBZUVQTXpXNndXLXRacGxPR3FBN3pmU3pTQUZhUmFvbmx1cUlRdnc5QUdNQUhuMmtHbWViVXlFbElidi1kc3hWNDIzb29VVlVUZmVTWGFWcmMzWjdMMDV2WkFNSDlSbGEzWHdUSTJn?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Lundin Mining Candelaria fue reconocida como “Líder en Gestión Sostenible” en los Premios Energía Inteligente 2026 de Copec-Emoac",
-   "fecha": "2026-12-29T18:14:08+00:00",
-   "visto": "2026-12-29T13:45:19.445348-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUlI1MGdTcTVEdnF6aVo4d2FsaXh0V25aMDViNTBCNklON2todGRvVGs0MUI2TE1vbG05V09CSjVlLXBmMVdPaVVJVlhyZGpFV3NqczIzaWV2Q3Z3cUlFTXFETkhKUE9mdHNpNmJUbFR1ME5EUmZPUXFDdURQYmNCYjdQM0RDZVp1RzlTOVBjdjB4S05pdkt1QkttMmdtU1RVWk9hTmlYaUpHWlR0RVIyeUpRako3andHaGRkZFU4SHM4QVFEVzg2SUJkVWplRUdOQ2pXUjV4cUYzT1ZJMXdlRWdBRkI?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
    "titulo": "¿Qué ocurre durante la parada de una mina que produce más de 400 mil toneladas de cobre al año?",
    "fecha": "2026-12-29T18:21:00+00:00",
    "visto": "2026-12-29T14:15:23.627143-05:00",
@@ -5349,35 +5245,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 10,
+   "fallas": 11,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2027-01-01T08:45:26.243120-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T13:45:18.188157-05:00"
+   "ultimo_ok": "2027-01-01T14:15:15.533492-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T13:45:18.188157-05:00",
+   "ultimo_ok": "2027-01-01T14:15:15.533492-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T13:45:18.188157-05:00",
+   "ultimo_ok": "2027-01-01T14:15:15.533492-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T13:45:18.188157-05:00"
+   "ultimo_ok": "2027-01-01T14:15:15.533492-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T13:45:18.188157-05:00"
+   "ultimo_ok": "2027-01-01T14:15:15.533492-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T13:45:18.188157-05:00"
+   "ultimo_ok": "2027-01-01T14:15:15.533492-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5401,27 +5297,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T13:15:15.293076-05:00",
+   "ultimo_ok": "2027-01-01T14:15:15.533492-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T13:15:15.293076-05:00",
+   "ultimo_ok": "2027-01-01T14:15:15.533492-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SQM%22%20OR%20%22Grupo%20CAP%22%20OR%20%22CAP%20S"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T13:15:15.293076-05:00",
+   "ultimo_ok": "2027-01-01T14:15:15.533492-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Per%C3%BA%20%28cobre%20OR%20oro%20OR%"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T13:15:15.293076-05:00",
+   "ultimo_ok": "2027-01-01T14:15:15.533492-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Aelmercurio.com%20OR%20site%3Abnamericas.co"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T13:15:15.293076-05:00",
+   "ultimo_ok": "2027-01-01T14:15:15.533492-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
