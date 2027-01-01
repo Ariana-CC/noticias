@@ -5171,6 +5171,11 @@
      "fuente": "Investing.com",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNGprQ1JKd1lUVFhndlpFV0llT25pSkJ3N1pDeWVCY1FMeWZUN0toeHJ3ZW41dXUxczgwcGs5STlwLXBVSVBleTRCOV9yTkRTU3V5aWVBRGcxWTZqbTk0bWdTZnloYTVxV2dCajVQX0V0MC1BUzBjUnctYXRlN20wZThSUWNQRFdQdkx0elAzQmNQckxxeC10ZHRnYV9pMzRSNmRlRUx6N0syTzR1M2hTdkQ5VVBDRTVvWWpMV3JRa2p6bEMtaWNz?oc=5",
      "dominio": "investing.com"
+    },
+    {
+     "fuente": "Investing.com South Africa",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdGlOSEVtNXctSXBTWWYwQTZfSGhyQS1qb2dWV25BX2xFa1BpRjR2UEpqRTQtMGNfNHNYM0hrNG81ZWkyVXhxa0dqZHFrQ0FhOGRycG5RanpURUdOdUhmUWV1ejY3RjUtS25XZ2h0c2NJNUNjMjBhcFFtREg2dEFNMFZFZU5EQ0t4Zk5aTzBYS2ExWFFZR2FJUjl2TndEUkpSOFdUTnBhQlZ4YkR0NTNadGJLSDMzN0dWN1dkQkNSY2IwbU9qRXgxSA?oc=5",
+     "dominio": "za.investing.com"
     }
    ]
   },
@@ -5608,55 +5613,55 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 6,
+   "fallas": 7,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-31T21:15:36.263088-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T00:15:18.153063-05:00"
+   "ultimo_ok": "2027-01-01T00:45:16.317132-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T00:15:18.153063-05:00",
+   "ultimo_ok": "2027-01-01T00:45:16.317132-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T00:15:18.153063-05:00",
+   "ultimo_ok": "2027-01-01T00:45:16.317132-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T00:15:18.153063-05:00"
+   "ultimo_ok": "2027-01-01T00:45:16.317132-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T00:15:18.153063-05:00"
+   "ultimo_ok": "2027-01-01T00:45:16.317132-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T00:15:18.153063-05:00"
+   "ultimo_ok": "2027-01-01T00:45:16.317132-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T23:45:16.038495-05:00",
+   "ultimo_ok": "2027-01-01T00:45:16.317132-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-31T23:45:16.038495-05:00"
+   "ultimo_ok": "2027-01-01T00:45:16.317132-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-31T23:45:16.038495-05:00"
+   "ultimo_ok": "2027-01-01T00:45:16.317132-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-31T23:45:16.038495-05:00"
+   "ultimo_ok": "2027-01-01T00:45:16.317132-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
