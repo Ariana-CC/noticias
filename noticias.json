@@ -1,40 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Agua contaminada en Chile expone los riesgos ambientales de la minería del cobre",
-   "fecha": "2026-12-29T08:45:08+00:00",
-   "visto": "2026-12-29T04:45:22.681258-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Bloomberg Línea",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVjF5YWRBRWFuQjNQcEdiMlBUZEVmSm5VSWVkNXdmWXlfaFU5UjJlaVRYV05IUzRzWEo2a3d2WFh0dHJ2cjRheDM3U2pDYy10cHBlci1TcHJPcWY3NExXU0xnREpNTlctYzhicE0zTExVYi0yVGNCQm9xZFY0Snhua1NjcDMxNnZVU1kzZWgwMS1YSjJyM3o5clFrVnhDQTRrWEItejhfZ01UQ3NVRHVhLWpZOU1ZcE9iWmNLR1BDdzJCTXBWSVZLaGxQcXDSAeABQVVfeXFMTXB6MGctMktkek8xSW85UlQ1dWxYNFk3b1NXSDZlMnYyRUdtMmN2Tk0wNkt2N0s3cnZ1VnFZTEZaNElJQUpwSXlRbzFzN3JZc2tzb0dlR2gtbDdYWWpIeDg3RTlKZ3htLU9CUGVWNEVkZEx1ajZiR1BQZHpzYlRKSGttQzBTVmdfYy1EdGNrWF9Na2NERDBvYWoydDlpRlNJTC00Nm10VzZ6NEdWeDZZWHlzcDRtdzdwbFh6MmlERFduOTVzcGNkSndrSlN0czhWNGM5emdBSXVJYVN1NVAxR1Q?oc=5",
-     "dominio": "bloomberglinea.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Project Engineer at Newmont",
-   "fecha": "2026-12-29T02:25:38+00:00",
-   "visto": "2026-12-29T04:45:22.681258-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41Y0FORFNEUXdtcnVsU3FxWlVsUFdQVXIzTU85MFdkOU45SGxiemJRbng3T0RhMFRHR3Rua3dIVWdEMExuOTlPN0VQUUh3QThzdWxqZEdja0ExaDRhWWZDa21UUk0?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
    "titulo": "​Desgaste de equipos en minería: ¿cuánto pueden costar las paradas no programadas?",
    "fecha": "2026-12-29T09:44:00+00:00",
    "visto": "2026-12-29T05:15:19.493473-05:00",
@@ -5649,35 +5615,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 5,
+   "fallas": 6,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2027-01-01T02:15:35.957158-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T04:45:14.377892-05:00"
+   "ultimo_ok": "2027-01-01T05:15:16.073008-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T04:45:14.377892-05:00",
+   "ultimo_ok": "2027-01-01T05:15:16.073008-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T04:45:14.377892-05:00",
+   "ultimo_ok": "2027-01-01T05:15:16.073008-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T04:45:14.377892-05:00"
+   "ultimo_ok": "2027-01-01T05:15:16.073008-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T04:45:14.377892-05:00"
+   "ultimo_ok": "2027-01-01T05:15:16.073008-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T04:45:14.377892-05:00"
+   "ultimo_ok": "2027-01-01T05:15:16.073008-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5701,27 +5667,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T04:15:16.291706-05:00",
+   "ultimo_ok": "2027-01-01T05:15:16.073008-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T04:15:16.291706-05:00",
+   "ultimo_ok": "2027-01-01T05:15:16.073008-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SQM%22%20OR%20%22Grupo%20CAP%22%20OR%20%22CAP%20S"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T04:15:16.291706-05:00",
+   "ultimo_ok": "2027-01-01T05:15:16.073008-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Per%C3%BA%20%28cobre%20OR%20oro%20OR%"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T04:15:16.291706-05:00",
+   "ultimo_ok": "2027-01-01T05:15:16.073008-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Aelmercurio.com%20OR%20site%3Abnamericas.co"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T04:15:16.291706-05:00",
+   "ultimo_ok": "2027-01-01T05:15:16.073008-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asemanaeconomica.com%20%28miner%C3%ADa%20OR%20"
   }
  },
