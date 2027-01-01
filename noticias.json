@@ -1,40 +1,6 @@
 {
  "items": [
   {
-   "titulo": "NVRO Metals reporta que el 100% del cobre y del zinc de los relaves ensayados pasó a solución en un piloto",
-   "fecha": "2026-12-29T01:30:13+00:00",
-   "visto": "2026-12-28T20:45:20.926731-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOF84aHNXanpyX2p5bWFKeUsxa19fd0k3Wkgzd1dWU0ZpMGwza2RlY1BiTHB1U05LMVp0UDg0SkJOYTdMdXp2dE5oSWJsTzdvak5COXZ6a2lfLXg1TU10NlVadWY2VV9yNUpEYld2QnVuSVVWdl9IazJfbWJ6Z0tQczY0ci1BdGxyaXZULXBkNUJvTlNfbHIzUE42dHBTejFqZ3FNOFFqYUQzRGNPYjlqaGVKOEtuODY2akJJY2hMMl9iSlVFSTdj?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Gold Price Today | Price of Gold Per Ounce | 24 Hour Spot Chart",
-   "fecha": "2026-12-28T14:30:36+00:00",
-   "visto": "2026-12-28T20:45:20.926731-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnU2dTNUduLWh4WmxVQy1ndS1jN01abVlCeTNTMnFMbFdmS1d6TnFCekxTZVlXNGtKdnNRN3plT00yZm5LQmh6Rg?oc=5",
-     "dominio": "kitco.com"
-    }
-   ]
-  },
-  {
    "titulo": "Perú superó los 65.000 millones de dólares en exportaciones mineras a septiembre de 2026",
    "fecha": "2026-12-29T02:01:00+00:00",
    "visto": "2026-12-28T21:15:18.808743-05:00",
@@ -5693,53 +5659,53 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-31T18:45:35.502154-05:00"
+   "ultimo_ok": "2026-12-31T20:45:39.977131-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T20:15:19.584308-05:00"
+   "ultimo_ok": "2026-12-31T20:45:39.977131-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T20:15:19.584308-05:00",
+   "ultimo_ok": "2026-12-31T20:45:39.977131-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-31T20:15:19.584308-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T20:15:19.584308-05:00"
+   "ultimo_ok": "2026-12-31T20:45:39.977131-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T20:15:19.584308-05:00"
+   "ultimo_ok": "2026-12-31T20:45:39.977131-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T20:15:19.584308-05:00"
+   "ultimo_ok": "2026-12-31T20:45:39.977131-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T19:45:21.507894-05:00",
+   "ultimo_ok": "2026-12-31T20:45:39.977131-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
-   "fallas": 0,
-   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
+   "fallas": 1,
+   "ultimo_error": "Google News limitó las consultas (429)",
    "ultimo_ok": "2026-12-31T19:45:21.507894-05:00"
   },
   "Wood Mackenzie y Mining.com": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "Google News limitó las consultas (429)",
    "ultimo_ok": "2026-12-31T19:45:21.507894-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "Google News limitó las consultas (429)",
    "ultimo_ok": "2026-12-31T19:45:21.507894-05:00"
   },
