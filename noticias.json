@@ -1,76 +1,6 @@
 {
  "items": [
   {
-   "titulo": "PT Freeport Indonesia Completes Redemption of 4.763% Senior Notes Due 2027",
-   "fecha": "2026-12-29T15:09:00+00:00",
-   "visto": "2026-12-29T10:45:18.695370-05:00",
-   "empresas": [
-    "FCX"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/pt-freeport-indonesia-completes-redemption-150900482.html?.tsrc=rss",
-     "dominio": "feeds.finance.yahoo.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Liberar el potencial de Chile a través de su cartera de mediana minería",
-   "fecha": "2026-12-29T15:21:17+00:00",
-   "visto": "2026-12-29T10:45:18.695370-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Portal Minero",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUUpjSVNvbldZUGxFcU5pU2cyZm5zcEpMay1mV3NvV1o4N000X0xmcnhMVDBRQUJLaUFiVFZibDYwSXZvMzNweFJpWUZuTlFDM2Y2RWhLX0ZpQmNDSzFBWWtVcG52OWRGVUZEMjBnRzhzMy15VGpIek1Mb3FuOHRBYy1VTUQ5cEV3bEhyamE0MkNGZEtaS2dubS1qLU54TF9HZGc?oc=5",
-     "dominio": "portalminero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "ACG Metals to sell zinc from new Turkey mine to Mercuria",
-   "fecha": "2026-12-29T13:41:58+00:00",
-   "visto": "2026-12-29T10:45:18.695370-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZFhfbUZxMm5DMmRJeWZrM1NEQ1dIRHFrOENvbzQ5SHJXSVhGREpkZ1VrZTlQcnlKcGNENkR1Q0tiRm94UHowREhaNVI1QTloRWlfdmFvZE9BWHNocEZ5MWwtVGMxbFlySlhLZ28xbm5DOGZnQ3Jtcnk0YmtPSXNIaFlyRHEtdEFOdk1Tbg?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Gold Futures Fall As U.S. Dollar Gains, Yields Tick Up",
-   "fecha": "2026-12-29T11:35:30+00:00",
-   "visto": "2026-12-29T10:45:18.695370-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWEU1V3pQcExHMDdXZ0tVYmYyXzA1R2xvejFDc0R0RmRwN0tWYkdRUHItSDJHMXdRNFUxMEhuOUo4WHNTLU5GQ0lMX19YQlFjOER6b3k4b2tKOWRaTnVsVlF6ZVE0amFiZHg3WVZFaEI0SUgzbTd1MkJYRTkxcEFhaHhMRlp0TVhpaW9sTzdvaVJUT2NpalNnT2paRi1sT01Qc0E?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Minem señala que no existe motivo para que la tarifa del usuario regulado suba por el decreto de emergencia eléctrica",
    "fecha": "2026-12-29T14:02:18+00:00",
    "visto": "2026-12-29T11:45:21.993916-05:00",
@@ -5540,35 +5470,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 4,
+   "fallas": 5,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2027-01-01T08:45:26.243120-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T10:45:15.868236-05:00"
+   "ultimo_ok": "2027-01-01T11:15:16.764260-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T10:45:15.868236-05:00",
+   "ultimo_ok": "2027-01-01T11:15:16.764260-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T10:45:15.868236-05:00",
+   "ultimo_ok": "2027-01-01T11:15:16.764260-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T10:45:15.868236-05:00"
+   "ultimo_ok": "2027-01-01T11:15:16.764260-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T10:45:15.868236-05:00"
+   "ultimo_ok": "2027-01-01T11:15:16.764260-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T10:45:15.868236-05:00"
+   "ultimo_ok": "2027-01-01T11:15:16.764260-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5592,28 +5522,28 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T10:15:15.108450-05:00",
+   "ultimo_ok": "2027-01-01T11:15:16.764260-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T10:15:15.108450-05:00",
+   "ultimo_ok": "2027-01-01T11:15:16.764260-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SQM%22%20OR%20%22Grupo%20CAP%22%20OR%20%22CAP%20S"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T10:15:15.108450-05:00",
+   "ultimo_ok": "2027-01-01T11:15:16.764260-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Per%C3%BA%20%28cobre%20OR%20oro%20OR%"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T10:15:15.108450-05:00",
+   "ultimo_ok": "2027-01-01T11:15:16.764260-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Aelmercurio.com%20OR%20site%3Abnamericas.co"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2027-01-01T10:15:15.108450-05:00",
-   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asemanaeconomica.com%20%28miner%C3%ADa%20OR%20"
+   "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
  "ultima_edicion": "2027-01-01T07:01:15.678610-05:00",
