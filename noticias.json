@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Contratistas y conexas reúnen casi 3 de cada 4 empleos mineros directos en Perú en octubre",
-   "fecha": "2026-12-28T23:36:07+00:00",
-   "visto": "2026-12-28T19:15:18.759169-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNlVzdHlLV0FsaWFxUExVZG5pS2x4dnY0aWd6VHAwaG51MTZRbHVPemUxdHJ2eTFGQUpnZW9UM1FOVEduODZJTDg2akJlMWs3OHdKVWZ5VXZ0VmQ1WDhtZWQ4Qk5XMVFjLWdwbE0wUHAxUDhrLVpWT3d0VV95WVFlRl81MkhTdC1VUGktVjI0eTdBemNESzdaN0ZocU42bVVnQTBpRHFHLWhXWTRqYjJfTGJtYw?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "India subastó 204 bloques mineros en 2026, incluidos 30 de minerales críticos",
-   "fecha": "2026-12-28T23:44:55+00:00",
-   "visto": "2026-12-28T19:15:18.759169-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOHFtX2xETHhCTV95YlQ5R0dydWl0T1FidjNUSE9ZZ3JBdnEzdUpEMnVNUlU3VlhiRU0xb2RmNm5jNWNCVDhRUDZZM09BRFRmSFU3akd2YUw4dHZPWEpkaHhOZV9GbXEyV1lMU2VPc01BXzVpNTlpMjRDTUlXME8wRzVFbEEtdU5HZk5GQVo4WmFXRXJ5bFhyeDVVNHQxQ1Bx?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Hindustan Copper busca más que triplicar su capacidad para extraer y procesar mineral de cobre",
-   "fecha": "2026-12-28T23:42:39+00:00",
-   "visto": "2026-12-28T19:15:18.759169-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaEtsVmYzV0xTUUk1OGp5a0NZbUpDdDVsWHZZM0ZHMzhaUHNqc2pRdXQyc3ZHN3dMWEtWa2VYS3p1eTM1TTJPSmpqUHBSQ3NEOWx1VXdtRm5UQ2lKSGNnUm50djU4cGlBcXNTZUtfVGNRSWNKOEdpTUNIMjZJREtaV25zZnFGdmNiZ3U2blp0N0NJWWFXa0F4V1h3eHFFbFhGY2ZIamViWk5XZkh3MDVUVnpFOW1aTmc0?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Euro Sun Mining Inc. (CPNFF) Financials - The Wall Street Journal",
    "fecha": "2026-12-28T16:04:00+00:00",
    "visto": "2026-12-28T19:45:23.064685-05:00",
@@ -5706,59 +5655,93 @@
      "dominio": "feeds.finance.yahoo.com"
     }
    ]
+  },
+  {
+   "titulo": "INTERACTIVE: The $2.75 trillion race for a place among the world’s top 50 mining companies",
+   "fecha": "2027-01-01T00:42:02+00:00",
+   "visto": "2026-12-31T19:45:21.507894-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://www.mining.com/interactive-the-2-75-trillion-race-for-a-place-among-the-worlds-top-50-mining-companies/",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Survey Lead at Agnico Eagle",
+   "fecha": "2027-01-01T00:10:43+00:00",
+   "visto": "2026-12-31T19:45:21.507894-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yYmplbTVDY01zc05zQkNhV195TmpHVTFqbmN4anZHWE5WZlRrUzZLWlktWk81S3VGZkVnTVc1OU0xYTJZaU5JTjhkS2pYc2w2dnhpTDlSSU8xYkx0YlE?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-31T18:45:35.502154-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T19:15:14.959820-05:00"
+   "ultimo_ok": "2026-12-31T19:45:21.507894-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T19:15:14.959820-05:00",
+   "ultimo_ok": "2026-12-31T19:45:21.507894-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T19:15:14.959820-05:00",
+   "ultimo_ok": "2026-12-31T19:45:21.507894-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T19:15:14.959820-05:00"
+   "ultimo_ok": "2026-12-31T19:45:21.507894-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T19:15:14.959820-05:00"
+   "ultimo_ok": "2026-12-31T19:45:21.507894-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T19:15:14.959820-05:00"
+   "ultimo_ok": "2026-12-31T19:45:21.507894-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T18:45:35.502154-05:00",
+   "ultimo_ok": "2026-12-31T19:45:21.507894-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2026-12-31T18:45:35.502154-05:00"
+   "ultimo_ok": "2026-12-31T19:45:21.507894-05:00"
   },
   "Wood Mackenzie y Mining.com": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-31T17:45:18.906364-05:00"
+   "ultimo_ok": "2026-12-31T19:45:21.507894-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2026-12-31T17:45:18.906364-05:00"
+   "ultimo_ok": "2026-12-31T19:45:21.507894-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
