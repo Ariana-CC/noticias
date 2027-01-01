@@ -1,108 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Tantay Atacama priorizó 12 perfiles de proyecto para la minería a partir de 52 propuestas",
-   "fecha": "2026-12-29T21:06:13+00:00",
-   "visto": "2026-12-29T16:45:21.282427-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTEhKaVc4SmlOc2hrUzFEYjlJWDRhRmhhNXBSOGRDR2JILUdnUzZlU0pKeWFGNURxdnRoME9FM2JodEFtcTdxdlJ4OVB4b2RDbWFfUDVudW0zY2QxMzBRM0ktQWFJUGpidlc0RE1OcmwwRG02S2preTBtM0hrN0dXXy1idmFsOFp0TVBvVkx2Sm1nbVdLWk15cEdsX2NJWE9paUhTVWtUWXBRckVaeWJhZWNB?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "CUPRIX formó un sólido en laboratorio, pero no se informó cuánto cobre recuperó",
-   "fecha": "2026-12-29T21:02:25+00:00",
-   "visto": "2026-12-29T16:45:21.282427-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOFpxbGc4SzJ6NU5abkg1ZkFQNTRRRjdRdDBuUHlSYlRvRmhQeHZKb3B6LUtGb0E1OVM4R0o1M3poYWNnRXROX3cwT2hxeFZXajZ0dndyLWJ3OWZyYWVoYWlaR0xhQ2V5OEw2SHAzYzlPOGVmRFlKSFFEamVVTm5QS1VlUlZMV0s2VHVxbWhhLXJhSllYMHFPV0VmOVlnN2RfNEtn?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "TAG: COMEX copper",
-   "fecha": "2026-12-29T19:39:46+00:00",
-   "visto": "2026-12-29T16:45:21.282427-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SRGZ3R3gtTjNsT1YxTTdhSmt0NHY0eGkwZ0ZoSk9UOEduN0xOdGhsenBuTjZNYzh2dThLWm5qQ29ha05kZlVNZDVYeGJKb3pnWk51QkJ3?oc=5",
-     "dominio": "kitco.com"
-    }
-   ]
-  },
-  {
-   "titulo": "TAG: Yangshan copper premium",
-   "fecha": "2026-12-29T19:39:46+00:00",
-   "visto": "2026-12-29T16:45:21.282427-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rV3JSY0NxQ00zZ1lIMmlBc0w5dTVYYW9xLUxialk2LS1yTTRpWkdTZ0Y0TzNWNlIzR29FdU9ZNVRBTjFMZnp5UHEzQXpvRVBTT20tOUNab19CeWNnd0pHWTNGQkw?oc=5",
-     "dominio": "kitco.com"
-    }
-   ]
-  },
-  {
-   "titulo": "TAG: Grasberg copper mine",
-   "fecha": "2026-12-29T19:39:46+00:00",
-   "visto": "2026-12-29T16:45:21.282427-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfUGowN3RJTlBDcVNlMmdqdjNTclo5TUVwUmlCaUFXcmNnSk1FZ3Y1V1B4bzZJSGxjMkoxUHpTaGF4cktOUE5sWTdtVW9lVG4xb1VNZjdfa1ZkcW51V1IwRQ?oc=5",
-     "dominio": "kitco.com"
-    }
-   ]
-  },
-  {
-   "titulo": "TAG: Vicuña copper project",
-   "fecha": "2026-12-29T19:39:47+00:00",
-   "visto": "2026-12-29T16:45:21.282427-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HbU56RDV1aWZNVXY2SXRPaUgxelpkWEk1QWpUYzBYaGJNaWZzQjBoMkd6aGdnY2dncEJ1aC1CejZaaFhaZTR4dnJwNFRqNm1paUlBQjVEVW1BUmFoekIxb1N3?oc=5",
-     "dominio": "kitco.com"
-    }
-   ]
-  },
-  {
    "titulo": "Minería concentra 58% de las importaciones del RIGI en Argentina en noviembre: qué compra y de dónde",
    "fecha": "2026-12-29T20:41:21+00:00",
    "visto": "2026-12-29T17:15:20.731470-05:00",
@@ -5128,53 +5026,53 @@
   "Semana Económica": {
    "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2027-01-01T16:15:36.657124-05:00"
+   "ultimo_ok": "2027-01-01T16:45:37.871003-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T16:15:36.657124-05:00"
+   "ultimo_ok": "2027-01-01T16:45:37.871003-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T16:15:36.657124-05:00",
+   "ultimo_ok": "2027-01-01T16:45:37.871003-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_ok": "2027-01-01T15:45:16.967678-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T16:15:36.657124-05:00"
+   "ultimo_ok": "2027-01-01T16:45:37.871003-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T16:15:36.657124-05:00"
+   "ultimo_ok": "2027-01-01T16:45:37.871003-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T16:15:36.657124-05:00"
+   "ultimo_ok": "2027-01-01T16:45:37.871003-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T15:45:16.967678-05:00",
+   "ultimo_ok": "2027-01-01T16:45:37.871003-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T15:45:16.967678-05:00"
+   "ultimo_ok": "2027-01-01T16:45:37.871003-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T15:45:16.967678-05:00"
+   "ultimo_ok": "2027-01-01T16:45:37.871003-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T15:45:16.967678-05:00"
+   "ultimo_ok": "2027-01-01T16:45:37.871003-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
