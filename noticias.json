@@ -1,91 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Rómulo Mucho: Perú debe acelerar proyectos de cobre ante el creciente déficit mundial del metal",
-   "fecha": "2026-12-29T13:40:46+00:00",
-   "visto": "2026-12-29T08:45:20.193420-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/romulo-mucho-peru-proyectos-cobre-deficit-mundial-metal/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Evacuan la Torre Titanium por sobre sospechoso en oficinas de Anglo American en medio de crisis ambiental de Los Bronces",
-   "fecha": "2026-12-29T13:41:19+00:00",
-   "visto": "2026-12-29T08:45:20.193420-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/empresas/medio-ambiente/evacuan-la-torre-titanium-por-sobre-sospechoso-en-oficinas-de-anglo",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Regulador ambiental chileno impone nuevas medidas a mina de Anglo American por derrames",
-   "fecha": "2026-12-29T12:24:38+00:00",
-   "visto": "2026-12-29T08:45:20.193420-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQclVnSGxBR1c5UWQ3YUluQkdkUVJESXlLalJiYVZSR25mRjlmZG4wS042ZHRDYkIxUGU1emZaYk1DRWoteEs4aW81cjA1ckhMcUZ0Mjg5Z0hzdHJZeXBHRmZTUGx4ZzlNZXduYkhjOVFrVmcxSTJIbW1zZEVuVFhjMlVwbnF5dXo4RjdVcjJwaUtwV3lYT2p2eC0yaw?oc=5",
-     "dominio": "es.finance.yahoo.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Financial Reporting Specialist at Anglo American",
-   "fecha": "2026-12-28T13:15:31+00:00",
-   "visto": "2026-12-29T08:45:20.193420-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOekhpcnRYY29fbTEzMjQtT2tCYnJ1cDNXWkx2eV9INW1JdWM1Q0twa01lT0hOaS1SMHhJbWZETFhlWUs0WU9LbDJXSkcwUFRfOWJkTHhzV2NaSFdYa3oyWVNjRnl3dVhxTWxGbWdpTzlrbzNfWTNF?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Gordon Mining Group Inc. (GORDF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-28T20:15:00+00:00",
-   "visto": "2026-12-29T08:45:20.193420-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaUktHanhvZTJ0a1hOa2V1d3Zmd3NrTWEzRFN1U041cXBLa29RV0ltSDdmWlRtSllwQkF5MG1OaDJoTUV4eUtFUzEtZWdiWlRQUVJqUDZzd0JQYjBMWkZLTnRWWjNldHJFR1dzYWhBMlRISFlCUUZtZw?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Madre de Dios: operativo asesta golpe de más de S/ 14.2 millones a la minería ilegal",
    "fecha": "2026-12-29T14:10:19+00:00",
    "visto": "2026-12-29T09:15:20.523576-05:00",
@@ -5530,59 +5445,110 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "Is Hudbay Minerals Stock Now A Different Bet?",
+   "fecha": "2027-01-01T13:05:19+00:00",
+   "visto": "2027-01-01T08:45:26.243120-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://www.trefis.com/stock/hbm/articles/640638/is-hudbay-minerals-stock-now-a-different-bet/2026-12-31?.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Anglo American refuerza su gestión de recuperación con visita a Los Bronces y reunión con el ministro de Minería",
+   "fecha": "2027-01-01T00:24:08+00:00",
+   "visto": "2027-01-01T08:45:26.243120-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS0RxSHFPdFl2UTV2Zk1CMk9Wb1QtbUpYclZvd0tkTFpMTW1NcVpVQXRhRlZXdEpmYkpMUVRDYUl3THA4XzVkOEtCRWtnYzBOTktpLTc3eXFiSldGNnJFNTNtTi1QMF9zM0c2UXBLam1aeXd5OXJlclZjbC0wSTlKaEV2VHJ3WVczQW5NRXhLUmhpdU52UFJUcldBTEljdFBSQlV1UDZ0c1VpRjhKREE5elhVNkszSFZEclBMUlJQWVR6VFVRZXJnX3JMMmZKaUJ6?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Sonami suspende a Anglo American Sur y convoca a su Comisión de Ética por crisis de Los Bronces",
+   "fecha": "2027-01-01T00:50:38+00:00",
+   "visto": "2027-01-01T08:45:26.243120-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQjFmWF9OVk15Nmlpd2NWWHB5cjZjeHh1M1h6UjJhSGhhazBFRk5QS002cTZaS01CU1VjX0lYSmFGWng5VGFwenJPbTYtWVQ2ZXltMkh5ZFdvRVNLMnpXSk9RTWVaUUhMeW1tMlN2Z3pLZWVNZGpJRmFMeXh0dUx0dzlxLVJXU19oNERtcEVhdmZmSW5UenBuekdaOTAyOW43SThmZ0R1Ry0zYi15WDR1U0lhRmxzcklpYkE?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 4,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2027-01-01T06:45:27.538794-05:00"
+   "ultimo_ok": "2027-01-01T08:45:26.243120-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T08:15:15.027441-05:00"
+   "ultimo_ok": "2027-01-01T08:45:26.243120-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T08:15:15.027441-05:00",
+   "ultimo_ok": "2027-01-01T08:45:26.243120-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2027-01-01T08:15:15.027441-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T08:15:15.027441-05:00"
+   "ultimo_ok": "2027-01-01T08:45:26.243120-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T08:15:15.027441-05:00"
+   "ultimo_ok": "2027-01-01T08:45:26.243120-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T08:15:15.027441-05:00"
+   "ultimo_ok": "2027-01-01T08:45:26.243120-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T07:45:15.091089-05:00",
+   "ultimo_ok": "2027-01-01T08:45:26.243120-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T07:45:15.091089-05:00"
+   "ultimo_ok": "2027-01-01T08:45:26.243120-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T07:45:15.091089-05:00"
+   "ultimo_ok": "2027-01-01T08:45:26.243120-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T07:45:15.091089-05:00"
+   "ultimo_ok": "2027-01-01T08:45:26.243120-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
