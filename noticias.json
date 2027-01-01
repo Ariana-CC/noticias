@@ -1,181 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Minem señala que no existe motivo para que la tarifa del usuario regulado suba por el decreto de emergencia eléctrica",
-   "fecha": "2026-12-29T14:02:18+00:00",
-   "visto": "2026-12-29T11:45:21.993916-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "El Comercio",
-     "url": "https://elcomercio.pe/economia/peru/minem-senala-que-no-existe-motivo-para-que-la-tarifa-del-usuario-regulado-suba-por-el-decreto-de-emergencia-electrica-l-fenomeno-el-nino-l-ultimas-noticia/",
-     "dominio": "elcomercio.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "China regulará capacidad de producción solar y de baterías de litio en 2027",
-   "fecha": "2026-12-29T16:23:10+00:00",
-   "visto": "2026-12-29T11:45:21.993916-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/otros-paises/china-regulara-capacidad-de-produccion-solar-y-de-baterias-de-litio-en-2027/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Waldo Mendoza: «Proyectos mineros y agrícolas pueden impulsar el crecimiento económico del Perú al 5% en los próximos años»",
-   "fecha": "2026-12-29T16:09:45+00:00",
-   "visto": "2026-12-29T11:45:21.993916-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/waldo-mendoza-proyectos-mineros-y-agricolas-pueden-impulsar-el-crecimiento-economico-del-peru-al-5-en-los-proximos-anos/",
-     "dominio": "rumbominero.com"
-    },
-    {
-     "fuente": "Portal Minero",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNXzA4ejRRaVlDTFdtMjE3ZWhvWUFCaWY1RU1YeEhJVFZHLUxxSEVqWnFnXzRfaVNFczF4OXFwcTFUd29qamRUZFp4a2VMMDdoMTh5ZzZ2RDJaajV2MHk2cnlDbTRKVG16VWRJaXpiZlFQMWxBSDJELWl1YldFRE9rektieE5ldWRqRkF5TV9XNG9zZ0dhS3VKVFd3d2thT0dwZE5yWHhQb0k5SzZ6TEQzSzNCclg1YkEt?oc=5",
-     "dominio": "portalminero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Chile: Kinross culmina Consulta Indígena para extender la vida útil de La Coipa y Purén",
-   "fecha": "2026-12-29T15:56:29+00:00",
-   "visto": "2026-12-29T11:45:21.993916-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/chile/chile-kinross-consulta-indigena-extender-vida-util-la-coipa-puren/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Minem descarta por ahora alza de tarifas eléctricas y anuncia 17 proyectos de transmisión",
-   "fecha": "2026-12-29T15:54:27+00:00",
-   "visto": "2026-12-29T11:45:21.993916-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/noticias-energia/minem-descarta-por-ahora-alza-de-tarifas-electricas-y-anuncia-17-proyectos-de-transmision/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Utilidad de Anglo American Sur casi se quintuplica y llega a US$ 523 millones a septiembre",
-   "fecha": "2026-12-29T16:45:07+00:00",
-   "visto": "2026-12-29T11:45:21.993916-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/empresas/mineria/utilidad-de-anglo-american-sur-casi-se-quintuplica-y-llega-a-us-523",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Anglo American reporta 33 recursos de protección y más de 20 querellas contra Anglo American por el caso Mapocho",
-   "fecha": "2026-12-29T01:31:51+00:00",
-   "visto": "2026-12-29T11:45:21.993916-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPelFFa19RS1FmajVsa1E4c2NfcTdQbVlybUx5Q20ybGlYRGFXUUJUWVlPMVpUU2FpS29CcFlPLTdMTmdEdkFvT2Q0WTVacU5UbGx2ek1yYjl0Wmo1amt3WXhNNjl0eVBzeTJSdFB3MEwtSWdSYXp6QUZuMjNoVTY4QWJSQV8yOXlCbHNSVERBUHZmNk5jYXR6aVJORktRaEFGdnlGeHd6M0FXX0pnZ1N4VzZ6am1tc2tZT0N1RVVrMVdVMnR3RFJ1ZVd5Yw?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Caledonia Mining Corp. PLC (CMCL) Financials - The Wall Street Journal",
-   "fecha": "2026-12-29T00:30:00+00:00",
-   "visto": "2026-12-29T11:45:21.993916-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wNmc4clFFbi1LSHhyTjRwLUlXZlVPZjlib2VrdDdlWmVZYzBlc3NmbTMtb1R1R3A5OFF3eWU2MDVOaXh4d1RKZFVxMm15OFZCZkFPVURXaDZ3aHFadF80c0VqeE1zQ0JDaWtpTlZKOThvVDBsakRR?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Silver Elephant Mining Corp. (SILEF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-28T19:30:00+00:00",
-   "visto": "2026-12-29T11:45:21.993916-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40NGlhYmY1VW5yVDNtWVN4RDNxNDlFajJxMGxHU3JPVFoyQkpiOUduc3JiVEJnaS1rSFRRTnZxSlF3ekNQNU5XNllMaDRWQ1JZbXdmOTAyUFZ0dHRiV0VHVkI4TnhzaGQzZzhlSkw4UXF3N001aGtsbA?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Metalsource Mining Inc. (MSMMF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-28T19:57:00+00:00",
-   "visto": "2026-12-29T11:45:21.993916-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRkNmNEhiQ2ozSU9XOW1QOE8yUlo0c3lLT2FpS281X1pXNk5DcW94UGN3TUktZnVTNXdmRlRxaTljNEgtZ2txWHlHNTRicnpvQkR5SWFTdnQ0NS1UV2pyeHFFajlfVjktQkxULUUwd2IzS1IzaXdFenRTZFBsS0tFZA?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Perú puede sumar hasta 1.8 millones de toneladas de cobre mediante proyectos estratégicos: exministro de Energía y Minas",
    "fecha": "2026-12-29T16:33:26+00:00",
    "visto": "2026-12-29T12:15:21.333733-05:00",
@@ -5483,39 +5308,56 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Estas fueron las principales acciones desplegadas contra la minería ilegal",
+   "fecha": "2027-01-01T16:28:00+00:00",
+   "visto": "2027-01-01T12:15:14.114842-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Agencia Andina",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORF8wR1RwRDZqREM4T0NBMU9sTUVCdG1CdGl6VHZSZ1doa19IOWJyUWY2bWpIS3hwVFpjUy1IeWZVWGQxbXBsZ3NZZmc4bVFhNjFoSDJBR1J1SmpaekFILTdvRjYzUzg4MjhKSUhaTnJreEZCenI2amlicFlaUnNOOTZvRnhJQ19HMlRrc292UDdFQlFoNmNqaDJRQVlrSldUVjdpZGVtRkg1SUYzWXB3TjIwSWRmNTdScFE?oc=5",
+     "dominio": "andina.pe"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 6,
+   "fallas": 7,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2027-01-01T08:45:26.243120-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T11:45:15.509105-05:00"
+   "ultimo_ok": "2027-01-01T12:15:14.114842-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T11:45:15.509105-05:00",
+   "ultimo_ok": "2027-01-01T12:15:14.114842-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T11:45:15.509105-05:00",
+   "ultimo_ok": "2027-01-01T12:15:14.114842-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T11:45:15.509105-05:00"
+   "ultimo_ok": "2027-01-01T12:15:14.114842-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T11:45:15.509105-05:00"
+   "ultimo_ok": "2027-01-01T12:15:14.114842-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T11:45:15.509105-05:00"
+   "ultimo_ok": "2027-01-01T12:15:14.114842-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5539,27 +5381,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T11:15:16.764260-05:00",
+   "ultimo_ok": "2027-01-01T12:15:14.114842-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T11:15:16.764260-05:00",
+   "ultimo_ok": "2027-01-01T12:15:14.114842-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SQM%22%20OR%20%22Grupo%20CAP%22%20OR%20%22CAP%20S"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T11:15:16.764260-05:00",
+   "ultimo_ok": "2027-01-01T12:15:14.114842-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Per%C3%BA%20%28cobre%20OR%20oro%20OR%"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T11:15:16.764260-05:00",
+   "ultimo_ok": "2027-01-01T12:15:14.114842-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Aelmercurio.com%20OR%20site%3Abnamericas.co"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 1,
-   "ultimo_ok": "2027-01-01T10:15:15.108450-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2027-01-01T12:15:14.114842-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
