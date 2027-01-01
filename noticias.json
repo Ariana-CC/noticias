@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "La soledad de Anglo American",
-   "fecha": "2026-12-28T23:34:33+00:00",
-   "visto": "2026-12-29T02:15:37.607290-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/opinion/columnistas/la-soledad-de-anglo-american",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
    "titulo": "UCN advierte que un derrame minero podría llegar a acuíferos de Antofagasta por quebradas secas",
    "fecha": "2026-12-28T22:21:59+00:00",
    "visto": "2026-12-29T03:45:16.161328-05:00",
@@ -5609,59 +5592,93 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "West Vault Mining Inc. (WVMDF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-31T18:23:00+00:00",
+   "visto": "2027-01-01T02:45:14.522290-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tTE12N3NFY2RSTDNlNERUVm1YRWRENXFqaF9vaWhxYmdPN21NUXE0eDI2RjBUTTk5TldxWmNPVDM0c0sxT1RPamh4RnVpajdxZDNHaWZ4MXp5cXhvbllkeHJLaENMMTl4anFLSk5DbWw1LXo1U2hHRmhDRQ?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Amex Gold Mining Inc. (AMXEF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-31T17:42:00+00:00",
+   "visto": "2027-01-01T02:45:14.522290-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03WGsyMDNVTVJ5bnFITHFFR0NpUlZKSDh1VmttQXJJODZPTHJ4U0hPOVppV095U01Jemw2bG1SOHRiMmx4QlZyVldBZXhQakk4NVRQYW5PWXI1VTQxTENlR3ZTVkczd2tXS19hTVBuc20yMlExYXNTNkNhcw?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2027-01-01T02:15:35.957158-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T02:15:35.957158-05:00"
+   "ultimo_ok": "2027-01-01T02:45:14.522290-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T02:15:35.957158-05:00",
+   "ultimo_ok": "2027-01-01T02:45:14.522290-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 2,
-   "ultimo_ok": "2027-01-01T01:15:19.877601-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2027-01-01T02:45:14.522290-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T02:15:35.957158-05:00"
+   "ultimo_ok": "2027-01-01T02:45:14.522290-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T02:15:35.957158-05:00"
+   "ultimo_ok": "2027-01-01T02:45:14.522290-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T02:15:35.957158-05:00"
+   "ultimo_ok": "2027-01-01T02:45:14.522290-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T01:45:31.632860-05:00",
+   "ultimo_ok": "2027-01-01T02:45:14.522290-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T01:45:31.632860-05:00"
+   "ultimo_ok": "2027-01-01T02:45:14.522290-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T01:45:31.632860-05:00"
+   "ultimo_ok": "2027-01-01T02:45:14.522290-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T01:45:31.632860-05:00"
+   "ultimo_ok": "2027-01-01T02:45:14.522290-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 1,
