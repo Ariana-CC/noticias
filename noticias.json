@@ -1,40 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Euro Sun Mining Inc. (CPNFF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-28T16:04:00+00:00",
-   "visto": "2026-12-28T19:45:23.064685-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcS1QQ25Sb0RnLTJmOFNkdDg0UmxvYm8yY3NkUTJHT0ZiSUhVT0xrWXloN25wbnJHUml3RzZiZEdmQ2J0ekR3WVJIdmVHWGd1d2RDUG1pMVlfOFBHdVpuY2pqTmwtYUwwRXpia01jUkNmZDRlV0hKNnBpMTlZOXVKRg?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Zijin busca acortar los plazos de La Arena Sulfuros con ingeniería y permisos en paralelo",
-   "fecha": "2026-12-29T00:15:43+00:00",
-   "visto": "2026-12-28T20:15:19.435415-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUDdfZ2o4eURabW5MYmhwZkN2VUs4Q1BxWHVIWEVlc0dteDVGanBLU3VxeGVJWE8zWTRaVmZId1BBNDB0S3hGQUxGTEhMMGNnVEZsY1JNTy01WGRRQmpEd09Qc2xBUEdpWFQ3RWM2aGlISGpoX1B3b0JCVVpneW15SVhxcVJoMDE2SVMzRE5uSU9BdmM5NkE4TlVKRW1hWndlOE9SRGxuYWxGTXp3WjRLcUlR?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
    "titulo": "NVRO Metals reporta que el 100% del cobre y del zinc de los relaves ensayados pasó a solución en un piloto",
    "fecha": "2026-12-29T01:30:13+00:00",
    "visto": "2026-12-28T20:45:20.926731-05:00",
@@ -5689,39 +5655,73 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "World’s biggest mining companies lose $830 billion after best start in seven years",
+   "fecha": "2027-01-01T00:43:07+00:00",
+   "visto": "2026-12-31T20:15:19.584308-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://www.mining.com/worlds-biggest-mining-companies-lose-830-billion-after-best-start-in-seven-years/",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "The top 50 biggest mining companies in the world",
+   "fecha": "2026-12-31T05:01:00+00:00",
+   "visto": "2026-12-31T20:15:19.584308-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://www.mining.com/top-50-biggest-mining-companies/",
+     "dominio": "mining.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 3,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-31T18:45:35.502154-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T19:45:21.507894-05:00"
+   "ultimo_ok": "2026-12-31T20:15:19.584308-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T19:45:21.507894-05:00",
+   "ultimo_ok": "2026-12-31T20:15:19.584308-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T19:45:21.507894-05:00",
+   "ultimo_ok": "2026-12-31T20:15:19.584308-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T19:45:21.507894-05:00"
+   "ultimo_ok": "2026-12-31T20:15:19.584308-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T19:45:21.507894-05:00"
+   "ultimo_ok": "2026-12-31T20:15:19.584308-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T19:45:21.507894-05:00"
+   "ultimo_ok": "2026-12-31T20:15:19.584308-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5745,26 +5745,26 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T19:15:14.959820-05:00",
+   "ultimo_ok": "2026-12-31T20:15:19.584308-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T19:15:14.959820-05:00",
+   "ultimo_ok": "2026-12-31T20:15:19.584308-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T19:15:14.959820-05:00",
+   "ultimo_ok": "2026-12-31T20:15:19.584308-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T19:15:14.959820-05:00",
+   "ultimo_ok": "2026-12-31T20:15:19.584308-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2026-12-31T19:15:14.959820-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
