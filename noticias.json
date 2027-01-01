@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Perú puede sumar hasta 1.8 millones de toneladas de cobre mediante proyectos estratégicos: exministro de Energía y Minas",
-   "fecha": "2026-12-29T16:33:26+00:00",
-   "visto": "2026-12-29T12:15:21.333733-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Energiminas",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xZnB4b2hWRE9KT0xrVjZCMXFlMWRYZ1A2ZU9TdmxCWU90ZFhLTU15amVVQTVpZ1dGellQbDRQN0VvWmhIbnBBcG1QVEI0S19XUms1UGZIVWJmTGFrMzdMOEpNQzhlQ29kek5lS2k4YmxZRXNKWnVxUTNB?oc=5",
-     "dominio": "energiminas.com"
-    }
-   ]
-  },
-  {
    "titulo": "SQM 6-K & SEC Filings",
    "fecha": "2026-12-28T08:00:00+00:00",
    "visto": "2026-12-29T12:45:32.866533-05:00",
@@ -4438,6 +4421,11 @@
      "fuente": "Investing.com South Africa",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdGlOSEVtNXctSXBTWWYwQTZfSGhyQS1qb2dWV25BX2xFa1BpRjR2UEpqRTQtMGNfNHNYM0hrNG81ZWkyVXhxa0dqZHFrQ0FhOGRycG5RanpURUdOdUhmUWV1ejY3RjUtS25XZ2h0c2NJNUNjMjBhcFFtREg2dEFNMFZFZU5EQ0t4Zk5aTzBYS2ExWFFZR2FJUjl2TndEUkpSOFdUTnBhQlZ4YkR0NTNadGJLSDMzN0dWN1dkQkNSY2IwbU9qRXgxSA?oc=5",
      "dominio": "za.investing.com"
+    },
+    {
+     "fuente": "Investing.com Canada",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTllneHkyX3RXSEFubnU5OExfNnV1MHVkMlZYV0dZRkhZR1QtMFpDRU1sb1lxN2Y3RnVJbi02djdabV9aaHhIREpBNXhvTXB1bnF1REFxend0OXpvb1VwQ2JlRmM2d1dxa2RxVWN0NEs5eTB5MkdYWG4yMXg3aXJQT0pnT3VEZ1NwVXhLSm5TcU5kTDNhSXR1WDl2Yi1JR1VHbzZmX0Z2d25TcEl4WnZXeHF0VS1Xa2pYUEsxcUtxSTNZNHl3bERHTA?oc=5",
+     "dominio": "ca.investing.com"
     }
    ]
   },
@@ -5325,59 +5313,144 @@
      "dominio": "andina.pe"
     }
    ]
+  },
+  {
+   "titulo": "Mas adelanta posibles negociaciones con EEUU por arancel de 15% al cobre refinado y hace “un llamado a la calma”",
+   "fecha": "2027-01-01T17:33:48+00:00",
+   "visto": "2027-01-01T12:45:13.478342-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMkhfV1JuSHlyU0hTYnpCSzQxeEs0Q1hob20tZnR1MU5YaG5JME55Y3RuX2dTd3ZLMk9DY2V4cmpTQXNhS2hwMXVuTDVScUZWQkRTNzVxdWhKeVlUM3JtdW0xNUJLSWhCam5UdVBfTWdYM3pzbU40a0lpTTdybWVhbXRpSWxSakNINXdBT28zckFYUlpITlFoTWFSc2QwQkRRaEMtSVVSM3k5RU43cjNlQjZLbDB3TWhlN0xIQ3BNYm15T2VGeVljNVBmekIyNE1UTEs2OVFNbkpSaWtVR1VSbFBiUU95WW5VaGJqUHN3?oc=5",
+     "dominio": "latercera.com"
+    }
+   ]
+  },
+  {
+   "titulo": "La producción minera de Coquimbo cayó un 16,6%: ¿cuál es la estrategia del Gobierno para recuperar el sector en 2027?",
+   "fecha": "2027-01-01T16:53:51+00:00",
+   "visto": "2027-01-01T12:45:13.478342-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": true,
+   "evento_alerta": true,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN0h1Rk1wTWk5SnY2RjJrR1phaDZMcVNWbmhSdHlfTFJmcmlOdERNXzNQTHh3UjI5VGJNcmJKVWtzQkhNM3U3dU9sY1MtS095VkljSTdiNW1QNUlxT1VqaUlxb3gzcWlEM2RYeWNBRE1mVVA5Ri15R3duR0QwSWFEc2k0eUY5UEkwVVVrRWRqMzc0OWY5NEhnTWg2WmlFaFlyN2ZYYU5aQ0FYZUEzaDVDOWtVa1FpTzMyVEVQV2dlQ2hNWnhFakFGWFFValRJdTZfUUE?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Jaguar Mining Inc. (JAGGF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-31T20:57:00+00:00",
+   "visto": "2027-01-01T12:45:13.478342-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xVjA0RERFNm0xTGdvTnFtdGpWaTk5VTBMd3pwYXBhZUFRY2tEWm9PZ284RnFEMWl4cXJBel9yUjBOak5JNTJoZ1M0SDBCS1ROTE9ydkt2NUVDejQyY2RBcE80b2VwdElIcDNVZkR0NlhlMllFbU92Xw?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "NRED Intelligent Mining Inc. (NREDF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-31T20:37:00+00:00",
+   "visto": "2027-01-01T12:45:13.478342-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYkx1OS1qcnV2UlNSeExaMklod01Gb0M3QjJ4eGpJNDV3TDV1SERRSkl2eGZ5TW5ySm0wTnVYUEliQzVDOVFaRW9WWnZwckFVU3l6bUlNOXg5ckN5Rjh5R1pLcTU0Ymp6TFN0TWo5WWVhVjI0VWlxOXhXdVpXYVFtOVdyV18?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Copper Mar 2032 HGH32 (U.S.: Nymex)",
+   "fecha": "2026-12-31T22:06:00+00:00",
+   "visto": "2027-01-01T12:45:13.478342-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QWWpjTm9NRm5NZFhXTERRMndRajM5Xzg3eXpxT2N2UzNhUWx1NWFCV0NMNkdGRGhtQWNpNlZFbWxwVEtPTEhjaVBFUGJGYW1Zblh3ZWpCZlZyS2ppWDhLS3BRNHBKQ21zRVl2SHJXZw?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 7,
+   "fallas": 8,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2027-01-01T08:45:26.243120-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T12:15:14.114842-05:00"
+   "ultimo_ok": "2027-01-01T12:45:13.478342-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T12:15:14.114842-05:00",
+   "ultimo_ok": "2027-01-01T12:45:13.478342-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T12:15:14.114842-05:00",
+   "ultimo_ok": "2027-01-01T12:45:13.478342-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T12:15:14.114842-05:00"
+   "ultimo_ok": "2027-01-01T12:45:13.478342-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T12:15:14.114842-05:00"
+   "ultimo_ok": "2027-01-01T12:45:13.478342-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T12:15:14.114842-05:00"
+   "ultimo_ok": "2027-01-01T12:45:13.478342-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T11:45:15.509105-05:00",
+   "ultimo_ok": "2027-01-01T12:45:13.478342-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T11:45:15.509105-05:00"
+   "ultimo_ok": "2027-01-01T12:45:13.478342-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T11:45:15.509105-05:00"
+   "ultimo_ok": "2027-01-01T12:45:13.478342-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T11:45:15.509105-05:00"
+   "ultimo_ok": "2027-01-01T12:45:13.478342-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
