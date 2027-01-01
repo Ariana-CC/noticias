@@ -1,40 +1,6 @@
 {
  "items": [
   {
-   "titulo": "¿Qué ocurre durante la parada de una mina que produce más de 400 mil toneladas de cobre al año?",
-   "fecha": "2026-12-29T18:21:00+00:00",
-   "visto": "2026-12-29T14:15:23.627143-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUEZJQS1UNTQ2S0d1eHJnVmRUQjQzQjRJNmVNcU53cTZZRnJKZTRUdnRWa21Uem1IT3lZbFdiSXJFN2FwZjdaeUtaeDZUejVWUi1PeTZMOEpjUHBRTUtyN2stTkZfVTBtOTl4RGRYWjBpSHp1VFpxR2VSYTQ4VS1PZUVMSXhOcVZtZm5TTEFpUkNZbnpjZXIxYWNFWWJTZVVFSEc1SUdzNTlCeVBBcjJaSmtTeEx3OWJCODNMbVkxV2szTXJsVUExYlZkeFRQQTDSAeoBQVVfeXFMTXp4V3d5emdiYmY5NlNVZ2lLbWlWZ1pvOURJSUo1SGg0a2tXZU9qcFJMeEEwbV9TTmZqR0Q0SUVnYVJHdE5oaGlRVWFibFNVbzBMTklxLTV0UlFnMEtQTFFqQkVwcUdLc3c0MUExZVFCTWRLTko4WlNwSWlER1JUUkNqX2xlMzcxMlFXUUFURUF2R0xSeUd6VkU1VWkwaWVsVlBkdTFqcENUTldzai1rajdpSkN0cF9XUnl5WUpUYkRJYlN2RGJlbmxILW9XT3FCV2tQRE82T1Zzd2xHQWJlRG5uZUg0Z2F6Yk5n?oc=5",
-     "dominio": "infobae.com"
-    }
-   ]
-  },
-  {
-   "titulo": "De la minería al T-MEC: cómo el ataque a Cuba cambia el cálculo regional, según Atlantic Council",
-   "fecha": "2026-12-29T18:28:07+00:00",
-   "visto": "2026-12-29T14:15:23.627143-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb1VEczJGYUdDaUpLeG9QYnJyYl9vNkVacTFHX0dlRGJmeXh4Q0hYQm9wbzZvcTVUR2RhRHlKUkktR1ZKekNSNXZiZTJUX3dLVm5BVVVXUTFzbUlTel9tWmhXMFFuUElpY3k5bTlOdVAzUlVVV1Q4V1hsTi1fNlU1Z1pMNE94UjV4ZkFnbkRBMmRyRWJSTy1jZjR1TktFZHV3cFZaVHpWeVRjSjl1MlpYbHlDUXE3c3dqb055RENtMEI5UWtvODV0S2VIWVRnY00zTXc?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
    "titulo": "Minera se dispara 90% en bolsa tras el “ataque de precisión” de EE.UU. a Cuba",
    "fecha": "2026-12-29T19:20:04+00:00",
    "visto": "2026-12-29T14:45:20.045633-05:00",
@@ -5241,59 +5207,161 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "La minería chilena comienza a recuperar terreno: su caída se reduce del 11,7% al 3% en tres meses",
+   "fecha": "2027-01-01T19:15:14+00:00",
+   "visto": "2027-01-01T14:45:17.879554-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZWVWSWpJSmhldzhGMER4cEt6RTlNd3NMam9maDF1RlZmSTIzaWh6Rjc5TDBPMzBud0ZmOWlwR1liVHZNcWpQbVFqTWlwRlpDbVU2T3hKOXh2SFhzakE2WEZtd1lEYjM1UmREdWxNclJkNVhPMGJYMjk1RFQzWkR2QlNHTnQwdk5yU3JxWHV1ejdUTEhYWFYwQ29OQ3R2cE4wWlVhamhIM0hMS1hYRkIwM2RRUXhCM1Uy?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Chile anuncia \"probable\" negociación tras arancel al cobre impuesto por EE.UU.",
+   "fecha": "2027-01-01T19:16:00+00:00",
+   "visto": "2027-01-01T14:45:17.879554-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYXdSM1VWQWt2OEhuSFJNNVpFRzBJb1p3ZjlYWEZxTTFmVjdxakZkRUNyS0Y5MjI3WVFaWDBMQ29GaUJIVkNnMTd2clRNQlVfWTd0MHVHLXdfbWhRaTB5ZXR5UjhxZjdmeF8yTENzQTF3Z0ppRG9odkdlTktHTUljeWZ3LXFSSVRFQTJ1MWlUbVk0X195T2xuUzF0QndCYV9qa1RCT1ZJZlBWeUtDcDhXM0hfS3FaYUkyQnlaLU9RaHVZWi1LWXfSAeABQVVfeXFMTlE0NlNpQzNTYWZIcklMdXc2SmhyenpWdlNkTmU0eGxVMTF2YmJ3ZnNGck5YQVhqTUt4V0dfYy1ERmVCT05MNnhnMWhCMC1BeXZfMnRCUlpKZ2ozY012SzFZOU1ERVNxb25FeTFYQnFYOWw3OVloWmIxeGJYZmEtenlJSUhLcWFNUWRTVmlld1hTN05lWDlMZ0FWQnozSlByNUdyTUVvcTlFWHZZOXhqZ2tKVzVHbkc0VklvOEdsSkcteHNXVEtud3ExaGdFZzVDWWJIX09lSDdnOWRDa2VkWk8?oc=5",
+     "dominio": "infobae.com"
+    }
+   ]
+  },
+  {
+   "titulo": "El litio pierde la mitad de su valor máximo de 2026 y Cochilco anticipa presión sobre los precios en 2027",
+   "fecha": "2027-01-01T19:18:05+00:00",
+   "visto": "2027-01-01T14:45:17.879554-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeTVMbVJ1UldTdlQ3bmgxMTZOSE5OdXpkREVaS2gtdldER0dJZldTUWIzYnFrM3N6akhBdm5VaF9EZ2hOVGpXekY5NjRKLTRZYkhpM0xUWDVqU3pxVG9MLUVRdlFXZk5QRm9XODdxd2tfTmU0dHhXSjR0VVl0RnU4UGJGcjV3bkdiS0lMUlE5blJ5dlNuMndtWHhEbVEzTGRIVFhDR2pHRG1PQThib0JkQWZmUkhUWEpxVkU3cXQ3T0hDSGVwaGpF?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Perú cambia las reglas de la pequeña minería y refuerza el control del comercio de minerales ilegales",
+   "fecha": "2027-01-01T19:33:07+00:00",
+   "visto": "2027-01-01T14:45:17.879554-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSW93VWhQOFo3cEVXY0U0RUxqZk9SS09fVnlRazh3cGtJVEc5QnhvTFgyN2dzRDZqd0V5eVJwbENHTDJYVndLTmx4VXVlb1ozWlRIdkVzRlBKSjAyVVhyWVktUWhYOVRobVB4R3hYdmdhcElEWGI1c280WENhZ3NKZGtobFFaLVBzNU9XNVVwekJZay1YcWV5RHRlUWpsNGgwbEcwRnFIRXdhZzZ3VzQ5MzR2ZHItNTUzRVc1WmVDSzgxUQ?oc=5",
+     "dominio": "redimin.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Senior Mine Engineer at Hudbay Minerals",
+   "fecha": "2027-01-01T19:37:20+00:00",
+   "visto": "2027-01-01T14:45:17.879554-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kb0s4RjhYdk9uR09WSUJtcGoybi13LXF2OWhUOEVscVZKcTdPcXp0Q3lIQk5LTDdNV3NPYXhlVW12MlMtbDFsaG9saG40eEtuSUFQaUpzOGg1Q1lvWEhibXZBRjIzZjR0WWc?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Principal Advisor Asset Strategy at Rio Tinto",
+   "fecha": "2027-01-01T19:37:22+00:00",
+   "visto": "2027-01-01T14:45:17.879554-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mUXBRYWtEYkFHX25ySlZsWW1zaXQ2TmlkTGc3bXpMR1VXUHBjVUplU3p1b2xMMFpiSFY3WnBnQmlqakhhOVZ5ZWREYmc4M1FhTUdELXZSci1iTUJQUnFVTXpmNkxUZ3A4ZWxOMXBYb0xUQ002MHVLUWVn?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 11,
+   "fallas": 12,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2027-01-01T08:45:26.243120-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T14:15:15.533492-05:00"
+   "ultimo_ok": "2027-01-01T14:45:17.879554-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T14:15:15.533492-05:00",
+   "ultimo_ok": "2027-01-01T14:45:17.879554-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T14:15:15.533492-05:00",
+   "ultimo_ok": "2027-01-01T14:45:17.879554-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T14:15:15.533492-05:00"
+   "ultimo_ok": "2027-01-01T14:45:17.879554-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T14:15:15.533492-05:00"
+   "ultimo_ok": "2027-01-01T14:45:17.879554-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T14:15:15.533492-05:00"
+   "ultimo_ok": "2027-01-01T14:45:17.879554-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T13:45:18.188157-05:00",
+   "ultimo_ok": "2027-01-01T14:45:17.879554-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T13:45:18.188157-05:00"
+   "ultimo_ok": "2027-01-01T14:45:17.879554-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T13:45:18.188157-05:00"
+   "ultimo_ok": "2027-01-01T14:45:17.879554-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T13:45:18.188157-05:00"
+   "ultimo_ok": "2027-01-01T14:45:17.879554-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
