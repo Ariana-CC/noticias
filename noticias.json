@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Minería concentra 58% de las importaciones del RIGI en Argentina en noviembre: qué compra y de dónde",
-   "fecha": "2026-12-29T20:41:21+00:00",
-   "visto": "2026-12-29T17:15:20.731470-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTUdHR0piLXpKbEprWnNYWE5mWnh4Vm81aHNKd3h4b2k5aXdlOWZqZUl4NDNmZTJ2VVVfRnBRNm1DVjlFTm5HMVJleVF4SVNkRTVhdTBGYXVLRElZbmRPSXQwZXY2UjA4czFTVU8zOTFna191STZpalA1QTFwUTg4Vk9YOW5lYjJheXVDR0tKcTFwMGs0TU1ucmNiYVpaaHB1UXlBUTdFYXMyczhCZlJiWHVWMi1GUHpIcGxhSHRoYjVZalBvY2N1dE9OTDFGTGtYcDhKRzRR?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
    "titulo": "Congreso Futuro pone fin al auspicio de Anglo American tras la crisis de Los Bronces, según La Tercera",
    "fecha": "2026-12-29T18:15:26+00:00",
    "visto": "2026-12-29T17:45:19.991162-05:00",
@@ -5020,59 +5003,197 @@
      "dominio": "infobae.com"
     }
    ]
+  },
+  {
+   "titulo": "Minem amplía medidas excepcionales para evitar desabastecimiento de combustibles",
+   "fecha": "2027-01-01T22:22:10+00:00",
+   "visto": "2027-01-01T17:45:17.978534-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Gestión",
+     "url": "https://gestion.pe/economia/minem-amplia-medidas-excepcionales-para-evitar-desabastecimiento-de-combustibles-noticia/",
+     "dominio": "gestion.pe"
+    }
+   ]
+  },
+  {
+   "titulo": "Las alternativas que tiene Chile ante los nuevos aranceles de Trump al cobre",
+   "fecha": "2027-01-01T21:54:08+00:00",
+   "visto": "2027-01-01T17:45:17.978534-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Diario Financiero",
+     "url": "http://www.df.cl/senal-df/factor-economico/las-alternativas-que-tiene-chile-ante-los-nuevos-aranceles-de-trump-al",
+     "dominio": "df.cl"
+    }
+   ]
+  },
+  {
+   "titulo": "Chile vows to raise concerns with US over Trump’s copper tariffs",
+   "fecha": "2026-12-31T15:52:30+00:00",
+   "visto": "2027-01-01T17:45:17.978534-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUnpfWWE2dkZjWU9KQjV1T25BWHo2TVd6YlZDN2dfZm5pWjNRaTI2azQ2aHJ0MW1tS2lfcUJnR3YxeTA0aGVmQ2xYb3c2Y2k1RmtBUmZadnl2SkFnQ0dNZTJ4ZkJiYWw1cHFZRmdGenlXczdLdUZ3TUdtTnhleTRvN2F5V1lMMmotUUxnWlVMWVJGUjlEMXc?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Director, Strategic HR Business Partner at Albemarle Corporation",
+   "fecha": "2027-01-01T03:37:21+00:00",
+   "visto": "2027-01-01T17:45:17.978534-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLS1KNXdPdDNQTjJYdHNJa0ZsQnQySlNjU09sTThNYUE4VEFldFRneEFoeWVUdGdmRHZYeFQ4NlN2eTU1R3ROZXVTSzRJWGI1TF9fa3FreEZUUmZpM19ENGlWeUV6SVpiRkpWOF9VTGs3dGZ6Y1JRMDVCdWdkZFRHbzJR?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Multiskilled Operators at Glencore Australia",
+   "fecha": "2027-01-01T03:37:20+00:00",
+   "visto": "2027-01-01T17:45:17.978534-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oYmhXRG9HaUtiWS1rdmJteHRyZm01XzZvTHN3Y05kWi1OMEc1R0NYMGdjRG9HOEx4cmpZcFBBS0EtZjJlTzNZbDRhdkpvTjV6cTFiaHdGN005YU0wTTZTS3FFTFNNdkwxUkVqVg?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Principal Strategy, Portfolio & Governance | BHP Chile at BHP Group",
+   "fecha": "2027-01-01T03:37:18+00:00",
+   "visto": "2027-01-01T17:45:17.978534-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMzVSOURzR3ZpdElvcWYwTGJwWFpGZkJ6djNnOTQwWjhCSVkyX1VXemM0QXdFY05jNXdrWVN4eThOUF9YNzlnbVowNGdUYTN0R012NUdHbnhjVDBxWE9rLUFpZ3ZEVlBtbkk4b1F0NThEWnQ5TFhCTHVrOVdNeS1GRVV0V3FEN3ZPbk5QclRrUkFpOWJPR3c?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Reliability Engineer II - Planning Maintenance at Freeport-McMoRan",
+   "fecha": "2027-01-01T03:36:21+00:00",
+   "visto": "2027-01-01T17:45:17.978534-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcU80aGMwQVRnZ2dRdEcwQl9paDJmcGZXbDhIRUV3d05vOVNLUEx1RTFhWnN2Nmc5Y2VPaVYyUlZZRWZvZUhQeDhiRFBVTnZCZWFSYkFjYjNEUmhzaGNydjVQc0hEZTBIMzMxbEhSazdaV05hNVp6cUoyR0NHRDRCVWV3c1ZGQ3Zqb1E?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Gold Price Canada Today | Live Gold Price in CAD",
+   "fecha": "2027-01-01T19:00:04+00:00",
+   "visto": "2027-01-01T17:45:17.978534-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMHM0YXN3UkRUdlVZXzdrUjJmSHh5eFZ6Q0pSOVhYV1pLU0VzSXNhWGRVREpJbm9uX3pvSkZsMDNVRmg4a3JPYXlTY2N3OEF5Wm00MA?oc=5",
+     "dominio": "kitco.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2027-01-01T16:45:37.871003-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T17:15:17.613009-05:00"
+   "ultimo_ok": "2027-01-01T17:45:17.978534-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T17:15:17.613009-05:00",
+   "ultimo_ok": "2027-01-01T17:45:17.978534-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T17:15:17.613009-05:00",
+   "ultimo_ok": "2027-01-01T17:45:17.978534-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T17:15:17.613009-05:00"
+   "ultimo_ok": "2027-01-01T17:45:17.978534-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T17:15:17.613009-05:00"
+   "ultimo_ok": "2027-01-01T17:45:17.978534-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T17:15:17.613009-05:00"
+   "ultimo_ok": "2027-01-01T17:45:17.978534-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T16:45:37.871003-05:00",
+   "ultimo_ok": "2027-01-01T17:45:17.978534-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T16:45:37.871003-05:00"
+   "ultimo_ok": "2027-01-01T17:45:17.978534-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T16:45:37.871003-05:00"
+   "ultimo_ok": "2027-01-01T17:45:17.978534-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T16:45:37.871003-05:00"
+   "ultimo_ok": "2027-01-01T17:45:17.978534-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
