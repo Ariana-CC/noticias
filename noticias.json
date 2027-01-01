@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "​Desgaste de equipos en minería: ¿cuánto pueden costar las paradas no programadas?",
-   "fecha": "2026-12-29T09:44:00+00:00",
-   "visto": "2026-12-29T05:15:19.493473-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Gestión",
-     "url": "https://gestion.pe/economia/empresas/desgaste-de-equipos-en-la-mineria-peruana-cuanto-cuestan-las-paradas-no-programadas-noticia/",
-     "dominio": "gestion.pe"
-    }
-   ]
-  },
-  {
    "titulo": "Sistema eléctrico en emergencia: ¿medidas impactarían en tarifa de luz? Esto responde Minem",
    "fecha": "2026-12-29T10:35:00+00:00",
    "visto": "2026-12-29T05:45:21.102525-05:00",
@@ -5611,59 +5594,78 @@
      "dominio": "andina.pe"
     }
    ]
+  },
+  {
+   "titulo": "Freeport-McMoRan Inc. (1FCX.MI) Insider Ownership & Holdings - Yahoo Finance",
+   "fecha": "2027-01-01T03:59:39+00:00",
+   "visto": "2027-01-01T05:45:14.012761-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WSUtaQnhuRERsYW5aREVHYjUtZENTb3ZENTVrM3czcE9CaHM5SmxiWGV5YXpiY1diczZiQ041Vm1EeUdCcHFRZVNjQkhEZ3k5YU5hcUZIRUlMTjhvMFE1ZUJUbU9tUnZ5RFE?oc=5",
+     "dominio": "ca.finance.yahoo.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 6,
+   "fallas": 7,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2027-01-01T02:15:35.957158-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T05:15:16.073008-05:00"
+   "ultimo_ok": "2027-01-01T05:45:14.012761-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T05:15:16.073008-05:00",
+   "ultimo_ok": "2027-01-01T05:45:14.012761-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T05:15:16.073008-05:00",
+   "ultimo_ok": "2027-01-01T05:45:14.012761-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T05:15:16.073008-05:00"
+   "ultimo_ok": "2027-01-01T05:45:14.012761-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T05:15:16.073008-05:00"
+   "ultimo_ok": "2027-01-01T05:45:14.012761-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T05:15:16.073008-05:00"
+   "ultimo_ok": "2027-01-01T05:45:14.012761-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T04:45:14.377892-05:00",
+   "ultimo_ok": "2027-01-01T05:45:14.012761-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T04:45:14.377892-05:00"
+   "ultimo_ok": "2027-01-01T05:45:14.012761-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T04:45:14.377892-05:00"
+   "ultimo_ok": "2027-01-01T05:45:14.012761-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T04:45:14.377892-05:00"
+   "ultimo_ok": "2027-01-01T05:45:14.012761-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
