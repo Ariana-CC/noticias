@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Ley MAPE: Minem articula con plantas de beneficio para fortalecer formalización y trazabilidad de minerales",
-   "fecha": "2026-12-29T12:21:54+00:00",
-   "visto": "2026-12-29T07:45:22.368738-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/actualidad/ley-mape-minem-articula-con-plantas-de-beneficio-para-fortalecer-formalizacion-y-trazabilidad-de-minerales/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "These 3 Mining Stocks Pay Dividends and One Is Selling Copper for Nearly 40% More Than a Year Ago",
-   "fecha": "2026-12-29T12:17:30+00:00",
-   "visto": "2026-12-29T07:45:22.368738-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Yahoo Finance",
-     "url": "https://247wallst.com/investing/2026/12/29/these-3-mining-stocks-pay-dividends-and-one-is-selling-copper-for-nearly-40-more-than-a-year-ago/?.tsrc=rss",
-     "dominio": "feeds.finance.yahoo.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Indonesian mining shares drop after new 60% government levy ruling",
-   "fecha": "2026-12-29T12:39:08+00:00",
-   "visto": "2026-12-29T07:45:22.368738-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaFFBR3c5dzlBX3FvMHhnRkl1R1dVckw4QVY2UXVtN0c0MzRsTWxDeldYaUV0dXNtQzVpWkNvOXNnZWFnS1puNXM2dkdNV2s5X3hSWUp1N2VPWEFIVk5DYWVjQ3YwS0RRV2d2NzdycDAyTVd5eHlLTDlWZG1uODdPVElJZ0dySThVbzljaHdrR1dDX1F6QWdrRg?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
    "titulo": "Rómulo Mucho: Perú debe acelerar proyectos de cobre ante el creciente déficit mundial del metal",
    "fecha": "2026-12-29T13:40:46+00:00",
    "visto": "2026-12-29T08:45:20.193420-05:00",
@@ -5585,35 +5534,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2027-01-01T06:45:27.538794-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T07:45:15.091089-05:00"
+   "ultimo_ok": "2027-01-01T08:15:15.027441-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T07:45:15.091089-05:00",
+   "ultimo_ok": "2027-01-01T08:15:15.027441-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T07:45:15.091089-05:00",
+   "ultimo_ok": "2027-01-01T08:15:15.027441-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T07:45:15.091089-05:00"
+   "ultimo_ok": "2027-01-01T08:15:15.027441-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T07:45:15.091089-05:00"
+   "ultimo_ok": "2027-01-01T08:15:15.027441-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T07:45:15.091089-05:00"
+   "ultimo_ok": "2027-01-01T08:15:15.027441-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5637,27 +5586,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T07:15:14.934613-05:00",
+   "ultimo_ok": "2027-01-01T08:15:15.027441-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T07:15:14.934613-05:00",
+   "ultimo_ok": "2027-01-01T08:15:15.027441-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SQM%22%20OR%20%22Grupo%20CAP%22%20OR%20%22CAP%20S"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T07:15:14.934613-05:00",
+   "ultimo_ok": "2027-01-01T08:15:15.027441-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Per%C3%BA%20%28cobre%20OR%20oro%20OR%"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T07:15:14.934613-05:00",
+   "ultimo_ok": "2027-01-01T08:15:15.027441-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Aelmercurio.com%20OR%20site%3Abnamericas.co"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T07:15:14.934613-05:00",
+   "ultimo_ok": "2027-01-01T08:15:15.027441-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asemanaeconomica.com%20%28miner%C3%ADa%20OR%20"
   }
  },
