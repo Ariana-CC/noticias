@@ -1,95 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Congreso Futuro pone fin al auspicio de Anglo American tras la crisis de Los Bronces, según La Tercera",
-   "fecha": "2026-12-29T18:15:26+00:00",
-   "visto": "2026-12-29T17:45:19.991162-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa2hDbjhSZjN0a21hNUlpbW5fM2tXalpYTmR6dnk2bExNMWM2dkhYdlhwenBVTFJkR0VCU2dfbkd5M1pKazFydDRVWWE1YVdyUHNFeV9lb1RXWmpuZ3ZPdlpmbWlJa1pkS2VWTlFia3BrM09nY09XSkUyeXZydHpPcXdac2c0MC1iZUFUQmNSeHJzOGk4MmtFamYtZEI1RU5jOHNjZjJPTFlGcm15bmF5NmNWVjJNUldURF9Xek9Gam9UQQ?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Evacúan la Torre Titanium por un sobre dirigido a Anglo American que solo contenía cartas",
-   "fecha": "2026-12-29T18:16:02+00:00",
-   "visto": "2026-12-29T17:45:19.991162-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT1VyRFdBbi04YlhLY1U0OXdnTTlLR0tOSUJZOVl1dG1iS1laRTU1SXV6R0ctcTN2RFhneVRTUlpCaHlXUDJjUFpXQllkZzk4MkYxVk1VcGVvREdXVEJabHNmWjMtaXQyYl9va0gtMmVoLXB4aGlrLUM1b1BtMnlnbDRLbE80cGpDOXdTbmFqQ29SckNtWV95UHZDSjdvTEdXRVprQ25WY210Q0QyOEg0dzB3?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Gold price faces a mixed monetary policy landscape in 2027",
-   "fecha": "2026-12-29T22:15:12+00:00",
-   "visto": "2026-12-29T17:45:19.991162-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdHZlQzNPM3FreUREZVpTLVBQLVBZRXNTQnBsY0xCMVVMX004Vmc5ZERRN1V4dVlzYzhGYmtKcWhHTTdIejk2a1Vkd2V0NnFMc0lkN20wNUkteXkzWXVQdUlnMXEwT005T2hnaDBXcUtpWFV2eGg4dUZza1psY1ZSdWJ1QmNiXzNPUG5Fd0xsSlhKNERxUTVqbmFxcHZIOU1Q?oc=5",
-     "dominio": "kitco.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Southern Copper (SCCO) Registers a Bigger Fall Than the Market: Important Facts to Note",
-   "fecha": "2026-12-29T21:50:05+00:00",
-   "visto": "2026-12-29T18:15:24.307782-05:00",
-   "empresas": [
-    "SCCO"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/southern-copper-scco-registers-bigger-215005239.html?.tsrc=rss",
-     "dominio": "feeds.finance.yahoo.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Freeport-McMoRan (FCX) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-   "fecha": "2026-12-29T21:45:04+00:00",
-   "visto": "2026-12-29T18:15:24.307782-05:00",
-   "empresas": [
-    "FCX"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/freeport-mcmoran-fcx-sees-more-214504029.html?.tsrc=rss",
-     "dominio": "feeds.finance.yahoo.com"
-    }
-   ]
-  },
-  {
    "titulo": "El cobre cotiza a US$5,41 por libra en Londres, pero su promedio acumulado de 2026 sigue sobre US$6",
    "fecha": "2026-12-29T18:16:28+00:00",
    "visto": "2026-12-29T19:45:19.325073-05:00",
@@ -5145,35 +5056,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2027-01-01T16:45:37.871003-05:00"
+   "ultimo_ok": "2027-01-01T18:15:32.245377-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T17:45:17.978534-05:00"
+   "ultimo_ok": "2027-01-01T18:15:32.245377-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T17:45:17.978534-05:00",
+   "ultimo_ok": "2027-01-01T18:15:32.245377-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2027-01-01T17:45:17.978534-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T17:45:17.978534-05:00"
+   "ultimo_ok": "2027-01-01T18:15:32.245377-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T17:45:17.978534-05:00"
+   "ultimo_ok": "2027-01-01T18:15:32.245377-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T17:45:17.978534-05:00"
+   "ultimo_ok": "2027-01-01T18:15:32.245377-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5197,27 +5108,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T17:15:17.613009-05:00",
+   "ultimo_ok": "2027-01-01T18:15:32.245377-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T17:15:17.613009-05:00",
+   "ultimo_ok": "2027-01-01T18:15:32.245377-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SQM%22%20OR%20%22Grupo%20CAP%22%20OR%20%22CAP%20S"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T17:15:17.613009-05:00",
+   "ultimo_ok": "2027-01-01T18:15:32.245377-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Per%C3%BA%20%28cobre%20OR%20oro%20OR%"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T17:15:17.613009-05:00",
+   "ultimo_ok": "2027-01-01T18:15:32.245377-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Aelmercurio.com%20OR%20site%3Abnamericas.co"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T17:15:17.613009-05:00",
+   "ultimo_ok": "2027-01-01T18:15:32.245377-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
