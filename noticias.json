@@ -5562,59 +5562,76 @@
      "dominio": "rumbominero.com"
     }
    ]
+  },
+  {
+   "titulo": "Borealis Mining Co. Ltd. (BORMF) Financials - The Wall Street Journal",
+   "fecha": "2026-12-31T20:56:00+00:00",
+   "visto": "2027-01-01T06:45:27.538794-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMFhvV0h4NG14bzFYLTRJc0lzaWpIMS1oamtveVVfNzBrdVpHRnBQLWo4ZXUtLTBIOG41ZUg4emtnNEh4TFkzeHpqNzlOMFBsUmFSaThWa0xlZjM3UU4yQ0d0ejhXbFZiSlF6Njk3cnE5aXhlNDZXMXBYUzV4VC1FUlNiRlY?oc=5",
+     "dominio": "wsj.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 8,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2027-01-01T02:15:35.957158-05:00"
+   "ultimo_ok": "2027-01-01T06:45:27.538794-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T06:15:16.851903-05:00"
+   "ultimo_ok": "2027-01-01T06:45:27.538794-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T06:15:16.851903-05:00",
+   "ultimo_ok": "2027-01-01T06:45:27.538794-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T06:15:16.851903-05:00",
+   "ultimo_ok": "2027-01-01T06:45:27.538794-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T06:15:16.851903-05:00"
+   "ultimo_ok": "2027-01-01T06:45:27.538794-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T06:15:16.851903-05:00"
+   "ultimo_ok": "2027-01-01T06:45:27.538794-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T06:15:16.851903-05:00"
+   "ultimo_ok": "2027-01-01T06:45:27.538794-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T05:45:14.012761-05:00",
+   "ultimo_ok": "2027-01-01T06:45:27.538794-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T05:45:14.012761-05:00"
+   "ultimo_ok": "2027-01-01T06:45:27.538794-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T05:45:14.012761-05:00"
+   "ultimo_ok": "2027-01-01T06:45:27.538794-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T05:45:14.012761-05:00"
+   "ultimo_ok": "2027-01-01T06:45:27.538794-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
