@@ -1,74 +1,6 @@
 {
  "items": [
   {
-   "titulo": "TLC Perú y Corea del Sur: zinc, industria naval y nuevas oportunidades",
-   "fecha": "2026-12-29T04:15:00+00:00",
-   "visto": "2026-12-29T06:45:35.131342-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Gestión",
-     "url": "https://gestion.pe/g-de-gestion/columnistas/tlc-peru-y-corea-del-sur-zinc-industria-naval-y-nuevas-oportunidades-noticia/",
-     "dominio": "gestion.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Divemotor alista taller para Quellaveco y va por US$ 230 millones en buses y vans",
-   "fecha": "2026-12-29T00:30:00+00:00",
-   "visto": "2026-12-29T06:45:35.131342-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Gestión",
-     "url": "https://gestion.pe/economia/empresas/divemotor-y-su-apuesta-por-quellaveco-el-plan-para-su-negocio-de-buses-y-vans-en-2027-noticia/",
-     "dominio": "gestion.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Cómo trabajar en Codelco 2027: portal de postulación, divisiones, requisitos y consejos para entrar",
-   "fecha": "2026-12-29T05:31:30+00:00",
-   "visto": "2026-12-29T06:45:35.131342-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdGdNbXl2aFdrT1FoY3psTUtqajdHR3RUVDRjV3ZBWkRpZE1CQUZhYlBDSm04TnRNcWtxN08tenk0RS1ackNIek1vaUU3ZG1kV2FEbVkyN3h2ZWRfaklLOGJYbktEUFZJcVVtOXZkVDUxa0xLUDFtMEV5b25CdXZpeA?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Alejandro Indacochea: “No tenemos ningún nuevo proyecto minero en camino”",
-   "fecha": "2026-12-29T11:37:38+00:00",
-   "visto": "2026-12-29T07:00:29.767192-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/alejandro-indacochea-proyecto-minero-camino/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
    "titulo": "Ley MAPE: Minem articula con plantas de beneficio para fortalecer formalización y trazabilidad de minerales",
    "fecha": "2026-12-29T12:21:54+00:00",
    "visto": "2026-12-29T07:45:22.368738-05:00",
@@ -4895,7 +4827,7 @@
    "fecha": "2026-12-31T20:02:18+00:00",
    "visto": "2026-12-31T15:15:16.193988-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4912,7 +4844,7 @@
    "fecha": "2026-12-31T20:37:13+00:00",
    "visto": "2026-12-31T15:45:22.965760-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4929,7 +4861,7 @@
    "fecha": "2026-12-31T20:41:19+00:00",
    "visto": "2026-12-31T15:45:22.965760-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4948,7 +4880,7 @@
    "empresas": [
     "FCX"
    ],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": true,
    "evento_alerta": true,
@@ -4980,7 +4912,7 @@
    "fecha": "2026-12-31T17:10:57+00:00",
    "visto": "2026-12-31T15:45:22.965760-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -4997,7 +4929,7 @@
    "fecha": "2026-12-31T20:02:44+00:00",
    "visto": "2026-12-31T15:45:22.965760-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5014,7 +4946,7 @@
    "fecha": "2026-12-30T21:00:00+00:00",
    "visto": "2026-12-31T15:45:22.965760-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5031,7 +4963,7 @@
    "fecha": "2026-12-31T12:26:00+00:00",
    "visto": "2026-12-31T15:45:22.965760-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5048,7 +4980,7 @@
    "fecha": "2026-12-31T18:17:22+00:00",
    "visto": "2026-12-31T15:45:22.965760-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5065,7 +4997,7 @@
    "fecha": "2026-12-31T16:51:20+00:00",
    "visto": "2026-12-31T15:45:22.965760-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5084,7 +5016,7 @@
    "empresas": [
     "FCX"
    ],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5101,7 +5033,7 @@
    "fecha": "2026-12-31T20:56:14+00:00",
    "visto": "2026-12-31T16:45:18.971391-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5118,7 +5050,7 @@
    "fecha": "2026-12-31T15:59:47+00:00",
    "visto": "2026-12-31T16:45:18.971391-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5135,7 +5067,7 @@
    "fecha": "2026-12-31T21:49:41+00:00",
    "visto": "2026-12-31T17:15:16.882522-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5152,7 +5084,7 @@
    "fecha": "2026-12-31T15:13:22+00:00",
    "visto": "2026-12-31T17:15:16.882522-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5169,7 +5101,7 @@
    "fecha": "2026-12-31T22:33:19+00:00",
    "visto": "2026-12-31T17:45:18.906364-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": true,
    "evento_alerta": true,
@@ -5186,7 +5118,7 @@
    "fecha": "2026-12-31T22:31:37+00:00",
    "visto": "2026-12-31T17:45:18.906364-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5203,7 +5135,7 @@
    "fecha": "2026-12-31T22:02:15+00:00",
    "visto": "2026-12-31T17:45:18.906364-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5222,7 +5154,7 @@
    "empresas": [
     "FCX"
    ],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5239,7 +5171,7 @@
    "fecha": "2027-01-01T00:42:02+00:00",
    "visto": "2026-12-31T19:45:21.507894-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5256,7 +5188,7 @@
    "fecha": "2027-01-01T00:10:43+00:00",
    "visto": "2026-12-31T19:45:21.507894-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5273,7 +5205,7 @@
    "fecha": "2027-01-01T00:43:07+00:00",
    "visto": "2026-12-31T20:15:19.584308-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5290,7 +5222,7 @@
    "fecha": "2026-12-31T05:01:00+00:00",
    "visto": "2026-12-31T20:15:19.584308-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5307,7 +5239,7 @@
    "fecha": "2027-01-01T00:54:52+00:00",
    "visto": "2026-12-31T21:45:16.273909-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5324,7 +5256,7 @@
    "fecha": "2027-01-01T03:32:19+00:00",
    "visto": "2026-12-31T22:45:15.299101-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5341,7 +5273,7 @@
    "fecha": "2026-12-31T22:06:00+00:00",
    "visto": "2026-12-31T22:45:15.299101-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5360,7 +5292,7 @@
    "empresas": [
     "FCX"
    ],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5377,7 +5309,7 @@
    "fecha": "2026-12-31T03:56:21+00:00",
    "visto": "2026-12-31T23:45:16.038495-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5394,7 +5326,7 @@
    "fecha": "2026-12-31T16:50:56+00:00",
    "visto": "2026-12-31T23:45:16.038495-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5411,7 +5343,7 @@
    "fecha": "2027-01-01T03:00:00+00:00",
    "visto": "2027-01-01T01:15:19.877601-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5428,7 +5360,7 @@
    "fecha": "2026-12-31T14:30:00+00:00",
    "visto": "2027-01-01T01:45:31.632860-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5445,7 +5377,7 @@
    "fecha": "2026-12-31T18:23:00+00:00",
    "visto": "2027-01-01T02:45:14.522290-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5462,7 +5394,7 @@
    "fecha": "2026-12-31T17:42:00+00:00",
    "visto": "2027-01-01T02:45:14.522290-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5481,7 +5413,7 @@
    "empresas": [
     "FCX"
    ],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5498,7 +5430,7 @@
    "fecha": "2026-12-31T22:06:00+00:00",
    "visto": "2027-01-01T03:45:19.483283-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5515,7 +5447,7 @@
    "fecha": "2026-12-31T17:55:00+00:00",
    "visto": "2027-01-01T04:15:16.291706-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5534,7 +5466,7 @@
    "empresas": [
     "FCX"
    ],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5551,7 +5483,7 @@
    "fecha": "2027-01-01T11:00:00+00:00",
    "visto": "2027-01-01T06:15:16.851903-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5568,7 +5500,7 @@
    "fecha": "2026-12-31T20:56:00+00:00",
    "visto": "2027-01-01T06:45:27.538794-05:00",
    "empresas": [],
-   "enviado": false,
+   "enviado": true,
    "alertado": false,
    "evento": false,
    "evento_alerta": false,
@@ -5583,35 +5515,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2027-01-01T06:45:27.538794-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T06:45:27.538794-05:00"
+   "ultimo_ok": "2027-01-01T07:00:23.258985-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T06:45:27.538794-05:00",
+   "ultimo_ok": "2027-01-01T07:00:23.258985-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T06:45:27.538794-05:00",
+   "ultimo_ok": "2027-01-01T07:00:23.258985-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T06:45:27.538794-05:00"
+   "ultimo_ok": "2027-01-01T07:00:23.258985-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T06:45:27.538794-05:00"
+   "ultimo_ok": "2027-01-01T07:00:23.258985-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T06:45:27.538794-05:00"
+   "ultimo_ok": "2027-01-01T07:00:23.258985-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5635,31 +5567,31 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T06:15:16.851903-05:00",
+   "ultimo_ok": "2027-01-01T07:00:23.258985-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T06:15:16.851903-05:00",
+   "ultimo_ok": "2027-01-01T07:00:23.258985-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SQM%22%20OR%20%22Grupo%20CAP%22%20OR%20%22CAP%20S"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T06:15:16.851903-05:00",
+   "ultimo_ok": "2027-01-01T07:00:23.258985-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Per%C3%BA%20%28cobre%20OR%20oro%20OR%"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T06:15:16.851903-05:00",
+   "ultimo_ok": "2027-01-01T07:00:23.258985-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Aelmercurio.com%20OR%20site%3Abnamericas.co"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T06:15:16.851903-05:00",
+   "ultimo_ok": "2027-01-01T07:00:23.258985-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asemanaeconomica.com%20%28miner%C3%ADa%20OR%20"
   }
  },
- "ultima_edicion": "2026-12-31T15:01:14.284578-05:00",
+ "ultima_edicion": "2027-01-01T07:01:15.678610-05:00",
  "alertas_por_dia": {
   "2027-01-01": 0
  },
