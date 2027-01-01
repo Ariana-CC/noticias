@@ -1,40 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Lithium Energi Exploration Inc. (LXENF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-28T16:57:00+00:00",
-   "visto": "2026-12-29T00:45:20.829465-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZGRGWERiaXVMZXRXQXVQQllRbXM0V2p5Vm9LZUhscmpsZ194VlY5SUhDN1d3Q1dKMG9jQ0NVZTh6dTc2cVRpUk9BdXhhcXpzQTZoVjBsZExMTTZQbXFXNVEzbHI4a0k2eW9nRmRjQzJjMFVXLXhWUUlyQnhqdUR5cEFvUlI?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Gold X2 Mining Inc. (AUXX) Financials - The Wall Street Journal",
-   "fecha": "2026-12-28T23:07:00+00:00",
-   "visto": "2026-12-29T00:45:20.829465-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83UEZWVnRDZDl0alhPTmktV2RobzY4c3ZrYWpQejNtaU9HbEVtaTRoaktxdmV2SG50WGNmYUZpME9FZl9TMEp3VWhZdndyV2RmZEw4RFMyMDZYVDgyLXRWMTVCb1h6aFJhZVNKMDZHSW01S2VqaEJkWmUzcnFmR2M?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "La soledad de Anglo American",
    "fecha": "2026-12-28T23:34:33+00:00",
    "visto": "2026-12-29T02:15:37.607290-05:00",
@@ -5609,39 +5575,56 @@
      "dominio": "wsj.com"
     }
    ]
+  },
+  {
+   "titulo": "Anuncio de Trump sobre aranceles al cobre impulsa acciones de mineras mexicanas",
+   "fecha": "2027-01-01T03:00:00+00:00",
+   "visto": "2027-01-01T01:15:19.877601-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVkc2LThSTWhxMWZ5emFRM0F3b1hZMEdaWU5UVXR4VzF3RGgxU25WRmlvdkc5M1lXRnRIamEtMnAtdEFEZFJxbHJyVXVDa3pUV1ZvSXV5dzA0bXoxS1Y4ZXM5aUFaUzlnTE1DcnVJZ1NLV1FEWXFKdndhdnNIQWp0MjcwUzlCbVdYVkJKZ0RLdENtMnotT1FEYlZWUS1wWjNxeVNiUi1EYVdWdk02QjBwNGp0MGo4aGFGcWxxYW5ib9IB2gFBVV95cUxQNUI4NEtXMGxQNjd2Y1BKZ2lUTEVVZWFldkF5dEJ5ZENJTUc3TTB4bEF4bjZjRzZLSm56RXpURjFRSXlIWmRzbUkxc0M5blNyOTl3OHJORVNzTjBmT1gwUmVGbW5hV2xXVGVTWHZzSndITXRUM0xtQ19VWFNlYU1vY0dXc0g0eEZ1S211REMxVWlpVUN5TGZtWGhxdWR4OXRZVDlLMnRGN0FGTDg0bXU0UHJxN1VLS3ZqSktxTURYTXFsSkV4eVlyNVBneGJ3QS1BYmM1ZS0xZWh6QQ?oc=5",
+     "dominio": "infobae.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 7,
+   "fallas": 8,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2026-12-31T21:15:36.263088-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T00:45:16.317132-05:00"
+   "ultimo_ok": "2027-01-01T01:15:19.877601-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T00:45:16.317132-05:00",
+   "ultimo_ok": "2027-01-01T01:15:19.877601-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T00:45:16.317132-05:00",
+   "ultimo_ok": "2027-01-01T01:15:19.877601-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T00:45:16.317132-05:00"
+   "ultimo_ok": "2027-01-01T01:15:19.877601-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T00:45:16.317132-05:00"
+   "ultimo_ok": "2027-01-01T01:15:19.877601-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T00:45:16.317132-05:00"
+   "ultimo_ok": "2027-01-01T01:15:19.877601-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5665,27 +5648,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T00:15:18.153063-05:00",
+   "ultimo_ok": "2027-01-01T01:15:19.877601-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T00:15:18.153063-05:00",
+   "ultimo_ok": "2027-01-01T01:15:19.877601-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T00:15:18.153063-05:00",
+   "ultimo_ok": "2027-01-01T01:15:19.877601-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T00:15:18.153063-05:00",
+   "ultimo_ok": "2027-01-01T01:15:19.877601-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T00:15:18.153063-05:00",
+   "ultimo_ok": "2027-01-01T01:15:19.877601-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
