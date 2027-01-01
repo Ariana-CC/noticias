@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Perú superó los 65.000 millones de dólares en exportaciones mineras a septiembre de 2026",
-   "fecha": "2026-12-29T02:01:00+00:00",
-   "visto": "2026-12-28T21:15:18.808743-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORGExVVJwX1htVmJxbUVxcUFPdW1zb2FERzlmd2FnR1FlUTEwS0c4T09fVkJpNzRyeGtOR09jWFVWd3hCem92SjFiSjFFdV9DMkVSSmR4NGs5S3ZGOWdfMUFtRE4xeDdMQXV0XzIwX21VZmczYWhlLTRkczF6cG5oc1lmUVFpU2xzd05MM0tZaUZ6dWhadGtlUVhKOEFyOGVjdlZ6b2FWaUlwQ1JtUnlmS3ZndGp5VVpXNkZoWEJHTVZKcENnSFd2UW1XQWhhcy1sNWpyM0hVa9IB8gFBVV95cUxOLUZXX2FOa3BreVlHWDI4V0E0RU9FZ1BFLWR3VzQwQVY1ZnVtWjJVbUlhTzlQSXhia3RlZU1ON3NHTHlxMlNzaUEtTWYtblZMNk5BYUJwQ2ZuVExVc1hRNUZZTzQ1M3dyYWhOd3U3dzBjNk5yeDRvZWxiRGNaRDJ0cElSemtqbHQyLXR1YXduS01TeXhkakV6Szh5aEJOeDJhXzFaR180U2ZrblBkSExKSkEwaFNsMG1KSk9QcVF1ZVkwaE1fS2tpdjE5MTVOaUR2TjBxeGw2RjJJX21ycHBXQ0hBd0hDaFNhdjV4SXZobV9DUQ?oc=5",
-     "dominio": "infobae.com"
-    }
-   ]
-  },
-  {
    "titulo": "US-based Virtus secures $475 million financing for Congo copper, cobalt mines",
    "fecha": "2026-12-28T13:18:58+00:00",
    "visto": "2026-12-28T22:45:21.585679-05:00",
@@ -5661,33 +5644,33 @@
   "Semana Económica": {
    "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2026-12-31T20:45:39.977131-05:00"
+   "ultimo_ok": "2026-12-31T21:15:36.263088-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T20:45:39.977131-05:00"
+   "ultimo_ok": "2026-12-31T21:15:36.263088-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T20:45:39.977131-05:00",
+   "ultimo_ok": "2026-12-31T21:15:36.263088-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_ok": "2026-12-31T20:15:19.584308-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T20:45:39.977131-05:00"
+   "ultimo_ok": "2026-12-31T21:15:36.263088-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T20:45:39.977131-05:00"
+   "ultimo_ok": "2026-12-31T21:15:36.263088-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T20:45:39.977131-05:00"
+   "ultimo_ok": "2026-12-31T21:15:36.263088-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5711,27 +5694,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T20:15:19.584308-05:00",
+   "ultimo_ok": "2026-12-31T21:15:36.263088-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T20:15:19.584308-05:00",
+   "ultimo_ok": "2026-12-31T21:15:36.263088-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T20:15:19.584308-05:00",
+   "ultimo_ok": "2026-12-31T21:15:36.263088-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2026-12-31T20:15:19.584308-05:00",
+   "ultimo_ok": "2026-12-31T21:15:36.263088-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 1,
-   "ultimo_ok": "2026-12-31T19:15:14.959820-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2026-12-31T21:15:36.263088-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
