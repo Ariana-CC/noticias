@@ -1,142 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Fistrap Cusco lidera jornadas de capacitación para mineros artesanales",
-   "fecha": "2026-12-30T14:32:59+00:00",
-   "visto": "2026-12-30T09:45:21.263820-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/cusco-jornadas-capacitacion-mineros-artesanales/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Cajamarca: Dictan nueve meses de prisión preventiva para dos investigados por minería ilegal",
-   "fecha": "2026-12-30T14:22:33+00:00",
-   "visto": "2026-12-30T09:45:21.263820-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/cajamarca-prision-preventiva-mineria-ilegal/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Toledo rebate al superintendente del Medio Ambiente por falta de recursos para fiscalizar y Mas raya la cancha a Anglo American: “El que contamina, paga”",
-   "fecha": "2026-12-30T14:41:45+00:00",
-   "visto": "2026-12-30T09:45:21.263820-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/economia-y-politica/politica/toledo-rebate-al-superintendente-de-medio-ambiente-por-falta-de-recursos",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Aprueban la mayor Declaración de Impacto Ambiental de la historia de Chile: BHP invertirá US$ 5.150 millones en Escondida",
-   "fecha": "2026-12-30T14:33:47+00:00",
-   "visto": "2026-12-30T09:45:21.263820-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Diario Financiero",
-     "url": "http://www.df.cl/empresas/mineria/aprueban-la-mayor-declaracion-de-impacto-ambiental-de-la-historia-de-chile",
-     "dominio": "df.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "From dusty govt lists to $40 billion in deals: Most popular rare earth and critical minerals stories of 2026",
-   "fecha": "2026-12-30T14:28:12+00:00",
-   "visto": "2026-12-30T09:45:21.263820-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://www.mining.com/rare-earth-critical-minerals-most-popular-stories-2026/",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Buenaventura Mining Co Inc (MBU.MU) Seasonal returns chart",
-   "fecha": "2026-12-29T07:32:05+00:00",
-   "visto": "2026-12-30T09:45:21.263820-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Yahoo Finance UK",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BTmpwOGNxM3AySkoyTDVCMXNDNEFLeXJ3TXQ2VDVWMk52a3NLZXkzYkt0X0ZUaTJrcnA4VUJzVGNxa1o2SG5fRm1IVXJmOWFJdkE5Z2RIMzRLa2MzOEo2emE3ZE4?oc=5",
-     "dominio": "uk.finance.yahoo.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Producción de cobre chileno suma tercera alza consecutiva en noviembre",
-   "fecha": "2026-12-30T14:28:00+00:00",
-   "visto": "2026-12-30T09:45:21.263820-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Reporte Minero",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeWVmSnpwZDZxMXdVMnBqeW8wWFJLbFlMRWlzTmMxLTl0TTVWUEJKamN0emlua3ZaVGVKWENjOGdpcFNEMkhzbnFmVXdjcUdsUEhCdlliQUVRSVo3LWJXaTctUkhJLXZ2aWFwdHhuVGNSUGJPZzlOYXhxbGx6d1MwbXcwMDNLN3pnYWxNU3UxaV90NVp5QXFZUHQteG01WFktdTFTQjVYWWRQQlA0RGJCTms0QUJ3S1U?oc=5",
-     "dominio": "reporteminero.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Los 10 videos más vistos de Reporte Minero en YouTube: cobre, tecnología y transición energética lideran las preferencias",
-   "fecha": "2026-12-30T14:12:00+00:00",
-   "visto": "2026-12-30T09:45:21.263820-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Reporte Minero",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVi1NeW8wQ0V4dk5jUVJiVDM4Qk80b0xRRTgzTFZTSlhDRURvQmRCRWY1azFjTmNxaHYta0UzcmNIa2dERlhjQ3ZzVXd5eGxIU3VPcEdpeGJlWktCMU9oc0U3RVp6YzVfSjN0UGZIYzBOMlNKUHBzTURfLXU2NU1GY0ZoSFYwN3pPTllQSVdNTHJ1NWRELVVaUWlNYktWWHBqNDZkckxn?oc=5",
-     "dominio": "reporteminero.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Anglo American anuncia fondo de ayuda por US$ 100 millones por emergencia ambiental en Los Bronces",
    "fecha": "2026-12-30T14:51:34+00:00",
    "visto": "2026-12-30T10:15:35.627239-05:00",
@@ -4688,35 +4552,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 0,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
-   "ultimo_ok": "2027-01-02T08:45:26.112019-05:00"
+   "ultimo_ok": "2027-01-02T10:15:30.892160-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T09:45:15.452476-05:00"
+   "ultimo_ok": "2027-01-02T10:15:30.892160-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T09:45:15.452476-05:00",
+   "ultimo_ok": "2027-01-02T10:15:30.892160-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2027-01-02T09:45:15.452476-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T09:45:15.452476-05:00"
+   "ultimo_ok": "2027-01-02T10:15:30.892160-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T09:45:15.452476-05:00"
+   "ultimo_ok": "2027-01-02T10:15:30.892160-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T09:45:15.452476-05:00"
+   "ultimo_ok": "2027-01-02T10:15:30.892160-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -4740,28 +4604,28 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T09:15:20.429849-05:00",
+   "ultimo_ok": "2027-01-02T10:15:30.892160-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T09:15:20.429849-05:00",
+   "ultimo_ok": "2027-01-02T10:15:30.892160-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SQM%22%20OR%20%22Grupo%20CAP%22%20OR%20%22CAP%20S"
   },
   "Google News: minería Perú": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2027-01-02T09:15:20.429849-05:00",
-   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Per%C3%BA%20%28cobre%20OR%20oro%20OR%"
+   "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2027-01-02T09:15:20.429849-05:00",
-   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Aelmercurio.com%20OR%20site%3Abnamericas.co"
+   "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_ok": "2027-01-02T09:15:20.429849-05:00",
-   "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Asemanaeconomica.com%20%28miner%C3%ADa%20OR%20"
+   "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
  "ultima_edicion": "2027-01-02T07:01:14.235896-05:00",
