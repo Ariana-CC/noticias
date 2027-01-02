@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Zeus North America Mining Corp. (ZUUZF) Financials - The Wall Street Journal",
-   "fecha": "2026-12-29T15:04:00+00:00",
-   "visto": "2026-12-30T00:45:21.696195-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JTGVibG9aMnJrbkVBLTVmaUJMR3FsNHFxU0x6T2Z2Y0tobDBnT0pxOEg5R0VyUy11Tk9VSDhZRlYxSS00bUNwVi1IMUVRUFduTk5hMklYWXd3WURqRmVGdm0wYi16VG5fSThmeU9mcW0zU3BKdENFUUhjWQ?oc=5",
-     "dominio": "wsj.com"
-    }
-   ]
-  },
-  {
    "titulo": "Lundin Mining Corp. ADR (LNDMY) Financials - The Wall Street Journal",
    "fecha": "2026-12-29T17:38:00+00:00",
    "visto": "2026-12-30T03:45:20.525711-05:00",
@@ -5039,39 +5022,58 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "Gráfico de acciones interactivo de SQM Jan 2027 30.000 call(SQM270115C00030000)",
+   "fecha": "2027-01-01T23:50:28+00:00",
+   "visto": "2027-01-02T01:15:14.837536-05:00",
+   "empresas": [
+    "SQM"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FLUUwVzhXc0dBMW52MUlPbmk1WFdTQVU2QlMtckRCWjdRb25QcmNGTFpINFZrZDJiMDhuNTkzTVBXX05xSFR2bkRseng2QVNueFYzRFd4QzRXZU1ybXZ6QU5TeXE0Umh2VUc4Mw?oc=5",
+     "dominio": "es.finance.yahoo.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 3,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2027-01-01T23:45:38.870510-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T00:45:16.628459-05:00"
+   "ultimo_ok": "2027-01-02T01:15:14.837536-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T00:45:16.628459-05:00",
+   "ultimo_ok": "2027-01-02T01:15:14.837536-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T00:45:16.628459-05:00",
+   "ultimo_ok": "2027-01-02T01:15:14.837536-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T00:45:16.628459-05:00"
+   "ultimo_ok": "2027-01-02T01:15:14.837536-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T00:45:16.628459-05:00"
+   "ultimo_ok": "2027-01-02T01:15:14.837536-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T00:45:16.628459-05:00"
+   "ultimo_ok": "2027-01-02T01:15:14.837536-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5095,27 +5097,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T00:15:15.870760-05:00",
+   "ultimo_ok": "2027-01-02T01:15:14.837536-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T00:15:15.870760-05:00",
+   "ultimo_ok": "2027-01-02T01:15:14.837536-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SQM%22%20OR%20%22Grupo%20CAP%22%20OR%20%22CAP%20S"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T00:15:15.870760-05:00",
+   "ultimo_ok": "2027-01-02T01:15:14.837536-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Per%C3%BA%20%28cobre%20OR%20oro%20OR%"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T00:15:15.870760-05:00",
+   "ultimo_ok": "2027-01-02T01:15:14.837536-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Aelmercurio.com%20OR%20site%3Abnamericas.co"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T00:15:15.870760-05:00",
+   "ultimo_ok": "2027-01-02T01:15:14.837536-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
