@@ -1,105 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Buenaventura y su plan por US$ 46.9 millones para La Zanja: los cambios en mina de oro",
-   "fecha": "2026-12-30T15:35:53+00:00",
-   "visto": "2026-12-30T11:15:20.150696-05:00",
-   "empresas": [
-    "BVN"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Gestión",
-     "url": "https://gestion.pe/economia/empresas/buenaventura-contempla-cambios-en-su-mina-de-oro-la-zanja-con-inversion-estimada-de-us-469-millones-noticia/",
-     "dominio": "gestion.pe"
-    },
-    {
-     "fuente": "El Comercio Perú",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbVJfaHhzV3RiTlhqeE1BTzhzSG1TQ21SZEFWS3pLcjdRUFdBdHRKVTVpVEZYdkxhaU9JWVlUdW1oUWZoc1pYZkRIMUhCWlpubmJYS2hhRjlrTFZyVmJtR25KeFRGWWZmYk9WRVM1bDhiTUZRZU5pXzgybUIwWll6SnRJX0F3X2trNWp5ZlJoQlhocG5TM2Fxc18wZnN4bHZrSnFRNGIzMHEwbHBFbUZfT3FxTU9Kb21hQWhmLUlTU1pqd9IB1gFBVV95cUxNX3lpUjY5WmhudUt4Z2lxVU4xLVRJbEQ4Rk15VnJqVDFRT2NUeEh2dmVOUHBFWXI2YUUzYkFia3VpSnYwZDlmYUpPWC1pXy1IdUdyeXh2a1Fybl93WTBETEhEVHJ4Mk9JeFdKRUJwLVZhM1FxOWkyOWNHUXV0YmlSU3lWRk51ZXQzZ0VhVFdqU0ptNWQ2dFR6cnphUzg3WXFGNkdUcHY2Wl9ZNGcxQ1FvaFJnUlhRN2hXT01URkNZVTJKTEpFTlVsUVctVHFHOTFQbUdkc1JR?oc=5",
-     "dominio": "elcomercio.pe"
-    },
-    {
-     "fuente": "El Comercio",
-     "url": "https://elcomercio.pe/economia/peru/buenaventura-proyecta-invertir-us469-millones-en-mina-de-oro-la-zanja-l-ultimas-noticia/",
-     "dominio": "elcomercio.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Mitsubishi y SQM: el proyecto de yodo que estudiaron en el norte de Chile",
-   "fecha": "2026-12-30T16:10:57+00:00",
-   "visto": "2026-12-30T11:15:20.150696-05:00",
-   "empresas": [
-    "SQM"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT1hXVUhkbVdaa0I4OFk2Q2NzVHlnSkNQd1VMR1J5QzR6bHplV3ROa1pLLXJ3Mk9ER3A2TGh4cVREVUQzMXppazhQaDdjUU1JQUx0QVVWaHhKaENUakRFSkszNnRDZHMxUTdaU0Z3WGp1TzAzVXUzc3RGQ0NNLTNjamdzQ2ZJTDJYZzRCajQ5TGVPeDJLUWxKSC1mQQ?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Plantean una agenda minera de largo plazo que trascienda los ciclos políticos y acelere las inversiones",
-   "fecha": "2026-12-30T16:03:15+00:00",
-   "visto": "2026-12-30T11:15:20.150696-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Instituto de Ingenieros de Minas del Perú - IIMP",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcUd2bE1VS1VEUHNMSUhqZTczTUdBRHVtMGtsOGtEeDliNjRoUVgxR0FtYm1NZy1NV3hTazJnWDhjcEdmTzNZZ2RSeldaMTRwYTMxWTBxemRxV09Mdk9zaDIwVnVpcjdrbzRMNHVOemxCZHg5X2kydzdYU2x4alozTlNtMVNzZ3R3Z1hKZGVNQVRXalhmRTQwb2VHS1VWUEk0a19HRDdERUtOUXVyWFZBZUtEOFpTdWdhTjhOQlRqRFF0azZScml6dHY1djd6NERTVnpDRzNWRQ?oc=5",
-     "dominio": "iimp.org.pe"
-    }
-   ]
-  },
-  {
-   "titulo": "Cómo China adquirió Las Bambas a Glencore en 2014 y ganó terreno en el cobre de Perú",
-   "fecha": "2026-12-30T16:02:20+00:00",
-   "visto": "2026-12-30T11:15:20.150696-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTXNOdldzYzZJWWsxOTVtb0c5YUxuMGoxTnNwM050TFVERC16dGlkSVlkY3R2T0czQ21yNWNJS1VkUzBtR0RJS0VpRFBCOUl0SmxnVHI2eUtRS2tGSjBPellpWWN4S2xxZ2pLQWpVdVRERExaSUNycnVncEVlMmhvTGRHUl9WNEs3V1dRS0dBcW5YenBxa0paMjcweEdUSnBLQ0s5WkRpS0hKczQ?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Wolfgang Grozo: “En 12 meses va a ser muy difícil que 31,000 mineros puedan formalizarse”",
-   "fecha": "2026-12-30T13:04:04+00:00",
-   "visto": "2026-12-30T11:15:20.150696-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQkRMT1FQUkFaOEhaMUdYSUFwak45WUd6c1o3Y1d4N1lEREpaNEFITE8tanJrNGlzX3hqelQ0UjNweERMV2tNNm42alllbmowTjdKY3cxcVJLUXR1ekdTOXJXWFctVnVOeXVIamExcFFDMW5zY1dtRV9aYUVrcG05Z21nNDBtSWRiZ281eXlONFRNb1hJMG9WZXhIbUdkQUwyODctTzUzVkpmdlBnVE1Bd2RxbFM3b2VVZEhsbXpvMWhvc2FGTzJfd1ZIT2xtUlFjTnc?oc=5",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
    "titulo": "Anglo American destinará US$ 100 millones para atender a afectados por derrames en mina Los Bronces",
    "fecha": "2026-12-30T16:45:21+00:00",
    "visto": "2026-12-30T11:45:20.895546-05:00",
@@ -4435,55 +4336,55 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 2,
+   "fallas": 3,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2027-01-02T10:15:30.892160-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T11:15:16.637653-05:00"
+   "ultimo_ok": "2027-01-02T11:45:18.322259-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T11:15:16.637653-05:00",
+   "ultimo_ok": "2027-01-02T11:45:18.322259-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T11:15:16.637653-05:00",
+   "ultimo_ok": "2027-01-02T11:45:18.322259-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T11:15:16.637653-05:00"
+   "ultimo_ok": "2027-01-02T11:45:18.322259-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T11:15:16.637653-05:00"
+   "ultimo_ok": "2027-01-02T11:45:18.322259-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T11:15:16.637653-05:00"
+   "ultimo_ok": "2027-01-02T11:45:18.322259-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T10:45:16.083928-05:00",
+   "ultimo_ok": "2027-01-02T11:45:18.322259-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2027-01-02T10:45:16.083928-05:00"
+   "ultimo_ok": "2027-01-02T11:45:18.322259-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2027-01-02T10:45:16.083928-05:00"
+   "ultimo_ok": "2027-01-02T11:45:18.322259-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Akitco.com%20OR%20site%3Awsj.com%29%20%28co",
-   "ultimo_ok": "2027-01-02T10:45:16.083928-05:00"
+   "ultimo_ok": "2027-01-02T11:45:18.322259-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
