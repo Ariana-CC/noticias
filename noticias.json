@@ -1,125 +1,6 @@
 {
  "items": [
   {
-   "titulo": "SNMPE asegura que Perú cuenta con capacidad suficiente para atender demanda eléctrica ante El Niño",
-   "fecha": "2026-12-30T15:27:35+00:00",
-   "visto": "2026-12-30T10:45:22.175218-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/actualidad/snmpe-asegura-que-peru-cuenta-con-capacidad-suficiente-para-atender-demanda-electrica-ante-el-nino/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Silver Bow Mining intercepta 13,3 metros con 337,5 g/t de plata equivalente en Montana",
-   "fecha": "2026-12-30T15:21:16+00:00",
-   "visto": "2026-12-30T10:45:22.175218-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/usa/silver-bow-mining-intercepta-133-metros-con-3375-g-t-de-plata-equivalente-en-montana/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Anglo American commits $100 million to urgent Chile relief",
-   "fecha": "2026-12-30T15:40:58+00:00",
-   "visto": "2026-12-30T10:45:22.175218-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://www.mining.com/anglo-american-commits-100-million-to-urgent-chile-relief/",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Codelco posee indirectamente el 20% de Anglo American Sur, la compañía propietaria de Los Bronces",
-   "fecha": "2026-12-30T14:54:16+00:00",
-   "visto": "2026-12-30T10:45:22.175218-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPREhpdHdzd3UzZmRQV0REVE81SWtGNkh0bVN0ck14enUwb21ObEt4YmwteGhSY2k2NEZBOEdGajQyNjhlOXhGc2cyM1VxX3EwUmRBMUlRa0JnUkw1MFJrUlJKTVNZN0FNVUFsRGJkUFpFNUtSd3Jtb0pmRXFhUEkyTVZydXkxbWlsSU9vVjlQMUc0Z0UtMFo1OUNvRklxUmRKUU9oWURRa1VmcWswd0tvVTBWVzZqVGVabWc?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Anglo American destinará 100 millones dólares para afectados directos por derrames mineros a río Chile",
-   "fecha": "2026-12-30T14:50:43+00:00",
-   "visto": "2026-12-30T10:45:22.175218-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODZlbnNtVzJLeUhsN05ZUW9vT0tMMEM3U3JWbTEyYUw1bWN1Y1R6ZkFBNTFubGFfMUFfWWh5Y3VpWXVENzNWblNfZmhoSWsxQzRLcXFGR29GMV94czBGaENSMldoWlNvWGFqcFIzWXVYNXl4V3VORG55eTllMXdBUm16VmdtOThpbkNGRjlldEJiS0doUmpSR1J2OA?oc=5",
-     "dominio": "es.finance.yahoo.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Fundiciones chinas dejan sin referencia los cargos del cobre mientras negocian con Antofagasta",
-   "fecha": "2026-12-30T14:47:14+00:00",
-   "visto": "2026-12-30T10:45:22.175218-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOekI0bGNJTkJob3phY3YyS3hIdFRDVExuN3ByVzRpV1MxckdJcUpHbDhYZHVPYU1GZUJrT2tWaGVVZEV5SUdKT1F1dDZpRzBtTENvb09LQk8wdmFjSGg2REEwenBtcjZKNTZOU0lxRnFGTUhheVpiYlZBVHlQQ3VXZVRPTnAzd3hWZVB3X1JhekFGODd0aW1lQ3M4VTV4Q1R6UzRMc0t5VHFidGQ1cVBsVzF2SEk3TG5C?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Zelensky respaldó en 2021 la alianza de Ucrania y la Unión Europea por los minerales críticos",
-   "fecha": "2026-12-30T14:59:47+00:00",
-   "visto": "2026-12-30T10:45:22.175218-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSTgwa2VvSjZIYThaaS1iUXJXMGh4OWJVN1g3SUkydUNENmloZnRzVTFZRG9MYm0xc3cwSzg2UU0xN19VUUZHbklEa1FfbVMyVXBuc3cxMF9wYzVmT1pwdmxvMjhpQmJDeVhyWVlSWmYtQnEtQThwN1hVQW1wczBlU0wySTlaNlE1Q05QTnA0bWdnUGJ5S0lrS2RhYkhrdEZpakpUdU5LcjNjNjY4RXRQQ1lHelpLVWs?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Buenaventura y su plan por US$ 46.9 millones para La Zanja: los cambios en mina de oro",
    "fecha": "2026-12-30T15:35:53+00:00",
    "visto": "2026-12-30T11:15:20.150696-05:00",
@@ -4531,39 +4412,58 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "Galaxy Digital Falls 14% as Crypto and AI Data-Center Stocks Slide; Freeport Jumps 10% on Copper Tariff",
+   "fecha": "2027-01-02T15:20:59+00:00",
+   "visto": "2027-01-02T11:15:16.637653-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Yahoo Finance",
+     "url": "https://www.tikr.com/blog/galaxy-digital-stock-falls-freeport-copper-tariff?ref=yahoofinance&tlnk=yf-270102-9w433cwv&.tsrc=rss",
+     "dominio": "feeds.finance.yahoo.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2027-01-02T10:15:30.892160-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T10:45:16.083928-05:00"
+   "ultimo_ok": "2027-01-02T11:15:16.637653-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T10:45:16.083928-05:00",
+   "ultimo_ok": "2027-01-02T11:15:16.637653-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T10:45:16.083928-05:00",
+   "ultimo_ok": "2027-01-02T11:15:16.637653-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T10:45:16.083928-05:00"
+   "ultimo_ok": "2027-01-02T11:15:16.637653-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T10:45:16.083928-05:00"
+   "ultimo_ok": "2027-01-02T11:15:16.637653-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T10:45:16.083928-05:00"
+   "ultimo_ok": "2027-01-02T11:15:16.637653-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -4587,27 +4487,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T10:15:30.892160-05:00",
+   "ultimo_ok": "2027-01-02T11:15:16.637653-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T10:15:30.892160-05:00",
+   "ultimo_ok": "2027-01-02T11:15:16.637653-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SQM%22%20OR%20%22Grupo%20CAP%22%20OR%20%22CAP%20S"
   },
   "Google News: minería Perú": {
-   "fallas": 1,
-   "ultimo_ok": "2027-01-02T09:15:20.429849-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2027-01-02T11:15:16.637653-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
-   "fallas": 1,
-   "ultimo_ok": "2027-01-02T09:15:20.429849-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2027-01-02T11:15:16.637653-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
-   "fallas": 1,
-   "ultimo_ok": "2027-01-02T09:15:20.429849-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2027-01-02T11:15:16.637653-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
