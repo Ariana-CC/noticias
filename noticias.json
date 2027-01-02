@@ -1,101 +1,6 @@
 {
  "items": [
   {
-   "titulo": "India inicia perforaciones para explorar litio en Argentina y garantizar el suministro de minerales críticos",
-   "fecha": "2026-12-30T17:06:04+00:00",
-   "visto": "2026-12-30T12:15:20.745708-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/otros-paises/india-inicia-perforaciones-para-explorar-litio-en-argentina-y-garantizar-el-suministro-de-minerales-criticos/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Chile: BHP obtiene aprobación ambiental para proyecto de US$ 5.150 millones en Escondida",
-   "fecha": "2026-12-30T17:05:11+00:00",
-   "visto": "2026-12-30T12:15:20.745708-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/chile/chile-bhp-obtiene-aprobacion-ambiental-para-proyecto-de-us-5-150-millones-en-escondida/",
-     "dominio": "rumbominero.com"
-    },
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFViTE5YWHpMbGVRMWx3Y1laYmtoMkFOS19lQW5kTUFwdFByYnJ4dnBoWldMWXU0S3ZybGZqcGZnM1dXa05RQmFnMWw1SFhlbU1HWFAtamhyMHE1MWRwOGFyeWZnOU9RN3ZkbS03SzM5SDdKYV9vb3dZZEo5Q2d4X3pGcWVOLUludWFsTXlBMVRhc21MV3BrMk11dkFzeEthUUw2R3NwLXFSaFQ0UWdv?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Fiscalía ejecuta operativo contra la minería ilegal en la Reserva Nacional Tambopata",
-   "fecha": "2026-12-30T16:51:20+00:00",
-   "visto": "2026-12-30T12:15:20.745708-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/fiscalia-operativo-mineria-ilegal-reserva-nacional-tambopata/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Minem prevé tener el proyecto preliminar del reglamento de la Ley MAPE en enero",
-   "fecha": "2026-12-30T15:38:14+00:00",
-   "visto": "2026-12-30T12:15:20.745708-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Instituto de Ingenieros de Minas del Perú - IIMP",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTGFTTEg2T3dFMmZSWGNEbzZvMzZSTi1NUHQyRFJqVkd4SDdrNk41REd4UGFnaUgybW9Ma3ViOEU3em5KSlJNVVFJWVNxQl8zem1PbWhqd0daN01vWi0waUhIU0NuZXljdWN3U3MyRjRma3Y0S3Fkc2hzLV9OckZNcENDdGxNdFgxcUREbEFHenhiN1BPWkNXWkVENTU3R2Q5SFZBVUZMOHNHYmw3MTlfSFg5Um5mSmM?oc=5",
-     "dominio": "iimp.org.pe"
-    },
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/mineria/minem-preve-contar-con-el-proyecto-preliminar-del-reglamento-de-la-ley-mape-en-enero/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Con mina chilena paralizada, Anglo American destina US$100mn a afectados por descargas",
-   "fecha": "2026-12-30T16:34:55+00:00",
-   "visto": "2026-12-30T12:15:20.745708-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTU4tM1FIZnF1SXZXQWpXaGU2cDh3TWo5UEV0VkFCMmVXUmdPUko5a2hBbGhPMDdhdXFDOHlmcm4xUVVTaVJhTkMzRXVtWTVWa2Utcm8wTGt0Wi1yVHlwREs5Uy1icWRRWlp3bnVyVTBCTFE5WWQ4d0FFMnJCRk5kNkhyaVRjbG1hUFdQY2Nla2sySXN4RTBqUW85WG9lVTJyaFMyUmp4c0ZXRTZzX1oycDJsT2UzSEpNSDI2ekY0RTc?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
    "titulo": "Producción de cobre en Chile suma tres alzas mensuales consecutivas, pero acumula caída de 8% a noviembre",
    "fecha": "2026-12-30T17:32:41+00:00",
    "visto": "2026-12-30T12:45:19.618389-05:00",
@@ -4026,59 +3931,127 @@
      "dominio": "feeds.finance.yahoo.com"
     }
    ]
+  },
+  {
+   "titulo": "Automotive Service Technician at Glencore",
+   "fecha": "2027-01-02T02:45:48+00:00",
+   "visto": "2027-01-02T12:45:18.873095-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWZDlWVmJjT1hvQS1neWQ1T3hoZS1NZWdDdmhSYUFiWlp6MUFrSTNGQUd4dGEwSVhRRlpvcE5WWmk0bzBqaURiWS1mdGdzN0FPczhpdXA3V3NOV3BRcjhkcDQ1YXVMdVQ5dDgyRDF4eS1DeDFaSHc?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "EMEA Payroll Specialist at Albemarle Corporation",
+   "fecha": "2027-01-02T03:35:57+00:00",
+   "visto": "2027-01-02T12:45:18.873095-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56amllUWhZYm9Vc3VrNVpqeG14TzdUR2E4WFR6dk5NVlFhOXF1eDFHY3IwTzBGX0Z1UHFJZjc3VEttZHNESnVIOG1BdnplY3M0WjhuRlhfeUVNRVJzaHVxc1hab1hTZlVaM0RWaFZR?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Mine Operator I at Hudbay Minerals",
+   "fecha": "2027-01-01T21:05:37+00:00",
+   "visto": "2027-01-02T12:45:18.873095-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1S3NtVHdvS2NWRFdybXFNU0hQU2ZmaXp0SjRpV2dEbUJ3MEpQcjVQM09USk5IcXE3dVI1dUpIYzVCWmxoQ3U0eURnekZTVmt0VXMxdUh3NGNaTUIyT1B3dW9EZw?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Senior Mine Engineer at Alamos Gold Inc.",
+   "fecha": "2027-01-02T04:31:07+00:00",
+   "visto": "2027-01-02T12:45:18.873095-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54aDNBbG5RZXd2U0t1eDllQ2V0dm5wRllkeGttallKcG5XbWlxNnNwTzhlVGNDb2lVMkQyZmxQNFpkdmlTZmI4anhwMk1WWEVielpJcF81MnZWX2FjVXB0STJZNXVMaTk0Snc?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 4,
+   "fallas": 5,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2027-01-02T10:15:30.892160-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T12:15:16.824489-05:00"
+   "ultimo_ok": "2027-01-02T12:45:18.873095-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T12:15:16.824489-05:00",
+   "ultimo_ok": "2027-01-02T12:45:18.873095-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T12:15:16.824489-05:00",
+   "ultimo_ok": "2027-01-02T12:45:18.873095-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T12:15:16.824489-05:00"
+   "ultimo_ok": "2027-01-02T12:45:18.873095-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T12:15:16.824489-05:00"
+   "ultimo_ok": "2027-01-02T12:45:18.873095-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T12:15:16.824489-05:00"
+   "ultimo_ok": "2027-01-02T12:45:18.873095-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T11:45:18.322259-05:00",
+   "ultimo_ok": "2027-01-02T12:45:18.873095-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Chile%20%28cobre%20OR%20litio%20OR%20",
-   "ultimo_ok": "2027-01-02T11:45:18.322259-05:00"
+   "ultimo_ok": "2027-01-02T12:45:18.873095-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Awoodmac.com%20OR%20site%3Amining.com%29%20",
-   "ultimo_ok": "2027-01-02T11:45:18.322259-05:00"
+   "ultimo_ok": "2027-01-02T12:45:18.873095-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Akitco.com%20OR%20site%3Awsj.com%29%20%28co",
-   "ultimo_ok": "2027-01-02T11:45:18.322259-05:00"
+   "ultimo_ok": "2027-01-02T12:45:18.873095-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
