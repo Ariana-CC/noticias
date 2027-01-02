@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "La estrategia de Minera Paicaví para crear un distrito polimetálico en Región del Maule, Chile",
-   "fecha": "2026-12-30T12:03:15+00:00",
-   "visto": "2026-12-30T07:15:40.974306-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR3ZjTWhVSThwT0Y0NEFUQlNCZFhGZS1pVWRQaXJNNFRnUkd5REhyc2t1RG9wdWFXVWZreFp3SlpvVnlHVzQwV0Zob2Q2b0FaY1gzTWtabzhhR2xuRzFqNm0yeTRvSHNCckNxc3JkMXNtQ3E1c2pOWG81ZGJWdVNCX0d4SlZhclBlWEZLMXFFdTh1MmwxakEzejQ1aDQ3aFRmV0JTZ0o3VFJJM0FqYjdYZXRTU3lDcWFfaVBhb0dVVkhDcUNHV0F3TjBKN1FpcElk?oc=5",
-     "dominio": "bnamericas.com"
-    }
-   ]
-  },
-  {
    "titulo": "Anglo American ejecuta 22 proyectos en Los Bronces mientras la producción sigue detenida",
    "fecha": "2026-12-30T12:42:43+00:00",
    "visto": "2026-12-30T07:45:35.181407-05:00",
@@ -4909,55 +4892,55 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 0,
+   "fallas": 1,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2027-01-02T07:15:32.545030-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T07:15:32.545030-05:00"
+   "ultimo_ok": "2027-01-02T07:45:16.387806-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T07:15:32.545030-05:00",
+   "ultimo_ok": "2027-01-02T07:45:16.387806-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
-   "fallas": 1,
-   "ultimo_ok": "2027-01-02T07:00:22.768427-05:00",
+   "fallas": 0,
+   "ultimo_ok": "2027-01-02T07:45:16.387806-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T07:15:32.545030-05:00"
+   "ultimo_ok": "2027-01-02T07:45:16.387806-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T07:15:32.545030-05:00"
+   "ultimo_ok": "2027-01-02T07:45:16.387806-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T07:15:32.545030-05:00"
+   "ultimo_ok": "2027-01-02T07:45:16.387806-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T06:45:39.700357-05:00",
+   "ultimo_ok": "2027-01-02T07:45:16.387806-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-02T05:45:16.387263-05:00"
+   "ultimo_ok": "2027-01-02T07:45:16.387806-05:00"
   },
   "Wood Mackenzie y Mining.com": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-02T05:45:16.387263-05:00"
+   "ultimo_ok": "2027-01-02T07:45:16.387806-05:00"
   },
   "Kitco y WSJ": {
-   "fallas": 1,
+   "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-02T05:45:16.387263-05:00"
+   "ultimo_ok": "2027-01-02T07:45:16.387806-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 1,
