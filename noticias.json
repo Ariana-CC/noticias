@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Kinross responde a demanda por presunta exposición a metales en La Coipa y niega un nexo laboral",
-   "fecha": "2026-12-29T18:17:40+00:00",
-   "visto": "2026-12-29T20:45:22.425410-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY1h3eHEtMVBraFJvVkVNaFdFRnF4Nkh5cWZyX1ZnM0VEZ2tjOHZHUkNkaHNnSk5aNl9Xa2dQWVl3eGYzS3JwT1hvLS1aMFVZbktncUVONW56a2RQS1lVWHZWM2JsNXFKZzMxcDVQZElFS0xiWHVKeTdqVzZvUlZrT2ZjdDdnLWpqWEFwTHlxSHI4WTNsOFVaZVhpUzFjVk0wUW1TeU84dGVVWm91LUdwZWFvb2hacnY5Ymo4?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
    "titulo": "Principal Site Support | WAIO | Port | FIFO or Residential at BHP Group",
    "fecha": "2026-12-30T00:33:53+00:00",
    "visto": "2026-12-29T21:45:19.512211-05:00",
@@ -5022,35 +5005,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2027-01-01T19:15:26.273445-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T20:45:20.617117-05:00"
+   "ultimo_ok": "2027-01-01T21:15:15.279598-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T20:45:20.617117-05:00",
+   "ultimo_ok": "2027-01-01T21:15:15.279598-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T20:45:20.617117-05:00",
+   "ultimo_ok": "2027-01-01T21:15:15.279598-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T20:45:20.617117-05:00"
+   "ultimo_ok": "2027-01-01T21:15:15.279598-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T20:45:20.617117-05:00"
+   "ultimo_ok": "2027-01-01T21:15:15.279598-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T20:45:20.617117-05:00"
+   "ultimo_ok": "2027-01-01T21:15:15.279598-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5074,27 +5057,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T20:15:16.600147-05:00",
+   "ultimo_ok": "2027-01-01T21:15:15.279598-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T20:15:16.600147-05:00",
+   "ultimo_ok": "2027-01-01T21:15:15.279598-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SQM%22%20OR%20%22Grupo%20CAP%22%20OR%20%22CAP%20S"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T20:15:16.600147-05:00",
+   "ultimo_ok": "2027-01-01T21:15:15.279598-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Per%C3%BA%20%28cobre%20OR%20oro%20OR%"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T20:15:16.600147-05:00",
+   "ultimo_ok": "2027-01-01T21:15:15.279598-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Aelmercurio.com%20OR%20site%3Abnamericas.co"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T20:15:16.600147-05:00",
+   "ultimo_ok": "2027-01-01T21:15:15.279598-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
