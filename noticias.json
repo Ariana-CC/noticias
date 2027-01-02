@@ -1,74 +1,6 @@
 {
  "items": [
   {
-   "titulo": "El cobre cotiza a US$5,41 por libra en Londres, pero su promedio acumulado de 2026 sigue sobre US$6",
-   "fecha": "2026-12-29T18:16:28+00:00",
-   "visto": "2026-12-29T19:45:19.325073-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVFE3SlJ3RFZQUko4ZUV4OWhDWXFsQ21xemFMcTFMczMxaTVWUWhiM2FUYUViMDBmNTV4anNzaHVfd05sUVgtODdLVjFYT05VektIS2NJN0VBbXJVeWdwcVY1Q3hYMmRSLTNSZ1BxWXR3bWdFN3U4VGo2bXF1ZnAweWhVb0ZVTk1DR2xpdU43ZFVTNjZSWFA5Y1dUNjFhbnp1alFNaWJaejB4S2UyLUY4UXVubHFQV0tYZHNwZXh3?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Firm dollar and Fed rate hike bets pressure gold prices",
-   "fecha": "2026-12-28T18:04:45+00:00",
-   "visto": "2026-12-29T19:45:19.325073-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcHVZanRMa0tlUC1xZ2ItU3Y3R2tXSXhPcHIzM255a2NHaW4wbFNBQkUyVTc4cXIzNnBHRVBPSEJwa1RES2pWU0V5SkhjanhRNFBlakFsLWhET19ab3lXUWNtSlJrNmFyMXJuczdQRUJ2eWpaam9XTzNjaGF4ek1KS01DSVNFdE1jY18w?oc=5",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Gold price falls to a five-week low ahead of the Fed minutes",
-   "fecha": "2026-12-29T22:36:32+00:00",
-   "visto": "2026-12-29T19:45:19.325073-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTXRXZE1La0pvaWt4SjYwcm9teDU3d2xvUGJMNG5GWmhkcWJJM2hMc2FVSFJQNHVucTBOQlE1Ri1QZ1pGUWJKTDRNZVlud05hVGtVem83WVRtd3F5bm1fUW5OSlpjWDRsX2FrLVVNWmRZcVVwX0V0SWJHZnUtUS1vV29BdTdRSlNwZmMwVkZWRlJrcFk?oc=5",
-     "dominio": "kitco.com"
-    }
-   ]
-  },
-  {
-   "titulo": "TAG: copper mining investment",
-   "fecha": "2026-12-29T19:39:47+00:00",
-   "visto": "2026-12-29T19:45:19.325073-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Kitco",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mbGF1el9nUmtFWEZBaHhBVVdSUFRNMU02RjdHZXFzcTljakhDSWN3UmQyQzBvUHlXT1paRk1Wbnp1LUQ1bXhVd3FtLTBFQVQ5am8wc1dhSUtaNVZqWllEaEh1UVF5QQ?oc=5",
-     "dominio": "kitco.com"
-    }
-   ]
-  },
-  {
    "titulo": "Kinross responde a demanda por presunta exposición a metales en La Coipa y niega un nexo laboral",
    "fecha": "2026-12-29T18:17:40+00:00",
    "visto": "2026-12-29T20:45:22.425410-05:00",
@@ -5090,35 +5022,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 1,
+   "fallas": 2,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2027-01-01T19:15:26.273445-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T19:45:14.960733-05:00"
+   "ultimo_ok": "2027-01-01T20:15:16.600147-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T19:45:14.960733-05:00",
+   "ultimo_ok": "2027-01-01T20:15:16.600147-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T19:45:14.960733-05:00",
+   "ultimo_ok": "2027-01-01T20:15:16.600147-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T19:45:14.960733-05:00"
+   "ultimo_ok": "2027-01-01T20:15:16.600147-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T19:45:14.960733-05:00"
+   "ultimo_ok": "2027-01-01T20:15:16.600147-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T19:45:14.960733-05:00"
+   "ultimo_ok": "2027-01-01T20:15:16.600147-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -5142,27 +5074,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T19:15:26.273445-05:00",
+   "ultimo_ok": "2027-01-01T20:15:16.600147-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T19:15:26.273445-05:00",
+   "ultimo_ok": "2027-01-01T20:15:16.600147-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SQM%22%20OR%20%22Grupo%20CAP%22%20OR%20%22CAP%20S"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T19:15:26.273445-05:00",
+   "ultimo_ok": "2027-01-01T20:15:16.600147-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=miner%C3%ADa%20Per%C3%BA%20%28cobre%20OR%20oro%20OR%"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T19:15:26.273445-05:00",
+   "ultimo_ok": "2027-01-01T20:15:16.600147-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28site%3Aelmercurio.com%20OR%20site%3Abnamericas.co"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T19:15:26.273445-05:00",
+   "ultimo_ok": "2027-01-01T20:15:16.600147-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
