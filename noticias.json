@@ -1,312 +1,6 @@
 {
  "items": [
   {
-   "titulo": "Anglo American destinará US$ 100 millones para atender a afectados por derrames en mina Los Bronces",
-   "fecha": "2026-12-30T16:45:21+00:00",
-   "visto": "2026-12-30T11:45:20.895546-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/chile/anglo-american-destinara-us-100-millones-para-atender-a-afectados-por-derrames-en-mina-los-bronces/",
-     "dominio": "rumbominero.com"
-    },
-    {
-     "fuente": "Gestión",
-     "url": "https://gestion.pe/mundo/internacional/anglo-american-destina-us-100-millones-a-afectados-por-los-bronces-noticia/",
-     "dominio": "gestion.pe"
-    },
-    {
-     "fuente": "BNamericas",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTU4tM1FIZnF1SXZXQWpXaGU2cDh3TWo5UEV0VkFCMmVXUmdPUko5a2hBbGhPMDdhdXFDOHlmcm4xUVVTaVJhTkMzRXVtWTVWa2Utcm8wTGt0Wi1yVHlwREs5Uy1icWRRWlp3bnVyVTBCTFE5WWQ4d0FFMnJCRk5kNkhyaVRjbG1hUFdQY2Nla2sySXN4RTBqUW85WG9lVTJyaFMyUmp4c0ZXRTZzX1oycDJsT2UzSEpNSDI2ekY0RTc?oc=5",
-     "dominio": "bnamericas.com"
-    },
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYjFOWEQ0elpOUEZ6TGtEdks1UElUeWo4T0p6NkV2TnNydHlWVG9DNHJNLW9BX25CU1AwNmpBaTJNek9JWW5ra3otNXpOekM2YkJVZ1d3ZzBZWUVRaHlfbjJSMHpOYW5YMEcxVVd4Q3FqU3NrM0IxeVZicVNldHVTZWstaUlzUm9MWWItU1pkck44bktKRmp6d090X1R6ZDBzUG9McEZwSzZtUEhF?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Puno: Minsur y Ferreyros financiarán construcción de hospital de más de 15.000 metros cuadrados en Azángaro",
-   "fecha": "2026-12-30T16:36:53+00:00",
-   "visto": "2026-12-30T11:45:20.895546-05:00",
-   "empresas": [
-    "MINSUR"
-   ],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/peru/noticias/rse/puno-minsur-y-ferreyros-financiaran-construccion-de-hospital-de-mas-de-15-000-metros-cuadrados-en-azangaro/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Hochschild Mining posterga decisión de inversión de Monte do Carmo hasta 2027",
-   "fecha": "2026-12-30T16:22:48+00:00",
-   "visto": "2026-12-30T11:45:20.895546-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Rumbo Minero",
-     "url": "https://www.rumbominero.com/brasil/hochschild-mining-posterga-decision-de-inversion-de-monte-do-carmo-hasta-2027/",
-     "dominio": "rumbominero.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Op-Ed: Reko Diq exposes the limits of mineral wealth",
-   "fecha": "2026-12-30T16:13:43+00:00",
-   "visto": "2026-12-30T11:45:20.895546-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Mining.com",
-     "url": "https://www.mining.com/op-ed-reko-diq-exposes-the-limits-of-mineral-wealth/",
-     "dominio": "mining.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Chile cierra 2026 con su peor producción de cobre en 23 años",
-   "fecha": "2026-12-30T16:16:00+00:00",
-   "visto": "2026-12-30T11:45:20.895546-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaUdFbERTa09kX0VTNkszWEcwUURXSHBHOU0yTDFfS2I5UnBzX2oxaE5mR1RYa3JkbUFZbmtsbDNiNG8zLTVlZGVwSjBobG5aVWNJNW42Unpadm9xdUxlLTU5VXNZS3F5aUZMc3RfN0tSd3cwbVJjX3dBOG5BMmFPT3JHZ0xOWTlBR0lMT2s3QjZNNHlhcmttU3k3RHd1ODdONF85TjEyTF9zYU5jY0V4WjNMcUVjamxRd1pz0gHWAUFVX3lxTE9kSFMtSHlIeURiSUVkQmsycW81LURmaEtUWG9ZSDd3V3RLYWZQZV9ibHFIY190ZVBwNjk5T1M3N0FuQk9lZ0tzeE5LZUdXSFRXQ2gxc1FhY0gtdDNORGxULVFIYXByLVRRVVpVY2lva2p0NkI1ZDdPSk9hTWpnU2xBTldoUGNQODRUNlJaUkhWWE42c3VBdmpEVkdMU0VPV21EM0FmRWlBRzZYRVFiOVM0UTVKeXVOc3pPaUdvQS1NOXRfdms0Z3JBWTc0alBSQU51VUJSNnc?oc=5",
-     "dominio": "infobae.com"
-    }
-   ]
-  },
-  {
-   "titulo": "Cuando Anglo American compró a ExxonMobil tres activos del cobre chileno por US$1.300 millones",
-   "fecha": "2026-12-30T16:36:28+00:00",
-   "visto": "2026-12-30T11:45:20.895546-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVGJodF8xLUNhSk1feU9WOF9vSUJkSXN2UXBKRjU3TDF5UUNVOURWbXcxT3FaeC03MkNZbC0xMG16UlJOck8xOFFMck1abi1RZmJYVEVWMlRyTXAyU2hnN1JFV2YzRGFoVjRpOU15elFPVTdDWEZBQm5OVmg4eU1pd0lEX29WWFFWQlhpd0ZrbHdkMUQ5TlczNU50a3lyM0FnWkoyUGNRQkR1X09ISmlJMEM1Q3NyYnZ2?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Codelco y Minmetals: la estrategia de contratos renovables para el cobre chileno",
-   "fecha": "2026-12-30T16:32:14+00:00",
-   "visto": "2026-12-30T11:45:20.895546-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLXlQN1BfSWJZU083S09yZDNNSXBqUHBwMUtfSE9EclMyME45a09uNFZwc01BVjlQbFpxZDIybW45YWdrdC1lbDMyYTZTWE5INlZTa3p3ZV90Tm40bFdhTk9NcHZ6OFI5ZFF6THdOZTVjSmJ6WXFGNUMwUEsxc2Q2Z0xBLTJuQVFFT3JxaFBLeTBqR2ZLZ3dEeG9EOHV0UTFUZEw2ZQ?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Anglo American: las dos minas de cobre que vendió en el norte de Chile y cómo evolucionaron",
-   "fecha": "2026-12-30T16:38:11+00:00",
-   "visto": "2026-12-30T11:45:20.895546-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQamRSVnhzaVNWZy0wSGlWM1dBR2VDS05saUN2SWdQSnlGQnJQV0VGWnJhc3JZYjhQZVRVRW12Vlo0ZGVROHNLcjlXWnpUTVBRODRQazk5a181UEhzZ3hOT1NlbkZQNUVyaXU1Q2hXTGl6eHNDMnBOc0Fld0dnQXFZVi1TcUNCdmVUNUdiQkVYRjZ6X3VMZ205X1g4b0ZOQmhRQ1B0a3JoZXIzNjVMQjJaWVlIVQ?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Codelco y Anglo American: la disputa de 2011 y 2012 por el cobre de Los Bronces",
-   "fecha": "2026-12-30T15:54:13+00:00",
-   "visto": "2026-12-30T11:45:20.895546-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRHhCZVIwcXcxanJ0aGJQOThZNVRyS3RsU1ZneTV6ZU1GUjMtZFRVMlJPc1kzdGVrZzVIa2ZMMlc1Nl9USXIyQTJjbWlQTXJMNGpUS1U5cC05RGFyTEF1TTdmeTVma3V0NHpyczVCb3IyOFpJODVqQ09xUVBuTlVMOXh4M0NPbmd6RVptT250ZHlwQzFZWllOLXAtZ1U5MkxGVDYw?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Mitsubishi y Escondida: cómo Japón participó en el desarrollo de la mayor mina de cobre del mundo",
-   "fecha": "2026-12-30T16:11:43+00:00",
-   "visto": "2026-12-30T11:45:20.895546-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcTNJbUtIbl9tY3VLTTlDODJFemxNc0pTTEFXOUV0Q3Y1QllxdGdlZ19QWldMb09RdWFBcUN3S1FsbTIxUGpBQzM2aXQ1RGdHeTNpVzg4Tk9GTFJwSjFXcXVGRFlWb3BSTW5uTVgxQ3A1WTNPMk9PLUR5TEhhVjNvOUJzMmExTXQzTzZORDgyaWlqU2lieHUtSHpGNnJxTmhGZGlxQUFmeWRiemRYY1gyNmpVWlhSaWtMUzB3?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Las tres grandes minas de cobre chilenas que atrajeron las inversiones de Mitsubishi Materials",
-   "fecha": "2026-12-30T16:12:21+00:00",
-   "visto": "2026-12-30T11:45:20.895546-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMzNzV1daNERrb0NNZHFhNVp4TXlrSUw3U0hrUGZPQnNPYmFHQXJxN0xYSGtxTTBsSDRBbUdaa2FuaDFkeWdRbEQ5UURrOG1xSWozSkFlOU8wTXZpVzg1bWpwT0hrSmFZWG5iNkhoYXlWeVdtRElSUEVTc1Y1dTJqX2RhMHRrSDlJdmg1ZllVY253SnRfdFFEWFR4TUd0ZUw2ek5hamVCbUNWT2FIUm1uYkltby1IVDlp?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Mitsui, Mitsubishi y la estrategia japonesa para asegurar el cobre de Los Pelambres",
-   "fecha": "2026-12-30T16:27:21+00:00",
-   "visto": "2026-12-30T11:45:20.895546-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbmh5VDlOQTFwZzhqbzJ5MHl4WGsydlp4VVpXdmt2OGVFNWFXem42aXRwcEZYcHllUEk5VnIyZTRSNUpGQngwSnd1Rk5UWWRXOWM5bVBjT2lXbFRMUXRnNm5QVk1kWDJXeHdnTl9PcTVNR1ZwMmRfZmpyOUgyNUNpVVpLZGtWbDN0OEFzbE9ZRGhrTGlLRGxZVDd3V2FIazA3d1I0U3pGTEI?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Mitsui y el litio de Maricunga: la alianza que la compañía japonesa buscó en Chile en 2021",
-   "fecha": "2026-12-30T16:18:12+00:00",
-   "visto": "2026-12-30T11:45:20.895546-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": true,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRHhsYjR5MEVJbF94YVRtb3EtNHJIeXRjX2Q5aWdoa29FX2djSmNQZFV6TWxyU2ZhbXo4YXZ1YlV2UkFNc1BJSkxRQjREWkJ4OTdnMjcwbmxpZndSb1E3RkxqZFo4bUg4aklLdnBTelMydENCRGRxRHh0QXdNR2hjbXVWaUpidHFBR2drZlZQLXUyWEtEbHZSdGZhaDFtVWluVjNNUEIxLUpJa3pnYk14T1hn?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "De Beers y Anglo American: de una apuesta millonaria por los diamantes al cobre chileno",
-   "fecha": "2026-12-30T16:33:18+00:00",
-   "visto": "2026-12-30T11:45:20.895546-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS1JaMkFpcXdhZEc5RFRoVTJ3WmFzbGJzZFNUQm9qZTNSZUJraXJ5dHREbS1kQjlxRDkwczlfc0JCb25fV0QxLVJrblVubE8tWkljSTM3T3ZIQkQ0Q2hrbkxHRTlMVXgzMXBjSHltTHFiS1VXR0xHZFpFbXhweGY0MU4xTWxhT1lIWk1MUHBzRm12VTViNmlNemxWRnI4YXdLMGM5UGpjcUtnZ2UxMGc?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Sumitomo y Quebrada Blanca: los US$740 millones de financiamiento japonés para el cobre chileno",
-   "fecha": "2026-12-30T16:30:42+00:00",
-   "visto": "2026-12-30T11:45:20.895546-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": true,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWUlMVWJBdE94bjhELWxONGNRVFNVWjBDLVg1M2NpdzJ2aXIzbjZnSHNGaVJZaXVZbGQzeHpoV2YzbGRRUFp1azl6OG01S0ZTeVF3Ujl5NjhGRmlmT0tWSzdiMkQ1VHU3VmRuOUFkN0JaZXlVMl8wdjdYd3ljWWVFMEtFTWh4ZlVPZDQ5WEtCVG40NXpHLThDVlJhUnF3VnJQRjJnYkpqa1RlZ2djMWd4V2VMZW9NRm1B?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "En 2005, BHP pagó US$7.200 millones por WMC e incorporó un gigante de cobre y oro",
-   "fecha": "2026-12-30T15:55:13+00:00",
-   "visto": "2026-12-30T11:45:20.895546-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQWFWajZOSG1TYjRZdGdlMzdMUGdabFE3SERWbVp3VFQ4OEJRSlBucEVxZEFTRGhMTHpIRXFEbzZKTDladzhSQXNPbThORE9GelA3eGxPNXNfd0Z6cDltTkdWZjhzbEVCNjUxZ0dIc25VeWdTak5iNWRqMFVOT24tcG9YemtrVlktb0xEZF9kQ09hTzBpN09jTkREWUNLR1RTTG16OFBn?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
-   "titulo": "Sumitomo y Molymet: el negocio del molibdeno extraído del desierto de Atacama",
-   "fecha": "2026-12-30T16:29:40+00:00",
-   "visto": "2026-12-30T11:45:20.895546-05:00",
-   "empresas": [],
-   "enviado": true,
-   "alertado": false,
-   "evento": false,
-   "evento_alerta": false,
-   "enlaces": [
-    {
-     "fuente": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcGVocGlPZjkteWszazhpbWJfb0NIXzJQTi1SMlFjcjNBeUZpa2hNNXRxRWoyUWtYa19HbXctZXZNWWZVeU9JWmFGM3k1OGwtWXVKREExelZfSXV0OXFNMVlweDFOSm9RYXlTbTdXcTJlVWt1Sksxci1jd18ybHZkdnRPQU9CZjNxcUNjSzlBbmtlN1ROdzh6alRnXzdxdk9S?oc=5",
-     "dominio": "redimin.cl"
-    }
-   ]
-  },
-  {
    "titulo": "India inicia perforaciones para explorar litio en Argentina y garantizar el suministro de minerales críticos",
    "fecha": "2026-12-30T17:06:04+00:00",
    "visto": "2026-12-30T12:15:20.745708-05:00",
@@ -4336,35 +4030,35 @@
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 3,
+   "fallas": 4,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2027-01-02T10:15:30.892160-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T11:45:18.322259-05:00"
+   "ultimo_ok": "2027-01-02T12:15:16.824489-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T11:45:18.322259-05:00",
+   "ultimo_ok": "2027-01-02T12:15:16.824489-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T11:45:18.322259-05:00",
+   "ultimo_ok": "2027-01-02T12:15:16.824489-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T11:45:18.322259-05:00"
+   "ultimo_ok": "2027-01-02T12:15:16.824489-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T11:45:18.322259-05:00"
+   "ultimo_ok": "2027-01-02T12:15:16.824489-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T11:45:18.322259-05:00"
+   "ultimo_ok": "2027-01-02T12:15:16.824489-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
@@ -4388,27 +4082,27 @@
   },
   "Google News: empresas Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T11:15:16.637653-05:00",
+   "ultimo_ok": "2027-01-02T12:15:16.824489-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Buenaventura%22%20OR%20%22Cerro%20Verde%22%20OR%2"
   },
   "Google News: empresas Chile": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T11:15:16.637653-05:00",
+   "ultimo_ok": "2027-01-02T12:15:16.824489-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22SQM%22%20OR%20%22Grupo%20CAP%22%20OR%20%22CAP%20S"
   },
   "Google News: minería Perú": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T11:15:16.637653-05:00",
+   "ultimo_ok": "2027-01-02T12:15:16.824489-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "El Mercurio y BNamericas": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T11:15:16.637653-05:00",
+   "ultimo_ok": "2027-01-02T12:15:16.824489-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   },
   "Semana Económica (vía Google)": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-02T11:15:16.637653-05:00",
+   "ultimo_ok": "2027-01-02T12:15:16.824489-05:00",
    "ultimo_error": "Google News limitó las consultas (429)"
   }
  },
