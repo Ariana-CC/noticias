@@ -4933,59 +4933,163 @@
      "dominio": "mining.com"
     }
    ]
+  },
+  {
+   "titulo": "Principal Advisor Research & Development at Rio Tinto",
+   "fecha": "2027-01-02T01:38:56+00:00",
+   "visto": "2027-01-01T22:45:15.221797-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR211S2IySGwyNS1BZWVRWF9TMDItRlltVHdTRE13RC01RG1EdDJCOC13QXJXSzBZRHA4UHh5SVhyUzd5bTgxb0huOEN2Yi01RVgyTzBFLTN5cV9NNm9sWVBVVzdHQW03UktFdk9HNElQa3JqUlplTVFlMUJVTEZLT2xB?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Technician, Service at Newmont",
+   "fecha": "2027-01-02T02:45:48+00:00",
+   "visto": "2027-01-01T22:45:15.221797-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aM0JlYzRqVDVETEM4YjZrRGFucmhMNlAzV2Q0NGRQb2FxWW5aMnJ2TjhDUjZVd1pZV3V4RVNsWl9WRzI1Rmdzel9DaHFKbjdpWE1hZi02NlItOTVjWUZ2NGJKUGJEbk0?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Project Manager, Minerals & Metals (Intermediate) at Wood.",
+   "fecha": "2027-01-02T03:35:57+00:00",
+   "visto": "2027-01-01T22:45:15.221797-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTTJ1NzBOOW1rSGRzcmxpakczbGZmUTAzcG90LXdjRUhGWWRfS0FsX0pnQXMtUm43M3RTQjhfcEphNV9mUVdnTDR0RmlDV1k2Tl83eDh2X0VKdnVSRXk3amhPc1k5eWNUTTRkamZKY0pKbHpOVWYyczVQSnFQeVJLWkRpNDkwN0NjaGc?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Lead Offensive Security Specialist at Freeport-McMoRan",
+   "fecha": "2027-01-02T03:25:55+00:00",
+   "visto": "2027-01-01T22:45:15.221797-05:00",
+   "empresas": [
+    "FCX"
+   ],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sWTVMbXJIOGFHMjNmS3FBSkhRUFY0S1BrcFFOUHZBY1lpekx4TWF3OW9CZE5UTV8wb0E5TDAxajkzNnRxaHFBLWZiSFVyY3k4YkhWQVQ0d1dQOE9MTk1COHNXajdZMlpoMms0NEs0cm1qUVpmcUJVTFBFbzQ?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "SAP HCM Developer at Glencore",
+   "fecha": "2027-01-02T02:45:55+00:00",
+   "visto": "2027-01-01T22:45:15.221797-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pSEd1RG9KOFlYT3hCb3o0MmROTVNTT1k4d1lVVk5wVkItOUJOakZ4a29xM3dZQWl2QlhYOEFaUEN0VVVRMHBOUlVYNFAzQWNkUEtrWlA3dVR6N2lyQmtQYk01cXZnZw?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
+  },
+  {
+   "titulo": "Welder at Glencore",
+   "fecha": "2027-01-02T02:45:52+00:00",
+   "visto": "2027-01-01T22:45:15.221797-05:00",
+   "empresas": [],
+   "enviado": false,
+   "alertado": false,
+   "evento": false,
+   "evento_alerta": false,
+   "enlaces": [
+    {
+     "fuente": "Mining.com",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMMlBTeFJYa1ZHemI2VHF3R0hncUI1OUYxS2ZZTVNnT1JpdTBHSnJsTk55aE5mWk1XT2tpSGJENFhTWmZ3MjJXRWNERzFEOHZ1bmcwSzY3MA?oc=5",
+     "dominio": "mining.com"
+    }
+   ]
   }
  ],
  "fuentes": {
   "Semana Económica": {
-   "fallas": 6,
+   "fallas": 7,
    "ultimo_error": "no respondió: 403 Client Error: Forbidden for url: https://semanaeconomica.com/feed",
    "ultimo_ok": "2027-01-01T19:15:26.273445-05:00"
   },
   "Gestión": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T22:15:14.792098-05:00"
+   "ultimo_ok": "2027-01-01T22:45:15.221797-05:00"
   },
   "El Comercio": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T22:15:14.792098-05:00",
+   "ultimo_ok": "2027-01-01T22:45:15.221797-05:00",
    "ultimo_error": "no respondió: 404 Client Error: Not Found for url: https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml"
   },
   "Rumbo Minero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T22:15:14.792098-05:00",
+   "ultimo_ok": "2027-01-01T22:45:15.221797-05:00",
    "ultimo_error": "no respondió: 415 Client Error: Unsupported Media Type for url: https://www.rumbominero.com/feed/"
   },
   "Diario Financiero": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T22:15:14.792098-05:00"
+   "ultimo_ok": "2027-01-01T22:45:15.221797-05:00"
   },
   "Mining.com": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T22:15:14.792098-05:00"
+   "ultimo_ok": "2027-01-01T22:45:15.221797-05:00"
   },
   "Yahoo Finance": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T22:15:14.792098-05:00"
+   "ultimo_ok": "2027-01-01T22:45:15.221797-05:00"
   },
   "Google News: empresas (inglés)": {
    "fallas": 0,
-   "ultimo_ok": "2027-01-01T21:45:14.246299-05:00",
+   "ultimo_ok": "2027-01-01T22:45:15.221797-05:00",
    "ultimo_error": "no respondió: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Freeport-McMoRan%22%20OR%20%22Southern%20Copper%2"
   },
   "Google News: minería Chile": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T21:45:14.246299-05:00"
+   "ultimo_ok": "2027-01-01T22:45:15.221797-05:00"
   },
   "Wood Mackenzie y Mining.com": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T21:45:14.246299-05:00"
+   "ultimo_ok": "2027-01-01T22:45:15.221797-05:00"
   },
   "Kitco y WSJ": {
    "fallas": 0,
    "ultimo_error": "Google News limitó las consultas (429)",
-   "ultimo_ok": "2027-01-01T21:45:14.246299-05:00"
+   "ultimo_ok": "2027-01-01T22:45:15.221797-05:00"
   },
   "Google News: empresas Perú": {
    "fallas": 0,
